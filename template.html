@@ -122,6 +122,7 @@
   .btn:active { transform: scale(0.97); }
   .btn.pieno { background: var(--viola); color: #fff; }
   .btn.grande { padding: 15px 18px; font-size: 1rem; }
+  .btn[hidden] { display: none; }
   .btn[disabled] { opacity: 0.6; cursor: default; }
   .chi { margin-left: auto; font: 500 0.85rem/1 var(--sans); background: none; border: 0; color: var(--muted); cursor: pointer; padding: 10px 0; }
   .chi b { color: var(--ink); }
@@ -460,6 +461,25 @@ async function copia(testo, cosa) {
   catch { avviso("Non riesco a copiare: seleziona il testo a mano."); }
 }
 
+// Traduzione automatica con Google Traduttore, a pezzi per non superare i limiti del servizio.
+async function traduci(testo) {
+  const pezzi = [];
+  let corrente = "";
+  for (const paragrafo of testo.split("\n\n")) {
+    if (corrente && (corrente + paragrafo).length > 3500) { pezzi.push(corrente); corrente = ""; }
+    corrente += (corrente ? "\n\n" : "") + paragrafo;
+  }
+  if (corrente) pezzi.push(corrente);
+  const tradotti = [];
+  for (const pezzo of pezzi) {
+    const r = await fetch("https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=it&dt=t",
+      { method: "POST", body: new URLSearchParams({ q: pezzo }) });
+    if (!r.ok) throw new Error(r.status);
+    tradotti.push((await r.json())[0].map(parte => parte[0] || "").join(""));
+  }
+  return tradotti.join("\n\n");
+}
+
 async function salvaImmagine(url, nome) {
   try {
     const r = await fetch(url, { referrerPolicy: "no-referrer" });
@@ -522,11 +542,43 @@ function apriScheda(n) {
     leggiTesto(n.id).then(t => {
       if (!scheda.open || document.getElementById("s-corpo").firstChild.textContent !== n.titolo) return;
       t.testo = t.testo.split(/[\r\n]+/).join("\n\n");   // una riga vuota tra i paragrafi
+      const originale = t.titolo + "\n\n" + t.testo;
+      const riquadro = el("div", { class: "n-testo" }, t.testo);
+      let tradotto = null, mostraTradotto = false;
+      const mostra = quale => {
+        mostraTradotto = quale;
+        riquadro.textContent = quale ? tradotto : t.testo;
+        blocco.firstChild.textContent = quale ? "Testo tradotto da Google" : "Testo originale";
+        scambia.textContent = quale ? "Vedi originale" : "Vedi traduzione";
+      };
+      const scambia = bottone("Vedi originale", "", () => mostra(!mostraTradotto));
+      scambia.hidden = true;
+      const copiaTradotto = async e => {
+        const b = e.currentTarget;
+        if (tradotto) return copia(tradotto, "Testo tradotto");
+        b.disabled = true;
+        b.textContent = "Traduco…";
+        try {
+          tradotto = await traduci(originale);
+          scambia.hidden = false;
+          mostra(true);
+          b.textContent = "Copia testo tradotto";
+          // Dopo l'attesa alcuni telefoni non lasciano copiare senza un nuovo tocco.
+          try { await navigator.clipboard.writeText(tradotto); avviso("Testo tradotto copiato."); }
+          catch { avviso("Traduzione pronta: tocca di nuovo per copiarla."); }
+        } catch {
+          b.textContent = "Copia tradotto con Google";
+          avviso("Google Traduttore non ha risposto. Riprova tra poco.");
+        }
+        b.disabled = false;
+      };
       attesa.replaceWith(
         el("div", { class: "n-riga", style: "margin-bottom:10px" },
-          bottone("Copia titolo e testo", "pieno", () => copia(t.titolo + "\n\n" + t.testo, "Titolo e testo")),
-          bottone("Copia solo il titolo", "", () => copia(t.titolo, "Titolo"))),
-        el("div", { class: "n-testo" }, t.testo));
+          bottone("Copia tradotto con Google", "pieno", copiaTradotto),
+          bottone("Copia originale", "", () => copia(originale, "Titolo e testo")),
+          bottone("Copia solo il titolo", "", () => copia(t.titolo, "Titolo")),
+          scambia),
+        riquadro);
     }).catch(() => { attesa.textContent = "Non sono riuscito a caricare il testo. Riprova, oppure usa \u201cApri tradotto con Google\u201d."; });
   }
   scheda.showModal();
