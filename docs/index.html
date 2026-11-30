@@ -521,10 +521,7 @@ function apriScheda(n) {
     blocco.append(attesa);
     leggiTesto(n.id).then(t => {
       if (!scheda.open || document.getElementById("s-corpo").firstChild.textContent !== n.titolo) return;
-      t.testo = t.testo.replace(/
-+/g, "
-
-");   // una riga vuota tra i paragrafi
+      t.testo = t.testo.split(/[\r\n]+/).join("\n\n");   // una riga vuota tra i paragrafi
       attesa.replaceWith(
         el("div", { class: "n-riga", style: "margin-bottom:10px" },
           bottone("Copia titolo e testo", "pieno", () => copia(t.titolo + "\n\n" + t.testo, "Titolo e testo")),
