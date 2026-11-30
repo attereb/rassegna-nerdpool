@@ -100,6 +100,42 @@
   footer { max-width: 1240px; margin: 0 auto; padding: 0 16px 48px; color: var(--muted); font-size: 0.82rem; }
   footer .ko { color: var(--caldo); }
   a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+  /* Accesso e segni "la prendo io" */
+  body.chiuso > .barra, body.chiuso > header, body.chiuso > nav, body.chiuso > main, body.chiuso > footer { display: none; }
+  .accesso { min-height: 100dvh; display: grid; place-items: center; padding: 24px 16px; }
+  .accesso[hidden] { display: none; }
+  .scheda { width: min(100%, 380px); display: grid; gap: 14px; }
+  .scheda .logo { height: 34px; justify-self: start; }
+  .scheda .titolone { margin: 8px 0 0; font: 800 1.5rem/1.15 var(--display); letter-spacing: -0.02em; color: var(--ink); }
+  .scheda p { margin: 0; color: var(--muted); }
+  .scheda label { display: grid; gap: 6px; font-size: 0.85rem; font-weight: 700; }
+  .scheda input {
+    font: 500 16px/1.2 var(--sans); color: var(--ink); background: var(--chip); border: 2px solid transparent;
+    border-radius: 12px; padding: 13px 14px; width: 100%;
+  }
+  .scheda input:focus { outline: none; border-color: var(--accent); }
+  .scheda .errore { color: var(--caldo); font-weight: 700; }
+  .btn {
+    font: 700 0.85rem/1 var(--sans); border: 0; cursor: pointer; border-radius: 999px; padding: 9px 14px;
+    background: var(--chip); color: var(--ink); transition: transform 0.1s, background-color 0.15s;
+  }
+  .btn:active { transform: scale(0.97); }
+  .btn.pieno { background: var(--viola); color: #fff; }
+  .btn.grande { padding: 15px 18px; font-size: 1rem; }
+  .btn[disabled] { opacity: 0.6; cursor: default; }
+  .chi { margin-left: auto; font: 500 0.85rem/1 var(--sans); background: none; border: 0; color: var(--muted); cursor: pointer; padding: 10px 0; }
+  .chi b { color: var(--ink); }
+  .azioni { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .azioni:empty { display: none; }
+  .segno { font-size: 0.82rem; font-weight: 700; padding: 6px 10px; border-radius: 999px; background: var(--tiepido-bg); color: var(--tiepido); }
+  .segno.fatta { background: var(--chip); color: var(--muted); }
+  li.fatta .titolo, li.fatta .sommario, li.fatta .meta, li.fatta .n { opacity: 0.45; }
+  li.fatta .titolo { text-decoration: line-through; }
+  .avviso {
+    position: fixed; left: 50%; bottom: max(16px, env(safe-area-inset-bottom)); transform: translateX(-50%);
+    background: var(--ink); color: var(--bg); padding: 12px 16px; border-radius: 999px; font-size: 0.9rem; font-weight: 500;
+    z-index: 20; max-width: calc(100% - 32px);
+  }
   a, button, summary { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
   nav div, .barra, header, main, footer {
     padding-left: max(16px, env(safe-area-inset-left)); padding-right: max(16px, env(safe-area-inset-right));
@@ -127,14 +163,30 @@
     .sommario { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
     .meta { font-size: 0.8rem; gap: 8px 6px; }
     .fonte, .piu { padding: 8px 12px; }
+    .btn { padding: 12px 16px; }
+    .segno { padding: 9px 12px; }
     summary { padding: 16px 0 12px; }
   }
 </style>
 </head>
-<body>
+<body class="chiuso">
+<form class="accesso" id="accesso" hidden>
+  <div class="scheda">
+    <span class="logo" role="img" aria-label="NerdPool"></span>
+    <p class="titolone">Rassegna di redazione</p>
+    <p>Accesso riservato alla redazione. Te lo chiedo solo la prima volta su questo dispositivo.</p>
+    <label>Il tuo nome
+      <input id="a-nome" autocomplete="given-name" required maxlength="24" placeholder="Come ti vedono gli altri"></label>
+    <label>Password di redazione
+      <input id="a-pw" type="password" autocomplete="current-password" required></label>
+    <p class="errore" id="a-err" role="alert" hidden>Password non corretta.</p>
+    <button class="btn pieno grande" type="submit">Entra</button>
+  </div>
+</form>
 <div class="barra">
   <a class="logo" href="https://nerdpool.it/" target="_blank" rel="noopener" aria-label="NerdPool"></a>
   <span class="etichetta">Redazione</span>
+  <button class="chi" id="chi" type="button" title="Cambia nome o esci"></button>
 </div>
 <header>
   <div class="eroe">
@@ -148,6 +200,17 @@
 <footer id="footer"></footer>
 <script>
 const DATI = /*DATI*/null;
+
+// Accesso: nella pagina c'è solo un'impronta della password, non la password.
+const ACCESSO = { sale: "nerdpool-rassegna-v1", verifica: "5677284eba4a90a3e77f1b6d3494e7e3" };
+// Indirizzo del database condiviso dei segni (Firebase Realtime Database).
+// Finché è vuoto i pulsanti "La prendo io" non compaiono.
+const DB_URL = "";
+const SCADENZA_PRESA = 6 * 3600;   // una notizia presa e non chiusa torna libera dopo 6 ore
+const MEMORIA = "np-rassegna";
+let io = null;      // { nome, chiave }
+let segni = {};     // id articolo -> { nome, stato: "presa" | "fatta", t }
+const righe = [];   // { n, li, azioni } per ridisegnare i segni
 
 const el = (tag, attr = {}, ...figli) => {
   const e = document.createElement(tag);
@@ -184,8 +247,11 @@ function voce(n, posizione) {
   }
   const corpo = el("div", {}, esterno(n.link, "titolo", n.titolo));
   if (n.sommario) corpo.append(el("p", { class: "sommario" }, n.sommario));
-  corpo.append(meta);
-  return el("li", {}, el("span", { class: "n" }, String(posizione)), corpo);
+  const azioni = el("div", { class: "azioni" });
+  corpo.append(meta, azioni);
+  const li = el("li", {}, el("span", { class: "n" }, String(posizione)), corpo);
+  righe.push({ n, li, azioni });
+  return li;
 }
 
 function disegna() {
@@ -224,10 +290,165 @@ function disegna() {
   footer.append(el("p", {}, "Fonti lette (" + ok.length + "): " + ok.map(f => f.nome).join(", ") + "."));
   if (ko.length) footer.append(el("p", { class: "ko" }, "Non raggiunte in questo giro: " + ko.map(f => f.nome).join(", ") + "."));
 }
-disegna();
+// ---------- Segni condivisi: chi ha preso cosa ----------
+const adesso = () => Math.round(Date.now() / 1000);
+const percorso = id => DB_URL + "/stanze/" + io.chiave + "/notizie" + (id ? "/" + id : "") + ".json";
+
+function avviso(testo) {
+  document.querySelector(".avviso")?.remove();
+  const a = el("div", { class: "avviso", role: "status" }, testo);
+  document.body.append(a);
+  setTimeout(() => a.remove(), 4000);
+}
+
+// Il segno vale per la notizia: basta che sia su uno qualsiasi degli articoli del gruppo.
+function segnoDi(n) {
+  let scelto = null;
+  for (const f of n.fonti) {
+    const s = segni[f.id];
+    if (!s || !s.nome) continue;
+    if (s.stato !== "fatta" && adesso() - s.t > SCADENZA_PRESA) continue;
+    if (!scelto || (s.stato === "fatta" && scelto.stato !== "fatta") || (s.stato === scelto.stato && s.t > scelto.t))
+      scelto = { ...s, id: f.id };
+  }
+  return scelto;
+}
+
+function ridisegnaSegni() {
+  if (!DB_URL || !io) return;
+  for (const { n, li, azioni } of righe) {
+    const s = segnoDi(n), mio = s && s.nome === io.nome;
+    li.classList.toggle("fatta", !!s && s.stato === "fatta");
+    const bottone = (testo, classe, azione) => {
+      const b = el("button", { class: "btn " + classe, type: "button" }, testo);
+      b.addEventListener("click", azione);
+      return b;
+    };
+    const mia = stato => ({ nome: io.nome, stato, t: adesso(), titolo: n.titolo.slice(0, 120) });
+    if (!s) {
+      azioni.replaceChildren(bottone("La prendo io", "pieno", () => scrivi(n.fonti[0].id, mia("presa"))));
+    } else if (s.stato === "fatta") {
+      azioni.replaceChildren(el("span", { class: "segno fatta" }, "✓ Fatta da " + (mio ? "te" : s.nome)));
+      if (mio) azioni.append(bottone("Annulla", "", () => scrivi(s.id, null)));
+    } else if (mio) {
+      azioni.replaceChildren(el("span", { class: "segno" }, "La stai scrivendo tu"),
+        bottone("Fatta", "pieno", () => scrivi(s.id, mia("fatta"))),
+        bottone("Lascia", "", () => scrivi(s.id, null)));
+    } else {
+      azioni.replaceChildren(el("span", { class: "segno" }, s.nome + " la sta scrivendo · " + quantoFa(s.t)));
+    }
+  }
+}
+
+async function scrivi(id, valore) {
+  const prima = segni[id];
+  // Se nel frattempo l'ha presa un altro, non gliela si porta via.
+  if (valore && valore.stato === "presa" && prima && prima.nome !== io.nome &&
+      (prima.stato === "fatta" || adesso() - prima.t <= SCADENZA_PRESA)) {
+    avviso(prima.nome + " l'ha già presa.");
+    return;
+  }
+  if (valore) segni[id] = valore; else delete segni[id];
+  ridisegnaSegni();
+  try {
+    const r = await fetch(percorso(id), valore ? { method: "PUT", body: JSON.stringify(valore) } : { method: "DELETE" });
+    if (!r.ok) throw new Error(r.status);
+  } catch {
+    if (prima) segni[id] = prima; else delete segni[id];
+    ridisegnaSegni();
+    avviso("Non sono riuscito a salvare il segno. Riprova.");
+  }
+}
+
+function collega() {
+  if (!DB_URL || !io) return;
+  ridisegnaSegni();
+  const flusso = new EventSource(percorso());
+  let primo = true;
+  const applica = e => {
+    const { path, data } = JSON.parse(e.data);
+    if (path === "/") {
+      if (e.type === "put") segni = data || {};
+      else for (const [k, v] of Object.entries(data || {})) v === null ? delete segni[k] : (segni[k] = v);
+    } else {
+      const [id, campo] = path.slice(1).split("/");
+      if (campo) (segni[id] ||= {})[campo] = data;
+      else if (data === null) delete segni[id];
+      else segni[id] = e.type === "patch" ? { ...segni[id], ...data } : data;
+    }
+    ridisegnaSegni();
+    if (primo) {   // pulizia: i segni più vecchi di tre giorni non servono più
+      primo = false;
+      for (const [id, s] of Object.entries(segni))
+        if (!s || !s.t || adesso() - s.t > 3 * 86400) fetch(percorso(id), { method: "DELETE" }).catch(() => {});
+    }
+  };
+  flusso.addEventListener("put", applica);
+  flusso.addEventListener("patch", applica);
+  setInterval(ridisegnaSegni, 60000);   // aggiorna i "x min fa" e le scadenze
+}
+
+// ---------- Accesso ----------
+async function deriva(password) {
+  const enc = new TextEncoder();
+  const chiave = await crypto.subtle.importKey("raw", enc.encode(password), "PBKDF2", false, ["deriveBits"]);
+  const bit = await crypto.subtle.deriveBits(
+    { name: "PBKDF2", salt: enc.encode(ACCESSO.sale), iterations: 200000, hash: "SHA-256" }, chiave, 256);
+  const hex = [...new Uint8Array(bit)].map(b => b.toString(16).padStart(2, "0")).join("");
+  return { verifica: hex.slice(0, 32), chiave: hex.slice(32) };
+}
+
+function ricordato() {
+  try {
+    const r = JSON.parse(localStorage.getItem(MEMORIA));
+    return r && r.verifica === ACCESSO.verifica && r.nome && r.chiave ? r : null;
+  } catch { return null; }
+}
+
+function entra(chi) {
+  io = { nome: chi.nome, chiave: chi.chiave };
+  document.getElementById("accesso").hidden = true;
+  document.body.classList.remove("chiuso");
+  const bottone = document.getElementById("chi");
+  bottone.replaceChildren("Ciao, ", el("b", {}, io.nome));
+  bottone.addEventListener("click", () => {
+    if (!confirm("Vuoi uscire o cambiare nome? Ti verrà richiesta la password.")) return;
+    try { localStorage.removeItem(MEMORIA); } catch {}
+    location.reload();
+  });
+  disegna();
+  seguiSezione();
+  collega();
+}
+
+function chiediAccesso() {
+  const modulo = document.getElementById("accesso"), errore = document.getElementById("a-err");
+  modulo.hidden = false;
+  document.getElementById("a-nome").focus();
+  modulo.addEventListener("submit", async e => {
+    e.preventDefault();
+    const nome = document.getElementById("a-nome").value.trim();
+    const pulsante = modulo.querySelector("button");
+    if (!nome) return;
+    pulsante.disabled = true;
+    errore.hidden = true;
+    let esito = null;
+    try { esito = await deriva(document.getElementById("a-pw").value.trim()); } catch {}
+    pulsante.disabled = false;
+    if (!esito || esito.verifica !== ACCESSO.verifica) {
+      errore.hidden = false;
+      document.getElementById("a-pw").select();
+      return;
+    }
+    const chi = { nome, chiave: esito.chiave, verifica: esito.verifica };
+    try { localStorage.setItem(MEMORIA, JSON.stringify(chi)); } catch {}
+    entra(chi);
+  });
+}
 
 // Evidenzia nella barra la sezione che si sta leggendo e la tiene in vista.
-if ("IntersectionObserver" in window) {
+function seguiSezione() {
+  if (!("IntersectionObserver" in window)) return;
   const barra = document.getElementById("nav");
   const spia = new IntersectionObserver(voci => {
     for (const v of voci) {
@@ -239,6 +460,9 @@ if ("IntersectionObserver" in window) {
   }, { rootMargin: "-80px 0px -75% 0px" });
   document.querySelectorAll("main section").forEach(s => spia.observe(s));
 }
+
+const gia = ricordato();
+gia ? entra(gia) : chiediAccesso();
 // Ricarica da sola ogni 10 minuti, così la scheda lasciata aperta resta aggiornata.
 setTimeout(() => location.reload(), 10 * 60 * 1000);
 </script>

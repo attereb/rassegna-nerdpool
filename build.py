@@ -10,6 +10,7 @@ Uso:
     python build.py --orario   genera solo tra le 8 e le 22 (ora italiana)
 """
 import gzip
+import hashlib
 import html
 import json
 import re
@@ -295,7 +296,8 @@ def costruisci():
         fonti_distinte = []
         for v in sorted(g, key=lambda v: -v["punti"]):
             if v["fonte"] not in [f["nome"] for f in fonti_distinte]:
-                fonti_distinte.append({"nome": v["fonte"], "link": v["link"]})
+                fonti_distinte.append({"nome": v["fonte"], "link": v["link"],
+                                       "id": hashlib.sha1(v["link"].encode()).hexdigest()[:16]})
         voti = {}
         for v in g:
             voti[v["sezione"]] = voti.get(v["sezione"], 0) + 1
