@@ -1,5 +1,5 @@
 {
- "aggiornato": 1796070184,
+ "aggiornato": 1796070358,
  "sezioni": [
   {
    "slug": "film",
@@ -274,7 +274,7 @@
       }
      ],
      "data": 1796046987,
-     "punti": 14.31,
+     "punti": 14.3,
      "testo": true,
      "img": [
       {
@@ -312,7 +312,7 @@
       }
      ],
      "data": 1796059154,
-     "punti": 14.29,
+     "punti": 14.28,
      "testo": false,
      "img": [
       {
@@ -370,7 +370,7 @@
       }
      ],
      "data": 1796065745,
-     "punti": 8.85,
+     "punti": 8.84,
      "testo": true,
      "img": [
       {
@@ -401,7 +401,7 @@
       }
      ],
      "data": 1796064276,
-     "punti": 8.8,
+     "punti": 8.79,
      "testo": true,
      "img": [
       {
@@ -463,7 +463,7 @@
       }
      ],
      "data": 1796062725,
-     "punti": 8.24,
+     "punti": 8.23,
      "testo": true,
      "img": [
       {
@@ -515,7 +515,7 @@
       }
      ],
      "data": 1796068125,
-     "punti": 6.43,
+     "punti": 6.42,
      "testo": true,
      "img": [
       {
@@ -569,7 +569,7 @@
      ]
     }
    ],
-   "totale": 94
+   "totale": 96
   },
   {
    "slug": "serie-tv",
@@ -634,7 +634,7 @@
       }
      ],
      "data": 1796061600,
-     "punti": 12.34,
+     "punti": 12.33,
      "testo": true,
      "img": [
       {
@@ -665,7 +665,7 @@
       }
      ],
      "data": 1796019057,
-     "punti": 10.09,
+     "punti": 10.08,
      "testo": true,
      "img": [
       {
@@ -696,7 +696,7 @@
       }
      ],
      "data": 1796042730,
-     "punti": 8.6,
+     "punti": 8.59,
      "testo": true,
      "img": [
       {
@@ -714,6 +714,30 @@
      ]
     },
     {
+     "id": "1b1d6fdd5f1cfd3e",
+     "titolo": "HBO Harry Potter Official Release Time Differs From Other HBO Series to Benefit British Fans",
+     "link": "https://thedirect.com/article/hbo-harry-potter-release-time-british",
+     "sommario": "HBO confirmed exactly what time Harry Potter Season 1 will begin at Christmas.",
+     "fonti": [
+      {
+       "nome": "The Direct",
+       "link": "https://thedirect.com/article/hbo-harry-potter-release-time-british",
+       "id": "1b1d6fdd5f1cfd3e"
+      }
+     ],
+     "data": 1796069959,
+     "punti": 6.49,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://images.thedirect.com/media/article_full/harry-potter-hbo-release-time-uk.jpg",
+       "fonte": "The Direct"
+      }
+     ]
+    }
+   ],
+   "altre": [
+    {
      "id": "6bf1a8fbe89cee64",
      "titolo": "Paul McGuinness Dies: U2’s Longtime Manager Was 75",
      "link": "https://deadline.com/2026/11/paul-mcguinness-dead-u2-manager-1237235562/",
@@ -726,36 +750,12 @@
       }
      ],
      "data": 1796069232,
-     "punti": 6.47,
+     "punti": 6.46,
      "testo": true,
      "img": [
       {
        "url": "https://deadline.com/wp-content/uploads/2026/11/u2-manager-mcguiness-.jpg?w=1024",
        "fonte": "Deadline"
-      }
-     ]
-    }
-   ],
-   "altre": [
-    {
-     "id": "643eec5f2339d1ff",
-     "titolo": "HBO Finally Unveils First Look at Hogwarts in New Teaser",
-     "link": "https://www.cbr.com/hbo-new-look-hogwarts-teaser/",
-     "sommario": "It's almost time to go back to Hogwarts, and HBO Max just unveiled a new teaser.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/hbo-new-look-hogwarts-teaser/",
-       "id": "643eec5f2339d1ff"
-      }
-     ],
-     "data": 1796062940,
-     "punti": 6.25,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/09/harry-potter-season-1-janet-mcteer-leading-first-years-great-hall.jpg?w=1600&h=900&fit=crop",
-       "fonte": "CBR"
       }
      ]
     },
@@ -772,7 +772,7 @@
       }
      ],
      "data": 1796067910,
-     "punti": 4.92,
+     "punti": 4.91,
      "testo": true,
      "img": [
       {
@@ -794,7 +794,7 @@
       }
      ],
      "data": 1796062872,
-     "punti": 4.75,
+     "punti": 4.74,
      "testo": true,
      "img": [
       {
@@ -816,7 +816,7 @@
       }
      ],
      "data": 1796061999,
-     "punti": 4.72,
+     "punti": 4.71,
      "testo": true,
      "img": [
       {
@@ -886,7 +886,7 @@
       }
      ],
      "data": 1796058000,
-     "punti": 4.58,
+     "punti": 4.57,
      "testo": true,
      "img": [
       {
@@ -934,7 +934,7 @@
       }
      ],
      "data": 1796064312,
-     "punti": 4.3,
+     "punti": 4.29,
      "testo": true,
      "img": [
       {
@@ -966,7 +966,7 @@
      ]
     }
    ],
-   "totale": 59
+   "totale": 60
   },
   {
    "slug": "fumetti",
@@ -985,7 +985,7 @@
       }
      ],
      "data": 1796068344,
-     "punti": 6.44,
+     "punti": 6.43,
      "testo": true,
      "img": [
       {
@@ -1029,7 +1029,7 @@
       }
      ],
      "data": 1796065212,
-     "punti": 4.83,
+     "punti": 4.82,
      "testo": true,
      "img": [
       {
@@ -1051,7 +1051,7 @@
       }
      ],
      "data": 1796061493,
-     "punti": 4.7,
+     "punti": 4.69,
      "testo": true,
      "img": [
       {
@@ -1073,7 +1073,7 @@
       }
      ],
      "data": 1796055180,
-     "punti": 4.48,
+     "punti": 4.47,
      "testo": true,
      "img": [
       {
@@ -1141,7 +1141,7 @@
       }
      ],
      "data": 1796049958,
-     "punti": 3.8,
+     "punti": 3.79,
      "testo": true,
      "img": [
       {
@@ -1189,7 +1189,7 @@
       }
      ],
      "data": 1796064973,
-     "punti": 2.82,
+     "punti": 2.81,
      "testo": true,
      "img": [
       {
@@ -1211,7 +1211,7 @@
       }
      ],
      "data": 1796059838,
-     "punti": 2.64,
+     "punti": 2.63,
      "testo": true,
      "img": [
       {
@@ -1364,7 +1364,7 @@
       }
      ],
      "data": 1796066100,
-     "punti": 22.48,
+     "punti": 22.47,
      "testo": true,
      "img": [
       {
@@ -1413,7 +1413,7 @@
       }
      ],
      "data": 1796056225,
-     "punti": 16.7,
+     "punti": 16.69,
      "testo": true,
      "img": [
       {
@@ -1493,7 +1493,7 @@
       }
      ],
      "data": 1796036424,
-     "punti": 12.52,
+     "punti": 12.51,
      "testo": true,
      "img": [
       {
@@ -1528,7 +1528,7 @@
       }
      ],
      "data": 1796056526,
-     "punti": 10.03,
+     "punti": 10.02,
      "testo": true,
      "img": [
       {
@@ -1561,7 +1561,7 @@
       }
      ],
      "data": 1796038619,
-     "punti": 9.89,
+     "punti": 9.88,
      "testo": true,
      "img": [
       {
@@ -1606,6 +1606,28 @@
      ]
     },
     {
+     "id": "014c9a4056e98325",
+     "titolo": "Backyard Baseball Officially Adds Online Play Through Steam",
+     "link": "https://bleedingcool.com/games/backyard-baseball-officially-adds-online-play-through-steam/",
+     "sommario": "Playground Productions and Mega Cat Studios have added online play to Backyard Baseball on Steam in a major update, letting players go online and play with friends.",
+     "fonti": [
+      {
+       "nome": "Bleeding Cool",
+       "link": "https://bleedingcool.com/games/backyard-baseball-officially-adds-online-play-through-steam/",
+       "id": "014c9a4056e98325"
+      }
+     ],
+     "data": 1796070189,
+     "punti": 6.49,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://bleedingcool.com/wp-content/uploads/2026/11/backyard-baseball-online-play-2-2000x1125.jpg",
+       "fonte": "Bleeding Cool"
+      }
+     ]
+    },
+    {
      "id": "3ea3ec7881bf7ad1",
      "titolo": "Revealing Death Stranding's cut ending, Hideo Kojima says cut content \"is usually more interesting\"",
      "link": "https://www.gamesradar.com/games/open-world/hideo-kojima-reveals-a-cut-death-stranding-ending-and-says-the-stuff-we-scrapped-is-usually-more-interesting-but-things-were-scrapped-for-a-reason/",
@@ -1618,7 +1640,7 @@
       }
      ],
      "data": 1796060414,
-     "punti": 6.16,
+     "punti": 6.15,
      "testo": true,
      "img": [
       {
@@ -1640,7 +1662,7 @@
       }
      ],
      "data": 1796059967,
-     "punti": 6.15,
+     "punti": 6.14,
      "testo": true,
      "img": [
       {
@@ -1667,7 +1689,7 @@
       }
      ],
      "data": 1796000767,
-     "punti": 6.09,
+     "punti": 6.08,
      "testo": true,
      "img": [
       {
@@ -1689,7 +1711,7 @@
       }
      ],
      "data": 1796058000,
-     "punti": 6.08,
+     "punti": 6.07,
      "testo": true,
      "img": [
       {
@@ -1737,7 +1759,7 @@
       }
      ],
      "data": 1796055437,
-     "punti": 5.99,
+     "punti": 5.98,
      "testo": true,
      "img": [
       {
@@ -1767,28 +1789,6 @@
        "fonte": "GamesRadar"
       }
      ]
-    },
-    {
-     "id": "3c96c1c88ed27ffe",
-     "titolo": "Star Wars Canceled Project Orca Gameplay Leak Reveals What Could Have Been",
-     "link": "https://comicbook.com/gaming/news/star-wars-canceled-project-orca-gameplay-leak-reveals-what-could-have-been/",
-     "sommario": "Star Wars is one of the most prolific franchises in history and has many projects in the works, including one codenamed Orca, and now fans have their first look at the…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/gaming/news/star-wars-canceled-project-orca-gameplay-leak-reveals-what-could-have-been/",
-       "id": "3c96c1c88ed27ffe"
-      }
-     ],
-     "data": 1796048580,
-     "punti": 5.75,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/11/Star-Wars-Orca.jpg?resize=2000,1125",
-       "fonte": "ComicBook"
-      }
-     ]
     }
    ],
    "totale": 149
@@ -1815,7 +1815,7 @@
       }
      ],
      "data": 1796010960,
-     "punti": 6.52,
+     "punti": 6.51,
      "testo": false,
      "img": [
       {
@@ -1841,7 +1841,7 @@
       }
      ],
      "data": 1796068380,
-     "punti": 4.94,
+     "punti": 4.93,
      "testo": true,
      "img": [
       {
@@ -1863,7 +1863,7 @@
       }
      ],
      "data": 1796066112,
-     "punti": 4.86,
+     "punti": 4.85,
      "testo": true,
      "img": [
       {
@@ -1931,7 +1931,7 @@
       }
      ],
      "data": 1796067487,
-     "punti": 4.41,
+     "punti": 4.4,
      "testo": true,
      "img": [
       {
@@ -1953,7 +1953,7 @@
       }
      ],
      "data": 1796065212,
-     "punti": 4.33,
+     "punti": 4.32,
      "testo": true,
      "img": [
       {
@@ -1975,7 +1975,7 @@
       }
      ],
      "data": 1796064420,
-     "punti": 4.3,
+     "punti": 4.29,
      "testo": true,
      "img": [
       {
@@ -1997,7 +1997,7 @@
       }
      ],
      "data": 1796049120,
-     "punti": 4.27,
+     "punti": 4.26,
      "testo": false,
      "img": [
       {
@@ -2023,7 +2023,7 @@
       }
      ],
      "data": 1796057141,
-     "punti": 4.05,
+     "punti": 4.04,
      "testo": true,
      "img": [
       {
@@ -2045,7 +2045,7 @@
       }
      ],
      "data": 1796041945,
-     "punti": 4.02,
+     "punti": 4.01,
      "testo": true,
      "img": [
       {
@@ -2067,7 +2067,7 @@
       }
      ],
      "data": 1796044500,
-     "punti": 3.61,
+     "punti": 3.6,
      "testo": true,
      "img": [
       {
@@ -2089,7 +2089,7 @@
       }
      ],
      "data": 1796028000,
-     "punti": 3.54,
+     "punti": 3.53,
      "testo": false,
      "img": [
       {
@@ -2115,7 +2115,7 @@
       }
      ],
      "data": 1796035818,
-     "punti": 3.31,
+     "punti": 3.3,
      "testo": true,
      "img": [
       {
@@ -2137,7 +2137,7 @@
       }
      ],
      "data": 1796026846,
-     "punti": 3.0,
+     "punti": 2.99,
      "testo": true,
      "img": [
       {
@@ -2210,7 +2210,7 @@
       }
      ],
      "data": 1796056961,
-     "punti": 6.04,
+     "punti": 6.03,
      "testo": true,
      "img": [
       {
@@ -2232,7 +2232,7 @@
       }
      ],
      "data": 1796047982,
-     "punti": 5.73,
+     "punti": 5.72,
      "testo": true,
      "img": [
       {
@@ -2254,7 +2254,7 @@
       }
      ],
      "data": 1796043274,
-     "punti": 5.57,
+     "punti": 5.56,
      "testo": true,
      "img": [
       {
@@ -2276,7 +2276,7 @@
       }
      ],
      "data": 1796068724,
-     "punti": 4.95,
+     "punti": 4.94,
      "testo": true,
      "img": [
       {
@@ -2356,7 +2356,7 @@
       }
      ],
      "data": 1795992672,
-     "punti": 4.88,
+     "punti": 4.87,
      "testo": true,
      "img": [
       {
@@ -2390,7 +2390,7 @@
       }
      ],
      "data": 1796066341,
-     "punti": 4.87,
+     "punti": 4.86,
      "testo": true,
      "img": [
       {
@@ -2412,7 +2412,7 @@
       }
      ],
      "data": 1796066047,
-     "punti": 4.86,
+     "punti": 4.85,
      "testo": true,
      "img": [
       {
@@ -2434,7 +2434,7 @@
       }
      ],
      "data": 1796065200,
-     "punti": 4.83,
+     "punti": 4.82,
      "testo": true,
      "img": [
       {
@@ -2482,7 +2482,7 @@
       }
      ],
      "data": 1796063289,
-     "punti": 4.76,
+     "punti": 4.75,
      "testo": true,
      "img": [
       {
@@ -2530,7 +2530,7 @@
       }
      ],
      "data": 1796055740,
-     "punti": 4.5,
+     "punti": 4.49,
      "testo": true,
      "img": [
       {
@@ -2556,7 +2556,7 @@
       }
      ],
      "data": 1796067228,
-     "punti": 4.4,
+     "punti": 4.39,
      "testo": true,
      "img": [
       {
@@ -2615,7 +2615,7 @@
       }
      ],
      "data": 1796049047,
-     "punti": 5.77,
+     "punti": 5.76,
      "testo": true,
      "img": [
       {
@@ -2637,7 +2637,7 @@
       }
      ],
      "data": 1796065200,
-     "punti": 4.83,
+     "punti": 4.82,
      "testo": true,
      "img": [
       {
@@ -2717,7 +2717,7 @@
       }
      ],
      "data": 1796058390,
-     "punti": 4.59,
+     "punti": 4.58,
      "testo": true,
      "img": [
       {
@@ -2739,7 +2739,7 @@
       }
      ],
      "data": 1796056355,
-     "punti": 4.52,
+     "punti": 4.51,
      "testo": true,
      "img": [
       {
@@ -2839,7 +2839,7 @@
       }
      ],
      "data": 1796022002,
-     "punti": 1.33,
+     "punti": 1.32,
      "testo": false,
      "img": [
       {
@@ -2941,7 +2941,7 @@
   },
   {
    "nome": "The Direct",
-   "voci": 18,
+   "voci": 19,
    "errore": null
   },
   {
@@ -3066,7 +3066,7 @@
   },
   {
    "nome": "Kotaku",
-   "voci": 18,
+   "voci": 17,
    "errore": null
   },
   {
