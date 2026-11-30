@@ -2,7 +2,8 @@
 <html lang="it">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#6e00ff">
 <meta name="robots" content="noindex, nofollow">
 <title>Rassegna di redazione · NerdPool</title>
 <link rel="icon" href="https://nerdpool.it/wp-content/uploads/2026/01/logo-ico-sito-np.png" type="image/png">
@@ -32,8 +33,8 @@
   }
   .barra { max-width: 1240px; margin: 0 auto; padding: 16px 16px 0; display: flex; align-items: center; gap: 12px; }
   .logo {
-    font: 900 1.7rem/1 var(--display); letter-spacing: -0.04em; color: var(--accent);
-    text-transform: uppercase; text-decoration: none; transform: skewX(-6deg);
+    display: block; height: 30px; aspect-ratio: 556 / 125; background-color: var(--accent);
+    -webkit-mask: url(logo-mask.png) center / contain no-repeat; mask: url(logo-mask.png) center / contain no-repeat;
   }
   .etichetta {
     font: 700 0.7rem/1 var(--sans); letter-spacing: 0.08em; text-transform: uppercase;
@@ -60,7 +61,8 @@
     color: var(--ink); text-decoration: none; font-size: 0.9rem; font-weight: 500;
     transition: background-color 0.15s, color 0.15s;
   }
-  nav a:hover { background: var(--viola); color: #fff; }
+  nav a.attiva { background: var(--viola); color: #fff; }
+  @media (hover: hover) { nav a:hover { background: var(--viola); color: #fff; } }
   nav a small { opacity: 0.6; margin-left: 6px; font-variant-numeric: tabular-nums; }
   main {
     max-width: 1240px; margin: 0 auto; padding: 16px 16px 40px;
@@ -79,7 +81,7 @@
   li:first-child { border-top: 0; }
   .n { color: var(--accent); font: 900 1.15rem/1.25 var(--display); font-variant-numeric: tabular-nums; }
   .titolo { color: var(--ink); font: 700 1rem/1.3 var(--display); letter-spacing: -0.01em; text-decoration: none; text-wrap: pretty; }
-  .titolo:hover { color: var(--accent); }
+  @media (hover: hover) { .titolo:hover { color: var(--accent); } }
   .titolo:visited { color: var(--muted); }
   .sommario { margin: 6px 0 0; color: var(--muted); font-size: 0.88rem; }
   .meta { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 0.78rem; color: var(--muted); }
@@ -87,19 +89,51 @@
   .caldo { background: var(--caldo); color: #fff; }
   .tiepido { background: var(--tiepido-bg); color: var(--tiepido); }
   @media (prefers-color-scheme: dark) { .caldo { color: #0e0f13; } }
+  .fonte[hidden] { display: none; }
   .fonte { background: var(--chip); color: var(--ink); padding: 3px 10px; border-radius: 999px; text-decoration: none; font-weight: 500; transition: background-color 0.15s, color 0.15s; }
-  .fonte:hover { background: var(--viola); color: #fff; }
+  @media (hover: hover) { .fonte:hover { background: var(--viola); color: #fff; } }
+  .fonte:active, nav a:active, .piu:active { transform: scale(0.97); }
+  .piu { font: inherit; font-weight: 700; border: 0; cursor: pointer; background: var(--tiepido-bg); color: var(--tiepido); padding: 3px 10px; border-radius: 999px; }
   details { border-top: 1px solid var(--line); margin-top: 2px; }
   summary { cursor: pointer; padding: 14px 0 6px; color: var(--accent); font-size: 0.9rem; font-weight: 700; }
   .vuoto { color: var(--muted); padding: 12px 0; font-size: 0.9rem; }
   footer { max-width: 1240px; margin: 0 auto; padding: 0 16px 48px; color: var(--muted); font-size: 0.82rem; }
   footer .ko { color: var(--caldo); }
   a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+  a, button, summary { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+  nav div, .barra, header, main, footer {
+    padding-left: max(16px, env(safe-area-inset-left)); padding-right: max(16px, env(safe-area-inset-right));
+  }
+  footer { padding-bottom: max(48px, env(safe-area-inset-bottom)); }
+
+  /* Telefono: è l'uso principale. Tutto a portata di pollice, niente spazio sprecato. */
+  @media (max-width: 640px) {
+    html { scroll-padding-top: 60px; }
+    .barra { padding-top: 12px; }
+    .logo { height: 26px; }
+    header { padding-top: 12px; padding-bottom: 8px; }
+    .eroe { border-radius: 18px; padding: 16px; }
+    .eroe .sopra, .stato .spiega { display: none; }
+    h1 { margin: 0; font-size: 1.35rem; }
+    .stato { margin-top: 4px; font-size: 0.88rem; }
+    nav div { padding-top: 8px; padding-bottom: 8px; gap: 6px; }
+    nav div::before { display: none; }
+    nav a { padding: 10px 14px; font-size: 0.92rem; }
+    main { padding-top: 12px; gap: 12px; }
+    section { border-radius: 16px; padding: 0 14px 6px; }
+    h2 { font-size: 1.15rem; margin-top: 14px; }
+    li { grid-template-columns: 24px 1fr; padding: 14px 0; }
+    .titolo { font-size: 1.02rem; display: block; }
+    .sommario { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .meta { font-size: 0.8rem; gap: 8px 6px; }
+    .fonte, .piu { padding: 8px 12px; }
+    summary { padding: 16px 0 12px; }
+  }
 </style>
 </head>
 <body>
 <div class="barra">
-  <a class="logo" href="https://nerdpool.it/" target="_blank" rel="noopener">NerdPool</a>
+  <a class="logo" href="https://nerdpool.it/" target="_blank" rel="noopener" aria-label="NerdPool"></a>
   <span class="etichetta">Redazione</span>
 </div>
 <header>
@@ -137,7 +171,17 @@ function voce(n, posizione) {
   if (n.fonti.length > 1)
     meta.append(el("span", { class: n.fonti.length >= 3 ? "caldo" : "tiepido" }, n.fonti.length + " fonti"));
   meta.append(el("span", {}, quantoFa(n.data)));
-  for (const f of n.fonti) meta.append(esterno(f.link, "fonte", f.nome));
+  const MAX = 3;
+  n.fonti.forEach((f, i) => {
+    const chip = esterno(f.link, "fonte", f.nome);
+    if (i >= MAX) chip.hidden = true;
+    meta.append(chip);
+  });
+  if (n.fonti.length > MAX) {
+    const piu = el("button", { class: "piu", type: "button", "aria-label": "Mostra le altre " + (n.fonti.length - MAX) + " fonti" }, "+" + (n.fonti.length - MAX));
+    piu.addEventListener("click", () => { meta.querySelectorAll(".fonte[hidden]").forEach(c => (c.hidden = false)); piu.remove(); });
+    meta.append(piu);
+  }
   const corpo = el("div", {}, esterno(n.link, "titolo", n.titolo));
   if (n.sommario) corpo.append(el("p", { class: "sommario" }, n.sommario));
   corpo.append(meta);
@@ -154,7 +198,7 @@ function disegna() {
   const giorno = agg.toLocaleDateString("it-IT", { weekday: "long", day: "numeric", month: "long" });
   const stato = document.getElementById("stato");
   stato.replaceChildren("Aggiornata ", el("strong", {}, giorno + " alle " + ora),
-    " · notizie delle ultime 24 ore, le più riprese in alto · si aggiorna ogni ora dalle 8 alle 22");
+    el("span", { class: "spiega" }, " · notizie delle ultime 24 ore, le più riprese in alto · si aggiorna ogni ora dalle 8 alle 22"));
   if (Date.now() / 1000 - DATI.aggiornato > 2.5 * 3600 && new Date().getHours() >= 9 && new Date().getHours() <= 22)
     stato.append(" · ", el("span", { class: "vecchia" }, "l'ultimo aggiornamento è di " + quantoFa(DATI.aggiornato)));
 
@@ -181,6 +225,20 @@ function disegna() {
   if (ko.length) footer.append(el("p", { class: "ko" }, "Non raggiunte in questo giro: " + ko.map(f => f.nome).join(", ") + "."));
 }
 disegna();
+
+// Evidenzia nella barra la sezione che si sta leggendo e la tiene in vista.
+if ("IntersectionObserver" in window) {
+  const barra = document.getElementById("nav");
+  const spia = new IntersectionObserver(voci => {
+    for (const v of voci) {
+      if (!v.isIntersecting) continue;
+      for (const a of barra.children) a.classList.toggle("attiva", a.hash === "#" + v.target.id);
+      const attiva = barra.querySelector(".attiva");
+      if (attiva) barra.scrollTo({ left: attiva.offsetLeft - barra.clientWidth / 2 + attiva.clientWidth / 2, behavior: "smooth" });
+    }
+  }, { rootMargin: "-80px 0px -75% 0px" });
+  document.querySelectorAll("main section").forEach(s => spia.observe(s));
+}
 // Ricarica da sola ogni 10 minuti, così la scheda lasciata aperta resta aggiornata.
 setTimeout(() => location.reload(), 10 * 60 * 1000);
 </script>
