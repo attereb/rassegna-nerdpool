@@ -1,0 +1,32 @@
+name: Aggiorna rassegna
+
+on:
+  schedule:
+    # GitHub usa l'ora UTC: 6-21 UTC copre le 8-22 italiane sia con l'ora solare
+    # sia con quella legale. build.py --orario scarta i giri fuori fascia.
+    - cron: "3 6-21 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rassegna
+  cancel-in-progress: true
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Genera la pagina
+        run: python build.py ${{ github.event_name == 'schedule' && '--orario' || '' }}
+      - name: Pubblica
+        run: |
+          git config user.name "rassegna-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs
+          git diff --cached --quiet || (git commit -m "Aggiorna rassegna" && git push)

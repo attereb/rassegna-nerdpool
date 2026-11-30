@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Rassegna di redazione · NerdPool</title>
+<style>
+  :root {
+    --bg: #f6f5f1; --card: #ffffff; --ink: #16181d; --muted: #646973; --line: #e3e1da;
+    --accent: #d6336c; --hot: #c2410c; --hot-bg: #fff1e6; --chip: #f0eee8; --link: #16181d;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101216; --card: #181b21; --ink: #eceef2; --muted: #9aa1ad; --line: #2a2e37;
+      --accent: #ff6b9d; --hot: #ffa46b; --hot-bg: #3a2416; --chip: #232730; --link: #eceef2;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  header { max-width: 1240px; margin: 0 auto; padding: 28px 16px 12px; }
+  h1 { margin: 0; font-size: 1.6rem; letter-spacing: -0.02em; text-wrap: balance; }
+  h1 span { color: var(--accent); }
+  .stato { margin: 6px 0 0; color: var(--muted); font-size: 0.92rem; }
+  .stato strong { color: var(--ink); font-weight: 600; }
+  .vecchia { color: var(--hot); font-weight: 600; }
+  nav {
+    position: sticky; top: 0; z-index: 5; background: var(--bg);
+    border-bottom: 1px solid var(--line);
+  }
+  nav div {
+    max-width: 1240px; margin: 0 auto; padding: 8px 16px; display: flex; gap: 6px;
+    overflow-x: auto; scrollbar-width: none;
+  }
+  nav a {
+    flex: none; padding: 8px 12px; border-radius: 999px; background: var(--chip);
+    color: var(--ink); text-decoration: none; font-size: 0.88rem; font-weight: 600;
+  }
+  nav a:hover { outline: 2px solid var(--accent); }
+  nav a small { color: var(--muted); font-weight: 500; margin-left: 4px; }
+  main {
+    max-width: 1240px; margin: 0 auto; padding: 16px 16px 40px;
+    display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr));
+    align-items: start;
+  }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 4px 16px 12px; }
+  h2 {
+    margin: 12px 0 4px; font-size: 1.05rem; display: flex; justify-content: space-between;
+    align-items: baseline; gap: 8px;
+  }
+  h2 small { color: var(--muted); font-weight: 500; font-size: 0.8rem; }
+  ol { list-style: none; margin: 0; padding: 0; }
+  li { display: grid; grid-template-columns: 26px 1fr; gap: 4px; padding: 12px 0; border-top: 1px solid var(--line); }
+  li:first-child { border-top: 0; }
+  .n { color: var(--accent); font-weight: 700; font-variant-numeric: tabular-nums; }
+  .titolo { color: var(--link); font-weight: 600; text-decoration: none; text-wrap: pretty; }
+  .titolo:hover { text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  .titolo:visited { color: var(--muted); }
+  .sommario { margin: 4px 0 0; color: var(--muted); font-size: 0.86rem; }
+  .meta { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 0.78rem; color: var(--muted); }
+  .caldo { background: var(--hot-bg); color: var(--hot); font-weight: 700; padding: 2px 8px; border-radius: 999px; }
+  .fonte { background: var(--chip); color: var(--ink); padding: 2px 8px; border-radius: 999px; text-decoration: none; }
+  .fonte:hover { outline: 1px solid var(--accent); }
+  details { border-top: 1px solid var(--line); margin-top: 2px; }
+  summary { cursor: pointer; padding: 12px 0 4px; color: var(--muted); font-size: 0.88rem; font-weight: 600; }
+  summary:hover { color: var(--ink); }
+  .vuoto { color: var(--muted); padding: 12px 0; font-size: 0.9rem; }
+  footer { max-width: 1240px; margin: 0 auto; padding: 0 16px 48px; color: var(--muted); font-size: 0.82rem; }
+  footer .ko { color: var(--hot); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Rassegna di redazione <span>NerdPool</span></h1>
+  <p class="stato" id="stato"></p>
+</header>
+<nav><div id="nav"></div></nav>
+<main id="main"></main>
+<footer id="footer"></footer>
+<script>
+const DATI = /*DATI*/null;
+
+const el = (tag, attr = {}, ...figli) => {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attr)) k === "class" ? (e.className = v) : e.setAttribute(k, v);
+  e.append(...figli);
+  return e;
+};
+const esterno = (href, classe, testo) =>
+  el("a", { href, class: classe, target: "_blank", rel: "noopener noreferrer" }, testo);
+
+function quantoFa(secondi) {
+  const min = Math.max(0, Math.round((Date.now() / 1000 - secondi) / 60));
+  if (min < 1) return "adesso";
+  if (min < 60) return min + " min fa";
+  const ore = Math.round(min / 60);
+  return ore === 1 ? "1 ora fa" : ore + " ore fa";
+}
+
+function voce(n, posizione) {
+  const meta = el("div", { class: "meta" });
+  if (n.fonti.length > 1) meta.append(el("span", { class: "caldo" }, n.fonti.length + " fonti"));
+  meta.append(el("span", {}, quantoFa(n.data)));
+  for (const f of n.fonti) meta.append(esterno(f.link, "fonte", f.nome));
+  const corpo = el("div", {}, esterno(n.link, "titolo", n.titolo));
+  if (n.sommario) corpo.append(el("p", { class: "sommario" }, n.sommario));
+  corpo.append(meta);
+  return el("li", {}, el("span", { class: "n" }, String(posizione)), corpo);
+}
+
+function disegna() {
+  if (!DATI) {
+    document.getElementById("stato").textContent = "Nessun dato: esegui build.py per generare la pagina.";
+    return;
+  }
+  const agg = new Date(DATI.aggiornato * 1000);
+  const ora = agg.toLocaleTimeString("it-IT", { hour: "2-digit", minute: "2-digit" });
+  const giorno = agg.toLocaleDateString("it-IT", { weekday: "long", day: "numeric", month: "long" });
+  const stato = document.getElementById("stato");
+  stato.replaceChildren("Aggiornata ", el("strong", {}, giorno + " alle " + ora),
+    " · notizie delle ultime 24 ore, le più riprese in alto · si aggiorna ogni ora dalle 8 alle 22");
+  if (Date.now() / 1000 - DATI.aggiornato > 2.5 * 3600 && new Date().getHours() >= 9 && new Date().getHours() <= 22)
+    stato.append(" · ", el("span", { class: "vecchia" }, "l'ultimo aggiornamento è di " + quantoFa(DATI.aggiornato)));
+
+  const nav = document.getElementById("nav"), main = document.getElementById("main");
+  for (const s of DATI.sezioni) {
+    nav.append(el("a", { href: "#" + s.slug }, s.nome, el("small", {}, String(s.totale))));
+    const sez = el("section", { id: s.slug },
+      el("h2", {}, s.nome, el("small", {}, s.totale + " notizie trovate")));
+    if (!s.top.length) sez.append(el("p", { class: "vuoto" }, "Niente di nuovo nelle ultime 24 ore."));
+    const lista = el("ol");
+    s.top.forEach((n, i) => lista.append(voce(n, i + 1)));
+    sez.append(lista);
+    if (s.altre.length) {
+      const altre = el("ol");
+      s.altre.forEach((n, i) => altre.append(voce(n, s.top.length + i + 1)));
+      sez.append(el("details", {}, el("summary", {}, "Altre " + s.altre.length + " notizie"), altre));
+    }
+    main.append(sez);
+  }
+
+  const ok = DATI.fonti.filter(f => !f.errore), ko = DATI.fonti.filter(f => f.errore);
+  const footer = document.getElementById("footer");
+  footer.append(el("p", {}, "Fonti lette (" + ok.length + "): " + ok.map(f => f.nome).join(", ") + "."));
+  if (ko.length) footer.append(el("p", { class: "ko" }, "Non raggiunte in questo giro: " + ko.map(f => f.nome).join(", ") + "."));
+}
+disegna();
+// Ricarica da sola ogni 10 minuti, così la scheda lasciata aperta resta aggiornata.
+setTimeout(() => location.reload(), 10 * 60 * 1000);
+</script>
+</body>
+</html>
