@@ -9,10 +9,12 @@ Uso:
     python build.py            genera la pagina adesso
     python build.py --orario   genera solo tra le 8 e le 22 (ora italiana)
 """
+import base64
 import gzip
 import hashlib
 import html
 import json
+import os
 import re
 import sys
 import urllib.request
@@ -21,6 +23,14 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
+
+try:  # servono solo per estrarre e cifrare i testi degli articoli
+    import trafilatura
+    from cryptography.hazmat.primitives import hashes, serialization
+    from cryptography.hazmat.primitives.asymmetric import padding
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+except ImportError:
+    trafilatura = None
 
 QUI = Path(__file__).parent
 FINESTRA_ORE = 24      # quanto indietro guardare
@@ -183,10 +193,20 @@ def leggi_feed(dati, fonte):
     for el in radice.iter():
         if nudo(el.tag) not in ("item", "entry"):
             continue
-        v = {"titolo": "", "link": "", "data": None, "categorie": [], "sommario": ""}
+        v = {"titolo": "", "link": "", "data": None, "categorie": [], "sommario": "", "img": ""}
         for c in el:
             t = nudo(c.tag)
             testo = (c.text or "").strip()
+            if not v["img"]:  # immagine dell'articolo, se il feed la porta
+                url = ""
+                if t in ("enclosure", "content", "thumbnail") and c.attrib.get("url"):
+                    tipo = c.attrib.get("type", "") + c.attrib.get("medium", "")
+                    if t == "thumbnail" or "image" in tipo or IMG_EST.search(c.attrib["url"]):
+                        url = c.attrib["url"]
+                elif t in ("description", "summary", "encoded", "content") and testo:
+                    m = re.search(r"""<img[^>]+src=["'](https?://[^"']+)""", testo)
+                    url = m.group(1) if m else ""
+                v["img"] = html.unescape(url)
             if t == "title":
                 v["titolo"] = pulisci(testo)
             elif t == "link":
@@ -296,7 +316,7 @@ def costruisci():
         fonti_distinte = []
         for v in sorted(g, key=lambda v: -v["punti"]):
             if v["fonte"] not in [f["nome"] for f in fonti_distinte]:
-                fonti_distinte.append({"nome": v["fonte"], "link": v["link"],
+                fonti_distinte.append({"nome": v["fonte"], "link": v["link"], "img": v["img"], "titolo": v["titolo"],
                                        "id": hashlib.sha1(v["link"].encode()).hexdigest()[:16]})
         voti = {}
         for v in g:
@@ -306,8 +326,9 @@ def costruisci():
         # Se il gruppo è fatto soprattutto di offerte, liste o opinioni, va in fondo.
         punti -= 12 * sum(1 for v in g if RUMORE.search(v["titolo"])) / len(g)
         per_sezione[sezione].append({
-            "titolo": principale["titolo"],
-            "link": principale["link"],
+            "id": fonti_distinte[0]["id"],
+            "titolo": fonti_distinte[0]["titolo"],
+            "link": fonti_distinte[0]["link"],
             "sommario": principale["sommario"],
             "fonti": fonti_distinte,
             "data": int(min(v["data"] for v in g).timestamp()),
@@ -322,6 +343,97 @@ def costruisci():
     return {"aggiornato": int(adesso.timestamp()), "sezioni": sezioni, "fonti": stato}
 
 
+IMG_EST = re.compile(r"\.(jpe?g|png|webp)(\?|$)", re.I)
+OG_IMG = re.compile(
+    r"""<meta[^>]+(?:property|name)=["']og:image(?::secure_url)?["'][^>]*content=["']([^"']+)"""
+    r"""|<meta[^>]+content=["']([^"']+)["'][^>]+(?:property|name)=["']og:image["']""", re.I)
+
+
+def b64(dati):
+    return base64.b64encode(dati).decode()
+
+
+def scarica_pagina(url):
+    req = urllib.request.Request(url, headers={
+        "User-Agent": UA, "Accept": "text/html,*/*", "Accept-Encoding": "gzip",
+        "Accept-Language": "en-US,en;q=0.9"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        dati = r.read()
+        if r.headers.get("Content-Encoding") == "gzip" or dati[:2] == b"\x1f\x8b":
+            dati = gzip.decompress(dati)
+        return dati.decode(r.headers.get_content_charset() or "utf-8", "replace")
+
+
+def prepara_testo(n, pubblica, cartella):
+    """Scarica l'articolo una volta sola, ne estrae il testo e lo salva cifrato.
+
+    I testi sono di altri siti: nel repository pubblico finiscono solo cifrati,
+    leggibili dalla pagina dopo l'accesso con la password di redazione.
+    """
+    f = cartella / (n["id"] + ".json")
+    d = {}
+    if f.exists():
+        try:
+            d = json.loads(f.read_text(encoding="utf-8"))
+        except ValueError:
+            d = {}
+        if "c" in d or d.get("errore", 0) >= 2:   # già fatto, o sito che non si lascia leggere
+            return d
+    try:
+        pagina = scarica_pagina(n["link"])
+        m = OG_IMG.search(pagina)
+        if m:
+            d["img"] = html.unescape(m.group(1) or m.group(2))
+        testo = trafilatura.extract(pagina, include_comments=False, include_tables=False) or ""
+        if len(testo) < 300:
+            raise ValueError("testo troppo corto")
+        chiaro = json.dumps({"titolo": n["titolo"], "testo": testo[:15000]}, ensure_ascii=False).encode()
+        chiave, iv = AESGCM.generate_key(256), os.urandom(12)
+        oaep = padding.OAEP(mgf=padding.MGF1(hashes.SHA256()), algorithm=hashes.SHA256(), label=None)
+        d.update(k=b64(pubblica.encrypt(chiave, oaep)), iv=b64(iv),
+                 c=b64(AESGCM(chiave).encrypt(iv, chiaro, None)))
+        d.pop("errore", None)
+    except Exception:
+        d["errore"] = d.get("errore", 0) + 1
+    f.write_text(json.dumps(d), encoding="utf-8")
+    return d
+
+
+def arricchisci(dati, docs):
+    """Aggiunge a ogni notizia le immagini e, se possibile, il testo cifrato."""
+    notizie = [n for s in dati["sezioni"] for n in s["top"] + s["altre"]]
+    cartella, esiti = docs / "testi", {}
+    f_chiavi = QUI / "chiavi.json"
+    if trafilatura and f_chiavi.exists():
+        cartella.mkdir(exist_ok=True)
+        pubblica = serialization.load_pem_public_key(
+            json.loads(f_chiavi.read_text(encoding="utf-8"))["pubblica"].encode())
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            esiti = dict(zip([n["id"] for n in notizie],
+                             pool.map(lambda n: prepara_testo(n, pubblica, cartella), notizie)))
+        attuali = {n["id"] for n in notizie}
+        for f in cartella.glob("*.json"):
+            if f.stem not in attuali:
+                f.unlink()
+    for n in notizie:
+        d = esiti.get(n["id"], {})
+        n["testo"] = "c" in d
+        immagini, viste = [], set()
+        candidate = [(d.get("img"), n["fonti"][0]["nome"])] + [(f.get("img"), f["nome"]) for f in n["fonti"]]
+        for url, fonte in candidate:
+            base = (url or "").split("?")[0]   # stessa immagine in più tagli: se ne tiene una
+            if url and url.startswith("http") and base not in viste and len(immagini) < 4:
+                viste.add(base)
+                immagini.append({"url": url, "fonte": fonte})
+        n["img"] = immagini
+    for s in dati["sezioni"]:   # campi di lavoro che alla pagina non servono
+        for n in s["top"] + s["altre"]:
+            for f in n["fonti"]:
+                f.pop("img", None)
+                f.pop("titolo", None)
+    return sum(n["testo"] for n in notizie), len(notizie)
+
+
 def main():
     if "--orario" in sys.argv and not (ORA_INIZIO <= ora_roma().hour <= ORA_FINE):
         print("Fuori orario (8-22 ora italiana): nessun aggiornamento.")
@@ -329,11 +441,17 @@ def main():
     dati = costruisci()
     docs = QUI / "docs"
     docs.mkdir(exist_ok=True)
+    con_testo, totale = arricchisci(dati, docs)
+    chiavi = "null"
+    if (QUI / "chiavi.json").exists():
+        c = json.loads((QUI / "chiavi.json").read_text(encoding="utf-8"))
+        chiavi = json.dumps({"privata": c["privata"], "iv": c["iv"]})
     incorporati = json.dumps(dati, ensure_ascii=False).replace("</", "<\\/")
-    pagina = (QUI / "template.html").read_text(encoding="utf-8").replace("/*DATI*/null", incorporati)
+    pagina = (QUI / "template.html").read_text(encoding="utf-8").replace("/*DATI*/null", incorporati).replace("/*CHIAVI*/null", chiavi)
     (docs / "index.html").write_text(pagina, encoding="utf-8")
     (docs / "data.json").write_text(json.dumps(dati, ensure_ascii=False, indent=1), encoding="utf-8")
     ok = sum(1 for f in dati["fonti"] if not f["errore"])
+    print(f"Testi estratti: {con_testo}/{totale}")
     print(f"Fonti lette: {ok}/{len(dati['fonti'])}")
     for f in dati["fonti"]:
         if f["errore"]:

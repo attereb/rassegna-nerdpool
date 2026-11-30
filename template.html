@@ -136,6 +136,36 @@
     background: var(--ink); color: var(--bg); padding: 12px 16px; border-radius: 999px; font-size: 0.9rem; font-weight: 500;
     z-index: 20; max-width: calc(100% - 32px);
   }
+  /* Scheda "Testo e immagini" */
+  .segni { display: contents; }
+  dialog.notizia {
+    border: 0; padding: 0; background: var(--card); color: var(--ink); width: min(100%, 760px);
+    max-width: 100%; max-height: 100dvh; height: 100dvh; margin: 0 auto; overflow: hidden;
+  }
+  dialog.notizia[open] { display: flex; flex-direction: column; }
+  dialog.notizia::backdrop { background: rgb(14 15 19 / 0.6); }
+  @media (min-width: 800px) { dialog.notizia { height: auto; max-height: 90dvh; margin: 5dvh auto; border-radius: 20px; } }
+  .n-testa {
+    display: flex; align-items: center; gap: 8px; padding: 12px 16px; border-bottom: 1px solid var(--line);
+    padding-top: max(12px, env(safe-area-inset-top));
+  }
+  .n-testa strong { font: 800 1rem/1.2 var(--display); margin-right: auto; }
+  .n-corpo > * { min-width: 0; }
+  .n-corpo { overflow-y: auto; overflow-x: hidden; padding: 16px; display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; gap: 16px; overscroll-behavior: contain;
+    padding-bottom: max(24px, env(safe-area-inset-bottom)); }
+  .n-corpo h3 { margin: 0; font: 800 1.2rem/1.25 var(--display); letter-spacing: -0.01em; text-wrap: balance; }
+  .n-corpo h4 { margin: 0 0 8px; font: 700 0.72rem/1 var(--sans); letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  .n-riga { display: flex; flex-wrap: wrap; gap: 8px; }
+  .n-riga a.btn { text-decoration: none; display: inline-block; }
+  .n-immagini { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); }
+  .n-immagini figure { margin: 0; display: grid; gap: 8px; align-content: start; }
+  .n-immagini img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; background: var(--chip); display: block; }
+  .n-immagini figcaption { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 0.8rem; color: var(--muted); }
+  .n-testo {
+    white-space: pre-wrap; font-size: 0.98rem; line-height: 1.55; background: var(--chip); border-radius: 12px;
+    padding: 14px; user-select: text; -webkit-user-select: text; overflow-wrap: anywhere;
+  }
+  .n-nota { margin: 0; color: var(--muted); font-size: 0.9rem; }
   a, button, summary { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
   nav div, .barra, header, main, footer {
     padding-left: max(16px, env(safe-area-inset-left)); padding-right: max(16px, env(safe-area-inset-right));
@@ -163,6 +193,9 @@
     .sommario { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
     .meta { font-size: 0.8rem; gap: 8px 6px; }
     .fonte, .piu { padding: 8px 12px; }
+    /* le immagini scorrono di lato, così il testo resta subito sotto */
+    .n-immagini { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 10px; margin: 0 -16px; padding: 0 16px; scrollbar-width: none; }
+    .n-immagini figure { flex: 0 0 78%; scroll-snap-align: center; }
     .btn { padding: 12px 16px; }
     .segno { padding: 9px 12px; }
     summary { padding: 16px 0 12px; }
@@ -183,6 +216,10 @@
     <button class="btn pieno grande" type="submit">Entra</button>
   </div>
 </form>
+<dialog class="notizia" id="scheda">
+  <div class="n-testa"><strong id="s-fonte"></strong><button class="btn" type="button" id="s-chiudi">Chiudi</button></div>
+  <div class="n-corpo" id="s-corpo"></div>
+</dialog>
 <div class="barra">
   <a class="logo" href="https://nerdpool.it/" target="_blank" rel="noopener" aria-label="NerdPool"></a>
   <span class="etichetta">Redazione</span>
@@ -205,10 +242,12 @@ const DATI = /*DATI*/null;
 const ACCESSO = { sale: "nerdpool-rassegna-v1", verifica: "5677284eba4a90a3e77f1b6d3494e7e3" };
 // Indirizzo del database condiviso dei segni (Firebase Realtime Database).
 // Finché è vuoto i pulsanti "La prendo io" non compaiono.
+// Chiave privata dei testi, cifrata con la password di redazione.
+const CHIAVI = /*CHIAVI*/null;
 const DB_URL = "https://rassegna-nerdpool-default-rtdb.europe-west1.firebasedatabase.app";
 const SCADENZA_PRESA = 6 * 3600;   // una notizia presa e non chiusa torna libera dopo 6 ore
 const MEMORIA = "np-rassegna";
-let io = null;      // { nome, chiave }
+let io = null;      // { nome, chiave, sblocco }
 let segni = {};     // id articolo -> { nome, stato: "presa" | "fatta", t }
 const righe = [];   // { n, li, azioni } per ridisegnare i segni
 
@@ -247,8 +286,14 @@ function voce(n, posizione) {
   }
   const corpo = el("div", {}, esterno(n.link, "titolo", n.titolo));
   if (n.sommario) corpo.append(el("p", { class: "sommario" }, n.sommario));
-  const azioni = el("div", { class: "azioni" });
-  corpo.append(meta, azioni);
+  const azioni = el("span", { class: "segni" });
+  const riga = el("div", { class: "azioni" }, azioni);
+  if (n.testo || (n.img && n.img.length)) {
+    const apri = el("button", { class: "btn", type: "button" }, n.testo ? "Testo e immagini" : "Immagini");
+    apri.addEventListener("click", () => apriScheda(n));
+    riga.append(apri);
+  }
+  corpo.append(meta, riga);
   const li = el("li", {}, el("span", { class: "n" }, String(posizione)), corpo);
   righe.push({ n, li, azioni });
   return li;
@@ -388,25 +433,130 @@ function collega() {
   setInterval(ridisegnaSegni, 60000);   // aggiorna i "x min fa" e le scadenze
 }
 
+// ---------- Scheda: testo da tradurre e immagini da salvare ----------
+const daB64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+const daHex = h => Uint8Array.from(h.match(/../g), b => parseInt(b, 16));
+let chiavePrivata = null;
+
+async function privata() {
+  if (chiavePrivata) return chiavePrivata;
+  const k = await crypto.subtle.importKey("raw", daHex(io.sblocco), "AES-GCM", false, ["decrypt"]);
+  const der = await crypto.subtle.decrypt({ name: "AES-GCM", iv: daB64(CHIAVI.iv) }, k, daB64(CHIAVI.privata));
+  return (chiavePrivata = await crypto.subtle.importKey("pkcs8", der, { name: "RSA-OAEP", hash: "SHA-256" }, false, ["decrypt"]));
+}
+
+async function leggiTesto(id) {
+  const r = await fetch("testi/" + id + ".json");
+  if (!r.ok) throw new Error(r.status);
+  const d = await r.json();
+  const grezza = await crypto.subtle.decrypt({ name: "RSA-OAEP" }, await privata(), daB64(d.k));
+  const k = await crypto.subtle.importKey("raw", grezza, "AES-GCM", false, ["decrypt"]);
+  const chiaro = await crypto.subtle.decrypt({ name: "AES-GCM", iv: daB64(d.iv) }, k, daB64(d.c));
+  return JSON.parse(new TextDecoder().decode(chiaro));
+}
+
+async function copia(testo, cosa) {
+  try { await navigator.clipboard.writeText(testo); avviso(cosa + " copiato."); }
+  catch { avviso("Non riesco a copiare: seleziona il testo a mano."); }
+}
+
+async function salvaImmagine(url, nome) {
+  try {
+    const r = await fetch(url, { referrerPolicy: "no-referrer" });
+    if (!r.ok) throw new Error(r.status);
+    const blob = await r.blob();
+    const est = (blob.type.split("/")[1] || "jpg").replace("jpeg", "jpg");
+    const file = new File([blob], nome + "." + est, { type: blob.type });
+    if (matchMedia("(pointer: coarse)").matches && navigator.canShare && navigator.canShare({ files: [file] })) {
+      await navigator.share({ files: [file] });   // sul telefono: foglio di condivisione, "Salva immagine"
+    } else {
+      const a = el("a", { href: URL.createObjectURL(blob), download: file.name });
+      document.body.append(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+    }
+  } catch (e) {
+    if (e && e.name === "AbortError") return;   // condivisione annullata
+    window.open(url, "_blank", "noopener");
+    avviso("Ho aperto l'immagine: tienila premuta per salvarla.");
+  }
+}
+
+function apriScheda(n) {
+  const scheda = document.getElementById("scheda"), corpo = document.getElementById("s-corpo");
+  document.getElementById("s-fonte").textContent = n.fonti[0].nome;
+  const tradotta = "https://translate.google.com/translate?sl=auto&tl=it&u=" + encodeURIComponent(n.link);
+  const link = (href, testo, classe) => {
+    const a = esterno(href, "btn " + (classe || ""), testo);
+    return a;
+  };
+  const bottone = (testo, classe, azione) => {
+    const b = el("button", { class: "btn " + (classe || ""), type: "button" }, testo);
+    b.addEventListener("click", azione);
+    return b;
+  };
+  const nomeFile = n.titolo.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 50) || "immagine";
+
+  corpo.replaceChildren(el("h3", {}, n.titolo),
+    el("div", { class: "n-riga" }, link(n.link, "Apri l'articolo"), link(tradotta, "Apri tradotto con Google")));
+
+  if (n.img && n.img.length) {
+    const griglia = el("div", { class: "n-immagini" });
+    n.img.forEach((im, i) => {
+      const foto = el("img", { src: im.url, alt: "", referrerpolicy: "no-referrer" });
+      const figura = el("figure", {}, foto, el("figcaption", {}, el("span", {}, "da " + im.fonte),
+        bottone("Salva", "pieno", () => salvaImmagine(im.url, nomeFile + (i ? "-" + (i + 1) : "")))));
+      foto.addEventListener("error", () => figura.remove());
+      griglia.append(figura);
+    });
+    corpo.append(el("div", {}, el("h4", {}, "Immagini"), griglia,
+      el("p", { class: "n-nota" }, "Usa solo materiale promozionale (locandine, key art, fotogrammi ufficiali) e metti il credito nel testo alternativo.")));
+  }
+
+  const blocco = el("div", {}, el("h4", {}, "Testo originale"));
+  corpo.append(blocco);
+  if (!n.testo || !CHIAVI) {
+    blocco.append(el("p", { class: "n-nota" }, "Da questo sito il testo non si riesce a estrarre. Usa \u201cApri tradotto con Google\u201d qui sopra."));
+  } else {
+    const attesa = el("p", { class: "n-nota" }, "Carico il testo\u2026");
+    blocco.append(attesa);
+    leggiTesto(n.id).then(t => {
+      if (!scheda.open || document.getElementById("s-corpo").firstChild.textContent !== n.titolo) return;
+      t.testo = t.testo.replace(/
++/g, "
+
+");   // una riga vuota tra i paragrafi
+      attesa.replaceWith(
+        el("div", { class: "n-riga", style: "margin-bottom:10px" },
+          bottone("Copia titolo e testo", "pieno", () => copia(t.titolo + "\n\n" + t.testo, "Titolo e testo")),
+          bottone("Copia solo il titolo", "", () => copia(t.titolo, "Titolo"))),
+        el("div", { class: "n-testo" }, t.testo));
+    }).catch(() => { attesa.textContent = "Non sono riuscito a caricare il testo. Riprova, oppure usa \u201cApri tradotto con Google\u201d."; });
+  }
+  scheda.showModal();
+  corpo.scrollTop = 0;
+}
+document.getElementById("s-chiudi").addEventListener("click", () => document.getElementById("scheda").close());
+document.getElementById("scheda").addEventListener("click", e => { if (e.target.id === "scheda") e.target.close(); });
+
 // ---------- Accesso ----------
 async function deriva(password) {
   const enc = new TextEncoder();
   const chiave = await crypto.subtle.importKey("raw", enc.encode(password), "PBKDF2", false, ["deriveBits"]);
   const bit = await crypto.subtle.deriveBits(
-    { name: "PBKDF2", salt: enc.encode(ACCESSO.sale), iterations: 200000, hash: "SHA-256" }, chiave, 256);
+    { name: "PBKDF2", salt: enc.encode(ACCESSO.sale), iterations: 200000, hash: "SHA-256" }, chiave, 512);
   const hex = [...new Uint8Array(bit)].map(b => b.toString(16).padStart(2, "0")).join("");
-  return { verifica: hex.slice(0, 32), chiave: hex.slice(32) };
+  return { verifica: hex.slice(0, 32), chiave: hex.slice(32, 64), sblocco: hex.slice(64) };
 }
 
 function ricordato() {
   try {
     const r = JSON.parse(localStorage.getItem(MEMORIA));
-    return r && r.verifica === ACCESSO.verifica && r.nome && r.chiave ? r : null;
+    return r && r.verifica === ACCESSO.verifica && r.nome && r.chiave && r.sblocco ? r : null;
   } catch { return null; }
 }
 
 function entra(chi) {
-  io = { nome: chi.nome, chiave: chi.chiave };
+  io = { nome: chi.nome, chiave: chi.chiave, sblocco: chi.sblocco };
   document.getElementById("accesso").hidden = true;
   document.body.classList.remove("chiuso");
   const bottone = document.getElementById("chi");
@@ -440,7 +590,7 @@ function chiediAccesso() {
       document.getElementById("a-pw").select();
       return;
     }
-    const chi = { nome, chiave: esito.chiave, verifica: esito.verifica };
+    const chi = { nome, chiave: esito.chiave, sblocco: esito.sblocco, verifica: esito.verifica };
     try { localStorage.setItem(MEMORIA, JSON.stringify(chi)); } catch {}
     entra(chi);
   });
