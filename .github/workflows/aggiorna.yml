@@ -10,7 +10,7 @@ on:
   # Ogni modifica al sistema rigenera subito la pagina (gli aggiornamenti del bot toccano solo docs).
   push:
     branches: [main]
-    paths: ["build.py", "template.html", "fonti.json", "chiavi.json", ".github/workflows/aggiorna.yml"]
+    paths: ["sveglia.txt", "build.py", "template.html", "fonti.json", "chiavi.json", ".github/workflows/aggiorna.yml"]
 
 permissions:
   contents: write
