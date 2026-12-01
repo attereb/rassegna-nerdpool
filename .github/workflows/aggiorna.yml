@@ -4,8 +4,13 @@ on:
   schedule:
     # GitHub usa l'ora UTC: 6-21 UTC copre le 8-22 italiane sia con l'ora solare
     # sia con quella legale. build.py --orario scarta i giri fuori fascia.
-    - cron: "3 6-21 * * *"
+    # GitHub salta spesso i giri programmati: tre tentativi l'ora, così ne basta uno a segno.
+    - cron: "11,31,51 6-21 * * *"
   workflow_dispatch:
+  # Ogni modifica al sistema rigenera subito la pagina (gli aggiornamenti del bot toccano solo docs).
+  push:
+    branches: [main]
+    paths: ["build.py", "template.html", "fonti.json", "chiavi.json", ".github/workflows/aggiorna.yml"]
 
 permissions:
   contents: write
