@@ -134,8 +134,8 @@
   li.fatta .titolo { text-decoration: line-through; }
   .avviso {
     position: fixed; left: 50%; bottom: max(16px, env(safe-area-inset-bottom)); transform: translateX(-50%);
-    background: var(--ink); color: var(--bg); padding: 12px 16px; border-radius: 999px; font-size: 0.9rem; font-weight: 500;
-    z-index: 20; max-width: calc(100% - 32px);
+    background: var(--ink); color: var(--bg); padding: 12px 16px; border-radius: 22px; font-size: 0.9rem; font-weight: 500;
+    z-index: 20; width: max-content; max-width: calc(100% - 32px); text-align: center;
   }
   /* Scheda "Testo e immagini" */
   .segni { display: contents; }
@@ -343,7 +343,8 @@ const percorso = id => DB_URL + "/stanze/" + io.chiave + "/notizie" + (id ? "/" 
 function avviso(testo) {
   document.querySelector(".avviso")?.remove();
   const a = el("div", { class: "avviso", role: "status" }, testo);
-  document.body.append(a);
+  // Con la scheda aperta l'avviso va dentro la scheda, altrimenti resta nascosto dietro.
+  (document.querySelector("dialog[open]") || document.body).append(a);
   setTimeout(() => a.remove(), 4000);
 }
 
@@ -456,9 +457,26 @@ async function leggiTesto(id) {
   return JSON.parse(new TextDecoder().decode(chiaro));
 }
 
+// Copia con il metodo vecchio, per i browser (anche quelli interni alle app) senza appunti moderni.
+function copiaVecchia(testo) {
+  const area = el("textarea", { readonly: "", style: "position:fixed;top:0;left:0;opacity:0;font-size:16px" });
+  area.value = testo;
+  (document.querySelector("dialog[open]") || document.body).append(area);
+  area.select();
+  area.setSelectionRange(0, testo.length);
+  let fatto = false;
+  try { fatto = document.execCommand("copy"); } catch {}
+  area.remove();
+  return fatto;
+}
+
+async function scriviAppunti(testo) {
+  try { await navigator.clipboard.writeText(testo); return true; }
+  catch { return copiaVecchia(testo); }
+}
+
 async function copia(testo, cosa) {
-  try { await navigator.clipboard.writeText(testo); avviso(cosa + " copiato."); }
-  catch { avviso("Non riesco a copiare: seleziona il testo a mano."); }
+  avviso(await scriviAppunti(testo) ? cosa + " copiato." : "Non riesco a copiare: seleziona il testo a mano.");
 }
 
 // Traduzione automatica con Google Traduttore, a pezzi per non superare i limiti del servizio.
@@ -558,14 +576,24 @@ function apriScheda(n) {
         if (tradotto) return copia(tradotto, "Testo tradotto");
         b.disabled = true;
         b.textContent = "Traduco…";
+        const traduzione = traduci(originale);
+        // Su iPhone la copia va prenotata subito, al tocco: dopo l'attesa della traduzione
+        // Safari non la concede più. Gli si passa il testo "in arrivo".
+        let prenotata = null;
         try {
-          tradotto = await traduci(originale);
+          if (window.ClipboardItem && navigator.clipboard && navigator.clipboard.write) {
+            prenotata = navigator.clipboard.write([new ClipboardItem({
+              "text/plain": traduzione.then(testo => new Blob([testo], { type: "text/plain" })) })])
+              .then(() => true, () => false);
+          }
+        } catch { prenotata = null; }
+        try {
+          tradotto = await traduzione;
           scambia.hidden = false;
           mostra(true);
           b.textContent = "Copia testo tradotto";
-          // Dopo l'attesa alcuni telefoni non lasciano copiare senza un nuovo tocco.
-          try { await navigator.clipboard.writeText(tradotto); avviso("Testo tradotto copiato."); }
-          catch { avviso("Traduzione pronta: tocca di nuovo per copiarla."); }
+          const copiato = (prenotata && await prenotata) || await scriviAppunti(tradotto);
+          avviso(copiato ? "Testo tradotto copiato." : "Traduzione pronta: tocca “Copia testo tradotto” per copiarla.");
         } catch {
           b.textContent = "Copia tradotto con Google";
           avviso("Google Traduttore non ha risposto. Riprova tra poco.");

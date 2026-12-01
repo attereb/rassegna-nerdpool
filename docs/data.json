@@ -1,41 +1,10 @@
 {
- "aggiornato": 1796103202,
+ "aggiornato": 1796103920,
  "sezioni": [
   {
    "slug": "film",
    "nome": "Film",
    "top": [
-    {
-     "id": "1e8e9765188b6d4d",
-     "titolo": "Ryan Reynolds & Hugh Jackman Reunite Ahead of Avengers: Doomsday With a Twist",
-     "link": "https://www.comingsoon.net/movies/news/2234310-ryan-reynolds-hugh-jackman-swap-deadpool-wolverine-avengers-doomsday",
-     "sommario": "Ryan Reynolds and Hugh Jackman gave New Yorkers a surprise this week. The two Hollywood stars met up in Times Square ahead of Avengers: Doomsday, yet neither man showed…",
-     "fonti": [
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/movies/news/2234310-ryan-reynolds-hugh-jackman-swap-deadpool-wolverine-avengers-doomsday",
-       "id": "1e8e9765188b6d4d"
-      },
-      {
-       "nome": "SuperHeroHype",
-       "link": "https://www.superherohype.com/news/710714-ryan-reynolds-hugh-jackman-swap-deadpool-wolverine-avengers-doomsday",
-       "id": "42f468d8dea685e8"
-      }
-     ],
-     "data": 1796101983,
-     "punti": 8.96,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/11/marvelstudios.webp?resize=1200,630",
-       "fonte": "ComingSoon"
-      },
-      {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/11/marvelstudios.webp?w=1024",
-       "fonte": "SuperHeroHype"
-      }
-     ]
-    },
     {
      "id": "b62ff6ea45615eba",
      "titolo": "Avengers: Doomsday’s Letitia Wright Reveals Black Panther’s Main Goal in MCU Movie",
@@ -54,7 +23,7 @@
       }
      ],
      "data": 1796083600,
-     "punti": 9.82,
+     "punti": 9.8,
      "testo": true,
      "img": [
       {
@@ -64,6 +33,46 @@
       {
        "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/11/16_195f8e.jpg?w=1024",
        "fonte": "SuperHeroHype"
+      }
+     ]
+    },
+    {
+     "id": "6a1068dade1a7064",
+     "titolo": "‘Cold & Dead’: Tony’s Matt Johnson Shares Harsh Critique of Christopher Nolan & The Odyssey",
+     "link": "https://www.superherohype.com/movies/710693-cold-dead-tony-matt-johnson-harsh-critique-christopher-nolan-the-odyssey",
+     "sommario": "Christopher Nolan’s The Odyssey received widespread critical acclaim, but Tony director Matt Johnson has revealed that he has no plans to watch it. In a new interview,…",
+     "fonti": [
+      {
+       "nome": "SuperHeroHype",
+       "link": "https://www.superherohype.com/movies/710693-cold-dead-tony-matt-johnson-harsh-critique-christopher-nolan-the-odyssey",
+       "id": "6a1068dade1a7064"
+      },
+      {
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/movies/news/2233996-cold-dead-tony-matt-johnson-harsh-critique-christopher-nolan-the-odyssey",
+       "id": "35c806e7c8d65165"
+      },
+      {
+       "nome": "Variety",
+       "link": "https://variety.com/2026/film/news/matt-johnson-criticizes-christopher-nolan-movies-cold-dead-1236961675/",
+       "id": "35d127d6d9742cb1"
+      }
+     ],
+     "data": 1796080242,
+     "punti": 10.19,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/11/Deepesh-personal-1200-_-675-2026-12-01T043643.533.png?resize=1200,630",
+       "fonte": "SuperHeroHype"
+      },
+      {
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/11/Deepesh-personal-1200-_-675-2026-12-01T043643.533.png?w=1024",
+       "fonte": "ComingSoon"
+      },
+      {
+       "url": "https://variety.com/wp-content/uploads/2026/11/A24s-Tony-New-York-Premiere-BlackBerry-Photocall-73rd-Berlinale-International-Film-Festival-The-Odyssey-World-Premiere-Arrivals-1000.jpg",
+       "fonte": "Variety"
       }
      ]
     },
@@ -90,7 +99,7 @@
       }
      ],
      "data": 1796068857,
-     "punti": 11.67,
+     "punti": 11.65,
      "testo": false,
      "img": [
       {
@@ -166,7 +175,7 @@
       }
      ],
      "data": 1796058428,
-     "punti": 21.83,
+     "punti": 21.8,
      "testo": true,
      "img": [
       {
@@ -220,7 +229,7 @@
       }
      ],
      "data": 1796046987,
-     "punti": 21.16,
+     "punti": 21.14,
      "testo": true,
      "img": [
       {
@@ -240,6 +249,37 @@
    ],
    "altre": [
     {
+     "id": "1e8e9765188b6d4d",
+     "titolo": "Ryan Reynolds & Hugh Jackman Reunite Ahead of Avengers: Doomsday With a Twist",
+     "link": "https://www.comingsoon.net/movies/news/2234310-ryan-reynolds-hugh-jackman-swap-deadpool-wolverine-avengers-doomsday",
+     "sommario": "Ryan Reynolds and Hugh Jackman gave New Yorkers a surprise this week. The two Hollywood stars met up in Times Square ahead of Avengers: Doomsday, yet neither man showed…",
+     "fonti": [
+      {
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/movies/news/2234310-ryan-reynolds-hugh-jackman-swap-deadpool-wolverine-avengers-doomsday",
+       "id": "1e8e9765188b6d4d"
+      },
+      {
+       "nome": "SuperHeroHype",
+       "link": "https://www.superherohype.com/news/710714-ryan-reynolds-hugh-jackman-swap-deadpool-wolverine-avengers-doomsday",
+       "id": "42f468d8dea685e8"
+      }
+     ],
+     "data": 1796101983,
+     "punti": 8.93,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/11/marvelstudios.webp?resize=1200,630",
+       "fonte": "ComingSoon"
+      },
+      {
+       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/11/marvelstudios.webp?w=1024",
+       "fonte": "SuperHeroHype"
+      }
+     ]
+    },
+    {
      "id": "823a75c2dc41a42b",
      "titolo": "Japan Box Office: Godzilla Minus Zero Remains No. 1 in 4th Weekend",
      "link": "https://crunchyroll.com/news/latest/2026/12/1/godzilla-minus-zero-number-1-4th-weekend-japan-box-office",
@@ -252,7 +292,7 @@
       }
      ],
      "data": 1796088960,
-     "punti": 6.01,
+     "punti": 5.98,
      "testo": false,
      "img": [
       {
@@ -283,7 +323,7 @@
       }
      ],
      "data": 1796083920,
-     "punti": 7.87,
+     "punti": 7.85,
      "testo": true,
      "img": [
       {
@@ -314,7 +354,7 @@
       }
      ],
      "data": 1796083643,
-     "punti": 6.33,
+     "punti": 6.3,
      "testo": true,
      "img": [
       {
@@ -340,7 +380,7 @@
       }
      ],
      "data": 1796082222,
-     "punti": 5.77,
+     "punti": 5.75,
      "testo": true,
      "img": [
       {
@@ -367,7 +407,7 @@
       }
      ],
      "data": 1796081299,
-     "punti": 8.24,
+     "punti": 8.22,
      "testo": true,
      "img": [
       {
@@ -377,37 +417,6 @@
       {
        "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/11/13_309650.jpg?w=1024",
        "fonte": "SuperHeroHype"
-      }
-     ]
-    },
-    {
-     "id": "6a1068dade1a7064",
-     "titolo": "‘Cold & Dead’: Tony’s Matt Johnson Shares Harsh Critique of Christopher Nolan & The Odyssey",
-     "link": "https://www.superherohype.com/movies/710693-cold-dead-tony-matt-johnson-harsh-critique-christopher-nolan-the-odyssey",
-     "sommario": "Christopher Nolan’s The Odyssey received widespread critical acclaim, but Tony director Matt Johnson has revealed that he has no plans to watch it. In a new interview,…",
-     "fonti": [
-      {
-       "nome": "SuperHeroHype",
-       "link": "https://www.superherohype.com/movies/710693-cold-dead-tony-matt-johnson-harsh-critique-christopher-nolan-the-odyssey",
-       "id": "6a1068dade1a7064"
-      },
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/movies/news/2233996-cold-dead-tony-matt-johnson-harsh-critique-christopher-nolan-the-odyssey",
-       "id": "35c806e7c8d65165"
-      }
-     ],
-     "data": 1796080242,
-     "punti": 6.22,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/11/Deepesh-personal-1200-_-675-2026-12-01T043643.533.png?resize=1200,630",
-       "fonte": "SuperHeroHype"
-      },
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/11/Deepesh-personal-1200-_-675-2026-12-01T043643.533.png?w=1024",
-       "fonte": "ComingSoon"
       }
      ]
     },
@@ -429,7 +438,7 @@
       }
      ],
      "data": 1796075573,
-     "punti": 8.45,
+     "punti": 8.42,
      "testo": true,
      "img": [
       {
@@ -455,7 +464,7 @@
       }
      ],
      "data": 1796074573,
-     "punti": 5.51,
+     "punti": 5.48,
      "testo": true,
      "img": [
       {
@@ -482,7 +491,7 @@
       }
      ],
      "data": 1796050800,
-     "punti": 8.23,
+     "punti": 8.2,
      "testo": true,
      "img": [
       {
@@ -513,7 +522,7 @@
       }
      ],
      "data": 1796050473,
-     "punti": 7.58,
+     "punti": 7.55,
      "testo": true,
      "img": [
       {
@@ -527,7 +536,7 @@
      ]
     }
    ],
-   "totale": 82
+   "totale": 81
   },
   {
    "slug": "serie-tv",
@@ -551,7 +560,7 @@
       }
      ],
      "data": 1796086325,
-     "punti": 9.91,
+     "punti": 9.89,
      "testo": true,
      "img": [
       {
@@ -582,7 +591,7 @@
       }
      ],
      "data": 1796081885,
-     "punti": 8.27,
+     "punti": 8.25,
      "testo": true,
      "img": [
       {
@@ -613,7 +622,7 @@
       }
      ],
      "data": 1796076900,
-     "punti": 10.31,
+     "punti": 10.29,
      "testo": true,
      "img": [
       {
@@ -649,7 +658,7 @@
       }
      ],
      "data": 1796050618,
-     "punti": 12.86,
+     "punti": 12.83,
      "testo": true,
      "img": [
       {
@@ -684,7 +693,7 @@
       }
      ],
      "data": 1796019057,
-     "punti": 8.94,
+     "punti": 8.92,
      "testo": true,
      "img": [
       {
@@ -712,7 +721,7 @@
       }
      ],
      "data": 1796101500,
-     "punti": 4.94,
+     "punti": 4.92,
      "testo": true,
      "img": [
       {
@@ -734,7 +743,7 @@
       }
      ],
      "data": 1796101089,
-     "punti": 4.43,
+     "punti": 4.4,
      "testo": true,
      "img": [
       {
@@ -756,7 +765,7 @@
       }
      ],
      "data": 1796096892,
-     "punti": 4.78,
+     "punti": 4.76,
      "testo": true,
      "img": [
       {
@@ -778,7 +787,7 @@
       }
      ],
      "data": 1796087230,
-     "punti": 4.45,
+     "punti": 4.42,
      "testo": true,
      "img": [
       {
@@ -800,7 +809,7 @@
       }
      ],
      "data": 1796085169,
-     "punti": 5.87,
+     "punti": 5.85,
      "testo": true,
      "img": [
       {
@@ -822,7 +831,7 @@
       }
      ],
      "data": 1796085017,
-     "punti": 5.87,
+     "punti": 5.84,
      "testo": true,
      "img": [
       {
@@ -849,7 +858,7 @@
       }
      ],
      "data": 1796082000,
-     "punti": 6.27,
+     "punti": 6.24,
      "testo": true,
      "img": [
       {
@@ -875,7 +884,7 @@
       }
      ],
      "data": 1796079771,
-     "punti": 5.69,
+     "punti": 5.66,
      "testo": true,
      "img": [
       {
@@ -897,7 +906,7 @@
       }
      ],
      "data": 1796069959,
-     "punti": 5.35,
+     "punti": 5.32,
      "testo": true,
      "img": [
       {
@@ -924,7 +933,7 @@
       }
      ],
      "data": 1796061600,
-     "punti": 7.19,
+     "punti": 7.17,
      "testo": true,
      "img": [
       {
@@ -957,7 +966,7 @@
       }
      ],
      "data": 1796102768,
-     "punti": 4.98,
+     "punti": 4.96,
      "testo": true,
      "img": [
       {
@@ -979,7 +988,7 @@
       }
      ],
      "data": 1796092218,
-     "punti": 4.12,
+     "punti": 4.09,
      "testo": true,
      "img": [
       {
@@ -1001,7 +1010,7 @@
       }
      ],
      "data": 1796088368,
-     "punti": 4.48,
+     "punti": 4.46,
      "testo": true,
      "img": [
       {
@@ -1023,7 +1032,7 @@
       }
      ],
      "data": 1796084940,
-     "punti": 4.37,
+     "punti": 4.34,
      "testo": true,
      "img": [
       {
@@ -1045,7 +1054,7 @@
       }
      ],
      "data": 1796076954,
-     "punti": 4.09,
+     "punti": 4.06,
      "testo": true,
      "img": [
       {
@@ -1069,7 +1078,7 @@
       }
      ],
      "data": 1796098332,
-     "punti": 2.83,
+     "punti": 2.81,
      "testo": true,
      "img": [
       {
@@ -1091,7 +1100,7 @@
       }
      ],
      "data": 1796095629,
-     "punti": 2.74,
+     "punti": 2.71,
      "testo": true,
      "img": [
       {
@@ -1113,7 +1122,7 @@
       }
      ],
      "data": 1796092860,
-     "punti": -11.36,
+     "punti": -11.38,
      "testo": true,
      "img": [
       {
@@ -1135,7 +1144,7 @@
       }
      ],
      "data": 1796090235,
-     "punti": 2.55,
+     "punti": 2.52,
      "testo": true,
      "img": [
       {
@@ -1157,7 +1166,7 @@
       }
      ],
      "data": 1796067420,
-     "punti": 3.76,
+     "punti": 3.73,
      "testo": true,
      "img": [
       {
@@ -1179,7 +1188,7 @@
       }
      ],
      "data": 1796059838,
-     "punti": 1.49,
+     "punti": 1.47,
      "testo": true,
      "img": [
       {
@@ -1205,7 +1214,7 @@
       }
      ],
      "data": 1796054437,
-     "punti": 1.31,
+     "punti": 1.28,
      "testo": true,
      "img": [
       {
@@ -1231,7 +1240,7 @@
       }
      ],
      "data": 1796052650,
-     "punti": 1.24,
+     "punti": 1.22,
      "testo": true,
      "img": [
       {
@@ -1257,7 +1266,7 @@
       }
      ],
      "data": 1796049958,
-     "punti": 2.65,
+     "punti": 2.63,
      "testo": true,
      "img": [
       {
@@ -1283,7 +1292,7 @@
       }
      ],
      "data": 1796049015,
-     "punti": 1.12,
+     "punti": 1.09,
      "testo": true,
      "img": [
       {
@@ -1336,7 +1345,7 @@
       }
      ],
      "data": 1796076703,
-     "punti": 21.6,
+     "punti": 21.57,
      "testo": true,
      "img": [
       {
@@ -1400,7 +1409,7 @@
       }
      ],
      "data": 1796066100,
-     "punti": 21.37,
+     "punti": 21.34,
      "testo": true,
      "img": [
       {
@@ -1439,7 +1448,7 @@
       }
      ],
      "data": 1796050169,
-     "punti": 9.11,
+     "punti": 9.08,
      "testo": true,
      "img": [
       {
@@ -1470,7 +1479,7 @@
       }
      ],
      "data": 1796043200,
-     "punti": 8.42,
+     "punti": 8.39,
      "testo": true,
      "img": [
       {
@@ -1516,7 +1525,7 @@
       }
      ],
      "data": 1796036424,
-     "punti": 20.2,
+     "punti": 20.18,
      "testo": true,
      "img": [
       {
@@ -1552,7 +1561,7 @@
       }
      ],
      "data": 1796100549,
-     "punti": 6.41,
+     "punti": 6.38,
      "testo": true,
      "img": [
       {
@@ -1574,7 +1583,7 @@
       }
      ],
      "data": 1796100312,
-     "punti": 6.4,
+     "punti": 6.37,
      "testo": true,
      "img": [
       {
@@ -1596,7 +1605,7 @@
       }
      ],
      "data": 1796096529,
-     "punti": 6.27,
+     "punti": 6.24,
      "testo": true,
      "img": [
       {
@@ -1618,7 +1627,7 @@
       }
      ],
      "data": 1796085908,
-     "punti": 5.9,
+     "punti": 5.87,
      "testo": true,
      "img": [
       {
@@ -1640,7 +1649,7 @@
       }
      ],
      "data": 1796085000,
-     "punti": 5.87,
+     "punti": 5.84,
      "testo": true,
      "img": [
       {
@@ -1666,7 +1675,7 @@
       }
      ],
      "data": 1796081222,
-     "punti": 5.74,
+     "punti": 5.71,
      "testo": true,
      "img": [
       {
@@ -1688,7 +1697,7 @@
       }
      ],
      "data": 1796078817,
-     "punti": 5.88,
+     "punti": 5.86,
      "testo": true,
      "img": [
       {
@@ -1715,7 +1724,7 @@
       }
      ],
      "data": 1796059800,
-     "punti": 7.84,
+     "punti": 7.81,
      "testo": true,
      "img": [
       {
@@ -1746,7 +1755,7 @@
       }
      ],
      "data": 1796059728,
-     "punti": 7.49,
+     "punti": 7.47,
      "testo": true,
      "img": [
       {
@@ -1781,7 +1790,7 @@
       }
      ],
      "data": 1796056225,
-     "punti": 7.55,
+     "punti": 7.53,
      "testo": true,
      "img": [
       {
@@ -1814,7 +1823,7 @@
       }
      ],
      "data": 1796098440,
-     "punti": 4.33,
+     "punti": 4.31,
      "testo": false,
      "img": [
       {
@@ -1840,7 +1849,7 @@
       }
      ],
      "data": 1796080980,
-     "punti": 4.23,
+     "punti": 4.2,
      "testo": true,
      "img": [
       {
@@ -1862,7 +1871,7 @@
       }
      ],
      "data": 1796068380,
-     "punti": 3.79,
+     "punti": 3.77,
      "testo": true,
      "img": [
       {
@@ -1884,7 +1893,7 @@
       }
      ],
      "data": 1796064420,
-     "punti": 4.21,
+     "punti": 4.19,
      "testo": true,
      "img": [
       {
@@ -1911,7 +1920,7 @@
       }
      ],
      "data": 1796058000,
-     "punti": 6.67,
+     "punti": 6.65,
      "testo": true,
      "img": [
       {
@@ -1939,7 +1948,7 @@
       }
      ],
      "data": 1796100076,
-     "punti": 2.89,
+     "punti": 2.87,
      "testo": true,
      "img": [
       {
@@ -1961,7 +1970,7 @@
       }
      ],
      "data": 1796092409,
-     "punti": 2.63,
+     "punti": 2.6,
      "testo": true,
      "img": [
       {
@@ -1983,7 +1992,7 @@
       }
      ],
      "data": 1796091120,
-     "punti": 2.58,
+     "punti": 2.56,
      "testo": false,
      "img": [
       {
@@ -2009,7 +2018,7 @@
       }
      ],
      "data": 1796071920,
-     "punti": 3.41,
+     "punti": 3.39,
      "testo": true,
      "img": [
       {
@@ -2031,7 +2040,7 @@
       }
      ],
      "data": 1796067487,
-     "punti": 3.26,
+     "punti": 3.23,
      "testo": true,
      "img": [
       {
@@ -2053,7 +2062,7 @@
       }
      ],
      "data": 1796061306,
-     "punti": 3.55,
+     "punti": 3.52,
      "testo": true,
      "img": [
       {
@@ -2075,7 +2084,7 @@
       }
      ],
      "data": 1796049120,
-     "punti": 3.12,
+     "punti": 3.1,
      "testo": false,
      "img": [
       {
@@ -2101,7 +2110,7 @@
       }
      ],
      "data": 1796044500,
-     "punti": 2.46,
+     "punti": 2.44,
      "testo": true,
      "img": [
       {
@@ -2123,7 +2132,7 @@
       }
      ],
      "data": 1796041945,
-     "punti": 2.87,
+     "punti": 2.85,
      "testo": true,
      "img": [
       {
@@ -2145,7 +2154,7 @@
       }
      ],
      "data": 1796028000,
-     "punti": 2.39,
+     "punti": 2.36,
      "testo": false,
      "img": [
       {
@@ -2178,7 +2187,7 @@
       }
      ],
      "data": 1796100835,
-     "punti": 4.92,
+     "punti": 4.89,
      "testo": true,
      "img": [
       {
@@ -2200,7 +2209,7 @@
       }
      ],
      "data": 1796093187,
-     "punti": 4.65,
+     "punti": 4.63,
      "testo": true,
      "img": [
       {
@@ -2222,7 +2231,7 @@
       }
      ],
      "data": 1796080811,
-     "punti": 5.72,
+     "punti": 5.7,
      "testo": true,
      "img": [
       {
@@ -2244,7 +2253,7 @@
       }
      ],
      "data": 1796074032,
-     "punti": 5.49,
+     "punti": 5.46,
      "testo": true,
      "img": [
       {
@@ -2266,7 +2275,7 @@
       }
      ],
      "data": 1796047982,
-     "punti": 4.58,
+     "punti": 4.56,
      "testo": true,
      "img": [
       {
@@ -2290,7 +2299,7 @@
       }
      ],
      "data": 1796088600,
-     "punti": 4.49,
+     "punti": 4.47,
      "testo": true,
      "img": [
       {
@@ -2316,7 +2325,7 @@
       }
      ],
      "data": 1796081400,
-     "punti": 4.24,
+     "punti": 4.22,
      "testo": true,
      "img": [
       {
@@ -2342,7 +2351,7 @@
       }
      ],
      "data": 1796080291,
-     "punti": 4.2,
+     "punti": 4.18,
      "testo": true,
      "img": [
       {
@@ -2364,7 +2373,7 @@
       }
      ],
      "data": 1796078373,
-     "punti": 4.14,
+     "punti": 4.11,
      "testo": true,
      "img": [
       {
@@ -2386,7 +2395,7 @@
       }
      ],
      "data": 1796074427,
-     "punti": 4.0,
+     "punti": 3.98,
      "testo": true,
      "img": [
       {
@@ -2408,7 +2417,7 @@
       }
      ],
      "data": 1796072400,
-     "punti": 3.93,
+     "punti": 3.91,
      "testo": true,
      "img": [
       {
@@ -2434,7 +2443,7 @@
       }
      ],
      "data": 1796068724,
-     "punti": 3.8,
+     "punti": 3.78,
      "testo": true,
      "img": [
       {
@@ -2456,7 +2465,7 @@
       }
      ],
      "data": 1796067066,
-     "punti": 3.75,
+     "punti": 3.72,
      "testo": true,
      "img": [
       {
@@ -2482,7 +2491,7 @@
       }
      ],
      "data": 1796043274,
-     "punti": 4.42,
+     "punti": 4.39,
      "testo": true,
      "img": [
       {
@@ -2534,7 +2543,7 @@
       }
      ],
      "data": 1796023183,
-     "punti": 4.4,
+     "punti": 4.37,
      "testo": true,
      "img": [
       {
@@ -2575,7 +2584,7 @@
       }
      ],
      "data": 1796094003,
-     "punti": 4.68,
+     "punti": 4.66,
      "testo": true,
      "img": [
       {
@@ -2601,7 +2610,7 @@
       }
      ],
      "data": 1796067457,
-     "punti": 3.76,
+     "punti": 3.73,
      "testo": true,
      "img": [
       {
@@ -2627,7 +2636,7 @@
       }
      ],
      "data": 1796065200,
-     "punti": 3.68,
+     "punti": 3.66,
      "testo": true,
      "img": [
       {
@@ -2653,7 +2662,7 @@
       }
      ],
      "data": 1796064516,
-     "punti": 5.16,
+     "punti": 5.13,
      "testo": true,
      "img": [
       {
@@ -2679,7 +2688,7 @@
       }
      ],
      "data": 1796049047,
-     "punti": 4.62,
+     "punti": 4.59,
      "testo": true,
      "img": [
       {
@@ -2703,7 +2712,7 @@
       }
      ],
      "data": 1796061600,
-     "punti": 3.56,
+     "punti": 3.53,
      "testo": true,
      "img": [
       {
@@ -2729,7 +2738,7 @@
       }
      ],
      "data": 1796059305,
-     "punti": 3.48,
+     "punti": 3.45,
      "testo": true,
      "img": [
       {
@@ -2755,7 +2764,7 @@
       }
      ],
      "data": 1796058390,
-     "punti": 3.44,
+     "punti": 3.42,
      "testo": true,
      "img": [
       {
@@ -2777,7 +2786,7 @@
       }
      ],
      "data": 1796056355,
-     "punti": 3.37,
+     "punti": 3.35,
      "testo": true,
      "img": [
       {
@@ -2814,7 +2823,7 @@
       }
      ],
      "data": 1796054400,
-     "punti": -0.19,
+     "punti": -0.22,
      "testo": true,
      "img": [
       {
@@ -2848,7 +2857,7 @@
       }
      ],
      "data": 1796037974,
-     "punti": -13.26,
+     "punti": -13.29,
      "testo": true,
      "img": [
       {
@@ -2870,7 +2879,7 @@
       }
      ],
      "data": 1796025616,
-     "punti": 2.31,
+     "punti": 2.28,
      "testo": true,
      "img": [
       {
@@ -2896,7 +2905,7 @@
       }
      ],
      "data": 1796022002,
-     "punti": 0.18,
+     "punti": 0.16,
      "testo": false,
      "img": [
       {
@@ -2918,7 +2927,7 @@
       }
      ],
      "data": 1796018470,
-     "punti": 2.06,
+     "punti": 2.03,
      "testo": true,
      "img": [
       {
