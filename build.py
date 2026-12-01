@@ -338,8 +338,10 @@ def costruisci():
     sezioni = []
     for slug, nome in SEZIONI:
         ordinate = sorted(per_sezione[slug], key=lambda n: -n["punti"])
-        sezioni.append({"slug": slug, "nome": nome, "top": ordinate[:TOP],
-                        "altre": ordinate[TOP:TOP + ALTRE], "totale": len(ordinate)})
+        # L'importanza decide quali notizie entrano; in pagina vanno dalla più recente.
+        recenti = lambda gruppo: sorted(gruppo, key=lambda n: -n["data"])
+        sezioni.append({"slug": slug, "nome": nome, "top": recenti(ordinate[:TOP]),
+                        "altre": recenti(ordinate[TOP:TOP + ALTRE]), "totale": len(ordinate)})
     return {"aggiornato": int(adesso.timestamp()), "sezioni": sezioni, "fonti": stato}
 
 
