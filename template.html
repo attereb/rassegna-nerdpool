@@ -448,7 +448,8 @@ async function privata() {
 }
 
 async function leggiTesto(id) {
-  const r = await fetch("testi/" + id + ".json");
+  // Sempre la copia aggiornata: quella in memoria del browser può essere senza traduzione.
+  const r = await fetch("testi/" + id + ".json?v=" + DATI.aggiornato, { cache: "no-cache" });
   if (!r.ok) throw new Error(r.status);
   const d = await r.json();
   const grezza = await crypto.subtle.decrypt({ name: "RSA-OAEP" }, await privata(), daB64(d.k));
