@@ -562,7 +562,8 @@ function apriScheda(n) {
       t.testo = t.testo.split(/[\r\n]+/).join("\n\n");   // una riga vuota tra i paragrafi
       const originale = t.titolo + "\n\n" + t.testo;
       const riquadro = el("div", { class: "n-testo" }, t.testo);
-      let tradotto = null, mostraTradotto = false;
+      // Di norma la traduzione arriva già pronta insieme al testo; se manca si chiede a Google al momento.
+      let tradotto = t.tradotto || null, mostraTradotto = false;
       const mostra = quale => {
         mostraTradotto = quale;
         riquadro.textContent = quale ? tradotto : t.testo;
@@ -570,10 +571,15 @@ function apriScheda(n) {
         scambia.textContent = quale ? "Vedi originale" : "Vedi traduzione";
       };
       const scambia = bottone("Vedi originale", "", () => mostra(!mostraTradotto));
-      scambia.hidden = true;
+      scambia.hidden = !tradotto;
+      if (tradotto) scambia.textContent = "Vedi traduzione";
       const copiaTradotto = async e => {
         const b = e.currentTarget;
-        if (tradotto) return copia(tradotto, "Testo tradotto");
+        if (tradotto) {
+          const copiato = scriviAppunti(tradotto);   // subito, dentro il tocco: così Safari lo concede
+          if (!mostraTradotto) mostra(true);
+          return avviso(await copiato ? "Testo tradotto copiato." : "Non riesco a copiare: seleziona il testo a mano.");
+        }
         b.disabled = true;
         b.textContent = "Traduco…";
         const traduzione = traduci(originale);

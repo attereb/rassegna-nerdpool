@@ -17,6 +17,10 @@ import json
 import os
 import re
 import sys
+import threading
+import time
+import urllib.error
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
@@ -366,6 +370,40 @@ def scarica_pagina(url):
         return dati.decode(r.headers.get_content_charset() or "utf-8", "replace")
 
 
+TRADUTTORE = "https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=it&dt=t"
+TURNO_TRADUTTORE = threading.Semaphore(1)   # una richiesta alla volta, per non farsi limitare
+TRADUTTORE_FERMO = threading.Event()        # Google ha detto "troppe richieste": per questo giro basta
+
+
+def traduci(testo):
+    """Traduce in italiano con Google Traduttore, a pezzi per restare nei limiti del servizio."""
+    pezzi, corrente = [], ""
+    for paragrafo in testo.split("\n\n"):
+        if corrente and len(corrente) + len(paragrafo) > 3500:
+            pezzi.append(corrente)
+            corrente = ""
+        corrente += ("\n\n" if corrente else "") + paragrafo
+    if corrente:
+        pezzi.append(corrente)
+    tradotti = []
+    for pezzo in pezzi:
+        req = urllib.request.Request(TRADUTTORE, data=urllib.parse.urlencode({"q": pezzo}).encode(),
+                                     headers={"User-Agent": UA})
+        with TURNO_TRADUTTORE:
+            if TRADUTTORE_FERMO.is_set():
+                raise RuntimeError("traduttore in pausa")
+            try:
+                with urllib.request.urlopen(req, timeout=20) as r:
+                    risposta = json.loads(r.read().decode("utf-8"))
+            except urllib.error.HTTPError as e:
+                if e.code == 429:
+                    TRADUTTORE_FERMO.set()
+                raise
+            time.sleep(0.6)
+        tradotti.append("".join(parte[0] or "" for parte in risposta[0]))
+    return "\n\n".join(tradotti)
+
+
 def prepara_testo(n, pubblica, cartella):
     """Scarica l'articolo una volta sola, ne estrae il testo e lo salva cifrato.
 
@@ -379,7 +417,10 @@ def prepara_testo(n, pubblica, cartella):
             d = json.loads(f.read_text(encoding="utf-8"))
         except ValueError:
             d = {}
-        if "c" in d or d.get("errore", 0) >= 2:   # già fatto, o sito che non si lascia leggere
+        if d.get("errore", 0) >= 2:   # sito che non si lascia leggere
+            return d
+        # Già fatto: si rifà solo se manca la traduzione e ci sono ancora tentativi.
+        if "c" in d and (d.get("tr") or d.get("tr_errore", 0) >= 3):
             return d
     try:
         pagina = scarica_pagina(n["link"])
@@ -389,7 +430,19 @@ def prepara_testo(n, pubblica, cartella):
         testo = trafilatura.extract(pagina, include_comments=False, include_tables=False) or ""
         if len(testo) < 300:
             raise ValueError("testo troppo corto")
-        chiaro = json.dumps({"titolo": n["titolo"], "testo": testo[:15000]}, ensure_ascii=False).encode()
+        testo = "\n\n".join(riga.strip() for riga in testo[:15000].splitlines() if riga.strip())
+        contenuto = {"titolo": n["titolo"], "testo": testo}
+        # La traduzione si prepara qui, così sul telefono la copia è immediata e non
+        # dipende dal fatto che il browser del redattore raggiunga Google Traduttore.
+        try:
+            contenuto["tradotto"] = traduci(n["titolo"] + "\n\n" + testo)
+            d["tr"] = 1
+            d.pop("tr_errore", None)
+        except Exception:
+            d.pop("tr", None)
+            if not TRADUTTORE_FERMO.is_set():   # la pausa di Google non conta come tentativo fallito
+                d["tr_errore"] = d.get("tr_errore", 0) + 1
+        chiaro = json.dumps(contenuto, ensure_ascii=False).encode()
         chiave, iv = AESGCM.generate_key(256), os.urandom(12)
         oaep = padding.OAEP(mgf=padding.MGF1(hashes.SHA256()), algorithm=hashes.SHA256(), label=None)
         d.update(k=b64(pubblica.encrypt(chiave, oaep)), iv=b64(iv),
@@ -433,7 +486,8 @@ def arricchisci(dati, docs):
             for f in n["fonti"]:
                 f.pop("img", None)
                 f.pop("titolo", None)
-    return sum(n["testo"] for n in notizie), len(notizie)
+    return (sum(n["testo"] for n in notizie), len(notizie),
+            sum(1 for n in notizie if esiti.get(n["id"], {}).get("tr")))
 
 
 def main():
@@ -443,7 +497,7 @@ def main():
     dati = costruisci()
     docs = QUI / "docs"
     docs.mkdir(exist_ok=True)
-    con_testo, totale = arricchisci(dati, docs)
+    con_testo, totale, tradotti = arricchisci(dati, docs)
     chiavi = "null"
     if (QUI / "chiavi.json").exists():
         c = json.loads((QUI / "chiavi.json").read_text(encoding="utf-8"))
@@ -454,6 +508,7 @@ def main():
     (docs / "data.json").write_text(json.dumps(dati, ensure_ascii=False, indent=1), encoding="utf-8")
     ok = sum(1 for f in dati["fonti"] if not f["errore"])
     print(f"Testi estratti: {con_testo}/{totale}")
+    print(f"Testi già tradotti: {tradotti}/{con_testo}")
     print(f"Fonti lette: {ok}/{len(dati['fonti'])}")
     for f in dati["fonti"]:
         if f["errore"]:
