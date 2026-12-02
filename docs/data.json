@@ -1,5 +1,5 @@
 {
- "aggiornato": 1796205677,
+ "aggiornato": 1796209281,
  "sezioni": [
   {
    "slug": "film",
@@ -28,7 +28,7 @@
       }
      ],
      "data": 1796151000,
-     "punti": 14.5,
+     "punti": 14.37,
      "testo": true,
      "img": [
       {
@@ -64,7 +64,7 @@
       }
      ],
      "data": 1796146499,
-     "punti": 9.96,
+     "punti": 9.83,
      "testo": true,
      "img": [
       {
@@ -93,11 +93,6 @@
        "id": "e8579a67567df5c1"
       },
       {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/movies/news/michael-caine-beloved-actor-and-the-dark-knight-trilogy-star-dies-at-93/",
-       "id": "190ef3d09a34a145"
-      },
-      {
        "nome": "ComingSoon",
        "link": "https://www.comingsoon.net/movies/features/2235304-michael-caine-was-the-real-heart-of-christopher-nolans-dark-knight-trilogy",
        "id": "dc75bd97a1cb8682"
@@ -118,17 +113,13 @@
        "id": "d8b038a11c779b54"
       }
      ],
-     "data": 1796144165,
-     "punti": 18.73,
+     "data": 1796145191,
+     "punti": 18.32,
      "testo": true,
      "img": [
       {
        "url": "https://cdn.mos.cms.futurecdn.net/TeTgDUcbirN3ujuFFmpjxd-1920-80.jpg",
        "fonte": "GamesRadar"
-      },
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2025/09/Michael-Caine-as-Alfred-in-The-Dark-Knight-Rises.jpg?w=1056",
-       "fonte": "ComicBook"
       },
       {
        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/michael-caine-the-dark-knight-still.png?w=1024",
@@ -137,6 +128,10 @@
       {
        "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/12.jpg?w=1024",
        "fonte": "SuperHeroHype"
+      },
+      {
+       "url": "https://www.slashfilm.com/img/gallery/why-michael-caines-alfred-was-christopher-nolans-secret-weapon-in-the-dark-knight-trilogy/intro-1796154681.jpg",
+       "fonte": "SlashFilm"
       }
      ]
     },
@@ -168,7 +163,7 @@
       }
      ],
      "data": 1796134475,
-     "punti": 14.51,
+     "punti": 14.39,
      "testo": true,
      "img": [
       {
@@ -218,7 +213,7 @@
       }
      ],
      "data": 1796125298,
-     "punti": 21.69,
+     "punti": 21.56,
      "testo": true,
      "img": [
       {
@@ -242,6 +237,42 @@
    ],
    "altre": [
     {
+     "id": "2511126ff117eb2a",
+     "titolo": "Berlinale: AI-Themed Courtroom Thriller ‘Zoma’ Starring Leonie Benesch Set To Open Festival",
+     "link": "https://deadline.com/2026/12/berlin-film-festival-ai-themed-thriller-zoma-leonie-benesch-1237237196/",
+     "sommario": "German director Alireza Golafshan’s AI-themed courthouse thriller Zoma, starring Leonie Benesch and Barbara Sukowa, has been unveiled as the opening film of the 77th…",
+     "fonti": [
+      {
+       "nome": "Deadline",
+       "link": "https://deadline.com/2026/12/berlin-film-festival-ai-themed-thriller-zoma-leonie-benesch-1237237196/",
+       "id": "2511126ff117eb2a"
+      },
+      {
+       "nome": "Variety",
+       "link": "https://variety.com/2026/film/global/berlin-film-festival-zoma-leonie-benesch-barbara-sukowa-1236962433/",
+       "id": "d568af655fdae656"
+      },
+      {
+       "nome": "Hollywood Reporter",
+       "link": "https://www.hollywoodreporter.com/movies/movie-news/zoma-with-leonie-benesch-to-open-2027-berlin-film-festival-1236764703/",
+       "id": "a44a84d42f012e0b"
+      }
+     ],
+     "data": 1796206500,
+     "punti": 8.91,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://deadline.com/wp-content/uploads/2026/03/Zoma-Photos-Studiocanal-GmbH-Luis-Zeno-Kuhn.jpg?w=1024",
+       "fonte": "Deadline"
+      },
+      {
+       "url": "https://variety.com/wp-content/uploads/2026/12/Zoma.jpg",
+       "fonte": "Variety"
+      }
+     ]
+    },
+    {
      "id": "b6996d843e39753c",
      "titolo": "Disney Officially Confirms Marvel’s ‘Fantastic Four’ Reboot Went Over Budget",
      "link": "https://collider.com/fantastic-four-first-steps-disney-production-budget-box-office-loss/",
@@ -254,7 +285,7 @@
       }
      ],
      "data": 1796205612,
-     "punti": 6.5,
+     "punti": 6.37,
      "testo": true,
      "img": [
       {
@@ -276,7 +307,7 @@
       }
      ],
      "data": 1796204523,
-     "punti": 6.46,
+     "punti": 6.33,
      "testo": true,
      "img": [
       {
@@ -303,7 +334,7 @@
       }
      ],
      "data": 1796187734,
-     "punti": 8.38,
+     "punti": 8.25,
      "testo": true,
      "img": [
       {
@@ -313,28 +344,6 @@
       {
        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/edited-image-2026-12-02T102907.477.webp?w=1024",
        "fonte": "ComingSoon"
-      }
-     ]
-    },
-    {
-     "id": "f287f6cf213f62e9",
-     "titolo": "The Box Office Mis-Adventures Of ‘Cliff Booth’: Behind $4M+ Opening & Netflix’s Theatrical Prospects With Michael De Luca & Pam Abdy",
-     "link": "https://deadline.com/2026/12/cliff-booth-bomb-box-office-1237235787/",
-     "sommario": "The $4.1M 5-day opening of Netflix’s Once Upon a Time in Hollywood sequel, The Further Mis-Adventures of Cliff Booth, didn’t exactly light up the domestic box office.…",
-     "fonti": [
-      {
-       "nome": "Deadline",
-       "link": "https://deadline.com/2026/12/cliff-booth-bomb-box-office-1237235787/",
-       "id": "f287f6cf213f62e9"
-      }
-     ],
-     "data": 1796186168,
-     "punti": 5.82,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://deadline.com/wp-content/uploads/2026/10/UFP25_R7_Rec709_2p4gamma_6188x3240_20260831.0612753.jpg?w=1024",
-       "fonte": "Deadline"
       }
      ]
     },
@@ -356,7 +365,7 @@
       }
      ],
      "data": 1796186011,
-     "punti": 8.32,
+     "punti": 8.19,
      "testo": true,
      "img": [
       {
@@ -382,7 +391,7 @@
       }
      ],
      "data": 1796168343,
-     "punti": 5.2,
+     "punti": 5.08,
      "testo": true,
      "img": [
       {
@@ -409,7 +418,7 @@
       }
      ],
      "data": 1796156045,
-     "punti": 7.64,
+     "punti": 7.52,
      "testo": true,
      "img": [
       {
@@ -440,7 +449,7 @@
       }
      ],
      "data": 1796146800,
-     "punti": 7.36,
+     "punti": 7.23,
      "testo": true,
      "img": [
       {
@@ -476,7 +485,7 @@
       }
      ],
      "data": 1796146740,
-     "punti": 7.15,
+     "punti": 7.02,
      "testo": true,
      "img": [
       {
@@ -511,7 +520,7 @@
       }
      ],
      "data": 1796141316,
-     "punti": 9.82,
+     "punti": 9.69,
      "testo": true,
      "img": [
       {
@@ -525,12 +534,34 @@
      ]
     }
    ],
-   "totale": 90
+   "totale": 88
   },
   {
    "slug": "serie-tv",
    "nome": "Serie TV",
    "top": [
+    {
+     "id": "a5d126baace4a63e",
+     "titolo": "'Doctor Who' Director Officially Breaks Silence on the Sci-Fi Show's Uncertain Future",
+     "link": "https://www.polygon.com/doctor-who-director-officially-confirms-what-the-next-era-needs/",
+     "sommario": "Doctor Who director James Strong speaks to Polygon about what he believes is essential to the sci-fi series' future.",
+     "fonti": [
+      {
+       "nome": "Polygon",
+       "link": "https://www.polygon.com/doctor-who-director-officially-confirms-what-the-next-era-needs/",
+       "id": "a5d126baace4a63e"
+      }
+     ],
+     "data": 1796205617,
+     "punti": 6.37,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/doctorwhotardis-1.jpg?w=1600&h=900&fit=crop",
+       "fonte": "Polygon"
+      }
+     ]
+    },
     {
      "id": "88da2c000c6a996d",
      "titolo": "Gong Li to Make TV Series Debut in Mother-Son Drama for Alibaba’s Youku",
@@ -543,18 +574,27 @@
        "id": "88da2c000c6a996d"
       },
       {
+       "nome": "Deadline",
+       "link": "https://deadline.com/2026/12/gong-li-tv-debut-star-producer-youku-mother-son-series-1237238187/",
+       "id": "27e2e55f5c0b8d08"
+      },
+      {
        "nome": "Variety",
        "link": "https://variety.com/2026/tv/news/gong-li-tv-drama-debut-youku-mother-son-series-1236963000/",
        "id": "a3e483bd1ffc4b2a"
       }
      ],
      "data": 1796200250,
-     "punti": 8.85,
+     "punti": 12.72,
      "testo": true,
      "img": [
       {
        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2019/05/gong.jpg?w=1296&h=730&crop=1",
        "fonte": "Hollywood Reporter"
+      },
+      {
+       "url": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2276045174.jpg",
+       "fonte": "Deadline"
       },
       {
        "url": "https://variety.com/wp-content/uploads/2026/12/Gong-Li.jpg",
@@ -577,15 +617,10 @@
        "nome": "Variety",
        "link": "https://variety.com/2026/tv/markets-festivals/anthony-chen-fish-head-curry-series-vivian-wu-wu-kang-ren-1236962921/",
        "id": "736da2843ef7f879"
-      },
-      {
-       "nome": "Deadline",
-       "link": "https://deadline.com/2026/12/anthony-chen-wu-kang-ren-vivian-wu-fish-head-curry-1237236784/",
-       "id": "6f3d1f437582f86d"
       }
      ],
      "data": 1796198400,
-     "punti": 10.25,
+     "punti": 6.12,
      "testo": true,
      "img": [
       {
@@ -595,72 +630,28 @@
       {
        "url": "https://variety.com/wp-content/uploads/2026/12/Fish-Head-Curry.jpg",
        "fonte": "Variety"
-      },
-      {
-       "url": "https://deadline.com/wp-content/uploads/2026/12/Fish-Head-Curry.jpg",
-       "fonte": "Deadline"
       }
      ]
     },
     {
-     "id": "7032660b05a9e6ed",
-     "titolo": "‘The Gilded Age’ Shakeup: Davita Scarlett Named Co-Showrunner Alongside Julian Fellowes",
-     "link": "https://www.thewrap.com/culture-lifestyle/culture/the-gilded-age-showrunner-shakeup-davita-scarlett/",
-     "sommario": "Sonja Warfield will remain on as EP for Season 5 of the HBO period drama The post ‘The Gilded Age’ Shakeup: Davita Scarlett Named Co-Showrunner Alongside Julian Fellowes…",
+     "id": "48ba0c540058fc73",
+     "titolo": "‘Slow Horses’ Season 8 Has Officially Achieved a Major Filming Milestone",
+     "link": "https://collider.com/slow-horses-season-8-filming-wrap-apple-tv/",
+     "sommario": "Slow Horses has already wrapped filming on Season 8, ensuring that Apple TV's long-running spy thriller will maintain a reliable release schedule.",
      "fonti": [
       {
-       "nome": "TheWrap",
-       "link": "https://www.thewrap.com/culture-lifestyle/culture/the-gilded-age-showrunner-shakeup-davita-scarlett/",
-       "id": "7032660b05a9e6ed"
-      },
-      {
-       "nome": "Variety",
-       "link": "https://variety.com/2026/tv/news/the-gilded-age-davita-scarlett-co-showrunner-season-5-1236962888/",
-       "id": "2cbaadb4b008a5fc"
+       "nome": "Collider",
+       "link": "https://collider.com/slow-horses-season-8-filming-wrap-apple-tv/",
+       "id": "48ba0c540058fc73"
       }
      ],
-     "data": 1796170902,
-     "punti": 7.79,
+     "data": 1796190312,
+     "punti": 5.84,
      "testo": true,
      "img": [
       {
-       "url": "https://www.thewrap.com/wp-content/uploads/2026/12/Image-66.jpg",
-       "fonte": "TheWrap"
-      },
-      {
-       "url": "https://variety.com/wp-content/uploads/2026/12/HBOs-The-Gilded-Age-New-York-Premiere-Arrivals-1000.jpg",
-       "fonte": "Variety"
-      }
-     ]
-    },
-    {
-     "id": "c88f338a6b5ee1fe",
-     "titolo": "Power: Legacy Casts Chloe Bailey And Four More Series Regulars (Including A Familiar Face From Book IV: Force)",
-     "link": "https://www.tvline.com/2332965/power-legacy-chloe-bailey-cast-starz-season-1/",
-     "sommario": "Get the scoop on who'll join Tariq and Tommy in the latest edition of the Starz saga.",
-     "fonti": [
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2332965/power-legacy-chloe-bailey-cast-starz-season-1/",
-       "id": "c88f338a6b5ee1fe"
-      },
-      {
-       "nome": "Hollywood Reporter",
-       "link": "https://www.hollywoodreporter.com/tv/tv-news/starzs-power-legacy-carmela-zumbado-chloe-bailey-1236766690/",
-       "id": "9da913e1ded70ef0"
-      }
-     ],
-     "data": 1796160713,
-     "punti": 6.94,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.tvline.com/img/gallery/power-legacy-casts-chloe-bailey-and-four-more-series-regulars-including-a-familiar-face-from-book-iv-force/l-intro-1796160577.jpg",
-       "fonte": "TVLine"
-      },
-      {
-       "url": "https://www.tvline.com/img/gallery/power-legacy-casts-chloe-bailey-and-four-more-series-regulars-including-a-familiar-face-from-book-iv-force/intro-1796160577.jpg",
-       "fonte": "TVLine"
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/slow-horses-6-gary-oldman-jackson-lamb.jpg?w=1600&h=900&fit=crop",
+       "fonte": "Collider"
       }
      ]
     },
@@ -682,7 +673,7 @@
       }
      ],
      "data": 1796133548,
-     "punti": 8.0,
+     "punti": 7.87,
      "testo": true,
      "img": [
       {
@@ -694,24 +685,46 @@
    ],
    "altre": [
     {
-     "id": "a5d126baace4a63e",
-     "titolo": "'Doctor Who' Director Officially Breaks Silence on the Sci-Fi Show's Uncertain Future",
-     "link": "https://www.polygon.com/doctor-who-director-officially-confirms-what-the-next-era-needs/",
-     "sommario": "Doctor Who director James Strong speaks to Polygon about what he believes is essential to the sci-fi series' future.",
+     "id": "032d63b0b7bc5655",
+     "titolo": "Patrick Stewart Gave A Raw & Honest Reaction To Todd Stashwick’s Powerful Star Trek: Picard Scene",
+     "link": "https://screenrant.com/star-trek-picard-patrick-stewart-reaction-todd-stashwick-scene/",
+     "sommario": "Every fan of Star Trek: Picard season 3 remembers Todd Stashwick's riveting monologue. His scene partner, Patrick Stewart, gave Todd top marks.",
      "fonti": [
       {
-       "nome": "Polygon",
-       "link": "https://www.polygon.com/doctor-who-director-officially-confirms-what-the-next-era-needs/",
-       "id": "a5d126baace4a63e"
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/star-trek-picard-patrick-stewart-reaction-todd-stashwick-scene/",
+       "id": "032d63b0b7bc5655"
       }
      ],
-     "data": 1796205617,
-     "punti": 6.5,
+     "data": 1796209218,
+     "punti": 5.0,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/doctorwhotardis-1.jpg?w=1600&h=900&fit=crop",
-       "fonte": "Polygon"
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/picard-listens-to-captain-shaws-story.jpg?w=1600&h=900&fit=crop",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "04804781c02a0d18",
+     "titolo": "VisionQuest Creator Divulges the Real Reason Why JARVIS Got Killed Off: 'We Had To Remove That From The Equation'",
+     "link": "https://thedirect.com/article/visionquest-jarvis-why",
+     "sommario": "VisionQuest showrunner Terry Matalas revealed why JARVIS had to die in the Disney+ series.",
+     "fonti": [
+      {
+       "nome": "The Direct",
+       "link": "https://thedirect.com/article/visionquest-jarvis-why",
+       "id": "04804781c02a0d18"
+      }
+     ],
+     "data": 1796206579,
+     "punti": 4.91,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://images.thedirect.com/media/article_full/visionquest-jarvis.jpg",
+       "fonte": "The Direct"
       }
      ]
     },
@@ -728,12 +741,34 @@
       }
      ],
      "data": 1796203101,
-     "punti": 4.91,
+     "punti": 4.79,
      "testo": true,
      "img": [
       {
        "url": "https://deadline.com/wp-content/uploads/2026/12/keith-le-goy-feature.jpg?w=1000",
        "fonte": "Deadline"
+      }
+     ]
+    },
+    {
+     "id": "96260896126a986a",
+     "titolo": "‘Rivals’ Boss Confirms Another Rupert and Taggie \"Love Triangle\" To Come After Season 2",
+     "link": "https://collider.com/rivals-season-2-finale-spoiler-explained-alex-lamb/",
+     "sommario": "Alex Lamb breaks down the thrilling Season 2 finale of Rivals, featuring love triangles, character arcs, and hints for Season 3.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/rivals-season-2-finale-spoiler-explained-alex-lamb/",
+       "id": "96260896126a986a"
+      }
+     ],
+     "data": 1796202672,
+     "punti": 4.27,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/collider-signature-rivals-season-2-alex-lamb.jpg?w=1600&h=900&fit=crop",
+       "fonte": "Collider"
       }
      ]
     },
@@ -750,56 +785,12 @@
       }
      ],
      "data": 1796200200,
-     "punti": 4.81,
+     "punti": 4.68,
      "testo": true,
      "img": [
       {
        "url": "https://deadline.com/wp-content/uploads/2026/11/cb2c9869-2e51-4d70-a7b3-36362143c840.webp?w=1024",
        "fonte": "Deadline"
-      }
-     ]
-    },
-    {
-     "id": "e44dd7d1eca31020",
-     "titolo": "Netflix's 8-Part Psychological Thriller Fills The Void Left By Carrie",
-     "link": "https://screenrant.com/the-body-netflix-series-fills-carrie-void/",
-     "sommario": "A tense Netflix teen horror blends cult ritual shocks with ’90s movie nostalgia and morally messy protagonists for an ideal Carrie replacement.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/the-body-netflix-series-fills-carrie-void/",
-       "id": "e44dd7d1eca31020"
-      }
-     ],
-     "data": 1796196619,
-     "punti": 4.69,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/kristina-bogic-in-the-body-2026.jpg?w=1600&h=900&fit=crop",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
-     "id": "48ba0c540058fc73",
-     "titolo": "‘Slow Horses’ Season 8 Has Officially Achieved a Major Filming Milestone",
-     "link": "https://collider.com/slow-horses-season-8-filming-wrap-apple-tv/",
-     "sommario": "Slow Horses has already wrapped filming on Season 8, ensuring that Apple TV's long-running spy thriller will maintain a reliable release schedule.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/slow-horses-season-8-filming-wrap-apple-tv/",
-       "id": "48ba0c540058fc73"
-      }
-     ],
-     "data": 1796190312,
-     "punti": 5.97,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/slow-horses-6-gary-oldman-jackson-lamb.jpg?w=1600&h=900&fit=crop",
-       "fonte": "Collider"
       }
      ]
     },
@@ -816,7 +807,7 @@
       }
      ],
      "data": 1796189836,
-     "punti": 4.45,
+     "punti": 4.32,
      "testo": true,
      "img": [
       {
@@ -826,24 +817,24 @@
      ]
     },
     {
-     "id": "32a48137a54900e6",
-     "titolo": "‘South Park’ Returns To HBO Max, Joined By Disputed Paramount+ Specials As Lawsuit Is Dropped",
-     "link": "https://deadline.com/2026/12/south-park-back-hbo-max-paramount-specials-lawsuit-dropped-1237237962/",
-     "sommario": "In the first major programming synergy move since HBO Max and Paramount+ came together following Paramount’s $110 billion acquisition of Warner Bros. Discovery, HBO Max…",
+     "id": "d9a94964e78809a7",
+     "titolo": "Afterlife with Archie: Jughead Won't Look So \"Dreamy\" By Episode 102",
+     "link": "https://bleedingcool.com/tv/afterlife-with-archie-jughead-wont-look-so-dreamy-by-episode-102/",
+     "sommario": "Afterlife with Archie Showrunner Roberto Aguirre-Sacasa posted cast intros with teases - like Episode 102 not being a good one for Jughead.",
      "fonti": [
       {
-       "nome": "Deadline",
-       "link": "https://deadline.com/2026/12/south-park-back-hbo-max-paramount-specials-lawsuit-dropped-1237237962/",
-       "id": "32a48137a54900e6"
+       "nome": "Bleeding Cool",
+       "link": "https://bleedingcool.com/tv/afterlife-with-archie-jughead-wont-look-so-dreamy-by-episode-102/",
+       "id": "d9a94964e78809a7"
       }
      ],
-     "data": 1796186521,
-     "punti": 5.83,
+     "data": 1796182628,
+     "punti": 4.07,
      "testo": true,
      "img": [
       {
-       "url": "https://deadline.com/wp-content/uploads/2026/09/south-park-comedy-central_a2b9b9.jpg?w=1024",
-       "fonte": "Deadline"
+       "url": "https://bleedingcool.com/wp-content/uploads/2026/11/MixCollage-19-Nov-2026-11-47-AM-3253-2000x1125.jpg",
+       "fonte": "Bleeding Cool"
       }
      ]
     },
@@ -860,7 +851,7 @@
       }
      ],
      "data": 1796168011,
-     "punti": 5.19,
+     "punti": 5.07,
      "testo": true,
      "img": [
       {
@@ -886,7 +877,7 @@
       }
      ],
      "data": 1796152184,
-     "punti": 4.64,
+     "punti": 4.52,
      "testo": true,
      "img": [
       {
@@ -908,7 +899,7 @@
       }
      ],
      "data": 1796150804,
-     "punti": 4.59,
+     "punti": 4.47,
      "testo": true,
      "img": [
       {
@@ -918,12 +909,34 @@
      ]
     }
    ],
-   "totale": 79
+   "totale": 75
   },
   {
    "slug": "fumetti",
    "nome": "Fumetti",
    "top": [
+    {
+     "id": "62b22f8979d5a1b4",
+     "titolo": "The New Police Commissioner Of Gotham, For Now… Batman #16 Spoilers",
+     "link": "https://bleedingcool.com/comics/the-new-police-commissioner-of-gotham-for-now-batman-16-spoilers/",
+     "sommario": "The New Police Commissioner Of Gotham, For Now... Batman #16 by Matt Fraction and Jorge Jiménez (Spoilers)",
+     "fonti": [
+      {
+       "nome": "Bleeding Cool",
+       "link": "https://bleedingcool.com/comics/the-new-police-commissioner-of-gotham-for-now-batman-16-spoilers/",
+       "id": "62b22f8979d5a1b4"
+      }
+     ],
+     "data": 1796208671,
+     "punti": 4.98,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://bleedingcool.com/wp-content/uploads/2026/10/sunrise-jj-2000x1125.jpg",
+       "fonte": "Bleeding Cool"
+      }
+     ]
+    },
     {
      "id": "304d4b26e1079fa7",
      "titolo": "Star Trek: Zero Point #2 Preview: Ice, Monsters, and Bad Advice",
@@ -937,7 +950,7 @@
       }
      ],
      "data": 1796189169,
-     "punti": 4.43,
+     "punti": 4.3,
      "testo": true,
      "img": [
       {
@@ -959,7 +972,7 @@
       }
      ],
      "data": 1796174460,
-     "punti": 3.92,
+     "punti": 3.79,
      "testo": true,
      "img": [
       {
@@ -981,7 +994,7 @@
       }
      ],
      "data": 1796164260,
-     "punti": 3.56,
+     "punti": 3.44,
      "testo": true,
      "img": [
       {
@@ -1003,7 +1016,7 @@
       }
      ],
      "data": 1796160942,
-     "punti": 3.45,
+     "punti": 3.32,
      "testo": true,
      "img": [
       {
@@ -1013,28 +1026,6 @@
       {
        "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/Mangeto-winter-soldier-feature-1000x605.jpg",
        "fonte": "Comics Beat"
-      }
-     ]
-    },
-    {
-     "id": "f493e577e056e2dd",
-     "titolo": "One of Batman’s Most Overlooked Villains Has a New Master Plan, and the Minotaur Is Just the Beginning",
-     "link": "https://comicbook.com/comics/feature/one-of-batmans-most-overlooked-villains-has-a-new-master-plan-and-the-minotaur-is-just-the-beginning/",
-     "sommario": "Image Courtesy of DC Comics Batman’s rogues gallery is absolutely legendary. Gotham City is home to some of the most recognizable and beloved criminal masterminds to…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/comics/feature/one-of-batmans-most-overlooked-villains-has-a-new-master-plan-and-the-minotaur-is-just-the-beginning/",
-       "id": "f493e577e056e2dd"
-      }
-     ],
-     "data": 1796144160,
-     "punti": 2.86,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/11/Calculator-becomes-the-villain-version-of-Oracle.jpg?resize=2000,1125",
-       "fonte": "ComicBook"
       }
      ]
     }
@@ -1053,7 +1044,7 @@
       }
      ],
      "data": 1796198228,
-     "punti": 2.74,
+     "punti": 2.62,
      "testo": true,
      "img": [
       {
@@ -1075,7 +1066,7 @@
       }
      ],
      "data": 1796185812,
-     "punti": 2.31,
+     "punti": 2.19,
      "testo": true,
      "img": [
       {
@@ -1097,7 +1088,7 @@
       }
      ],
      "data": 1796181968,
-     "punti": 2.18,
+     "punti": 2.05,
      "testo": true,
      "img": [
       {
@@ -1119,7 +1110,7 @@
       }
      ],
      "data": 1796174769,
-     "punti": 1.93,
+     "punti": 1.8,
      "testo": true,
      "img": [
       {
@@ -1141,7 +1132,7 @@
       }
      ],
      "data": 1796159749,
-     "punti": 1.41,
+     "punti": 1.28,
      "testo": true,
      "img": [
       {
@@ -1167,7 +1158,7 @@
       }
      ],
      "data": 1796151610,
-     "punti": 1.12,
+     "punti": 1.0,
      "testo": true,
      "img": [
       {
@@ -1193,7 +1184,7 @@
       }
      ],
      "data": 1796142632,
-     "punti": 2.81,
+     "punti": 2.69,
      "testo": true,
      "img": [
       {
@@ -1215,7 +1206,7 @@
       }
      ],
      "data": 1796141109,
-     "punti": 2.26,
+     "punti": 2.13,
      "testo": true,
      "img": [
       {
@@ -1241,7 +1232,7 @@
       }
      ],
      "data": 1796139001,
-     "punti": 0.68,
+     "punti": 0.56,
      "testo": true,
      "img": [
       {
@@ -1263,7 +1254,7 @@
       }
      ],
      "data": 1796135455,
-     "punti": 2.56,
+     "punti": 2.44,
      "testo": true,
      "img": [
       {
@@ -1277,43 +1268,30 @@
      ]
     }
    ],
-   "totale": 22
+   "totale": 21
   },
   {
    "slug": "videogiochi",
    "nome": "Videogiochi",
    "top": [
     {
-     "id": "bdbb2ccf55cb29e8",
-     "titolo": "Wahoo! The Mario Galaxy Movie Tops Netflix's US Movie Charts On Arrival",
-     "link": "https://www.nintendolife.com/news/2026/12/wahoo-the-mario-galaxy-movie-tops-netflixs-us-movie-charts-on-arrival",
-     "sommario": "Encore. The Super Mario Galaxy Movie arrived earlier this year in movie theatres around the globe, but if you haven't already seen it and happen to be located in the US,…",
+     "id": "774e5f99a13730d3",
+     "titolo": "Fortnite Officially Raises Pirate Shop Token Odds for Final Treasure Hour",
+     "link": "https://www.polygon.com/fortnite-final-treasure-hour-pirate-shop-token-odds-dec-5/",
+     "sommario": "Epic Games is giving players one last chance to find the Pirate Shop token before Chapter 7 comes to an end.",
      "fonti": [
       {
-       "nome": "Nintendo Life",
-       "link": "https://www.nintendolife.com/news/2026/12/wahoo-the-mario-galaxy-movie-tops-netflixs-us-movie-charts-on-arrival",
-       "id": "bdbb2ccf55cb29e8"
-      },
-      {
        "nome": "Polygon",
-       "link": "https://www.polygon.com/super-mario-galaxy-movie-streaming-success-netflix-december-2026/",
-       "id": "286d6ec7f6a6ca69"
+       "link": "https://www.polygon.com/fortnite-final-treasure-hour-pirate-shop-token-odds-dec-5/",
+       "id": "774e5f99a13730d3"
       }
      ],
-     "data": 1796161194,
-     "punti": 8.31,
+     "data": 1796205904,
+     "punti": 6.38,
      "testo": true,
      "img": [
       {
-       "url": "https://images.nintendolife.com/490e0455c6ec0/1280x720.jpg",
-       "fonte": "Nintendo Life"
-      },
-      {
-       "url": "https://images.nintendolife.com/490e0455c6ec0/small.jpg",
-       "fonte": "Nintendo Life"
-      },
-      {
-       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/super-mario-galaxy-end-credits.jpg",
+       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/one-piece-luffy-and-zoro.jpg?w=1600&h=900&fit=crop",
        "fonte": "Polygon"
       }
      ]
@@ -1336,7 +1314,7 @@
       }
      ],
      "data": 1796140141,
-     "punti": 9.06,
+     "punti": 8.94,
      "testo": true,
      "img": [
       {
@@ -1397,7 +1375,7 @@
       }
      ],
      "data": 1796133480,
-     "punti": 21.26,
+     "punti": 21.13,
      "testo": true,
      "img": [
       {
@@ -1451,7 +1429,7 @@
       }
      ],
      "data": 1796128200,
-     "punti": 19.9,
+     "punti": 19.78,
      "testo": true,
      "img": [
       {
@@ -1490,7 +1468,7 @@
       }
      ],
      "data": 1796127249,
-     "punti": 6.28,
+     "punti": 6.15,
      "testo": true,
      "img": [
       {
@@ -1506,67 +1484,115 @@
    ],
    "altre": [
     {
-     "id": "0d4d9a0bd6afe18a",
-     "titolo": "A PvE DMZ playlist finally arrives in Call of Duty: Modern Warfare 4, meaning you probably won't have to worry about other players",
-     "link": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-dmz-pve-rules-season-1-reloaded",
-     "sommario": "Call of Duty: Modern Warfare 4 players have been asking for a PvE version of the DMZ extraction mode since it was unveiled, well before the game came out. But for…",
+     "id": "c83742d4648b0b37",
+     "titolo": "Hogwarts Legacy 2 2027 Release Leaves Gamers Split",
+     "link": "https://screenrant.com/hogwarts-legacy-2-fans-split-2027-release-debate/",
+     "sommario": "Explore Hogwarts Legacy 2's rumored 2027 release and fan concerns on new features and development progress.",
      "fonti": [
       {
-       "nome": "Eurogamer",
-       "link": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-dmz-pve-rules-season-1-reloaded",
-       "id": "0d4d9a0bd6afe18a"
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/hogwarts-legacy-2-fans-split-2027-release-debate/",
+       "id": "c83742d4648b0b37"
       }
      ],
-     "data": 1796204140,
+     "data": 1796208954,
+     "punti": 4.99,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/hogwarts-legacy-students-at-the-entrance.jpg?w=1600&h=900&fit=crop",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "624faa2820485b15",
+     "titolo": "There are two secret radio stations in GTA 6, and this is how to unlock them",
+     "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-secret-radio-stations/",
+     "sommario": "Where to discover the two unique playlists in GTA 6 – The Sniper of La Perle and The Vault Radio",
+     "fonti": [
+      {
+       "nome": "GamesRadar",
+       "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-secret-radio-stations/",
+       "id": "624faa2820485b15"
+      }
+     ],
+     "data": 1796207919,
      "punti": 4.95,
      "testo": true,
      "img": [
       {
-       "url": "https://assetsio.gnwcdn.com/modern-warfare-4-dmz-helicopter-1.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+       "url": "https://cdn.mos.cms.futurecdn.net/HitFgvfJJKmwpyHAWEW3UA-1920-80.jpg",
+       "fonte": "GamesRadar"
+      },
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/47Y6vsFWakr7YmRtqQQd4B-1920-80.jpg",
+       "fonte": "GamesRadar"
+      }
+     ]
+    },
+    {
+     "id": "a58c9a79b0669ef4",
+     "titolo": "The Legend Of Zelda: Glass Of Fate Replaces Link With A New Protagonist",
+     "link": "https://screenrant.com/legend-zelda-glass-of-fate-protagonist/",
+     "sommario": "Explore The Legend of Zelda: The Glass of Fate fan game featuring a new protagonist and nostalgic graphics.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/legend-zelda-glass-of-fate-protagonist/",
+       "id": "a58c9a79b0669ef4"
+      }
+     ],
+     "data": 1796207497,
+     "punti": 4.94,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/screenshot-2026-10-22-at-15-37-23.png?w=1600&h=900&fit=crop",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "558a00ee09d013a2",
+     "titolo": "Steam has just recorded its first-ever November revenue drop, and it looks like GTA 6 is to blame",
+     "link": "https://www.eurogamer.net/steam-november-revenue-dip-gta-6",
+     "sommario": "Steam's revenue dropped in November 2026 compared to the same period the year before - the first time Valve has ever recorded a loss for the year-to-year window, Alinea…",
+     "fonti": [
+      {
+       "nome": "Eurogamer",
+       "link": "https://www.eurogamer.net/steam-november-revenue-dip-gta-6",
+       "id": "558a00ee09d013a2"
+      }
+     ],
+     "data": 1796207390,
+     "punti": 4.93,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://assetsio.gnwcdn.com/steam-chart-down.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
        "fonte": "Eurogamer"
       }
      ]
     },
     {
-     "id": "bd3e12a735d63345",
-     "titolo": "GTA 6 Has Gorgeous Glasses You Can't Buy, So Everyone Is Robbing Innocent NPCs To Get Them",
-     "link": "https://www.ign.com/articles/gta-6-players-attack-npcs-for-clear-glasses",
-     "sommario": "GTA 6 players can't buy clear glasses from stores, so they're sharing the best random NPCs you can rob to get theirs.",
-     "fonti": [
-      {
-       "nome": "IGN",
-       "link": "https://www.ign.com/articles/gta-6-players-attack-npcs-for-clear-glasses",
-       "id": "bd3e12a735d63345"
-      }
-     ],
-     "data": 1796198400,
-     "punti": 4.75,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://assets-prd.ignimgs.com/2026/12/01/vintage-vice-city-pack-exclusive-looks-05-1796127531523.jpg?width=1280&format=jpg&auto=webp&quality=80",
-       "fonte": "IGN"
-      }
-     ]
-    },
-    {
-     "id": "672127f1d245915a",
-     "titolo": "Star Trek Officially Reignites Data & Lore's Rivalry 3 Years After Picard",
-     "link": "https://screenrant.com/star-trek-mtg-data-lore-rivalry-picard/",
-     "sommario": "Star Trek is bringing back Brent Spiner for a new Data vs. Lore faceoff three years after their epic confrontation in Picard.",
+     "id": "48905dcad0b96ef5",
+     "titolo": "PlayStation Plus Offering Exclusive Free Download For Open-World RPG",
+     "link": "https://screenrant.com/playstation-plus-aniimo-pack-free-bundle/",
+     "sommario": "PlayStation Plus doesn't just give players access to a bunch of games, it also provides items for use inside other titles as well.",
      "fonti": [
       {
        "nome": "ScreenRant",
-       "link": "https://screenrant.com/star-trek-mtg-data-lore-rivalry-picard/",
-       "id": "672127f1d245915a"
+       "link": "https://screenrant.com/playstation-plus-aniimo-pack-free-bundle/",
+       "id": "48905dcad0b96ef5"
       }
      ],
-     "data": 1796194818,
-     "punti": 6.12,
+     "data": 1796207179,
+     "punti": 4.93,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/data-lore-cover-image-from-picard-season-3.jpg?w=1600&h=900&fit=crop",
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/playstation-plus-pink-background.jpg?w=1600&h=900&fit=crop",
        "fonte": "ScreenRant"
       }
      ]
@@ -1584,7 +1610,7 @@
       }
      ],
      "data": 1796186530,
-     "punti": 5.84,
+     "punti": 5.71,
      "testo": true,
      "img": [
       {
@@ -1606,7 +1632,7 @@
       }
      ],
      "data": 1796173518,
-     "punti": 5.38,
+     "punti": 5.26,
      "testo": true,
      "img": [
       {
@@ -1632,7 +1658,7 @@
       }
      ],
      "data": 1796167800,
-     "punti": 5.18,
+     "punti": 5.06,
      "testo": true,
      "img": [
       {
@@ -1654,7 +1680,7 @@
       }
      ],
      "data": 1796164248,
-     "punti": 5.06,
+     "punti": 4.94,
      "testo": true,
      "img": [
       {
@@ -1680,7 +1706,7 @@
       }
      ],
      "data": 1796163383,
-     "punti": 5.03,
+     "punti": 4.91,
      "testo": true,
      "img": [
       {
@@ -1688,71 +1714,45 @@
        "fonte": "Insider Gaming"
       }
      ]
-    },
-    {
-     "id": "e041bb31dac9c439",
-     "titolo": "Bungie reveals the future of Marathon, and it sure looks like Destiny 2",
-     "link": "https://www.gamesradar.com/games/fps/bungie-reveals-the-future-of-marathon-and-it-sure-looks-like-destiny-2-that-might-be-a-little-familiar-and-thats-on-purpose/",
-     "sommario": "Hand cannons! PvE! Buildcrafting!",
-     "fonti": [
-      {
-       "nome": "GamesRadar",
-       "link": "https://www.gamesradar.com/games/fps/bungie-reveals-the-future-of-marathon-and-it-sure-looks-like-destiny-2-that-might-be-a-little-familiar-and-thats-on-purpose/",
-       "id": "e041bb31dac9c439"
-      }
-     ],
-     "data": 1796157195,
-     "punti": 4.82,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/LD3DZJn82A5UB7X8YAtTpf-1920-80.jpg",
-       "fonte": "GamesRadar"
-      }
-     ]
-    },
-    {
-     "id": "6d6223948d8fde76",
-     "titolo": "Acting Legend Michael Caine Has Died At 93",
-     "link": "https://kotaku.com/michael-caine-death-died-age-batman-alfred-pennyworth-2001002120",
-     "sommario": "The actor's credits spanned decades, and included franchises like The Muppets and Batman",
-     "fonti": [
-      {
-       "nome": "Kotaku",
-       "link": "https://kotaku.com/michael-caine-death-died-age-batman-alfred-pennyworth-2001002120",
-       "id": "6d6223948d8fde76"
-      },
-      {
-       "nome": "SlashFilm",
-       "link": "https://www.slashfilm.com/2332361/michael-caine-actor-dead-obituary/",
-       "id": "d69112c878130647"
-      }
-     ],
-     "data": 1796144599,
-     "punti": 4.9,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://kotaku.com/app/uploads/2026/12/GettyImages-1032246556-1200x675.jpg",
-       "fonte": "Kotaku"
-      },
-      {
-       "url": "https://kotaku.com/app/uploads/2026/12/GettyImages-1032246556-1280x853.jpg",
-       "fonte": "Kotaku"
-      },
-      {
-       "url": "https://www.slashfilm.com/img/gallery/michael-caine-oscar-winning-film-legend-has-died-at/intro-1796145388.jpg",
-       "fonte": "SlashFilm"
-      }
-     ]
     }
    ],
-   "totale": 161
+   "totale": 164
   },
   {
    "slug": "anime-manga",
    "nome": "Anime e Manga",
    "top": [
+    {
+     "id": "5fea27819a9b4f6d",
+     "titolo": "Yurayura Q TV Anime's Teaser Reveals Cast, Staff, April 2027 Debut",
+     "link": "https://www.animenewsnetwork.com/news/2026-12-02/yurayura-q-tv-anime-teaser-reveals-cast-staff-april-2027-debut/.244398",
+     "sommario": "Riko Akechi, Katsumi Fukuhara star in Studio Elle anime",
+     "fonti": [
+      {
+       "nome": "Anime News Network",
+       "link": "https://www.animenewsnetwork.com/news/2026-12-02/yurayura-q-tv-anime-teaser-reveals-cast-staff-april-2027-debut/.244398",
+       "id": "5fea27819a9b4f6d"
+      },
+      {
+       "nome": "Crunchyroll News",
+       "link": "https://crunchyroll.com/news/latest/2026/12/2/yura-yura-queen-anime-april-2027-release-date-cast-teaser-trailer-key-visual",
+       "id": "f3e4a195c8e2e8f8"
+      }
+     ],
+     "data": 1796200560,
+     "punti": 8.29,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGJ/cms/news.10/244398/yura.webp",
+       "fonte": "Anime News Network"
+      },
+      {
+       "url": "https://a.storyblok.com/f/178900/1560x878/e3d25d5ac1/yura-yura-queen.jpg",
+       "fonte": "Crunchyroll News"
+      }
+     ]
+    },
     {
      "id": "4f6f8f102d5f2c43",
      "titolo": "Living It Up in Another World Until I Get Bored Anime's New Video Unveils Cast & Staff, January 7 Debut",
@@ -1771,7 +1771,7 @@
       }
      ],
      "data": 1796187120,
-     "punti": 8.07,
+     "punti": 7.95,
      "testo": true,
      "img": [
       {
@@ -1797,33 +1797,11 @@
       }
      ],
      "data": 1796186922,
-     "punti": 5.85,
+     "punti": 5.72,
      "testo": true,
      "img": [
       {
        "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/07/MixCollage-22-Jul-2026-10-27-AM-7323.jpg?resize=1200,630",
-       "fonte": "SuperHeroHype"
-      }
-     ]
-    },
-    {
-     "id": "bce5d9b563b70627",
-     "titolo": "One Piece Chapter 1201 Spoilers & Manga Plot Leaks",
-     "link": "https://www.superherohype.com/guides/711165-one-piece-chapter-1201-spoilers-manga-plot-leaks",
-     "sommario": "One Piece Chapter 1201 spoilers are now on Instagram. In the previous chapter, Luffy tries to take control of his body as his soul fights his ape form. It was also…",
-     "fonti": [
-      {
-       "nome": "SuperHeroHype",
-       "link": "https://www.superherohype.com/guides/711165-one-piece-chapter-1201-spoilers-manga-plot-leaks",
-       "id": "bce5d9b563b70627"
-      }
-     ],
-     "data": 1796183548,
-     "punti": 5.73,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/09/MixCollage-29-Sep-2026-11-31-AM-2553.jpg?resize=1200,630",
        "fonte": "SuperHeroHype"
       }
      ]
@@ -1846,7 +1824,7 @@
       }
      ],
      "data": 1796128996,
-     "punti": 6.0,
+     "punti": 5.87,
      "testo": false,
      "img": [
       {
@@ -1864,11 +1842,16 @@
      ]
     },
     {
-     "id": "3746859a34e17bc1",
-     "titolo": "Marriage Toxin Season 2's Main Video Unveils More Cast, Theme Songs, January 5 Debut",
-     "link": "https://www.animenewsnetwork.com/news/2026-12-01/marriage-toxin-season-2-main-video-unveils-more-cast-theme-songs-january-5-debut/.244368",
-     "sommario": "Sayumi Suzushiro, Riko Akechi, Katsuyuki Konishi, more join cast",
+     "id": "8142608755e9aba8",
+     "titolo": "One-Punch Man season 3 part 2 sets release date as fresh trailer reveals two new characters",
+     "link": "https://www.gamesradar.com/entertainment/anime-shows/one-punch-man-season-3-part-2-sets-release-date-as-fresh-trailer-reveals-two-new-characters/",
+     "sommario": "Saitama returns in new One-Punch Man season 3 part 2 teaser trailer",
      "fonti": [
+      {
+       "nome": "GamesRadar",
+       "link": "https://www.gamesradar.com/entertainment/anime-shows/one-punch-man-season-3-part-2-sets-release-date-as-fresh-trailer-reveals-two-new-characters/",
+       "id": "8142608755e9aba8"
+      },
       {
        "nome": "Anime News Network",
        "link": "https://www.animenewsnetwork.com/news/2026-12-01/marriage-toxin-season-2-main-video-unveils-more-cast-theme-songs-january-5-debut/.244368",
@@ -1881,12 +1864,12 @@
       }
      ],
      "data": 1796123524,
-     "punti": 6.19,
+     "punti": 12.48,
      "testo": true,
      "img": [
       {
-       "url": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ8/herald/203492/mrg2-main-011.jpg",
-       "fonte": "Anime News Network"
+       "url": "https://cdn.mos.cms.futurecdn.net/GqVLwfuQserMVFAu7Rp4D3-1920-80.jpg",
+       "fonte": "GamesRadar"
       },
       {
        "url": "https://a.storyblok.com/f/178900/1920x1080/e3517d7c76/one_punch_man_season3_part2_saitama_header.jpg",
@@ -1896,6 +1879,32 @@
     }
    ],
    "altre": [
+    {
+     "id": "f8b993eb1b6b03b1",
+     "titolo": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF Season 2 Anime Reveals Premiere Date, Theme Songs in New Trailer",
+     "link": "https://crunchyroll.com/news/latest/2026/12/2/spice-and-wolf-merchant-meets-the-wise-wolf-season-2-anime-january-13-2027-release-date-theme-songs-trailer",
+     "sommario": "Crunchyroll will stream the next leg of Holo and Lawrence's journey",
+     "fonti": [
+      {
+       "nome": "Crunchyroll News",
+       "link": "https://crunchyroll.com/news/latest/2026/12/2/spice-and-wolf-merchant-meets-the-wise-wolf-season-2-anime-january-13-2027-release-date-theme-songs-trailer",
+       "id": "f8b993eb1b6b03b1"
+      }
+     ],
+     "data": 1796208600,
+     "punti": 4.48,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
+       "fonte": "Crunchyroll News"
+      },
+      {
+       "url": "https://a.storyblok.com/f/178900/1460x821/0cf683ae0e/spice-and-wolf-merchant-meets-the-wise-wolf-season-2.jpg",
+       "fonte": "Crunchyroll News"
+      }
+     ]
+    },
     {
      "id": "7298698f2a9b2010",
      "titolo": "Game Sekai Tensei \"DANKATSU\": Gamer wa \"Dungeon Shuukatsu no Susume\" wo \"Hajime kara\" Play Suru Anime Debuts on January 9",
@@ -1909,7 +1918,7 @@
       }
      ],
      "data": 1796205000,
-     "punti": 2.98,
+     "punti": 2.85,
      "testo": false,
      "img": [
       {
@@ -1923,28 +1932,24 @@
      ]
     },
     {
-     "id": "f3e4a195c8e2e8f8",
-     "titolo": "Yura Yura Queen Anime Reveals April 2027 Broadcast, Main Cast in Teaser Trailer",
-     "link": "https://crunchyroll.com/news/latest/2026/12/2/yura-yura-queen-anime-april-2027-release-date-cast-teaser-trailer-key-visual",
-     "sommario": "The series is Gido Amagakure's third to be adapted",
+     "id": "bce5d9b563b70627",
+     "titolo": "One Piece Chapter 1201 Spoilers & Manga Plot Leaks",
+     "link": "https://www.superherohype.com/guides/711165-one-piece-chapter-1201-spoilers-manga-plot-leaks",
+     "sommario": "One Piece Chapter 1201 spoilers are now on Instagram. In the previous chapter, Luffy tries to take control of his body as his soul fights his ape form. It was also…",
      "fonti": [
       {
-       "nome": "Crunchyroll News",
-       "link": "https://crunchyroll.com/news/latest/2026/12/2/yura-yura-queen-anime-april-2027-release-date-cast-teaser-trailer-key-visual",
-       "id": "f3e4a195c8e2e8f8"
+       "nome": "SuperHeroHype",
+       "link": "https://www.superherohype.com/guides/711165-one-piece-chapter-1201-spoilers-manga-plot-leaks",
+       "id": "bce5d9b563b70627"
       }
      ],
-     "data": 1796200560,
-     "punti": 4.32,
-     "testo": false,
+     "data": 1796183548,
+     "punti": 5.61,
+     "testo": true,
      "img": [
       {
-       "url": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
-       "fonte": "Crunchyroll News"
-      },
-      {
-       "url": "https://a.storyblok.com/f/178900/1560x878/e3d25d5ac1/yura-yura-queen.jpg",
-       "fonte": "Crunchyroll News"
+       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/09/MixCollage-29-Sep-2026-11-31-AM-2553.jpg?resize=1200,630",
+       "fonte": "SuperHeroHype"
       }
      ]
     },
@@ -1961,7 +1966,7 @@
       }
      ],
      "data": 1796182338,
-     "punti": 4.19,
+     "punti": 4.06,
      "testo": true,
      "img": [
       {
@@ -1983,7 +1988,7 @@
       }
      ],
      "data": 1796179281,
-     "punti": 3.58,
+     "punti": 3.46,
      "testo": true,
      "img": [
       {
@@ -2005,7 +2010,7 @@
       }
      ],
      "data": 1796175660,
-     "punti": 3.46,
+     "punti": 3.33,
      "testo": false,
      "img": [
       {
@@ -2031,7 +2036,7 @@
       }
      ],
      "data": 1796174880,
-     "punti": 3.43,
+     "punti": 3.31,
      "testo": false,
      "img": [
       {
@@ -2057,7 +2062,7 @@
       }
      ],
      "data": 1796171638,
-     "punti": 3.32,
+     "punti": 3.19,
      "testo": true,
      "img": [
       {
@@ -2079,7 +2084,7 @@
       }
      ],
      "data": 1796155620,
-     "punti": 3.26,
+     "punti": 3.14,
      "testo": true,
      "img": [
       {
@@ -2101,7 +2106,7 @@
       }
      ],
      "data": 1796148474,
-     "punti": 2.51,
+     "punti": 2.39,
      "testo": true,
      "img": [
       {
@@ -2109,58 +2114,62 @@
        "fonte": "ComicBook"
       }
      ]
-    },
-    {
-     "id": "46ec644f4a197f23",
-     "titolo": "Blue Eye Samurai Season 2 Trailer Reveals a Major Reunion – Watch Now",
-     "link": "https://comicbook.com/anime/news/blue-eye-samurai-season-2-trailer-reveals-a-major-reunion-watch-now/",
-     "sommario": "Image Courtesy of Netflix Blue Eye Samurai is gearing up for its return to Netflix with Season 2 next year, but the animated series is teasing a major reunion with a new…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/anime/news/blue-eye-samurai-season-2-trailer-reveals-a-major-reunion-watch-now/",
-       "id": "46ec644f4a197f23"
-      }
-     ],
-     "data": 1796144814,
-     "punti": 4.39,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Mizu-Blue-Eye-Samurai-Season-2.jpg?resize=2000,1125",
-       "fonte": "ComicBook"
-      }
-     ]
     }
    ],
-   "totale": 32
+   "totale": 29
   },
   {
    "slug": "tecnologia",
    "nome": "Tecnologia",
    "top": [
     {
-     "id": "584c2488c7a6ba9c",
-     "titolo": "Lego is finally letting people buy extra Smart Bricks for $30 each",
-     "link": "https://www.engadget.com/2332979/lego-is-finally-letting-people-buy-extra-smart-bricks-for-30-each/",
-     "sommario": "There's also a new $40 All-in-One Activator set that's not tied to Lego's existing Star Wars and Pokemon collabs.",
+     "id": "25df1a3e46fbb34e",
+     "titolo": "Georgia city manager used ChatGPT to draft a data center ordinance with a zoning district the city reportedly doesn't have",
+     "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/georgia-city-manager-had-chatgpt-write-a-data-center-ordinance-the-council-later-rescinded-reword-this-without-sound-ing-like-we-broke-the-law-manager-reportedly-prompted-after-skipping-public-hearing",
+     "sommario": "Kingsland, Georgia, city manager Lee Spell used ChatGPT to write ordinances, including a data center law the council later rescinded.",
      "fonti": [
       {
-       "nome": "Engadget",
-       "link": "https://www.engadget.com/2332979/lego-is-finally-letting-people-buy-extra-smart-bricks-for-30-each/",
-       "id": "584c2488c7a6ba9c"
+       "nome": "Tom's Hardware",
+       "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/georgia-city-manager-had-chatgpt-write-a-data-center-ordinance-the-council-later-rescinded-reword-this-without-sound-ing-like-we-broke-the-law-manager-reportedly-prompted-after-skipping-public-hearing",
+       "id": "25df1a3e46fbb34e"
       }
      ],
-     "data": 1796202000,
-     "punti": 4.87,
+     "data": 1796209200,
+     "punti": 5.0,
      "testo": true,
      "img": [
       {
-       "url": "https://www.engadget.com/img/gallery/lego-is-finally-letting-people-buy-extra-smart-bricks-for-30-each/l-intro-1796160963.jpg",
+       "url": "https://cdn.mos.cms.futurecdn.net/8yQCHpr5Vrea3tJyaCodXS-2560-80.jpg",
+       "fonte": "Tom's Hardware"
+      },
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/c7ob2cPfSVSUi24ev79pCM-1920-80.png",
+       "fonte": "Tom's Hardware"
+      }
+     ]
+    },
+    {
+     "id": "51c1104a07e3c12c",
+     "titolo": "Jensen Huang admits NVIDIA AI chips were shipped to China",
+     "link": "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/",
+     "sommario": "NVIDIA CEO Jensen Huang has admitted to legislators in Washington that NVIDIA chips were diverted to China.",
+     "fonti": [
+      {
+       "nome": "Engadget",
+       "link": "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/",
+       "id": "51c1104a07e3c12c"
+      }
+     ],
+     "data": 1796208280,
+     "punti": 4.97,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.engadget.com/img/gallery/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/l-intro-1796208211.jpg",
        "fonte": "Engadget"
       },
       {
-       "url": "https://www.engadget.com/img/gallery/lego-is-finally-letting-people-buy-extra-smart-bricks-for-30-each/intro-1796160963.jpg",
+       "url": "https://www.engadget.com/img/gallery/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/intro-1796208211.jpg",
        "fonte": "Engadget"
       }
      ]
@@ -2178,7 +2187,7 @@
       }
      ],
      "data": 1796187345,
-     "punti": 5.86,
+     "punti": 5.74,
      "testo": true,
      "img": [
       {
@@ -2205,7 +2214,7 @@
       }
      ],
      "data": 1796137947,
-     "punti": 7.08,
+     "punti": 6.96,
      "testo": true,
      "img": [
       {
@@ -2236,7 +2245,7 @@
       }
      ],
      "data": 1796128089,
-     "punti": 5.39,
+     "punti": 5.27,
      "testo": true,
      "img": [
       {
@@ -2248,31 +2257,35 @@
        "fonte": "PC Gamer"
       }
      ]
-    },
-    {
-     "id": "4a919b0804a5e342",
-     "titolo": "Leaker claims iPhone 18e will have a Dynamic Island, but reports differ",
-     "link": "https://9to5mac.com/2026/12/01/leaker-claims-iphone-18e-will-have-a-dynamic-island-but-reports-differ/",
-     "sommario": "We’re expecting an iPhone 18e to launch early next year and to have a very similar spec and design to the existing 17e . However, a leaker claims that the new model will…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/01/leaker-claims-iphone-18e-will-have-a-dynamic-island-but-reports-differ/",
-       "id": "4a919b0804a5e342"
-      }
-     ],
-     "data": 1796127846,
-     "punti": 3.8,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/iphone-17-purple-hand.jpg?quality=82&strip=all&resize=1200,628",
-       "fonte": "9to5Mac"
-      }
-     ]
     }
    ],
    "altre": [
+    {
+     "id": "584c2488c7a6ba9c",
+     "titolo": "Lego is finally letting people buy extra Smart Bricks for $30 each",
+     "link": "https://www.engadget.com/2332979/lego-is-finally-letting-people-buy-extra-smart-bricks-for-30-each/",
+     "sommario": "There's also a new $40 All-in-One Activator set that's not tied to Lego's existing Star Wars and Pokemon collabs.",
+     "fonti": [
+      {
+       "nome": "Engadget",
+       "link": "https://www.engadget.com/2332979/lego-is-finally-letting-people-buy-extra-smart-bricks-for-30-each/",
+       "id": "584c2488c7a6ba9c"
+      }
+     ],
+     "data": 1796202000,
+     "punti": 4.75,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.engadget.com/img/gallery/lego-is-finally-letting-people-buy-extra-smart-bricks-for-30-each/l-intro-1796160963.jpg",
+       "fonte": "Engadget"
+      },
+      {
+       "url": "https://www.engadget.com/img/gallery/lego-is-finally-letting-people-buy-extra-smart-bricks-for-30-each/intro-1796160963.jpg",
+       "fonte": "Engadget"
+      }
+     ]
+    },
     {
      "id": "904fe7b895feb4a9",
      "titolo": "Ternus and Cook pay tribute to Warren Buffett: ‘He believed in Apple when others didn’t’",
@@ -2286,7 +2299,7 @@
       }
      ],
      "data": 1796169894,
-     "punti": 3.76,
+     "punti": 3.63,
      "testo": true,
      "img": [
       {
@@ -2308,7 +2321,7 @@
       }
      ],
      "data": 1796169600,
-     "punti": 3.75,
+     "punti": 3.62,
      "testo": true,
      "img": [
       {
@@ -2334,7 +2347,7 @@
       }
      ],
      "data": 1796167800,
-     "punti": 3.68,
+     "punti": 3.56,
      "testo": true,
      "img": [
       {
@@ -2360,7 +2373,7 @@
       }
      ],
      "data": 1796166000,
-     "punti": 3.62,
+     "punti": 3.5,
      "testo": true,
      "img": [
       {
@@ -2386,7 +2399,7 @@
       }
      ],
      "data": 1796165634,
-     "punti": 3.61,
+     "punti": 3.48,
      "testo": true,
      "img": [
       {
@@ -2408,7 +2421,7 @@
       }
      ],
      "data": 1796161291,
-     "punti": 3.46,
+     "punti": 3.33,
      "testo": true,
      "img": [
       {
@@ -2430,7 +2443,7 @@
       }
      ],
      "data": 1796160471,
-     "punti": 3.43,
+     "punti": 3.31,
      "testo": true,
      "img": [
       {
@@ -2440,45 +2453,23 @@
      ]
     },
     {
-     "id": "fc4cc09df2d1605f",
-     "titolo": "Report: iPhone Duo outsold Samsung’s flagship foldables by 37% in its third week",
-     "link": "https://9to5mac.com/2026/12/01/report-iphone-duo-outsold-samsungs-flagship-foldables-by-37-in-its-third-week/",
-     "sommario": "Counterpoint Research says that while the iPhone Duo lagged behind the Galaxy Z Fold8 and Z Fold8 Ultra combined in sales during their respective first two weeks of…",
+     "id": "4a919b0804a5e342",
+     "titolo": "Leaker claims iPhone 18e will have a Dynamic Island, but reports differ",
+     "link": "https://9to5mac.com/2026/12/01/leaker-claims-iphone-18e-will-have-a-dynamic-island-but-reports-differ/",
+     "sommario": "We’re expecting an iPhone 18e to launch early next year and to have a very similar spec and design to the existing 17e . However, a leaker claims that the new model will…",
      "fonti": [
       {
        "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/01/report-iphone-duo-outsold-samsungs-flagship-foldables-by-37-in-its-third-week/",
-       "id": "fc4cc09df2d1605f"
+       "link": "https://9to5mac.com/2026/12/01/leaker-claims-iphone-18e-will-have-a-dynamic-island-but-reports-differ/",
+       "id": "4a919b0804a5e342"
       }
      ],
-     "data": 1796160155,
-     "punti": 3.42,
+     "data": 1796127846,
+     "punti": 3.67,
      "testo": true,
      "img": [
       {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2027/10/iphone-duo-15.jpg?quality=82&strip=all&resize=1200,628",
-       "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
-     "id": "a147bc13d37df723",
-     "titolo": "Apple prepares to expand App Store subscriptions to groups and organizations",
-     "link": "https://9to5mac.com/2026/12/01/apple-prepares-to-expand-app-store-subscriptions-to-groups-and-organizations/",
-     "sommario": "As announced during this year’s WWDC, Apple will soon let developers offer subscriptions to groups of up to 100 people through the App Store, as well as volume…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/01/apple-prepares-to-expand-app-store-subscriptions-to-groups-and-organizations/",
-       "id": "a147bc13d37df723"
-      }
-     ],
-     "data": 1796157585,
-     "punti": 3.33,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/app-store-group.jpg?quality=82&strip=all&resize=1200,628",
+       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/iphone-17-purple-hand.jpg?quality=82&strip=all&resize=1200,628",
        "fonte": "9to5Mac"
       }
      ]
@@ -2496,7 +2487,7 @@
       }
      ],
      "data": 1796126400,
-     "punti": 3.75,
+     "punti": 3.62,
      "testo": true,
      "img": [
       {
@@ -2510,7 +2501,7 @@
      ]
     }
    ],
-   "totale": 79
+   "totale": 80
   },
   {
    "slug": "giochi-da-tavolo",
@@ -2529,7 +2520,7 @@
       }
      ],
      "data": 1796198435,
-     "punti": 4.75,
+     "punti": 4.62,
      "testo": true,
      "img": [
       {
@@ -2555,7 +2546,7 @@
       }
      ],
      "data": 1796180441,
-     "punti": 4.12,
+     "punti": 4.0,
      "testo": true,
      "img": [
       {
@@ -2581,7 +2572,7 @@
       }
      ],
      "data": 1796155200,
-     "punti": 4.75,
+     "punti": 4.62,
      "testo": true,
      "img": [
       {
@@ -2607,7 +2598,7 @@
       }
      ],
      "data": 1796148900,
-     "punti": 4.53,
+     "punti": 4.4,
      "testo": true,
      "img": [
       {
@@ -2633,7 +2624,7 @@
       }
      ],
      "data": 1796148000,
-     "punti": 3.0,
+     "punti": 2.87,
      "testo": true,
      "img": [
       {
@@ -2661,7 +2652,7 @@
       }
      ],
      "data": 1796147344,
-     "punti": 2.97,
+     "punti": 2.85,
      "testo": true,
      "img": [
       {
@@ -2683,7 +2674,7 @@
       }
      ],
      "data": 1796146320,
-     "punti": 2.94,
+     "punti": 2.81,
      "testo": true,
      "img": [
       {
@@ -2709,7 +2700,7 @@
       }
      ],
      "data": 1796145724,
-     "punti": 2.42,
+     "punti": 2.29,
      "testo": true,
      "img": [
       {
@@ -2731,7 +2722,7 @@
       }
      ],
      "data": 1796145251,
-     "punti": 2.9,
+     "punti": 2.78,
      "testo": true,
      "img": [
       {
@@ -2757,7 +2748,7 @@
       }
      ],
      "data": 1796143883,
-     "punti": 2.85,
+     "punti": 2.73,
      "testo": true,
      "img": [
       {
@@ -2779,7 +2770,7 @@
       }
      ],
      "data": 1796142655,
-     "punti": 2.81,
+     "punti": 2.69,
      "testo": true,
      "img": [
       {
@@ -2805,7 +2796,7 @@
       }
      ],
      "data": 1796139424,
-     "punti": 2.7,
+     "punti": 2.57,
      "testo": true,
      "img": [
       {
@@ -2827,7 +2818,7 @@
       }
      ],
      "data": 1796137201,
-     "punti": 0.62,
+     "punti": 0.5,
      "testo": false,
      "img": [
       {
@@ -2849,7 +2840,7 @@
       }
      ],
      "data": 1796131557,
-     "punti": 2.43,
+     "punti": 2.3,
      "testo": true,
      "img": [
       {
@@ -2871,7 +2862,7 @@
       }
      ],
      "data": 1796128923,
-     "punti": 0.33,
+     "punti": 0.21,
      "testo": true,
      "img": [
       {
@@ -2881,7 +2872,7 @@
      ]
     }
    ],
-   "totale": 18
+   "totale": 19
   }
  ],
  "fonti": [
@@ -2982,7 +2973,7 @@
   },
   {
    "nome": "GamesRadar",
-   "voci": 44,
+   "voci": 45,
    "errore": null
   },
   {
@@ -2992,12 +2983,12 @@
   },
   {
    "nome": "VGC",
-   "voci": 9,
+   "voci": 8,
    "errore": null
   },
   {
    "nome": "Eurogamer",
-   "voci": 7,
+   "voci": 9,
    "errore": null
   },
   {
@@ -3017,12 +3008,12 @@
   },
   {
    "nome": "Nintendo Life",
-   "voci": 19,
+   "voci": 17,
    "errore": null
   },
   {
    "nome": "Push Square",
-   "voci": 9,
+   "voci": 8,
    "errore": null
   },
   {
@@ -3057,17 +3048,17 @@
   },
   {
    "nome": "Tom's Hardware",
-   "voci": 13,
+   "voci": 15,
    "errore": null
   },
   {
    "nome": "9to5Mac",
-   "voci": 34,
+   "voci": 33,
    "errore": null
   },
   {
    "nome": "Wargamer",
-   "voci": 10,
+   "voci": 11,
    "errore": null
   },
   {
