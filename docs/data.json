@@ -1,5 +1,5 @@
 {
- "aggiornato": 1796374556,
+ "aggiornato": 1796374879,
  "sezioni": [
   {
    "slug": "film",
@@ -23,7 +23,7 @@
       }
      ],
      "data": 1796362007,
-     "punti": 10.07,
+     "punti": 10.06,
      "testo": true,
      "img": [
       {
@@ -54,7 +54,7 @@
       }
      ],
      "data": 1796360793,
-     "punti": 10.02,
+     "punti": 10.01,
      "testo": true,
      "img": [
       {
@@ -85,7 +85,7 @@
       }
      ],
      "data": 1796355095,
-     "punti": 9.83,
+     "punti": 9.82,
      "testo": true,
      "img": [
       {
@@ -121,7 +121,7 @@
       }
      ],
      "data": 1796354487,
-     "punti": 14.25,
+     "punti": 14.24,
      "testo": true,
      "img": [
       {
@@ -156,7 +156,7 @@
       }
      ],
      "data": 1796309627,
-     "punti": 8.78,
+     "punti": 8.77,
      "testo": true,
      "img": [
       {
@@ -167,6 +167,28 @@
     }
    ],
    "altre": [
+    {
+     "id": "c1806f5610361a03",
+     "titolo": "Doctor Who Director Reveals Big-Screen Wish for the Sci-Fi Saga's Entire Run",
+     "link": "https://www.polygon.com/doctor-who-movie-2027/",
+     "sommario": "With ‘Doctor Who’ a success at the cinema, we asked director James Strong and editor Charlie Lowe one question: what comes next?",
+     "fonti": [
+      {
+       "nome": "Polygon",
+       "link": "https://www.polygon.com/doctor-who-movie-2027/",
+       "id": "c1806f5610361a03"
+      }
+     ],
+     "data": 1796374817,
+     "punti": 6.5,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/voyage-of-the-damned-doctor-who.jpg?w=1600&h=900&fit=crop",
+       "fonte": "Polygon"
+      }
+     ]
+    },
     {
      "id": "6a031c6b01d8eb2f",
      "titolo": "Marvel Studios’ Newly Created Avengers Superhero Team Announces Name Change For the 2nd Time Following Disapproval From Anthony Mackie’s MCU Hero",
@@ -180,7 +202,7 @@
       }
      ],
      "data": 1796368590,
-     "punti": 6.29,
+     "punti": 6.28,
      "testo": true,
      "img": [
       {
@@ -202,7 +224,7 @@
       }
      ],
      "data": 1796356766,
-     "punti": 5.88,
+     "punti": 5.87,
      "testo": true,
      "img": [
       {
@@ -229,7 +251,7 @@
       }
      ],
      "data": 1796356505,
-     "punti": 8.38,
+     "punti": 8.37,
      "testo": true,
      "img": [
       {
@@ -260,7 +282,7 @@
       }
      ],
      "data": 1796354084,
-     "punti": 8.29,
+     "punti": 8.28,
      "testo": true,
      "img": [
       {
@@ -291,7 +313,7 @@
       }
      ],
      "data": 1796344685,
-     "punti": 7.97,
+     "punti": 7.96,
      "testo": false,
      "img": []
     },
@@ -308,34 +330,12 @@
       }
      ],
      "data": 1796344327,
-     "punti": 5.45,
+     "punti": 5.44,
      "testo": true,
      "img": [
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/07/Rey-holding-a-blue-lightsaber-in-The-Rise-of-Skywalker.jpg?resize=2000,1125",
        "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "7e60283596dc5a66",
-     "titolo": "‘Avengers: Doomsday’: Robert Downey Jr. and Cast Amp Up Crowd With New Footage at Brazil Event",
-     "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-robert-downey-jr-new-footage-marvel-ccxp-1236769147/",
-     "sommario": "\"It's fun playing a bad guy,\" Downey told the raucous audience from the CCXP stage ahead of the Marvel film hitting theaters Dec. 18.",
-     "fonti": [
-      {
-       "nome": "Hollywood Reporter",
-       "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-robert-downey-jr-new-footage-marvel-ccxp-1236769147/",
-       "id": "7e60283596dc5a66"
-      }
-     ],
-     "data": 1796342362,
-     "punti": 5.38,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Avengers-Doomsday-Doctor-Doom.png?crop=214px%2C0px%2C2744px%2C1536px&resize=1440%2C810",
-       "fonte": "Hollywood Reporter"
       }
      ]
     },
@@ -357,7 +357,7 @@
       }
      ],
      "data": 1796310191,
-     "punti": 7.68,
+     "punti": 7.66,
      "testo": true,
      "img": [
       {
@@ -384,7 +384,7 @@
       }
      ],
      "data": 1796306630,
-     "punti": 8.4,
+     "punti": 8.39,
      "testo": true,
      "img": [
       {
@@ -415,7 +415,7 @@
       }
      ],
      "data": 1796292558,
-     "punti": 7.65,
+     "punti": 7.64,
      "testo": true,
      "img": [
       {
@@ -429,7 +429,7 @@
      ]
     }
    ],
-   "totale": 82
+   "totale": 83
   },
   {
    "slug": "serie-tv",
@@ -448,7 +448,7 @@
       }
      ],
      "data": 1796351412,
-     "punti": 5.7,
+     "punti": 5.69,
      "testo": true,
      "img": [
       {
@@ -470,7 +470,7 @@
       }
      ],
      "data": 1796344663,
-     "punti": 5.46,
+     "punti": 5.45,
      "testo": true,
      "img": [
       {
@@ -492,7 +492,7 @@
       }
      ],
      "data": 1796335926,
-     "punti": 5.16,
+     "punti": 5.15,
      "testo": true,
      "img": [
       {
@@ -514,7 +514,7 @@
       }
      ],
      "data": 1796332853,
-     "punti": 5.05,
+     "punti": 5.04,
      "testo": true,
      "img": [
       {
@@ -541,7 +541,7 @@
       }
      ],
      "data": 1796324400,
-     "punti": 8.06,
+     "punti": 8.05,
      "testo": true,
      "img": [
       {
@@ -569,7 +569,7 @@
       }
      ],
      "data": 1796373540,
-     "punti": 4.96,
+     "punti": 4.95,
      "testo": true,
      "img": [
       {
@@ -591,7 +591,7 @@
       }
      ],
      "data": 1796371742,
-     "punti": 4.9,
+     "punti": 4.89,
      "testo": true,
      "img": [
       {
@@ -613,7 +613,7 @@
       }
      ],
      "data": 1796370378,
-     "punti": 4.85,
+     "punti": 4.84,
      "testo": true,
      "img": [
       {
@@ -635,7 +635,7 @@
       }
      ],
      "data": 1796369419,
-     "punti": 4.82,
+     "punti": 4.81,
      "testo": true,
      "img": [
       {
@@ -657,7 +657,7 @@
       }
      ],
      "data": 1796363370,
-     "punti": 4.61,
+     "punti": 4.6,
      "testo": true,
      "img": [
       {
@@ -679,7 +679,7 @@
       }
      ],
      "data": 1796362434,
-     "punti": 4.58,
+     "punti": 4.57,
      "testo": true,
      "img": [
       {
@@ -689,24 +689,24 @@
      ]
     },
     {
-     "id": "8e7700710c087e68",
-     "titolo": "Prime Video's Official The Boys Replacement Reveals New Look at Series",
-     "link": "https://www.polygon.com/the-boys-vought-rising-tv-show-new-look-ccxp-2026/",
-     "sommario": "The Boys prequel Vought Rising is coming to CCXP in Brazil, with a new look at Prime Video's 2027 series showcasing Soldier Boy and Stormfront.",
+     "id": "9323d6d9dc5966f4",
+     "titolo": "Druski Releases Debut Album, a Soundtrack to His Netflix Series ‘Collect & Praise’",
+     "link": "https://variety.com/2026/music/news/druski-releases-album-collect-and-praise-1236964919/",
+     "sommario": "Comedian, actor and digital content creator Druski is adding another title to his resume: recording artist. To accompany his new Netflix megachurch comedy series…",
      "fonti": [
       {
-       "nome": "Polygon",
-       "link": "https://www.polygon.com/the-boys-vought-rising-tv-show-new-look-ccxp-2026/",
-       "id": "8e7700710c087e68"
+       "nome": "Variety",
+       "link": "https://variety.com/2026/music/news/druski-releases-album-collect-and-praise-1236964919/",
+       "id": "9323d6d9dc5966f4"
       }
      ],
-     "data": 1796331869,
-     "punti": 5.02,
+     "data": 1796360400,
+     "punti": 4.5,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/21946190/the_boys_season_2_THBY_S2_Unit_201_3329RC_rgb.jpg?w=1600&h=900&fit=crop",
-       "fonte": "Polygon"
+       "url": "https://variety.com/wp-content/uploads/2026/12/Collect-Praise-Cover-Art-e1796334234552.jpg?crop=0px%2C0px%2C1705px%2C959px&resize=1000%2C563",
+       "fonte": "Variety"
       }
      ]
     },
@@ -723,7 +723,7 @@
       }
      ],
      "data": 1796331204,
-     "punti": 4.99,
+     "punti": 4.98,
      "testo": true,
      "img": [
       {
@@ -745,7 +745,7 @@
       }
      ],
      "data": 1796319220,
-     "punti": 4.58,
+     "punti": 4.57,
      "testo": true,
      "img": [
       {
@@ -772,7 +772,7 @@
       }
      ],
      "data": 1796302800,
-     "punti": 5.01,
+     "punti": 5.0,
      "testo": false,
      "img": [
       {
@@ -805,7 +805,7 @@
       }
      ],
      "data": 1796354460,
-     "punti": 4.3,
+     "punti": 4.29,
      "testo": true,
      "img": [
       {
@@ -827,7 +827,7 @@
       }
      ],
      "data": 1796345830,
-     "punti": 4.0,
+     "punti": 3.99,
      "testo": true,
      "img": [
       {
@@ -849,7 +849,7 @@
       }
      ],
      "data": 1796342230,
-     "punti": 3.88,
+     "punti": 3.87,
      "testo": true,
      "img": [
       {
@@ -871,7 +871,7 @@
       }
      ],
      "data": 1796336700,
-     "punti": 3.69,
+     "punti": 3.67,
      "testo": true,
      "img": [
       {
@@ -893,7 +893,7 @@
       }
      ],
      "data": 1796334600,
-     "punti": 3.61,
+     "punti": 3.6,
      "testo": true,
      "img": [
       {
@@ -917,7 +917,7 @@
       }
      ],
      "data": 1796354347,
-     "punti": 2.3,
+     "punti": 2.29,
      "testo": true,
      "img": [
       {
@@ -939,7 +939,7 @@
       }
      ],
      "data": 1796349300,
-     "punti": -11.88,
+     "punti": -11.89,
      "testo": true,
      "img": [
       {
@@ -961,7 +961,7 @@
       }
      ],
      "data": 1796342167,
-     "punti": 1.88,
+     "punti": 1.86,
      "testo": true,
      "img": [
       {
@@ -983,7 +983,7 @@
       }
      ],
      "data": 1796331720,
-     "punti": 3.51,
+     "punti": 3.5,
      "testo": true,
      "img": [
       {
@@ -1005,7 +1005,7 @@
       }
      ],
      "data": 1796326500,
-     "punti": -12.67,
+     "punti": -12.68,
      "testo": true,
      "img": [
       {
@@ -1027,7 +1027,7 @@
       }
      ],
      "data": 1796315424,
-     "punti": 2.95,
+     "punti": 2.94,
      "testo": true,
      "img": [
       {
@@ -1053,7 +1053,7 @@
       }
      ],
      "data": 1796314550,
-     "punti": 0.92,
+     "punti": 0.91,
      "testo": true,
      "img": [
       {
@@ -1079,7 +1079,7 @@
       }
      ],
      "data": 1796310024,
-     "punti": 0.76,
+     "punti": 0.75,
      "testo": true,
      "img": [
       {
@@ -1105,7 +1105,7 @@
       }
      ],
      "data": 1796309131,
-     "punti": 0.73,
+     "punti": 0.72,
      "testo": true,
      "img": [
       {
@@ -1131,7 +1131,7 @@
       }
      ],
      "data": 1796308259,
-     "punti": 0.7,
+     "punti": 0.69,
      "testo": true,
      "img": [
       {
@@ -1174,7 +1174,7 @@
       }
      ],
      "data": 1796335309,
-     "punti": 9.81,
+     "punti": 9.8,
      "testo": true,
      "img": [
       {
@@ -1219,7 +1219,7 @@
       }
      ],
      "data": 1796318137,
-     "punti": 16.78,
+     "punti": 16.77,
      "testo": true,
      "img": [
       {
@@ -1258,7 +1258,7 @@
       }
      ],
      "data": 1796313742,
-     "punti": 8.52,
+     "punti": 8.51,
      "testo": false,
      "img": [
       {
@@ -1290,7 +1290,7 @@
       }
      ],
      "data": 1796307200,
-     "punti": 11.53,
+     "punti": 11.52,
      "testo": true,
      "img": [
       {
@@ -1330,7 +1330,7 @@
       }
      ],
      "data": 1796302925,
-     "punti": 11.8,
+     "punti": 11.79,
      "testo": true,
      "img": [
       {
@@ -1362,7 +1362,7 @@
       }
      ],
      "data": 1796373553,
-     "punti": 6.47,
+     "punti": 6.45,
      "testo": true,
      "img": [
       {
@@ -1384,7 +1384,7 @@
       }
      ],
      "data": 1796366526,
-     "punti": 6.22,
+     "punti": 6.21,
      "testo": true,
      "img": [
       {
@@ -1411,7 +1411,7 @@
       }
      ],
      "data": 1796363305,
-     "punti": 8.13,
+     "punti": 8.11,
      "testo": true,
      "img": [
       {
@@ -1442,7 +1442,7 @@
       }
      ],
      "data": 1796332500,
-     "punti": 8.26,
+     "punti": 8.25,
      "testo": true,
      "img": [
       {
@@ -1477,7 +1477,7 @@
       }
      ],
      "data": 1796319000,
-     "punti": 7.82,
+     "punti": 7.81,
      "testo": true,
      "img": [
       {
@@ -1508,7 +1508,7 @@
       }
      ],
      "data": 1796310000,
-     "punti": 7.04,
+     "punti": 7.03,
      "testo": true,
      "img": [
       {
@@ -1539,7 +1539,7 @@
       }
      ],
      "data": 1796308027,
-     "punti": 5.65,
+     "punti": 5.64,
      "testo": true,
      "img": [
       {
@@ -1570,7 +1570,7 @@
       }
      ],
      "data": 1796305919,
-     "punti": 7.68,
+     "punti": 7.67,
      "testo": true,
      "img": [
       {
@@ -1601,7 +1601,7 @@
       }
      ],
      "data": 1796298504,
-     "punti": 7.6,
+     "punti": 7.59,
      "testo": false,
      "img": [
       {
@@ -1632,7 +1632,7 @@
       }
      ],
      "data": 1796294962,
-     "punti": 7.2,
+     "punti": 7.19,
      "testo": false,
      "img": [
       {
@@ -1670,7 +1670,7 @@
       }
      ],
      "data": 1796342400,
-     "punti": 7.52,
+     "punti": 7.51,
      "testo": false,
      "img": [
       {
@@ -1701,7 +1701,7 @@
       }
      ],
      "data": 1796314922,
-     "punti": 6.63,
+     "punti": 6.62,
      "testo": false,
      "img": [
       {
@@ -1732,7 +1732,7 @@
       }
      ],
      "data": 1796294040,
-     "punti": 5.86,
+     "punti": 5.85,
      "testo": true,
      "img": [
       {
@@ -1763,7 +1763,7 @@
       }
      ],
      "data": 1796292189,
-     "punti": 6.04,
+     "punti": 6.03,
      "testo": false,
      "img": [
       {
@@ -1794,7 +1794,7 @@
       }
      ],
      "data": 1796288640,
-     "punti": 7.87,
+     "punti": 7.86,
      "testo": true,
      "img": [
       {
@@ -1822,7 +1822,7 @@
       }
      ],
      "data": 1796371675,
-     "punti": 2.9,
+     "punti": 2.89,
      "testo": true,
      "img": [
       {
@@ -1844,7 +1844,7 @@
       }
      ],
      "data": 1796360400,
-     "punti": 4.51,
+     "punti": 4.5,
      "testo": true,
      "img": [
       {
@@ -1866,7 +1866,7 @@
       }
      ],
      "data": 1796358000,
-     "punti": 3.93,
+     "punti": 3.91,
      "testo": false,
      "img": [
       {
@@ -1892,7 +1892,7 @@
       }
      ],
      "data": 1796357295,
-     "punti": 3.9,
+     "punti": 3.89,
      "testo": true,
      "img": [
       {
@@ -1914,7 +1914,7 @@
       }
      ],
      "data": 1796357115,
-     "punti": 3.89,
+     "punti": 3.88,
      "testo": true,
      "img": [
       {
@@ -1936,7 +1936,7 @@
       }
      ],
      "data": 1796356925,
-     "punti": 3.89,
+     "punti": 3.88,
      "testo": true,
      "img": [
       {
@@ -1958,7 +1958,7 @@
       }
      ],
      "data": 1796349397,
-     "punti": 3.63,
+     "punti": 3.62,
      "testo": true,
      "img": [
       {
@@ -1980,7 +1980,7 @@
       }
      ],
      "data": 1796345100,
-     "punti": 3.48,
+     "punti": 3.47,
      "testo": false,
      "img": [
       {
@@ -2006,7 +2006,7 @@
       }
      ],
      "data": 1796328540,
-     "punti": 3.4,
+     "punti": 3.39,
      "testo": true,
      "img": [
       {
@@ -2028,7 +2028,7 @@
       }
      ],
      "data": 1796325180,
-     "punti": 3.29,
+     "punti": 3.27,
      "testo": true,
      "img": [
       {
@@ -2057,7 +2057,7 @@
       }
      ],
      "data": 1796349622,
-     "punti": 4.13,
+     "punti": 4.12,
      "testo": true,
      "img": [
       {
@@ -2079,7 +2079,7 @@
       }
      ],
      "data": 1796347800,
-     "punti": 4.07,
+     "punti": 4.06,
      "testo": true,
      "img": [
       {
@@ -2101,7 +2101,7 @@
       }
      ],
      "data": 1796346301,
-     "punti": 4.02,
+     "punti": 4.01,
      "testo": true,
      "img": [
       {
@@ -2123,7 +2123,7 @@
       }
      ],
      "data": 1796330610,
-     "punti": 4.97,
+     "punti": 4.96,
      "testo": true,
      "img": [
       {
@@ -2150,7 +2150,7 @@
       }
      ],
      "data": 1796310000,
-     "punti": 8.27,
+     "punti": 8.26,
      "testo": true,
      "img": [
       {
@@ -2178,12 +2178,34 @@
       }
      ],
      "data": 1796339700,
-     "punti": 3.79,
+     "punti": 3.78,
      "testo": true,
      "img": [
       {
        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&strip=all&crop=0%2C10.708427060106%2C100%2C78.583145879787&w=1200",
        "fonte": "The Verge"
+      }
+     ]
+    },
+    {
+     "id": "fda339147fd45b1e",
+     "titolo": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
+     "link": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+     "sommario": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
+     "fonti": [
+      {
+       "nome": "Ars Technica",
+       "link": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+       "id": "fda339147fd45b1e"
+      }
+     ],
+     "data": 1796336850,
+     "punti": 3.18,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1230557923-1024x648.jpg",
+       "fonte": "Ars Technica"
       }
      ]
     },
@@ -2200,7 +2222,7 @@
       }
      ],
      "data": 1796335106,
-     "punti": 3.63,
+     "punti": 3.62,
      "testo": true,
      "img": [
       {
@@ -2226,7 +2248,7 @@
       }
      ],
      "data": 1796335020,
-     "punti": 3.63,
+     "punti": 3.62,
      "testo": true,
      "img": [
       {
@@ -2248,7 +2270,7 @@
       }
      ],
      "data": 1796333816,
-     "punti": 3.59,
+     "punti": 3.57,
      "testo": true,
      "img": [
       {
@@ -2270,7 +2292,7 @@
       }
      ],
      "data": 1796332864,
-     "punti": 3.55,
+     "punti": 3.54,
      "testo": true,
      "img": [
       {
@@ -2292,7 +2314,7 @@
       }
      ],
      "data": 1796331600,
-     "punti": 3.51,
+     "punti": 3.5,
      "testo": true,
      "img": [
       {
@@ -2318,7 +2340,7 @@
       }
      ],
      "data": 1796329366,
-     "punti": 3.43,
+     "punti": 3.42,
      "testo": true,
      "img": [
       {
@@ -2340,7 +2362,7 @@
       }
      ],
      "data": 1796328305,
-     "punti": 3.39,
+     "punti": 3.38,
      "testo": true,
      "img": [
       {
@@ -2362,33 +2384,11 @@
       }
      ],
      "data": 1796325078,
-     "punti": 3.28,
+     "punti": 3.27,
      "testo": true,
      "img": [
       {
        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-17-white-official.jpg?quality=82&strip=all&resize=1200,628",
-       "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
-     "id": "ee81e718ed2b0f47",
-     "titolo": "iOS 27.2 adds Apple Photos invisible watermark feature, here’s how it works",
-     "link": "https://9to5mac.com/2026/12/03/ios-27-2-adds-apple-photos-invisible-watermark-feature-heres-how-it-works/",
-     "sommario": "iOS 27.2 introduced two main changes for Apple Photos , including a new feature that adds an invisible watermark when you use certain editing tools. Here’s how it works.…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/03/ios-27-2-adds-apple-photos-invisible-watermark-feature-heres-how-it-works/",
-       "id": "ee81e718ed2b0f47"
-      }
-     ],
-     "data": 1796322311,
-     "punti": 3.19,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/ios-27-photos-app-icon-fi-purple.jpg?quality=82&strip=all&resize=1200,628",
        "fonte": "9to5Mac"
       }
      ]
@@ -2413,7 +2413,7 @@
       }
      ],
      "data": 1796371229,
-     "punti": 4.88,
+     "punti": 4.87,
      "testo": true,
      "img": [
       {
@@ -2439,7 +2439,7 @@
       }
      ],
      "data": 1796364080,
-     "punti": 4.64,
+     "punti": 4.63,
      "testo": true,
      "img": [
       {
@@ -2465,7 +2465,7 @@
       }
      ],
      "data": 1796325065,
-     "punti": 4.78,
+     "punti": 4.77,
      "testo": true,
      "img": [
       {
@@ -2491,7 +2491,7 @@
       }
      ],
      "data": 1796323214,
-     "punti": 4.72,
+     "punti": 4.71,
      "testo": true,
      "img": [
       {
@@ -2522,7 +2522,7 @@
       }
      ],
      "data": 1796308829,
-     "punti": 8.22,
+     "punti": 8.21,
      "testo": true,
      "img": [
       {
@@ -2550,7 +2550,7 @@
       }
      ],
      "data": 1796353200,
-     "punti": 2.26,
+     "punti": 2.25,
      "testo": true,
      "img": [
       {
@@ -2576,7 +2576,7 @@
       }
      ],
      "data": 1796332216,
-     "punti": 3.53,
+     "punti": 3.52,
      "testo": true,
      "img": [
       {
@@ -2598,7 +2598,7 @@
       }
      ],
      "data": 1796328000,
-     "punti": 3.38,
+     "punti": 3.37,
      "testo": true,
      "img": [
       {
@@ -2624,7 +2624,7 @@
       }
      ],
      "data": 1796324400,
-     "punti": 3.26,
+     "punti": 3.25,
      "testo": true,
      "img": [
       {
@@ -2650,7 +2650,7 @@
       }
      ],
      "data": 1796321700,
-     "punti": 3.16,
+     "punti": 3.15,
      "testo": true,
      "img": [
       {
@@ -2676,7 +2676,7 @@
       }
      ],
      "data": 1796320800,
-     "punti": 3.13,
+     "punti": 3.12,
      "testo": true,
      "img": [
       {
@@ -2702,7 +2702,7 @@
       }
      ],
      "data": 1796320676,
-     "punti": 1.13,
+     "punti": 1.12,
      "testo": true,
      "img": [
       {
@@ -2724,7 +2724,7 @@
       }
      ],
      "data": 1796318617,
-     "punti": 1.06,
+     "punti": 1.05,
      "testo": true,
      "img": [
       {
@@ -2746,7 +2746,7 @@
       }
      ],
      "data": 1796315935,
-     "punti": 2.96,
+     "punti": 2.95,
      "testo": true,
      "img": [
       {
@@ -2768,7 +2768,7 @@
       }
      ],
      "data": 1796303704,
-     "punti": 2.54,
+     "punti": 2.53,
      "testo": true,
      "img": [
       {
