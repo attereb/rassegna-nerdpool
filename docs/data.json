@@ -1,5 +1,5 @@
 {
- "aggiornato": 1796571229,
+ "aggiornato": 1796572875,
  "sezioni": [
   {
    "slug": "film",
@@ -36,6 +36,11 @@
        "nome": "Collider",
        "link": "https://collider.com/batman-knightfall-hbo-max-streaming-release-knightquest/",
        "id": "b5b0c591f0de5f98"
+      },
+      {
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/movies/news/2235657-hbo-max-releases-this-week-december-7-13",
+       "id": "c5a59b2b2032305c"
       }
      ],
      "data": 1796563812,
@@ -44,6 +49,10 @@
       {
        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/batman-logo.jpg?w=1600&h=900&fit=crop",
        "fonte": "Collider"
+      },
+      {
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Untitled-design-7.jpg?w=1024",
+       "fonte": "ComingSoon"
       }
      ]
     },
@@ -132,6 +141,28 @@
    ],
    "altre": [
     {
+     "id": "bb9851a1726f81f7",
+     "titolo": "Poll: Avengers: Doomsday or Dune: Part Three – Which Movie Will You See First?",
+     "link": "https://www.joblo.com/poll-avengers-doomsday-vs-dune-part-three/",
+     "sommario": "The biggest box office showdown of the year is almost here. Will you see Avengers: Doomsday or Dune: Part Three first? Vote in our Dunesday poll! The post Poll:…",
+     "fonti": [
+      {
+       "nome": "JoBlo",
+       "link": "https://www.joblo.com/poll-avengers-doomsday-vs-dune-part-three/",
+       "id": "bb9851a1726f81f7"
+      }
+     ],
+     "data": 1796571324,
+     "arg": 0,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.joblo.com/wp-content/uploads/2026/01/joblo-headshot-bumbray-300x300.jpg",
+       "fonte": "JoBlo"
+      }
+     ]
+    },
+    {
      "id": "c8e60c3b93609107",
      "titolo": "Marvel May Have Forgotten The Eternals, But 1 Character Deserves A Comeback (Because Of The X-Men)",
      "link": "https://screenrant.com/black-knight-eternals-mcu-comeback-x-men/",
@@ -174,27 +205,6 @@
      ]
     },
     {
-     "id": "c0a6cb2c2e2a363f",
-     "titolo": "Leonard DiCaprio's 162-Minute Action Epic Is the No. 1 Film of 2026",
-     "link": "https://www.cbr.com/leonard-dicaprio-action-one-battle-after-another-hbo-max-wrapped-2026/",
-     "sommario": "Leonardo DiCaprio's hit action thriller tops the charts as HBO Max's most successful film of the year in addition to its numerous other accolades.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/leonard-dicaprio-action-one-battle-after-another-hbo-max-wrapped-2026/",
-       "id": "c0a6cb2c2e2a363f"
-      }
-     ],
-     "data": 1796565611,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/07/leonardo-dicaprio-at-the-81st-annual-golden-globe-awards-held-at-the-beverly-hilton-hotel-on-january-7-2024-in-beverly-hills-los-angeles.jpg?w=1600&h=900&fit=crop",
-       "fonte": "CBR"
-      }
-     ]
-    },
-    {
      "id": "d801fd8dc2cfcba2",
      "titolo": "The MCU’s Most Important Avengers: Doomsday Setup Isn’t in a Marvel Movie",
      "link": "https://comicbook.com/marvel/feature/the-mcus-most-important-avengers-doomsday-setup-isnt-in-a-marvel-movie/",
@@ -207,7 +217,7 @@
       }
      ],
      "data": 1796561160,
-     "arg": 2,
+     "arg": 0,
      "testo": true,
      "img": [
       {
@@ -296,7 +306,7 @@
       }
      ],
      "data": 1796498338,
-     "arg": 0,
+     "arg": 1,
      "testo": true,
      "img": [
       {
@@ -318,7 +328,7 @@
       }
      ],
      "data": 1796495038,
-     "arg": 0,
+     "arg": 1,
      "testo": false,
      "img": [
       {
@@ -359,6 +369,48 @@
     }
    ],
    "resto": [
+    {
+     "id": "fdbc461cdeba69cb",
+     "titolo": "Russell Crowe’s $71 Million WWII Thriller Is Officially a No. 1 Digital Hit",
+     "link": "https://collider.com/nuremberg-russell-crowe-digital-rental-success-box-office/",
+     "sommario": "Nuremberg, starring Russell Crowe and Rami Malek, has become an even bigger hit at home after its theatrical release.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/nuremberg-russell-crowe-digital-rental-success-box-office/",
+       "id": "fdbc461cdeba69cb"
+      }
+     ],
+     "data": 1796571912,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/nuremberg-russell-crowe.jpg",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
+     "id": "584901c946e74ba6",
+     "titolo": "Katniss vs. Haymitch: Who Would Win the Hunger Games?",
+     "link": "https://comicbook.com/movies/feature/katniss-vs-haymitch-who-would-win-the-hunger-games/",
+     "sommario": "When The Hunger Games trilogy was adapted into four movies, we followed Katniss Everdeen’s (Jennifer Lawrence) journey to becoming the face of the rebellion. But first,…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/movies/feature/katniss-vs-haymitch-who-would-win-the-hunger-games/",
+       "id": "584901c946e74ba6"
+      }
+     ],
+     "data": 1796571060,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/the-hunger-games-the-mockingjay-part-2-still.jpg?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
     {
      "id": "b694f84eba7f3cdf",
      "titolo": "After Gilligan's Island, Jim Backus Appeared In A Western Alongside A Bonanza Star",
@@ -561,7 +613,7 @@
       }
      ],
      "data": 1796548440,
-     "arg": 2,
+     "arg": 0,
      "testo": false,
      "img": [
       {
@@ -625,7 +677,7 @@
       }
      ],
      "data": 1796541399,
-     "arg": 1,
+     "arg": 2,
      "testo": false,
      "img": [
       {
@@ -862,7 +914,7 @@
       }
      ],
      "data": 1796509800,
-     "arg": 2,
+     "arg": 0,
      "testo": false,
      "img": [
       {
@@ -905,7 +957,7 @@
       }
      ],
      "data": 1796505208,
-     "arg": 1,
+     "arg": 2,
      "testo": false,
      "img": [
       {
@@ -1094,27 +1146,6 @@
      "img": []
     },
     {
-     "id": "5079b335a7033e11",
-     "titolo": "Man of Tomorrow Art Reveals Brainiac’s Army & The Best Look at John Stewart’s Green Lantern Suit",
-     "link": "https://comicbook.com/movies/news/man-of-tomorrow-art-reveals-brainiacs-army-the-best-look-at-john-stewarts-green-lantern-suit/",
-     "sommario": "DC Studios Some new Man of Tomorrow art has just hit the internet, and fans are thrilled about what they’re seeing. While Superman is there, of course, he’s not the star…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/movies/news/man-of-tomorrow-art-reveals-brainiacs-army-the-best-look-at-john-stewarts-green-lantern-suit/",
-       "id": "5079b335a7033e11"
-      }
-     ],
-     "data": 1796493981,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/09/superman-man-of-tomorrow-rumors.jpg?w=1056",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
      "id": "994529d56c981a12",
      "titolo": "Sigourney Weaver's '90s Serial Killer Thriller Is A Must-Watch For True Crime Fans",
      "link": "https://www.slashfilm.com/2332267/sigourney-weaver-90s-serial-killer-thriller-must-watch-copycat/",
@@ -1132,27 +1163,6 @@
       {
        "url": "https://www.slashfilm.com/img/gallery/sigourney-weavers-90s-serial-killer-thriller-is-a-must-watch-for-true-crime-fans/intro-1796142044.jpg",
        "fonte": "SlashFilm"
-      }
-     ]
-    },
-    {
-     "id": "8c924b0cf0db41d6",
-     "titolo": "Are Deadpool & Wolverine X-Men in Doomsday? New Promo Reveals a 4th Mystery Team",
-     "link": "https://comicbook.com/movies/news/are-deadpool-wolverine-x-men-in-doomsday-new-promo-reveals-a-4th-mystery-team/",
-     "sommario": "Image Courtesy of Fox Given Wolverine’s obvious and long-standing relationship with the X-Men, many had suspected that both he and Deadpool would be on Team X-Men in…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/movies/news/are-deadpool-wolverine-x-men-in-doomsday-new-promo-reveals-a-4th-mystery-team/",
-       "id": "8c924b0cf0db41d6"
-      }
-     ],
-     "data": 1796493010,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/04/Deadpool-and-Wolverine.jpg?w=1056",
-       "fonte": "ComicBook"
       }
      ]
     },
@@ -1190,7 +1200,7 @@
       }
      ],
      "data": 1796488388,
-     "arg": 1,
+     "arg": 2,
      "testo": false,
      "img": [
       {
@@ -1317,7 +1327,7 @@
       }
      ],
      "data": 1796481900,
-     "arg": 0,
+     "arg": 1,
      "testo": false,
      "img": [
       {
@@ -1476,15 +1486,15 @@
    ],
    "argomenti": [
     {
+     "nome": "Avengers Doomsday",
+     "quante": 4
+    },
+    {
      "nome": "Spider Verse",
      "quante": 3
     },
     {
      "nome": "James Bond",
-     "quante": 3
-    },
-    {
-     "nome": "Avengers Doomsday",
      "quante": 3
     }
    ],
@@ -1537,6 +1547,27 @@
      ]
     },
     {
+     "id": "78cbfba9c9a8c35e",
+     "titolo": "All 6 Seasons of DC’s ‘Supergirl’ Are Officially Leaving Streaming",
+     "link": "https://collider.com/supergirl-all-six-seasons-leaving-netflix-december-2026/",
+     "sommario": "Netflix confirms all six seasons of DC’s Supergirl are leaving its U.S. streaming library this month. See how long you have left to watch the series.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/supergirl-all-six-seasons-leaving-netflix-december-2026/",
+       "id": "78cbfba9c9a8c35e"
+      }
+     ],
+     "data": 1796565612,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/supergirl.jpg?w=1600&h=900&fit=crop",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
      "id": "fc018a09f592d7e8",
      "titolo": "Heated Rivalry Seasons 2 & 3 Have \"Finished Filming\": Author Reid",
      "link": "https://bleedingcool.com/tv/heated-rivalry-seasons-2-3-have-finished-filming-author-reid/",
@@ -1562,41 +1593,6 @@
       },
       {
        "url": "https://deadline.com/wp-content/uploads/2025/12/Heated_Rivalry_1-2.jpg",
-       "fonte": "Deadline"
-      }
-     ]
-    },
-    {
-     "id": "0d19fd6fa27d802f",
-     "titolo": "SNL Cold Open Tackles NVIDIA's Jensen Huang; Yang, McKinnon Return",
-     "link": "https://bleedingcool.com/tv/snl-cold-open-tackles-nvidias-jensen-huang-yang-mckinnon-return/",
-     "sommario": "Tonight's SNL Cold Open tackled NVIDIA CEO Jensen Huang's testimony before Congress, and saw Bowen Yang and Kate McKinnon returning.",
-     "fonti": [
-      {
-       "nome": "Bleeding Cool",
-       "link": "https://bleedingcool.com/tv/snl-cold-open-tackles-nvidias-jensen-huang-yang-mckinnon-return/",
-       "id": "0d19fd6fa27d802f"
-      },
-      {
-       "nome": "Deadline",
-       "link": "https://deadline.com/2026/12/saturday-night-live-open-jensen-huang-senate-hearing-1237241804/",
-       "id": "f3104100f3b25b41"
-      },
-      {
-       "nome": "TheWrap",
-       "link": "https://www.thewrap.com/creative-content/tv-shows/snl-cold-open-kate-mckinnon-elizabeth-warren-bowen-yang-jensen-huang-hearing/",
-       "id": "2bffa5ea2b034175"
-      }
-     ],
-     "data": 1796532392,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://bleedingcool.com/wp-content/uploads/2026/12/MixCollage-05-Dec-2026-11-45-PM-827-2000x1125.jpg",
-       "fonte": "Bleeding Cool"
-      },
-      {
-       "url": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-11.55.12-PM.jpeg",
        "fonte": "Deadline"
       }
      ]
@@ -1676,27 +1672,6 @@
       {
        "url": "https://www.tvline.com/img/gallery/gilligans-island-had-two-forgotten-animated-spin-offs-featuring-most-of-the-original-cast/intro-1796144366.jpg",
        "fonte": "TVLine"
-      }
-     ]
-    },
-    {
-     "id": "78cbfba9c9a8c35e",
-     "titolo": "All 6 Seasons of DC’s ‘Supergirl’ Are Officially Leaving Streaming",
-     "link": "https://collider.com/supergirl-all-six-seasons-leaving-netflix-december-2026/",
-     "sommario": "Netflix confirms all six seasons of DC’s Supergirl are leaving its U.S. streaming library this month. See how long you have left to watch the series.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/supergirl-all-six-seasons-leaving-netflix-december-2026/",
-       "id": "78cbfba9c9a8c35e"
-      }
-     ],
-     "data": 1796565612,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/supergirl.jpg?w=1600&h=900&fit=crop",
-       "fonte": "Collider"
       }
      ]
     },
@@ -1789,6 +1764,32 @@
      ]
     },
     {
+     "id": "f3104100f3b25b41",
+     "titolo": "‘Saturday Night Live’ Skewers Jensen Huang’s Ripe-For-Satire Senate Hearing; Kate McKinnon And Bowen Yang Return For Cold Open",
+     "link": "https://deadline.com/2026/12/saturday-night-live-open-jensen-huang-senate-hearing-1237241804/",
+     "sommario": "It was a pretty safe bet that Saturday Night Live would open with a satire on this week’s Senate hearing with Nvidia CEO Jensen Huang, a three-hour event that was plenty…",
+     "fonti": [
+      {
+       "nome": "Deadline",
+       "link": "https://deadline.com/2026/12/saturday-night-live-open-jensen-huang-senate-hearing-1237241804/",
+       "id": "f3104100f3b25b41"
+      },
+      {
+       "nome": "TheWrap",
+       "link": "https://www.thewrap.com/creative-content/tv-shows/snl-cold-open-kate-mckinnon-elizabeth-warren-bowen-yang-jensen-huang-hearing/",
+       "id": "2bffa5ea2b034175"
+      }
+     ],
+     "data": 1796532392,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-11.55.12-PM.jpeg?w=1024",
+       "fonte": "Deadline"
+      }
+     ]
+    },
+    {
      "id": "e83f441814b453f6",
      "titolo": "Suge Knight Thinks ‘Tupac Tapes’ Interview Would Have Made Hip-Hop “Way Better Today” If Released In 1996",
      "link": "https://deadline.com/2026/12/suge-knight-tupac-tapes-interview-would-made-hip-hop-way-better-1237241792/",
@@ -1872,6 +1873,43 @@
    ],
    "resto": [
     {
+     "id": "d0647fa853b897f3",
+     "titolo": "Prime Video's Cyberpunk Sleeper From the Creators of Westworld Is a Time Travel Masterpiece",
+     "link": "https://www.cbr.com/the-peripheral-prime-video-sci-fi-time-travel-masterpiece/",
+     "sommario": "The Peripheral is a forgotten-too-soon Prime Video sci-fi series that approached time travel in a unique way, making it a must-watch cyberpunk show.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/the-peripheral-prime-video-sci-fi-time-travel-masterpiece/",
+       "id": "d0647fa853b897f3"
+      }
+     ],
+     "data": 1796572811,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/08/jeffrey-wright-with-a-hi-tech-device-on-his-head-in-westworld.jpg",
+       "fonte": "CBR"
+      }
+     ]
+    },
+    {
+     "id": "9134c8f2a7ea039e",
+     "titolo": "Buffy: Matthew Sato Offers Insights Into Scrapped Hulu Revival Series",
+     "link": "https://bleedingcool.com/tv/buffy-matthew-sato-offers-insights-into-scrapped-hulu-revival-series/",
+     "sommario": "Matthew Sato offered some insights into his work and role on Hulu's scrapped Buffy revival series, as well as on Peacock's Saved by the Bell.",
+     "fonti": [
+      {
+       "nome": "Bleeding Cool",
+       "link": "https://bleedingcool.com/tv/buffy-matthew-sato-offers-insights-into-scrapped-hulu-revival-series/",
+       "id": "9134c8f2a7ea039e"
+      }
+     ],
+     "data": 1796571429,
+     "testo": false,
+     "img": []
+    },
+    {
      "id": "37883b69efb4cc59",
      "titolo": "All 56 Episodes Of HBO's Crime Masterpiece Are Perfect From Start To Finish",
      "link": "https://screenrant.com/boardwalk-empire-hbo-every-episode-perfect/",
@@ -1935,27 +1973,6 @@
      ]
     },
     {
-     "id": "da67f3f1e420b6aa",
-     "titolo": "19 Years Ago, Curb Your Enthusiasm Found Its Missing Ingredient",
-     "link": "https://screenrant.com/curb-your-enthusiasm-jb-smoove-missing-ingredient/",
-     "sommario": "Curb Your Enthusiasm introduced J.B. Smoove as Leon in season 6, and he brought a whole new energy that made the funniest show on TV even funnier.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/curb-your-enthusiasm-jb-smoove-missing-ingredient/",
-       "id": "da67f3f1e420b6aa"
-      }
-     ],
-     "data": 1796569218,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/curb-your-enthusiasm_lfusyn.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
      "id": "0ae161f32bf245aa",
      "titolo": "Robert Downey Jr. Special, Selena Gomez Series & More Hulu Releases This Week",
      "link": "https://www.comingsoon.net/tv/news/2235550-hulu-releases-this-week-new-december-7-13",
@@ -1973,27 +1990,6 @@
       {
        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/06/Robert-Downey-Jr.-Marvel.jpg?w=1024",
        "fonte": "ComingSoon"
-      }
-     ]
-    },
-    {
-     "id": "61ec79f0b9005710",
-     "titolo": "Taylor Sheridan’s New Crime Series Title Change Addressed By Star",
-     "link": "https://screenrant.com/frisco-king-nola-king-title-change-samuel-l-jackson/",
-     "sommario": "The Tulsa King universe is soon expanding with Frisco King, and spinoff star Samuel L. Jackson unpacks one key shift that happened in the series.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/frisco-king-nola-king-title-change-samuel-l-jackson/",
-       "id": "61ec79f0b9005710"
-      }
-     ],
-     "data": 1796568853,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/samuel-l-jackson-s-russell-walking-down-a-new-orleans-street-in-frisco-king.jpg",
-       "fonte": "ScreenRant"
       }
      ]
     },
@@ -2759,27 +2755,6 @@
      ]
     },
     {
-     "id": "da1a024f4a01a818",
-     "titolo": "The Amazing Digital Circus Confirms Return With New Series – Watch First Look Trailer",
-     "link": "https://comicbook.com/tv-shows/news/the-amazing-digital-circus-confirms-return-with-new-series-watch-first-look-trailer/",
-     "sommario": "Image Courtesy of GLITCH The Amazing Digital Circus is officially coming back with a new series filled with new episodes exploring more of the characters and story from…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/tv-shows/news/the-amazing-digital-circus-confirms-return-with-new-series-watch-first-look-trailer/",
-       "id": "da1a024f4a01a818"
-      }
-     ],
-     "data": 1796493796,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/The-Amazing-Digital-Circus-Sideshow.jpg?w=1056",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
      "id": "6cfe07279e27fb79",
      "titolo": "Why There Are No New Sheriff & Fire Country Episodes This Week",
      "link": "https://www.comingsoon.net/guides/news/2237988-sheriff-fire-country-no-new-episode-this-week-december-4",
@@ -2949,12 +2924,33 @@
     }
    ],
    "argomenti": [],
-   "totale": 67
+   "totale": 66
   },
   {
    "slug": "fumetti",
    "nome": "Fumetti",
    "top": [
+    {
+     "id": "10310d3c78edb38d",
+     "titolo": "John Byrne Is Moving To Long Term Rehabilitation This Week",
+     "link": "https://bleedingcool.com/comics/john-byrne-is-moving-to-long-term-rehabilitation-this-week/",
+     "sommario": "John Byrne is moving to long-term rehab this coming week, as Panini announced at CCXP that X-Men Elsewhen will be published in Portuguese",
+     "fonti": [
+      {
+       "nome": "Bleeding Cool",
+       "link": "https://bleedingcool.com/comics/john-byrne-is-moving-to-long-term-rehabilitation-this-week/",
+       "id": "10310d3c78edb38d"
+      }
+     ],
+     "data": 1796572631,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://bleedingcool.com/wp-content/uploads/2026/12/10-6-17JohnByrneByLuigiNovi1-2000x1125.jpg",
+       "fonte": "Bleeding Cool"
+      }
+     ]
+    },
     {
      "id": "3a68948e4c7df7aa",
      "titolo": "Iron Man's Official Marvel Future Has Been Confirmed, And Its Bleak",
@@ -3038,27 +3034,6 @@
        "fonte": "ComicBook"
       }
      ]
-    },
-    {
-     "id": "5484ea17e8ba4f58",
-     "titolo": "Amazing Spider-Man #1005 Preview: Jonah's Peril Goes Live",
-     "link": "https://bleedingcool.com/comics/amazing-spider-man-1005-preview-jonahs-peril-goes-live/",
-     "sommario": "Itsy Bitsy livestreams the chaos as Spider-Man and Wolverine fight to save J. Jonah Jameson in Amazing Spider-Man #1005, arriving December 9.",
-     "fonti": [
-      {
-       "nome": "Bleeding Cool",
-       "link": "https://bleedingcool.com/comics/amazing-spider-man-1005-preview-jonahs-peril-goes-live/",
-       "id": "5484ea17e8ba4f58"
-      }
-     ],
-     "data": 1796563568,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://bleedingcool.com/wp-content/uploads/2026/12/pva-8a0baa438165b8ee91098bc59d723bd2-2001x1126.jpg",
-       "fonte": "Bleeding Cool"
-      }
-     ]
     }
    ],
    "altre": [
@@ -3084,27 +3059,6 @@
      ]
     },
     {
-     "id": "e9f0ec2c949d8301",
-     "titolo": "33 Years Later, The Original Power Rangers Are Officially Morphing Into Living Zords",
-     "link": "https://screenrant.com/mighty-morphin-power-rangers-living-zords/",
-     "sommario": "Power Rangers redefines the Zords with a twist.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/mighty-morphin-power-rangers-living-zords/",
-       "id": "e9f0ec2c949d8301"
-      }
-     ],
-     "data": 1796568498,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/the-mighty-morphin-power-rangers-stand-together.jpg?w=1600&h=900&fit=crop",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
      "id": "56af14f3f8d13fb0",
      "titolo": "Brian Holguin, Jay Anacleto & Brian Haberlin's Aria Compendium/Omnibus",
      "link": "https://bleedingcool.com/comics/brian-holguin-jay-anacleto-brian-haberlins-aria-compendium-omnibus/",
@@ -3121,6 +3075,27 @@
      "img": [
       {
        "url": "https://bleedingcool.com/wp-content/uploads/2026/12/81zBG8Ve9yL-SL1500-2000x1125.jpeg",
+       "fonte": "Bleeding Cool"
+      }
+     ]
+    },
+    {
+     "id": "5484ea17e8ba4f58",
+     "titolo": "Amazing Spider-Man #1005 Preview: Jonah's Peril Goes Live",
+     "link": "https://bleedingcool.com/comics/amazing-spider-man-1005-preview-jonahs-peril-goes-live/",
+     "sommario": "Itsy Bitsy livestreams the chaos as Spider-Man and Wolverine fight to save J. Jonah Jameson in Amazing Spider-Man #1005, arriving December 9.",
+     "fonti": [
+      {
+       "nome": "Bleeding Cool",
+       "link": "https://bleedingcool.com/comics/amazing-spider-man-1005-preview-jonahs-peril-goes-live/",
+       "id": "5484ea17e8ba4f58"
+      }
+     ],
+     "data": 1796563568,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://bleedingcool.com/wp-content/uploads/2026/12/pva-8a0baa438165b8ee91098bc59d723bd2-2001x1126.jpg",
        "fonte": "Bleeding Cool"
       }
      ]
@@ -3275,6 +3250,27 @@
    ],
    "resto": [
     {
+     "id": "49220b02648fc685",
+     "titolo": "3 Years After Across The Spider-Verse, Spider-Punk Returns With Glorious New Artwork",
+     "link": "https://screenrant.com/across-spiderverse-spider-punk-return/",
+     "sommario": "After making his theatrical debut in Spider-Man: Across the Spider-Verse three years ago, Spider-Punk is back on artwork tied to his new comic series.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/across-spiderverse-spider-punk-return/",
+       "id": "49220b02648fc685"
+      }
+     ],
+     "data": 1796572818,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-06-at-12-22-1.jpeg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
      "id": "94485fba014acb5b",
      "titolo": "10 Peanuts Moments That Explain Why the Comic Is Still Timeless",
      "link": "https://www.cbr.com/peanuts-comic-timeless-moments/",
@@ -3296,27 +3292,6 @@
      ]
     },
     {
-     "id": "616218efcdd277f2",
-     "titolo": "44 Years Later, One Far Side Dinosaur Comic Is Still Gary Larson's Most Brilliant",
-     "link": "https://screenrant.com/far-side-best-dinosaur-comic/",
-     "sommario": "Gary Larson’s The Far Side featured dozens of hilarious dinosaur comics throughout its 15-year run, but one 1982 strip stands above the rest.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/far-side-best-dinosaur-comic/",
-       "id": "616218efcdd277f2"
-      }
-     ],
-     "data": 1796568858,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/gary-larson-s-the-far-side-with-a-giant-foot-squashing-dinosaurs.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
      "id": "0ac25afd193161e4",
      "titolo": "8 Book Masterpieces That Are Definitely Not for Kids",
      "link": "https://collider.com/book-masterpieces-not-for-kids/",
@@ -3333,27 +3308,6 @@
      "img": [
       {
        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/american-psycho.jpg",
-       "fonte": "Collider"
-      }
-     ]
-    },
-    {
-     "id": "7e73892a2c1fdf55",
-     "titolo": "6 Must-Read Books for Fans of David Fincher",
-     "link": "https://collider.com/books-for-david-fincher-fans/",
-     "sommario": "These six books capture David Fincher's fascination with dark psychology, with Sharp Objects and Gone Girl among the standout reads.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/books-for-david-fincher-fans/",
-       "id": "7e73892a2c1fdf55"
-      }
-     ],
-     "data": 1796563152,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/rosamund-pike-and-ben-affleck-in-gone-girl-1.jpg",
        "fonte": "Collider"
       }
      ]
@@ -3444,7 +3398,7 @@
     }
    ],
    "argomenti": [],
-   "totale": 23
+   "totale": 22
   },
   {
    "slug": "videogiochi",
@@ -3573,7 +3527,7 @@
       }
      ],
      "data": 1796485014,
-     "arg": 2,
+     "arg": 3,
      "testo": true,
      "img": [
       {
@@ -3631,6 +3585,27 @@
     }
    ],
    "altre": [
+    {
+     "id": "2938399f6a4898e5",
+     "titolo": "PlayStation Plus Is Removing A Free 10/10 RPG Next Week",
+     "link": "https://screenrant.com/playstation-plus-removing-granblue-fantasy-relink/december-2026/",
+     "sommario": "Fans of incredible RPGs may want to check out this amazing free PlayStation Plus title before it leaves the service next week.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/playstation-plus-removing-granblue-fantasy-relink/december-2026/",
+       "id": "2938399f6a4898e5"
+      }
+     ],
+     "data": 1796572818,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/playstation-plus-essential-free-games-november-2026.jpg?w=1600&h=900&fit=crop",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
     {
      "id": "d06bf7c384e0be92",
      "titolo": "There's a chance your Nintendo Switch 2 is plugged into the wrong HDMI port",
@@ -3817,28 +3792,6 @@
      ]
     },
     {
-     "id": "6c5c324d0a3cf7f0",
-     "titolo": "Fortnite Infinite Launches Today After Record-Setting Drake Show",
-     "link": "https://bleedingcool.com/games/fortnite-infinite-launches-today-after-record-setting-drake-show/",
-     "sommario": "Fortnite Infinite has been launched as part of a new update to the game, along with new skins, weapons, and Drake hanging out",
-     "fonti": [
-      {
-       "nome": "Bleeding Cool",
-       "link": "https://bleedingcool.com/games/fortnite-infinite-launches-today-after-record-setting-drake-show/",
-       "id": "6c5c324d0a3cf7f0"
-      }
-     ],
-     "data": 1796531830,
-     "arg": 0,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://bleedingcool.com/wp-content/uploads/2026/12/Fortnite-Infinite-Key-Art-2000x1125.jpg",
-       "fonte": "Bleeding Cool"
-      }
-     ]
-    },
-    {
      "id": "5a78832b09dcf35f",
      "titolo": "GTA 6 Video Reveals First Look at Snow Weather",
      "link": "https://comicbook.com/gaming/news/gta-6-online-snow-weather/",
@@ -3861,6 +3814,65 @@
     }
    ],
    "resto": [
+    {
+     "id": "f7f05a338e01413e",
+     "titolo": "17 Things To Do In Hogwarts Legacy Most Players Never Discover",
+     "link": "https://screenrant.com/hogwarts-legacy-missable-quests-easter-eggs/",
+     "sommario": "Some of the game's most interesting quests and locations reside well off the beaten path, meaning most Hogwarts Legacy players will never find them.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/hogwarts-legacy-missable-quests-easter-eggs/",
+       "id": "f7f05a338e01413e"
+      }
+     ],
+     "data": 1796572820,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2024/01/ominus-gaunt-from-hogwarts-legacy.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "a328b69beeb56439",
+     "titolo": "5 Best Clothing Store Locations & Fashion Options in GTA 6 to Improve Your Drip",
+     "link": "https://comicbook.com/gaming/list/5-best-clothing-store-locations-fashion-options-in-gta-6-to-improve-your-drip/",
+     "sommario": "Courtesy of Rockstar Games It’s drip or drown in Leonida, with Grand Theft Auto 6‘s largest customization options coming form how you can dress both Jason and Lucia for…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/gaming/list/5-best-clothing-store-locations-fashion-options-in-gta-6-to-improve-your-drip/",
+       "id": "a328b69beeb56439"
+      }
+     ],
+     "data": 1796572800,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/GTA-6-Jason-and-Lucia-with-fashionable-clothing.jpg?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "a3543ddba415881f",
+     "titolo": "Should You Kill Andy in GTA 6? Cellerica Mission Ending, Explained",
+     "link": "https://insider-gaming.com/can-you-kill-andy-in-gta-6-cellerica-mission-explained/",
+     "sommario": "If you climb the Cellerichain in GTA 6, you'll eventually be asked by Cecilia to kill Andy, but should you? Can you? Find out here. The post Should You Kill Andy in GTA…",
+     "fonti": [
+      {
+       "nome": "Insider Gaming",
+       "link": "https://insider-gaming.com/can-you-kill-andy-in-gta-6-cellerica-mission-explained/",
+       "id": "a3543ddba415881f"
+      }
+     ],
+     "data": 1796571394,
+     "arg": 1,
+     "testo": false,
+     "img": []
+    },
     {
      "id": "00bea695ded50e03",
      "titolo": "8 Horror Games That Are 10/10 Masterpieces",
@@ -3895,7 +3907,7 @@
       }
      ],
      "data": 1796570863,
-     "arg": 3,
+     "arg": 1,
      "testo": false,
      "img": []
     },
@@ -3933,7 +3945,7 @@
       }
      ],
      "data": 1796569447,
-     "arg": 1,
+     "arg": 2,
      "testo": false,
      "img": [
       {
@@ -4474,7 +4486,7 @@
       }
      ],
      "data": 1796509224,
-     "arg": 3,
+     "arg": 1,
      "testo": false,
      "img": []
     },
@@ -4554,7 +4566,7 @@
       }
      ],
      "data": 1796503588,
-     "arg": 1,
+     "arg": 2,
      "testo": false,
      "img": [
       {
@@ -4774,22 +4786,6 @@
        "fonte": "ComicBook"
       }
      ]
-    },
-    {
-     "id": "0b466cfc5f272838",
-     "titolo": "All Confirmed & Rumored Games For The Game Awards 2026",
-     "link": "https://insider-gaming.com/all-confirmed-rumored-games-for-the-game-awards-2026/",
-     "sommario": "Here's every confirmed and rumored game set to appear at The Game Awards 2026, based on rumors and a little bit of speculation. The post All Confirmed & Rumored Games…",
-     "fonti": [
-      {
-       "nome": "Insider Gaming",
-       "link": "https://insider-gaming.com/all-confirmed-rumored-games-for-the-game-awards-2026/",
-       "id": "0b466cfc5f272838"
-      }
-     ],
-     "data": 1796493833,
-     "testo": false,
-     "img": []
     },
     {
      "id": "69146c3579f1c92a",
@@ -5014,7 +5010,7 @@
       }
      ],
      "data": 1796490000,
-     "arg": 2,
+     "arg": 3,
      "testo": false,
      "img": [
       {
@@ -5268,7 +5264,7 @@
       }
      ],
      "data": 1796478784,
-     "arg": 1,
+     "arg": 2,
      "testo": false,
      "img": [
       {
@@ -5353,7 +5349,7 @@
       }
      ],
      "data": 1796474958,
-     "arg": 3,
+     "arg": 1,
      "testo": false,
      "img": [
       {
@@ -5501,7 +5497,7 @@
       }
      ],
      "data": 1796450700,
-     "arg": 2,
+     "arg": 3,
      "testo": false,
      "img": [
       {
@@ -5514,7 +5510,11 @@
    "argomenti": [
     {
      "nome": "Fortnite Infinite",
-     "quante": 6
+     "quante": 5
+    },
+    {
+     "nome": "GTA Missions",
+     "quante": 4
     },
     {
      "nome": "Thief Remastered",
@@ -5525,15 +5525,11 @@
      "quante": 3
     },
     {
-     "nome": "GTA Missions",
-     "quante": 3
-    },
-    {
      "nome": "Resident Evil",
      "quante": 3
     }
    ],
-   "totale": 95
+   "totale": 97
   },
   {
    "slug": "anime-manga",
@@ -5720,6 +5716,27 @@
    ],
    "altre": [
     {
+     "id": "5c6bd4a627c0a7eb",
+     "titolo": "Crunchyroll’s Most Viral Anime of 2027 Drops New Trailer Ahead of Release – Watch",
+     "link": "https://comicbook.com/anime/news/crunchyrolls-most-viral-anime-of-2027-drops-new-trailer-ahead-of-release-watch/",
+     "sommario": "Image Courtesy of Aniplex There’s a new anime coming to Crunchyroll next year that has gone viral with each of its promotional materials thus far, and it’s no mystery as…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/anime/news/crunchyrolls-most-viral-anime-of-2027-drops-new-trailer-ahead-of-release-watch/",
+       "id": "5c6bd4a627c0a7eb"
+      }
+     ],
+     "data": 1796571945,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/The-Guy-She-Was-Interested-in-Wasnt-a-Guy-at-All-Crunchyroll-January-2027-Anime.jpg?resize=2000,1125",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
      "id": "264a594faa2cda89",
      "titolo": "Legendary 52-Year-Old Space Opera Officially Returns With Brand-New Anime Sequel",
      "link": "https://www.cbr.com/space-battleship-yamato-new-anime-sequel/",
@@ -5896,27 +5913,6 @@
      ]
     },
     {
-     "id": "0bd37b7d06b648e1",
-     "titolo": "Cherry Magic! Manga Creator Yū Toyota to Launch New Series",
-     "link": "https://www.animenewsnetwork.com/news/2026-12-05/cherry-magic-manga-creator-yu-toyota-to-launch-new-series/.244417",
-     "sommario": "40-sai de Motokare to Junai Suru Koto ni Nattan Da Ga launches before January 1",
-     "fonti": [
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-05/cherry-magic-manga-creator-yu-toyota-to-launch-new-series/.244417",
-       "id": "0bd37b7d06b648e1"
-      }
-     ],
-     "data": 1796518131,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGC/cms/news.10/244417/hyxuzw0aiaajjrj2.jpeg",
-       "fonte": "Anime News Network"
-      }
-     ]
-    },
-    {
      "id": "018b9c4882b7be97",
      "titolo": "Blue Eye Samurai Season 2 Hypes Mizu’s Revenge With New Trailers – Watch Now",
      "link": "https://comicbook.com/anime/news/blue-eye-samurai-season-2-hypes-mizus-revenge-with-new-trailers-watch-now/",
@@ -5940,6 +5936,48 @@
    ],
    "resto": [
     {
+     "id": "576ac4519adfef97",
+     "titolo": "10 Greatest Low Fantasy Anime of All Time, Ranked",
+     "link": "https://www.cbr.com/best-low-fantasy-anime-ranked/",
+     "sommario": "Anime like Spirited Away and Mushishi masterfully integrate fantastical elements into seemingly ordinary, familiar settings.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/best-low-fantasy-anime-ranked/",
+       "id": "576ac4519adfef97"
+      }
+     ],
+     "data": 1796572811,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/vlcsnap-2015-04-18-19h00m47s24-ezgif-com-webp-to-jpg-converter.jpg",
+       "fonte": "CBR"
+      }
+     ]
+    },
+    {
+     "id": "ee69e6a9763f3d88",
+     "titolo": "How Well Do You Know Beerus, the God of Destruction?",
+     "link": "https://crunchyroll.com/news/quizzes/2026/12/6/dragon-ball-super-beerus-quiz",
+     "sommario": "Are you an expert on the God of Destruction?",
+     "fonti": [
+      {
+       "nome": "Crunchyroll News",
+       "link": "https://crunchyroll.com/news/quizzes/2026/12/6/dragon-ball-super-beerus-quiz",
+       "id": "ee69e6a9763f3d88"
+      }
+     ],
+     "data": 1796572800,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://a.storyblok.com/f/178900/960x540/aa07f21116/dragon-ball-super-beerus.png",
+       "fonte": "Crunchyroll News"
+      }
+     ]
+    },
+    {
      "id": "64465d29ef7c4834",
      "titolo": "7 Classic Space Opera Anime That Are Perfect From Start to Finish",
      "link": "https://www.cbr.com/classic-space-opera-anime-perfect-from-start-to-finish/",
@@ -5956,27 +5994,6 @@
      "img": [
       {
        "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/11/ideon.jpg",
-       "fonte": "CBR"
-      }
-     ]
-    },
-    {
-     "id": "8b3d54e7bc1b84a9",
-     "titolo": "5 One Piece Arcs That Are Better on a Rewatch",
-     "link": "https://www.cbr.com/one-piece-arcs-better-on-a-rewatch/",
-     "sommario": "One Piece requires a long-term commitment to watch, but some arcs are even worth rewatching, especially with the current lore drops.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/one-piece-arcs-better-on-a-rewatch/",
-       "id": "8b3d54e7bc1b84a9"
-      }
-     ],
-     "data": 1796566512,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/08/luffy-with-a-wide-grin-in-one-piece-1.jpg",
        "fonte": "CBR"
       }
      ]
@@ -6081,6 +6098,22 @@
        "fonte": "ComicBook"
       }
      ]
+    },
+    {
+     "id": "0bd37b7d06b648e1",
+     "titolo": "Cherry Magic! Manga Creator Yū Toyota to Launch New Series",
+     "link": "https://www.animenewsnetwork.com/news/2026-12-05/cherry-magic-manga-creator-yu-toyota-to-launch-new-series/.244417",
+     "sommario": "40-sai de Motokare to Junai Suru Koto ni Nattan Da Ga launches before January 1",
+     "fonti": [
+      {
+       "nome": "Anime News Network",
+       "link": "https://www.animenewsnetwork.com/news/2026-12-05/cherry-magic-manga-creator-yu-toyota-to-launch-new-series/.244417",
+       "id": "0bd37b7d06b648e1"
+      }
+     ],
+     "data": 1796518131,
+     "testo": false,
+     "img": []
     },
     {
      "id": "b930dffa30cccbd6",
@@ -6243,12 +6276,37 @@
     }
    ],
    "argomenti": [],
-   "totale": 32
+   "totale": 34
   },
   {
    "slug": "tecnologia",
    "nome": "Tecnologia",
    "top": [
+    {
+     "id": "5d63fcbb62af969f",
+     "titolo": "Think your Mac has been hacked? Take these steps immediately",
+     "link": "https://www.engadget.com/2333660/think-mac-hacked-take-these-steps-immediately/",
+     "sommario": "Getting your computer offline is the best way to start dealing with the issue.",
+     "fonti": [
+      {
+       "nome": "Engadget",
+       "link": "https://www.engadget.com/2333660/think-mac-hacked-take-these-steps-immediately/",
+       "id": "5d63fcbb62af969f"
+      }
+     ],
+     "data": 1796571900,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.engadget.com/img/gallery/think-your-mac-has-been-hacked-take-these-steps-immediately/l-intro-1796230460.jpg",
+       "fonte": "Engadget"
+      },
+      {
+       "url": "https://www.engadget.com/img/gallery/think-your-mac-has-been-hacked-take-these-steps-immediately/intro-1796230460.jpg",
+       "fonte": "Engadget"
+      }
+     ]
+    },
     {
      "id": "866d785c3f824027",
      "titolo": "Apple developing new fake leather material to replace TechWoven: report",
@@ -6340,30 +6398,30 @@
        "fonte": "9to5Mac"
       }
      ]
-    },
-    {
-     "id": "aa094c6772274c77",
-     "titolo": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-     "sommario": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are…",
-     "fonti": [
-      {
-       "nome": "The Verge",
-       "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-       "id": "aa094c6772274c77"
-      }
-     ],
-     "data": 1796500172,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
-       "fonte": "The Verge"
-      }
-     ]
     }
    ],
    "altre": [
+    {
+     "id": "65f7f752775d2e6e",
+     "titolo": "Crusader Kings 3 Is At The Center Of One Of Gaming's Most Embarrassing AI Controversies Yet",
+     "link": "https://www.polygon.com/crusader-kings-3-ai-controversy/",
+     "sommario": "Crusader Kings 3's game director used generative AI to write events for the Silk & Silver DLC, and then didn't get his work double-checked",
+     "fonti": [
+      {
+       "nome": "Polygon",
+       "link": "https://www.polygon.com/crusader-kings-3-ai-controversy/",
+       "id": "65f7f752775d2e6e"
+      }
+     ],
+     "data": 1796571882,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/crusader-kings-3-silk-and-silver.jpg?w=1600&h=900&fit=crop",
+       "fonte": "Polygon"
+      }
+     ]
+    },
     {
      "id": "a2af61062f0f0e75",
      "titolo": "U.S. nuclear missile base orders seven DJI drones despite Pentagon ban",
@@ -6461,52 +6519,6 @@
      ]
     },
     {
-     "id": "b68409c2c4968ede",
-     "titolo": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
-     "link": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
-     "sommario": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be…",
-     "fonti": [
-      {
-       "nome": "The Verge",
-       "link": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
-       "id": "b68409c2c4968ede"
-      }
-     ],
-     "data": 1796565600,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268894_Framework_Laptop_12_2026_Fedora_Linux_ADiBenedetto_0026.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-       "fonte": "The Verge"
-      }
-     ]
-    },
-    {
-     "id": "eea43b830747aad5",
-     "titolo": "Four reasons why you might want to rethink building your own server",
-     "link": "https://www.engadget.com/2333508/disadvantages-of-building-own-home-server/",
-     "sommario": "Rising hardware costs are making this decision trickier than it used to be.",
-     "fonti": [
-      {
-       "nome": "Engadget",
-       "link": "https://www.engadget.com/2333508/disadvantages-of-building-own-home-server/",
-       "id": "eea43b830747aad5"
-      }
-     ],
-     "data": 1796565600,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.engadget.com/img/gallery/four-reasons-why-you-might-want-to-rethink-building-your-own-server/l-intro-1796226167.jpg",
-       "fonte": "Engadget"
-      },
-      {
-       "url": "https://www.engadget.com/img/gallery/four-reasons-why-you-might-want-to-rethink-building-your-own-server/intro-1796226167.jpg",
-       "fonte": "Engadget"
-      }
-     ]
-    },
-    {
      "id": "e60bd22b534cf60c",
      "titolo": "US official: China tested a new kind of space weapon nobody else has",
      "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
@@ -6524,6 +6536,27 @@
       {
        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sy-33_vantor-1152x648.jpg",
        "fonte": "Ars Technica"
+      }
+     ]
+    },
+    {
+     "id": "aa094c6772274c77",
+     "titolo": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+     "sommario": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are…",
+     "fonti": [
+      {
+       "nome": "The Verge",
+       "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+       "id": "aa094c6772274c77"
+      }
+     ],
+     "data": 1796500172,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+       "fonte": "The Verge"
       }
      ]
     },
@@ -6651,6 +6684,48 @@
      "img": [
       {
        "url": "https://www.engadget.com/img/gallery/5-tips-to-keep-your-solar-panels-working-efficiently-this-winter/intro-1796227441.jpg",
+       "fonte": "Engadget"
+      }
+     ]
+    },
+    {
+     "id": "b68409c2c4968ede",
+     "titolo": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+     "link": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+     "sommario": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be…",
+     "fonti": [
+      {
+       "nome": "The Verge",
+       "link": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+       "id": "b68409c2c4968ede"
+      }
+     ],
+     "data": 1796565600,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268894_Framework_Laptop_12_2026_Fedora_Linux_ADiBenedetto_0026.jpg?quality=90&strip=all&crop=0,0,100,100",
+       "fonte": "The Verge"
+      }
+     ]
+    },
+    {
+     "id": "eea43b830747aad5",
+     "titolo": "Four reasons why you might want to rethink building your own server",
+     "link": "https://www.engadget.com/2333508/disadvantages-of-building-own-home-server/",
+     "sommario": "Rising hardware costs are making this decision trickier than it used to be.",
+     "fonti": [
+      {
+       "nome": "Engadget",
+       "link": "https://www.engadget.com/2333508/disadvantages-of-building-own-home-server/",
+       "id": "eea43b830747aad5"
+      }
+     ],
+     "data": 1796565600,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.engadget.com/img/gallery/four-reasons-why-you-might-want-to-rethink-building-your-own-server/intro-1796226167.jpg",
        "fonte": "Engadget"
       }
      ]
@@ -6966,27 +7041,6 @@
      "img": [
       {
        "url": "https://www.engadget.com/img/gallery/clear-cache-vs-clear-storage-on-android-whats-the-difference/intro-1796148396.jpg",
-       "fonte": "Engadget"
-      }
-     ]
-    },
-    {
-     "id": "d92367a7a7f98082",
-     "titolo": "The pros and cons of overclocking your PC's GPU",
-     "link": "https://www.engadget.com/2332453/gpu-overclocking-pros-cons-explained/",
-     "sommario": "One-click tools make GPU overclocking easy, letting more users enjoy the benefits of overclocking. But they haven't eliminated all of the downsides.",
-     "fonti": [
-      {
-       "nome": "Engadget",
-       "link": "https://www.engadget.com/2332453/gpu-overclocking-pros-cons-explained/",
-       "id": "d92367a7a7f98082"
-      }
-     ],
-     "data": 1796511600,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.engadget.com/img/gallery/the-pros-and-cons-of-overclocking-your-pcs-gpu/intro-1796104033.jpg",
        "fonte": "Engadget"
       }
      ]
@@ -7387,7 +7441,7 @@
     }
    ],
    "argomenti": [],
-   "totale": 53
+   "totale": 54
   },
   {
    "slug": "giochi-da-tavolo",
@@ -7535,7 +7589,7 @@
   },
   {
    "nome": "The Direct",
-   "voci": 18,
+   "voci": 19,
    "errore": null
   },
   {
@@ -7575,7 +7629,7 @@
   },
   {
    "nome": "ComingSoon",
-   "voci": 9,
+   "voci": 10,
    "errore": null
   },
   {
@@ -7585,7 +7639,7 @@
   },
   {
    "nome": "JoBlo",
-   "voci": 10,
+   "voci": 11,
    "errore": null
   },
   {
@@ -7670,7 +7724,7 @@
   },
   {
    "nome": "Crunchyroll News",
-   "voci": 11,
+   "voci": 12,
    "errore": null
   },
   {
