@@ -95,6 +95,9 @@
   .fonte:active, nav a:active, .piu:active { transform: scale(0.97); }
   .piu { font: inherit; font-weight: 700; border: 0; cursor: pointer; background: var(--tiepido-bg); color: var(--tiepido); padding: 3px 10px; border-radius: 999px; }
   details { border-top: 1px solid var(--line); margin-top: 2px; }
+  details.argomento { border-top: 0; margin-top: 8px; }
+  details.argomento summary { padding: 6px 0; }
+  ol.sotto { margin: 4px 0 0; padding-left: 12px; border-left: 2px solid var(--line); }
   summary { cursor: pointer; padding: 14px 0 6px; color: var(--accent); font-size: 0.9rem; font-weight: 700; }
   .vuoto { color: var(--muted); padding: 12px 0; font-size: 0.9rem; }
   footer { max-width: 1240px; margin: 0 auto; padding: 0 16px 48px; color: var(--muted); font-size: 0.82rem; }
@@ -130,7 +133,7 @@
   .azioni:empty { display: none; }
   .segno { font-size: 0.82rem; font-weight: 700; padding: 6px 10px; border-radius: 999px; background: var(--tiepido-bg); color: var(--tiepido); }
   .segno.fatta { background: var(--chip); color: var(--muted); }
-  li.fatta .titolo, li.fatta .sommario, li.fatta .meta, li.fatta .n { opacity: 0.45; }
+  li.fatta > .n, li.fatta > * > .titolo, li.fatta > * > .sommario, li.fatta > * > .meta { opacity: 0.45; }
   li.fatta .titolo { text-decoration: line-through; }
   .avviso {
     position: fixed; left: 50%; bottom: max(16px, env(safe-area-inset-bottom)); transform: translateX(-50%);
@@ -310,7 +313,7 @@ function disegna() {
   const giorno = agg.toLocaleDateString("it-IT", { weekday: "long", day: "numeric", month: "long" });
   const stato = document.getElementById("stato");
   stato.replaceChildren("Aggiornata ", el("strong", {}, giorno + " alle " + ora),
-    el("span", { class: "spiega" }, " · notizie delle ultime 24 ore, le più riprese in alto · si aggiorna ogni ora dalle 8 alle 22"));
+    el("span", { class: "spiega" }, " · notizie delle ultime 36 ore, le più riprese in alto · si aggiorna ogni ora dalle 8 alle 22"));
   if (Date.now() / 1000 - DATI.aggiornato > 2.5 * 3600 && new Date().getHours() >= 9 && new Date().getHours() <= 22)
     stato.append(" · ", el("span", { class: "vecchia" }, "l'ultimo aggiornamento è di " + quantoFa(DATI.aggiornato)));
 
@@ -319,14 +322,39 @@ function disegna() {
     nav.append(el("a", { href: "#" + s.slug }, s.nome, el("small", {}, String(s.totale))));
     const sez = el("section", { id: s.slug },
       el("h2", {}, s.nome, el("small", {}, s.totale + " notizie trovate")));
-    if (!s.top.length) sez.append(el("p", { class: "vuoto" }, "Niente di nuovo nelle ultime 24 ore."));
+    if (!s.top.length) sez.append(el("p", { class: "vuoto" }, "Niente di nuovo nelle ultime 36 ore."));
+    // Le notizie sullo stesso argomento stanno insieme: la prima in vista, le altre subito sotto.
+    const resto = s.resto || [], argomenti = s.argomenti || [];
+    const perArgomento = new Map();
+    for (const n of [...s.top, ...s.altre, ...resto])
+      if (n.arg !== undefined) perArgomento.set(n.arg, [...(perArgomento.get(n.arg) || []), n]);
+    let posizione = 0;
+    const riempi = (lista, notizie) => {
+      let righe = 0;
+      for (const n of notizie) {
+        const gruppo = n.arg === undefined ? null : perArgomento.get(n.arg);
+        if (gruppo && gruppo.fatto) continue;
+        const li = voce(n, ++posizione);
+        righe++;
+        if (gruppo && gruppo.length > 1) {
+          gruppo.fatto = true;
+          const altre = el("ol", { class: "sotto" });
+          gruppo.filter(m => m !== n).forEach(m => altre.append(voce(m, "·")));
+          const quante = gruppo.length - 1, nome = (argomenti[n.arg] || {}).nome || "questo argomento";
+          li.lastChild.append(el("details", { class: "argomento" },
+            el("summary", {}, (quante === 1 ? "Un'altra notizia su " : "Altre " + quante + " notizie su ") + nome), altre));
+        }
+        lista.append(li);
+      }
+      return righe;
+    };
     const lista = el("ol");
-    s.top.forEach((n, i) => lista.append(voce(n, i + 1)));
+    riempi(lista, s.top);
     sez.append(lista);
-    if (s.altre.length) {
-      const altre = el("ol");
-      s.altre.forEach((n, i) => altre.append(voce(n, s.top.length + i + 1)));
-      sez.append(el("details", {}, el("summary", {}, "Altre " + s.altre.length + " notizie"), altre));
+    for (const [notizie, etichetta] of [[s.altre, "Altre # notizie"], [resto, "Tutte le altre # notizie della sezione"]]) {
+      const altre = el("ol"), righe = riempi(altre, notizie);
+      if (righe === 1) sez.append(el("details", {}, el("summary", {}, "Un'altra notizia"), altre));
+      else if (righe) sez.append(el("details", {}, el("summary", {}, etichetta.replace("#", righe)), altre));
     }
     main.append(sez);
   }

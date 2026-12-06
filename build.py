@@ -23,9 +23,11 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
+from itertools import combinations
 from pathlib import Path
 
 try:  # servono solo per estrarre e cifrare i testi degli articoli
@@ -37,7 +39,7 @@ except ImportError:
     trafilatura = None
 
 QUI = Path(__file__).parent
-FINESTRA_ORE = 24      # quanto indietro guardare
+FINESTRA_ORE = 36      # quanto indietro guardare: chi apre una volta al giorno non perde niente
 TOP = 5                # notizie in evidenza per sezione
 ALTRE = 10             # notizie in più, nascoste dietro "altre"
 ORA_INIZIO, ORA_FINE = 8, 22
@@ -283,8 +285,88 @@ def punteggio_voce(v, adesso):
     return p
 
 
-def costruisci():
-    adesso = datetime.now(timezone.utc)
+def raggruppa(voci):
+    """Mette insieme gli articoli sulla stessa notizia: più fonti = notizia più importante."""
+    gruppi = []
+    for v in sorted(voci, key=lambda v: v["data"]):
+        for g in gruppi:
+            if any(stessa_notizia(v["chiavi"], altra["chiavi"]) for altra in g):
+                g.append(v)
+                break
+        else:
+            gruppi.append([v])
+    return gruppi
+
+
+# Parole troppo comuni nei titoli per dire di che argomento si parla.
+GENERICHE = set("""new first look trailer teaser release releas date season episode series show movie film game
+games gaming video clip review preview reveal announce announc official officially launch update updat cast star
+fan best top free deal sale price buy now today week year day time more most all every everything explain
+ending end finale part chapter volume issue cover variant edition collection set pack box bundle store shop
+netflix prime amazon disney hbo max hulu apple paramount peacock playstation ps5 ps4 xbox nintendo switch steam
+marvel mcu dcu studio studios original anime manga comic comics tv live action world big major final
+get got make made take give win won break broke add come coming return back out off into over after before
+report rumor leak confirm confirm tease detail share say said tell told talk plan want need why how what who
+where when watch play player players fans online news story stories guide list rank ranked rankings change changes""".split())
+
+
+def radice(parola):
+    for fine in ("ing", "es", "ed", "s"):
+        if len(parola) > len(fine) + 3 and parola.endswith(fine):
+            return parola[:-len(fine)]
+    return parola
+
+
+def parole_argomento(titolo):
+    """Le parole che identificano l'argomento di un titolo: nomi, marchi, cose precise."""
+    t = re.sub(r"[’']s\b", "", titolo.lower())
+    parole = {radice(p) for p in re.findall(r"[^\W_][\w&+]*", t) if len(p) > 2 and p not in VUOTE}
+    return {p for p in parole if not p.isdigit() and p not in GENERICHE and radice(p) not in GENERICHE}
+
+
+def etichetta_argomento(titoli, coppia):
+    """Il nome dell'argomento, con le parole scritte come nei titoli (es. "Fortnite Infinite")."""
+    for titolo in titoli:
+        trovate = {}
+        for i, parola in enumerate(re.findall(r"[^\W_][\w&+]*", re.sub(r"[’']s\b", "", titolo))):
+            r = radice(parola.lower())
+            if r in coppia and r not in trovate:
+                trovate[r] = (i, parola)
+        if len(trovate) == len(coppia):
+            return " ".join(parola for _, parola in sorted(trovate.values()))
+    return " ".join(p.capitalize() for p in coppia)
+
+
+def trova_argomenti(notizie):
+    """Riunisce le notizie diverse che girano intorno allo stesso argomento.
+
+    Non sono la stessa notizia (quelle le unisce raggruppa): sono pezzi distinti sullo
+    stesso tema, da mostrare vicini. Si parte dalla coppia di parole condivisa da più
+    notizie, si mettono insieme quelle, e si ripete con le rimanenti.
+    """
+    libere = {n["id"]: n for n in notizie}
+    argomenti = []
+    while True:
+        conta = Counter()
+        for n in libere.values():
+            conta.update(combinations(sorted(n["_parole"]), 2))
+        if not conta:
+            break
+        coppia, quante = max(conta.items(), key=lambda voce: (voce[1], voce[0]))
+        if quante < 3:
+            break
+        membri = [n for n in libere.values() if coppia[0] in n["_parole"] and coppia[1] in n["_parole"]]
+        membri.sort(key=lambda n: -n["punti"])
+        nome = etichetta_argomento([t for n in membri for t in n["_titoli"]], coppia)
+        for n in membri:
+            n["arg"] = len(argomenti)
+            del libere[n["id"]]
+        argomenti.append({"nome": nome, "quante": len(membri)})
+    return argomenti
+
+
+def raccogli(adesso):
+    """Legge tutte le fonti e restituisce le voci recenti, già assegnate a una sezione."""
     fonti = json.loads((QUI / "fonti.json").read_text(encoding="utf-8"))
     with ThreadPoolExecutor(max_workers=12) as pool:
         esiti = list(pool.map(scarica, fonti))
@@ -303,16 +385,13 @@ def costruisci():
                 v["chiavi"] = parole_chiave(v["titolo"])
                 v["punti"] = punteggio_voce(v, adesso)
                 voci.append(v)
+    return voci, stato
 
-    # Raggruppa gli articoli sulla stessa notizia: più fonti = notizia più importante.
-    gruppi = []
-    for v in sorted(voci, key=lambda v: v["data"]):
-        for g in gruppi:
-            if any(stessa_notizia(v["chiavi"], altra["chiavi"]) for altra in g):
-                g.append(v)
-                break
-        else:
-            gruppi.append([v])
+
+def costruisci():
+    adesso = datetime.now(timezone.utc)
+    voci, stato = raccogli(adesso)
+    gruppi = raggruppa(voci)
 
     per_sezione = {s: [] for s, _ in SEZIONI}
     for g in gruppi:
@@ -337,6 +416,8 @@ def costruisci():
             "fonti": fonti_distinte,
             "data": int(min(v["data"] for v in g).timestamp()),
             "punti": round(punti, 2),
+            "_titoli": [v["titolo"] for v in g],
+            "_parole": set().union(*(parole_argomento(v["titolo"]) for v in g)),
         })
 
     sezioni = []
@@ -344,8 +425,13 @@ def costruisci():
         ordinate = sorted(per_sezione[slug], key=lambda n: -n["punti"])
         # L'importanza decide quali notizie entrano; in pagina vanno dalla più recente.
         recenti = lambda gruppo: sorted(gruppo, key=lambda n: -n["data"])
+        argomenti = trova_argomenti(ordinate)
+        for n in ordinate:
+            del n["_titoli"], n["_parole"]
+        # Il resto non viene tagliato: sta in fondo alla sezione, per chi vuole scorrere tutto.
         sezioni.append({"slug": slug, "nome": nome, "top": recenti(ordinate[:TOP]),
-                        "altre": recenti(ordinate[TOP:TOP + ALTRE]), "totale": len(ordinate)})
+                        "altre": recenti(ordinate[TOP:TOP + ALTRE]), "resto": recenti(ordinate[TOP + ALTRE:]),
+                        "argomenti": argomenti, "totale": len(ordinate)})
     return {"aggiornato": int(adesso.timestamp()), "sezioni": sezioni, "fonti": stato}
 
 
@@ -470,7 +556,9 @@ def arricchisci(dati, docs):
         for f in cartella.glob("*.json"):
             if f.stem not in attuali:
                 f.unlink()
-    for n in notizie:
+    # Il resto della sezione ha solo le immagini dei feed: niente testo, sarebbero troppe pagine da leggere.
+    tutte = notizie + [n for s in dati["sezioni"] for n in s["resto"]]
+    for n in tutte:
         d = esiti.get(n["id"], {})
         n["testo"] = "c" in d
         immagini, viste = [], set()
@@ -482,7 +570,8 @@ def arricchisci(dati, docs):
                 immagini.append({"url": url, "fonte": fonte})
         n["img"] = immagini
     for s in dati["sezioni"]:   # campi di lavoro che alla pagina non servono
-        for n in s["top"] + s["altre"]:
+        for n in s["top"] + s["altre"] + s["resto"]:
+            n.pop("punti", None)
             for f in n["fonti"]:
                 f.pop("img", None)
                 f.pop("titolo", None)
