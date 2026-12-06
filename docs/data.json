@@ -1,10 +1,31 @@
 {
- "aggiornato": 1796551270,
+ "aggiornato": 1796554874,
  "sezioni": [
   {
    "slug": "film",
    "nome": "Film",
    "top": [
+    {
+     "id": "6cdaf58ed11ff734",
+     "titolo": "Quentin Tarantino’s Netflix Sequel Officially Closes the Book on Its Box Office Run",
+     "link": "https://collider.com/quentin-tarantino-the-further-mis-adventures-of-cliff-booth-box-office-5-million/",
+     "sommario": "Brad Pitt returns as Cliff Booth in Netflix's Once Upon a Time in Hollywood sequel, which has officially reached its final box office milestone.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/quentin-tarantino-the-further-mis-adventures-of-cliff-booth-box-office-5-million/",
+       "id": "6cdaf58ed11ff734"
+      }
+     ],
+     "data": 1796548812,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/12/quentin-tarantino.jpg?w=1200&h=675&fit=crop",
+       "fonte": "Collider"
+      }
+     ]
+    },
     {
      "id": "96b02ab7a4740228",
      "titolo": "Road House 2: Jake Gyllenhaal’s action-packed sequel finally gets a release date",
@@ -101,11 +122,16 @@
      ]
     },
     {
-     "id": "33ad5188b82b6ac4",
-     "titolo": "Spider-Man: Beyond the Spider-Verse Teaser, Poster Reveal How Marvel Fans Can See Full Trailer",
-     "link": "https://www.comingsoon.net/movies/trailers/2238814-spider-man-beyond-the-spider-verse-teaser-poster-revealed",
-     "sommario": "Spider-Man: Beyond the Spider-Verse teaser is finally here. The post Spider-Man: Beyond the Spider-Verse Teaser, Poster Reveal How Marvel Fans Can See Full Trailer…",
+     "id": "23c764c98524ceff",
+     "titolo": "Spider-Man: Beyond the Spider-Verse Debuts First Trailer, Posters, and More at CCXP 2026",
+     "link": "https://www.joblo.com/spider-man-beyond-the-spider-verse-teaser-trailer/",
+     "sommario": "The first teaser trailer for Spider-Man: Beyond the Spider-Verse debuts at CCXP 2026, but you can catch it in theaters this weekend! The post Spider-Man: Beyond the…",
      "fonti": [
+      {
+       "nome": "JoBlo",
+       "link": "https://www.joblo.com/spider-man-beyond-the-spider-verse-teaser-trailer/",
+       "id": "23c764c98524ceff"
+      },
       {
        "nome": "ComingSoon",
        "link": "https://www.comingsoon.net/movies/trailers/2238814-spider-man-beyond-the-spider-verse-teaser-poster-revealed",
@@ -118,38 +144,7 @@
       }
      ],
      "data": 1796427940,
-     "arg": 0,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/03/Spider-Man-Across-the-Spider-Verse.jpg?resize=1200,630",
-       "fonte": "ComingSoon"
-      },
-      {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/03/Spider-Man-Across-the-Spider-Verse.jpg?w=1024",
-       "fonte": "SuperHeroHype"
-      }
-     ]
-    },
-    {
-     "id": "23c764c98524ceff",
-     "titolo": "Spider-Man: Beyond the Spider-Verse Debuts First Trailer, Posters, and More at CCXP 2026",
-     "link": "https://www.joblo.com/spider-man-beyond-the-spider-verse-teaser-trailer/",
-     "sommario": "The first teaser trailer for Spider-Man: Beyond the Spider-Verse debuts at CCXP 2026, but you can catch it in theaters this weekend! The post Spider-Man: Beyond the…",
-     "fonti": [
-      {
-       "nome": "JoBlo",
-       "link": "https://www.joblo.com/spider-man-beyond-the-spider-verse-teaser-trailer/",
-       "id": "23c764c98524ceff"
-      },
-      {
-       "nome": "The Direct",
-       "link": "https://thedirect.com/article/spider-man-beyond-the-spider-verse-tom-holland-mcu-superhero-miles-morales-sony-animated",
-       "id": "87e038a325198f1a"
-      }
-     ],
-     "data": 1796422085,
-     "arg": 0,
+     "arg": 1,
      "testo": false,
      "img": [
       {
@@ -157,31 +152,58 @@
        "fonte": "JoBlo"
       },
       {
-       "url": "https://images.thedirect.com/media/article_full/spider-verse-3-mcu-1_F9e202J.jpg",
-       "fonte": "The Direct"
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/03/Spider-Man-Across-the-Spider-Verse.jpg?w=1024",
+       "fonte": "ComingSoon"
+      },
+      {
+       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/03/Spider-Man-Across-the-Spider-Verse.jpg?w=1024",
+       "fonte": "SuperHeroHype"
       }
      ]
     }
    ],
    "altre": [
     {
-     "id": "6cdaf58ed11ff734",
-     "titolo": "Quentin Tarantino’s Netflix Sequel Officially Closes the Book on Its Box Office Run",
-     "link": "https://collider.com/quentin-tarantino-the-further-mis-adventures-of-cliff-booth-box-office-5-million/",
-     "sommario": "Brad Pitt returns as Cliff Booth in Netflix's Once Upon a Time in Hollywood sequel, which has officially reached its final box office milestone.",
+     "id": "c0c86add54567b9f",
+     "titolo": "Marvel’s Biggest Superhero May Not Be in Avengers: Doomsday, But Do They Really Need Him?",
+     "link": "https://comicbook.com/movies/feature/marvels-biggest-superhero-may-not-be-in-avengers-doomsday-but-do-they-really-need-him/",
+     "sommario": "Marvel Studios The Marvel Cinematic Universe has done a great job of turning some less famous heroes from the comics into some of the most popular around. When the MCU…",
      "fonti": [
       {
-       "nome": "Collider",
-       "link": "https://collider.com/quentin-tarantino-the-further-mis-adventures-of-cliff-booth-box-office-5-million/",
-       "id": "6cdaf58ed11ff734"
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/movies/feature/marvels-biggest-superhero-may-not-be-in-avengers-doomsday-but-do-they-really-need-him/",
+       "id": "c0c86add54567b9f"
       }
      ],
-     "data": 1796548812,
+     "data": 1796548440,
+     "arg": 2,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/12/quentin-tarantino.jpg?w=1200&h=675&fit=crop",
-       "fonte": "Collider"
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/11/Avengers-Doomsday-Theories-True-or-False-Final-Trailer-Breakdown-.jpg?resize=2000,1124",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "91ebf32b8f87a25e",
+     "titolo": "Robert Pattinson’s Dune 3 Character Perfectly Set Him up To Be Denis Villeneuve’s James Bond Movie",
+     "link": "https://thedirect.com/article/robert-pattinson-dune-3-character-denis-villeneuve-james-bond-movie",
+     "sommario": "Robert Pattinson has landed the coveted role as the next 007, and his Dune Part 3 character was the perfect audition.",
+     "fonti": [
+      {
+       "nome": "The Direct",
+       "link": "https://thedirect.com/article/robert-pattinson-dune-3-character-denis-villeneuve-james-bond-movie",
+       "id": "91ebf32b8f87a25e"
+      }
+     ],
+     "data": 1796541399,
+     "arg": 0,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://images.thedirect.com/media/article_full/robert-pattinson-dune.jpg",
+       "fonte": "The Direct"
       }
      ]
     },
@@ -300,6 +322,28 @@
      ]
     },
     {
+     "id": "8c924b0cf0db41d6",
+     "titolo": "Are Deadpool & Wolverine X-Men in Doomsday? New Promo Reveals a 4th Mystery Team",
+     "link": "https://comicbook.com/movies/news/are-deadpool-wolverine-x-men-in-doomsday-new-promo-reveals-a-4th-mystery-team/",
+     "sommario": "Image Courtesy of Fox Given Wolverine’s obvious and long-standing relationship with the X-Men, many had suspected that both he and Deadpool would be on Team X-Men in…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/movies/news/are-deadpool-wolverine-x-men-in-doomsday-new-promo-reveals-a-4th-mystery-team/",
+       "id": "8c924b0cf0db41d6"
+      }
+     ],
+     "data": 1796493010,
+     "arg": 4,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/04/Deadpool-and-Wolverine.jpg?resize=2000,1125",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
      "id": "c76989b3d5484a8a",
      "titolo": "Madison Pettis’ Sci-Fi Horror Thriller Movie Hits Paramount+ Streaming Today",
      "link": "https://www.superherohype.com/movies/712605-madison-pettis-sci-fi-horror-thriller-paramount-plus",
@@ -317,6 +361,7 @@
       }
      ],
      "data": 1796482800,
+     "arg": 3,
      "testo": true,
      "img": [
       {
@@ -359,70 +404,74 @@
        "fonte": "SuperHeroHype"
       }
      ]
-    },
-    {
-     "id": "f44a153e70a70115",
-     "titolo": "‘Nobody Noticed’: Sebastian Stan Teases His Extreme Batman Part II Transformation",
-     "link": "https://www.comingsoon.net/movies/news/2238713-sebastian-stan-the-batman-part-2-role-physical-transformation-tease",
-     "sommario": "Sebastian Stan is shedding light on his extreme transformation for The Batman Part II. The post ‘Nobody Noticed’: Sebastian Stan Teases His Extreme Batman Part II…",
-     "fonti": [
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/movies/news/2238713-sebastian-stan-the-batman-part-2-role-physical-transformation-tease",
-       "id": "f44a153e70a70115"
-      },
-      {
-       "nome": "SuperHeroHype",
-       "link": "https://www.superherohype.com/news/712439-sebastian-stan-the-batman-part-2-role-physical-transformation-tease",
-       "id": "f4d73f676c12de99"
-      }
-     ],
-     "data": 1796422145,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2024/12/A-Different-Man-Gotham-Awards-Sebastian-Stan.jpg?resize=1200,630",
-       "fonte": "ComingSoon"
-      },
-      {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/06/sebastian-stan-a-different-man-still.jpg?w=1024",
-       "fonte": "SuperHeroHype"
-      }
-     ]
-    },
-    {
-     "id": "02f0f670699221a4",
-     "titolo": "Spider-Man 4’s New Post-Credits Scene Has MCU Fans Mad About Doctor Strange 3",
-     "link": "https://www.comingsoon.net/movies/news/2238681-spider-man-4-doctor-strange-3-dark-dimension-clea-story",
-     "sommario": "Spider-Man: Brand New Day's new post-credits scene linked it directly with Avengers: Doomsday The post Spider-Man 4’s New Post-Credits Scene Has MCU Fans Mad About…",
-     "fonti": [
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/movies/news/2238681-spider-man-4-doctor-strange-3-dark-dimension-clea-story",
-       "id": "02f0f670699221a4"
-      },
-      {
-       "nome": "SuperHeroHype",
-       "link": "https://www.superherohype.com/movies/712446-spider-man-4-doctor-strange-3-dark-dimension-clea-story",
-       "id": "e65b40f08c1d7e90"
-      }
-     ],
-     "data": 1796421890,
-     "arg": 0,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Brand-New-Day-End.jpg?resize=1200,630",
-       "fonte": "ComingSoon"
-      },
-      {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Brand-New-Day-End.jpg?w=1024",
-       "fonte": "SuperHeroHype"
-      }
-     ]
     }
    ],
    "resto": [
+    {
+     "id": "02c2c2196eecaf89",
+     "titolo": "10 Most Unwatchable Animated Disney Movies Of All Time, Ranked",
+     "link": "https://www.cbr.com/unwatchable-animated-disney-movies-list/",
+     "sommario": "Disney has produced some of the greatest animated movies of all time, but these 10 animated disasters are absolutely unwatchable today.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/unwatchable-animated-disney-movies-list/",
+       "id": "02c2c2196eecaf89"
+      }
+     ],
+     "data": 1796554812,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/03/asha-sings-in-disney-s-wish.jpeg",
+       "fonte": "CBR"
+      }
+     ]
+    },
+    {
+     "id": "4eb66dfd4add477c",
+     "titolo": "‘John Wick’ Meets ‘RRR’ in the Action-Packed Crime Thriller Officially Taking Over Streaming",
+     "link": "https://collider.com/dev-patel-monkey-man-streaming-peacock-december-2026/",
+     "sommario": "The critically acclaimed and considerably controversial film Monkey Man, directed by Dev Patel, is officially streaming on Peacock this month.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/dev-patel-monkey-man-streaming-peacock-december-2026/",
+       "id": "4eb66dfd4add477c"
+      }
+     ],
+     "data": 1796553612,
+     "arg": 3,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/monkey-man.jpg",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
+     "id": "21ef7a658cdcf991",
+     "titolo": "Mel Gibson’s Survival Thriller Officially Becomes a Streaming Juggernaut",
+     "link": "https://collider.com/mel-gibson-hunting-season-prime-video-nielsen-ratings-december-2026/",
+     "sommario": "Mel Gibson's 2025 survival thriller Hunting Season has become one of the most-watched movies on streaming, according to Nielsen's latest figures.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/mel-gibson-hunting-season-prime-video-nielsen-ratings-december-2026/",
+       "id": "21ef7a658cdcf991"
+      }
+     ],
+     "data": 1796552412,
+     "arg": 3,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/hunting-season-mel-gibson.jpg",
+       "fonte": "Collider"
+      }
+     ]
+    },
     {
      "id": "f8ffcf75c4c74c00",
      "titolo": "WB’s New Box-Office Misfire Officially Removed From More Than 2,000 Theaters",
@@ -466,28 +515,6 @@
      ]
     },
     {
-     "id": "c0c86add54567b9f",
-     "titolo": "Marvel’s Biggest Superhero May Not Be in Avengers: Doomsday, But Do They Really Need Him?",
-     "link": "https://comicbook.com/movies/feature/marvels-biggest-superhero-may-not-be-in-avengers-doomsday-but-do-they-really-need-him/",
-     "sommario": "Marvel Studios The Marvel Cinematic Universe has done a great job of turning some less famous heroes from the comics into some of the most popular around. When the MCU…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/movies/feature/marvels-biggest-superhero-may-not-be-in-avengers-doomsday-but-do-they-really-need-him/",
-       "id": "c0c86add54567b9f"
-      }
-     ],
-     "data": 1796548440,
-     "arg": 2,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/11/Avengers-Doomsday-Theories-True-or-False-Final-Trailer-Breakdown-.jpg?w=1056",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
      "id": "9d4d1fb372941b49",
      "titolo": "‘A Girl Unknown’ Wins Golden Hanoman at Jogja-Netpac Asian Film Festival, ‘Jani Be Good’ Takes Indonesian Screen Awards Best Film",
      "link": "https://variety.com/2026/film/festivals/girl-unknown-top-prize-jogja-netpac-asian-film-festival-1236967012/",
@@ -509,28 +536,6 @@
      ]
     },
     {
-     "id": "91ebf32b8f87a25e",
-     "titolo": "Robert Pattinson’s Dune 3 Character Perfectly Set Him up To Be Denis Villeneuve’s James Bond Movie",
-     "link": "https://thedirect.com/article/robert-pattinson-dune-3-character-denis-villeneuve-james-bond-movie",
-     "sommario": "Robert Pattinson has landed the coveted role as the next 007, and his Dune Part 3 character was the perfect audition.",
-     "fonti": [
-      {
-       "nome": "The Direct",
-       "link": "https://thedirect.com/article/robert-pattinson-dune-3-character-denis-villeneuve-james-bond-movie",
-       "id": "91ebf32b8f87a25e"
-      }
-     ],
-     "data": 1796541399,
-     "arg": 1,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://images.thedirect.com/media/article_full/robert-pattinson-dune.jpg",
-       "fonte": "The Direct"
-      }
-     ]
-    },
-    {
      "id": "66515edcc737b9b0",
      "titolo": "Marvel Studios' First-Ever Avengers vs. X-Men Rivalry Gets Set Up By Jean Grey's Spider-Man: Brand New Day Battle",
      "link": "https://thedirect.com/article/marvel-studios-avengers-x-men-rivalry-jean-grey-spider-man-brand-new-day-battle",
@@ -543,7 +548,7 @@
       }
      ],
      "data": 1796538979,
-     "arg": 0,
+     "arg": 1,
      "testo": false,
      "img": [
       {
@@ -663,53 +668,11 @@
       }
      ],
      "data": 1796532011,
-     "arg": 0,
+     "arg": 1,
      "testo": false,
      "img": [
       {
        "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/06/spiderman-no-way-home.jpg",
-       "fonte": "CBR"
-      }
-     ]
-    },
-    {
-     "id": "40adf8128c81c4b6",
-     "titolo": "10 Most Unwatchable Classic '70s Movies",
-     "link": "https://www.cbr.com/unwatchable-70s-movies-list/",
-     "sommario": "The 1970s remains one of cinema's most divisive eras, and some of its \"classic\" films are proof that time can render a picture unwatchable.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/unwatchable-70s-movies-list/",
-       "id": "40adf8128c81c4b6"
-      }
-     ],
-     "data": 1796530212,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/12/mcdmoon_ec044-cropped.jpg",
-       "fonte": "CBR"
-      }
-     ]
-    },
-    {
-     "id": "6be14c9c62a4688d",
-     "titolo": "Jesse Eisenberg Blasts 'Blowhard' Hollywood Co-Star for Fake Persona: 'He's Just the Worst'",
-     "link": "https://www.cbr.com/jesse-eisenberg-talks-blowhard-actor/",
-     "sommario": "Jesse Eisenberg says it's \"disgusting\" how Hollywood stars are nothing like their public image, with one co-star being the worst offender of all.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/jesse-eisenberg-talks-blowhard-actor/",
-       "id": "6be14c9c62a4688d"
-      }
-     ],
-     "data": 1796529314,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/11/jesse-eisenberg-in-now-you-see-me-now-you-dont.jpg",
        "fonte": "CBR"
       }
      ]
@@ -748,7 +711,7 @@
       }
      ],
      "data": 1796521500,
-     "arg": 1,
+     "arg": 0,
      "testo": false,
      "img": [
       {
@@ -960,7 +923,7 @@
       }
      ],
      "data": 1796505208,
-     "arg": 1,
+     "arg": 0,
      "testo": false,
      "img": [
       {
@@ -1124,7 +1087,7 @@
       }
      ],
      "data": 1796497877,
-     "arg": 3,
+     "arg": 4,
      "testo": false,
      "img": [
       {
@@ -1146,7 +1109,7 @@
       }
      ],
      "data": 1796497200,
-     "arg": 0,
+     "arg": 1,
      "testo": false,
      "img": [
       {
@@ -1214,28 +1177,6 @@
      ]
     },
     {
-     "id": "8c924b0cf0db41d6",
-     "titolo": "Are Deadpool & Wolverine X-Men in Doomsday? New Promo Reveals a 4th Mystery Team",
-     "link": "https://comicbook.com/movies/news/are-deadpool-wolverine-x-men-in-doomsday-new-promo-reveals-a-4th-mystery-team/",
-     "sommario": "Image Courtesy of Fox Given Wolverine’s obvious and long-standing relationship with the X-Men, many had suspected that both he and Deadpool would be on Team X-Men in…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/movies/news/are-deadpool-wolverine-x-men-in-doomsday-new-promo-reveals-a-4th-mystery-team/",
-       "id": "8c924b0cf0db41d6"
-      }
-     ],
-     "data": 1796493010,
-     "arg": 3,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/04/Deadpool-and-Wolverine.jpg?w=1056",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
      "id": "de3d783626caeaaf",
      "titolo": "Chris Hemsworth Spoils Multiple Avengers: Doomsday Secrets in Hilarious Avengers Promo",
      "link": "https://comicbook.com/movies/news/chris-hemsworth-spoils-multiple-avengers-doomsday-secrets-in-hilarious-avengers-promo/",
@@ -1291,32 +1232,11 @@
       }
      ],
      "data": 1796489523,
-     "arg": 3,
+     "arg": 4,
      "testo": false,
      "img": [
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/thor-doomsday.jpg?w=1056",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "bac77c01f6ad2a6f",
-     "titolo": "Critical Role Live-Action Movie Officially Announced, And It’s Bringing Exandria to the Big Screen",
-     "link": "https://comicbook.com/movies/news/critical-role-live-action-movie-officially-announced-and-its-bringing-exandria-to-the-big-screen/",
-     "sommario": "Image courtesy of Critical Role Alright, Critters, this one’s for you. The world of Exandria is expanding yet again, and this time it’s coming all the way to theaters.…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/movies/news/critical-role-live-action-movie-officially-announced-and-its-bringing-exandria-to-the-big-screen/",
-       "id": "bac77c01f6ad2a6f"
-      }
-     ],
-     "data": 1796489446,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2025/08/Critical-Role-Founding-Team.jpg?w=1056",
        "fonte": "ComicBook"
       }
      ]
@@ -1334,7 +1254,7 @@
       }
      ],
      "data": 1796488388,
-     "arg": 1,
+     "arg": 0,
      "testo": false,
      "img": [
       {
@@ -1629,7 +1549,7 @@
       }
      ],
      "data": 1796431890,
-     "arg": 1,
+     "arg": 0,
      "testo": false,
      "img": []
     },
@@ -1711,48 +1631,78 @@
        "fonte": "ComingSoon"
       }
      ]
-    },
-    {
-     "id": "7e1e0e31950f0b88",
-     "titolo": "Webtoon-Based Live-Action Series Nameless Lantern to Debut in 2027",
-     "link": "https://www.animenewsnetwork.com/news/2026-12-04/webtoon-based-live-action-series-nameless-lantern-to-debut-in-2027/.244467",
-     "sommario": "Actor Jong-hyeop Chae will star in series as king's second son who is known for his handsome appearance, abilities in both literary & martial arts",
-     "fonti": [
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-04/webtoon-based-live-action-series-nameless-lantern-to-debut-in-2027/.244467",
-       "id": "7e1e0e31950f0b88"
-      }
-     ],
-     "data": 1796422500,
-     "testo": false,
-     "img": []
     }
    ],
    "argomenti": [
     {
-     "nome": "Spider Man",
-     "quante": 6
-    },
-    {
      "nome": "James Bond",
      "quante": 5
+    },
+    {
+     "nome": "Spider Man",
+     "quante": 4
     },
     {
      "nome": "Avengers Doomsday",
      "quante": 4
     },
     {
+     "nome": "Thriller Streaming",
+     "quante": 3
+    },
+    {
      "nome": "Doomsday Team",
      "quante": 3
     }
    ],
-   "totale": 77
+   "totale": 73
   },
   {
    "slug": "serie-tv",
    "nome": "Serie TV",
    "top": [
+    {
+     "id": "1d4c0beb8a0b1c16",
+     "titolo": "‘In Waves’ Creator Reveals How One Promise Turned a Real-Life Love Story Into a Netflix Movie",
+     "link": "https://collider.com/netflix-in-waves-stephanie-hsu-will-sharpe/",
+     "sommario": "The team behind Netflix's stirring new animated film, In Waves, discusses the emotional impact of the story and the movie magic behind the scenes.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/netflix-in-waves-stephanie-hsu-will-sharpe/",
+       "id": "1d4c0beb8a0b1c16"
+      }
+     ],
+     "data": 1796554872,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/in-waves-will-sharpe-stephanie-hsu-2.jpg?w=1600&h=900&fit=crop",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
+     "id": "9d2537c0fbb3c415",
+     "titolo": "Dove Cameron Officially Joins Netflix’s Steamy ‘Yellowstone’ Replacement for Season 3",
+     "link": "https://collider.com/the-hunting-wives-season-3-cast-dove-cameron/",
+     "sommario": "Schmigadoon! star Dove Cameron joins Netflix's steamy thriller series The Hunting Wives for Season 3. Read on for more!",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/the-hunting-wives-season-3-cast-dove-cameron/",
+       "id": "9d2537c0fbb3c415"
+      }
+     ],
+     "data": 1796554812,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/netflix-logo.jpg?w=1600&h=900&fit=crop",
+       "fonte": "Collider"
+      }
+     ]
+    },
     {
      "id": "fc018a09f592d7e8",
      "titolo": "Heated Rivalry Seasons 2 & 3 Have \"Finished Filming\": Author Reid",
@@ -1814,40 +1764,6 @@
       },
       {
        "url": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-11.55.12-PM.jpeg",
-       "fonte": "Deadline"
-      }
-     ]
-    },
-    {
-     "id": "f52291366599834a",
-     "titolo": "Frisco King Sneak Peek: Sylvester Stallone's Dwight Gets Samuel L. Jackson's Russell Ready For Gangster Life In Texas — Watch",
-     "link": "https://www.tvline.com/2337085/sylvester-stallone-samuel-l-jackson-frisco-king-sneak-peek-paramount-plus/",
-     "sommario": "Samuel L. Jackson's Russell gets a Lone Star State makeover in newly released footage from the Tulsa King spin-off.",
-     "fonti": [
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2337085/sylvester-stallone-samuel-l-jackson-frisco-king-sneak-peek-paramount-plus/",
-       "id": "f52291366599834a"
-      },
-      {
-       "nome": "Deadline",
-       "link": "https://deadline.com/2026/12/frisco-king-samuel-l-jackson-sylvester-stallone-paramount-plus-1237241325/",
-       "id": "b371eb0df0fa00f4"
-      }
-     ],
-     "data": 1796515200,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.tvline.com/img/gallery/frisco-king-sneak-peek-sylvester-stallones-dwight-gets-samuel-l-jacksons-russell-ready-for-gangster-life-in-texas-watch/l-intro-1796481464.jpg",
-       "fonte": "TVLine"
-      },
-      {
-       "url": "https://www.tvline.com/img/gallery/frisco-king-sneak-peek-sylvester-stallones-dwight-gets-samuel-l-jacksons-russell-ready-for-gangster-life-in-texas-watch/intro-1796481464.jpg",
-       "fonte": "TVLine"
-      },
-      {
-       "url": "https://deadline.com/wp-content/uploads/2026/12/frisco-king-samuel-l-jackson-sylvester-stallone.jpg",
        "fonte": "Deadline"
       }
      ]
@@ -1922,36 +1838,6 @@
       {
        "url": "https://www.slashfilm.com/img/gallery/vought-rising-trailer-the-new-boys-spin-off-is-a-blast-from-the-past/intro-1796512172.jpg",
        "fonte": "SlashFilm"
-      }
-     ]
-    },
-    {
-     "id": "394d0eb12b6306eb",
-     "titolo": "Archie: Disney+ Casts 12 New Actors for Its Riverdale Meets The Walking Dead TV Show",
-     "link": "https://www.superherohype.com/tv/712553-archie-disney-casts-12-actors-riverdale-the-walking-dead-tv-show",
-     "sommario": "Riverdale is getting a much bigger cast for its upcoming zombie horror series. Disney+ has added 12 recurring cast members to Afterlife With Archie, expanding its…",
-     "fonti": [
-      {
-       "nome": "SuperHeroHype",
-       "link": "https://www.superherohype.com/tv/712553-archie-disney-casts-12-actors-riverdale-the-walking-dead-tv-show",
-       "id": "394d0eb12b6306eb"
-      },
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/tv/news/2238674-archie-disney-casts-12-actors-riverdale-the-walking-dead-tv-show",
-       "id": "4fdfc3db49e42b7c"
-      }
-     ],
-     "data": 1796422148,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Archie-Disney-Casts-12-New-Actors-for-Its-Riverdale-Meets-The-Walking-Dead-TV-Show.jpg?resize=1200,630",
-       "fonte": "SuperHeroHype"
-      },
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Archie-Disney-Casts-12-New-Actors-for-Its-Riverdale-Meets-The-Walking-Dead-TV-Show.jpg?w=1024",
-       "fonte": "ComingSoon"
       }
      ]
     }
@@ -2042,27 +1928,6 @@
      ]
     },
     {
-     "id": "9380e7831554e687",
-     "titolo": "Prime Video’s 4-Season Fantasy Series Makes ‘The Rings of Power’ Feel Small",
-     "link": "https://collider.com/prime-video-rings-of-power-fantasy-replacement-vox-machina/",
-     "sommario": "While Prime Video is pulling out all the stops for The Rings of Power, it already has a bonafide fantasy success in The Legend of Vox Machina.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/prime-video-rings-of-power-fantasy-replacement-vox-machina/",
-       "id": "9380e7831554e687"
-      }
-     ],
-     "data": 1796529852,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/rings-of-power-3x07-balrog-sauron.jpg?w=1600&h=900&fit=crop",
-       "fonte": "Collider"
-      }
-     ]
-    },
-    {
      "id": "e83f441814b453f6",
      "titolo": "Suge Knight Thinks ‘Tupac Tapes’ Interview Would Have Made Hip-Hop “Way Better Today” If Released In 1996",
      "link": "https://deadline.com/2026/12/suge-knight-tupac-tapes-interview-would-made-hip-hop-way-better-1237241792/",
@@ -2130,6 +1995,70 @@
      ]
     },
     {
+     "id": "007e34a4769aad55",
+     "titolo": "Amanda Seyfried Says She Turned Down Hosting ‘SNL’ ‘Quite a Bit of Times’ Because Live Television Is ‘One of My Biggest Fears’",
+     "link": "https://variety.com/2026/tv/news/amanda-seyfried-turned-down-hosting-snl-biggest-fears-1236966768/",
+     "sommario": "Amanda Seyfried will overcome one of her biggest fears when she makes her “Saturday Night Live” hosting debut Saturday. The actress recently admitted she’s turned down…",
+     "fonti": [
+      {
+       "nome": "Variety",
+       "link": "https://variety.com/2026/tv/news/amanda-seyfried-turned-down-hosting-snl-biggest-fears-1236966768/",
+       "id": "007e34a4769aad55"
+      },
+      {
+       "nome": "Deadline",
+       "link": "https://deadline.com/2026/12/amanda-seyfried-turned-down-snl-quite-bit-times-1237241757/",
+       "id": "aff2bab845b08b90"
+      }
+     ],
+     "data": 1796515994,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2304078472.jpg?w=1000&h=563&crop=1",
+       "fonte": "Variety"
+      },
+      {
+       "url": "https://deadline.com/wp-content/uploads/2026/12/NUP_212487_00002.jpg",
+       "fonte": "Deadline"
+      }
+     ]
+    },
+    {
+     "id": "f52291366599834a",
+     "titolo": "Frisco King Sneak Peek: Sylvester Stallone's Dwight Gets Samuel L. Jackson's Russell Ready For Gangster Life In Texas — Watch",
+     "link": "https://www.tvline.com/2337085/sylvester-stallone-samuel-l-jackson-frisco-king-sneak-peek-paramount-plus/",
+     "sommario": "Samuel L. Jackson's Russell gets a Lone Star State makeover in newly released footage from the Tulsa King spin-off.",
+     "fonti": [
+      {
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2337085/sylvester-stallone-samuel-l-jackson-frisco-king-sneak-peek-paramount-plus/",
+       "id": "f52291366599834a"
+      },
+      {
+       "nome": "Deadline",
+       "link": "https://deadline.com/2026/12/frisco-king-samuel-l-jackson-sylvester-stallone-paramount-plus-1237241325/",
+       "id": "b371eb0df0fa00f4"
+      }
+     ],
+     "data": 1796515200,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.tvline.com/img/gallery/frisco-king-sneak-peek-sylvester-stallones-dwight-gets-samuel-l-jacksons-russell-ready-for-gangster-life-in-texas-watch/l-intro-1796481464.jpg",
+       "fonte": "TVLine"
+      },
+      {
+       "url": "https://www.tvline.com/img/gallery/frisco-king-sneak-peek-sylvester-stallones-dwight-gets-samuel-l-jacksons-russell-ready-for-gangster-life-in-texas-watch/intro-1796481464.jpg",
+       "fonte": "TVLine"
+      },
+      {
+       "url": "https://deadline.com/wp-content/uploads/2026/12/frisco-king-samuel-l-jackson-sylvester-stallone.jpg",
+       "fonte": "Deadline"
+      }
+     ]
+    },
+    {
      "id": "c9242c622971e2c9",
      "titolo": "Marlyne Barrett, ‘Chicago Med’ Actress, Dies at 48",
      "link": "https://www.hollywoodreporter.com/tv/tv-news/marlyne-barrett-chicago-med-chicago-fire-the-wire-actress-1236770103/",
@@ -2154,39 +2083,30 @@
        "fonte": "Hollywood Reporter"
       }
      ]
-    },
-    {
-     "id": "975c5f41580f2088",
-     "titolo": "Harry Potter Fans Are Shocked by Dominic McLaughlin’s New Look Ahead of TV Show’s Premiere",
-     "link": "https://www.comingsoon.net/tv/news/2238753-harry-potter-fans-shocked-dominic-mclaughlin-photo-age-older",
-     "sommario": "Dominic McLaughlin's latest look has left Harry Potter fans shocked. The post Harry Potter Fans Are Shocked by Dominic McLaughlin’s New Look Ahead of TV Show’s Premiere…",
-     "fonti": [
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/tv/news/2238753-harry-potter-fans-shocked-dominic-mclaughlin-photo-age-older",
-       "id": "975c5f41580f2088"
-      },
-      {
-       "nome": "SuperHeroHype",
-       "link": "https://www.superherohype.com/news/712508-harry-potter-fans-shocked-dominic-mclaughlin-photo-age-older",
-       "id": "2157e8457819a822"
-      }
-     ],
-     "data": 1796423801,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Deepesh-personal-1200-_-675-2026-12-01T222257.846.png?resize=1200,630",
-       "fonte": "ComingSoon"
-      },
-      {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Deepesh-personal-1200-_-675-2026-12-01T222257.846.png?w=1024",
-       "fonte": "SuperHeroHype"
-      }
-     ]
     }
    ],
    "resto": [
+    {
+     "id": "4fe8c24788a288c2",
+     "titolo": "Kevin Costner's 'Violent & Gritty' 3-Part Western Is Becoming a Modern Classic",
+     "link": "https://www.cbr.com/kevin-costner-hatfield-and-mccoys-modern-western-classic/",
+     "sommario": "The History Channel's Hatfields & McCoys is a gritty Western miniseries starring Kevin Costner and Bill Paxton that unpacks an iconic American feud.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/kevin-costner-hatfield-and-mccoys-modern-western-classic/",
+       "id": "4fe8c24788a288c2"
+      }
+     ],
+     "data": 1796554812,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/kevin-costner-smokes-a-pipe-as-william-anderson-devil-anse-hatfield-in-hatfield-and-mccoys.jpg",
+       "fonte": "CBR"
+      }
+     ]
+    },
     {
      "id": "333f7cc255e0a3f2",
      "titolo": "5 ’90s Shows You Forgot Had Christmas Episodes, One Show Actually Had Sixteen",
@@ -2251,48 +2171,6 @@
      ]
     },
     {
-     "id": "975a0819d689c940",
-     "titolo": "All 39 Episodes Of HBO's Best Show Since Game Of Thrones Deliver An Acting Masterclass",
-     "link": "https://screenrant.com/succession-hbo-acting-masterclass/",
-     "sommario": "An unforgiving family dramedy driven by magnetic performances that make every terrible choice riveting, HBO's best show in years is unmissable.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/succession-hbo-acting-masterclass/",
-       "id": "975a0819d689c940"
-      }
-     ],
-     "data": 1796540599,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/alexander-skarsgard-in-succession-season-4.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
-     "id": "d077bd43663932c3",
-     "titolo": "Prime Video's 100-Episode Space Sci-Fi Epic Delivers A Masterclass In Adventure & Worldbuilding",
-     "link": "https://screenrant.com/prime-video-stargate-atlantis-100-episode-space-sci-fi-adventure-worldbuilding/",
-     "sommario": "Stargate Atlantis brings 100 binge-worthy episodes of space exploration, Ancient technology, and battles with the Wraith to watch on Prime Video.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/prime-video-stargate-atlantis-100-episode-space-sci-fi-adventure-worldbuilding/",
-       "id": "d077bd43663932c3"
-      }
-     ],
-     "data": 1796539518,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/jason-momoa-in-stargate-atlantis.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
      "id": "900a359cdd9f1e2d",
      "titolo": "ICG Publicists Awards Nominations: ‘East of Eden,’ ‘Cupertino’ Among Contenders for Best TV Publicity Campaign",
      "link": "https://www.hollywoodreporter.com/news/general-news/icg-publicists-awards-nominations-2027-1236769018/",
@@ -2307,27 +2185,6 @@
      "data": 1796533656,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "aa3a0063d2edf2e8",
-     "titolo": "6 Upcoming HBO Thriller Series, Ranked by Hype",
-     "link": "https://collider.com/upcoming-hbo-thriller-shows-ranked-hype/",
-     "sommario": "New seasons of Dune: Prophecy, Task, The Last of Us, and more make up our list of the most-anticipated HBO thriller shows.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/upcoming-hbo-thriller-shows-ranked-hype/",
-       "id": "aa3a0063d2edf2e8"
-      }
-     ],
-     "data": 1796531952,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/the-white-lotus-murray-bartlett.jpg",
-       "fonte": "Collider"
-      }
-     ]
     },
     {
      "id": "5d9a3044382d991a",
@@ -2591,36 +2448,6 @@
      "data": 1796516960,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "007e34a4769aad55",
-     "titolo": "Amanda Seyfried Says She Turned Down Hosting ‘SNL’ ‘Quite a Bit of Times’ Because Live Television Is ‘One of My Biggest Fears’",
-     "link": "https://variety.com/2026/tv/news/amanda-seyfried-turned-down-hosting-snl-biggest-fears-1236966768/",
-     "sommario": "Amanda Seyfried will overcome one of her biggest fears when she makes her “Saturday Night Live” hosting debut Saturday. The actress recently admitted she’s turned down…",
-     "fonti": [
-      {
-       "nome": "Variety",
-       "link": "https://variety.com/2026/tv/news/amanda-seyfried-turned-down-hosting-snl-biggest-fears-1236966768/",
-       "id": "007e34a4769aad55"
-      },
-      {
-       "nome": "Deadline",
-       "link": "https://deadline.com/2026/12/amanda-seyfried-turned-down-snl-quite-bit-times-1237241757/",
-       "id": "aff2bab845b08b90"
-      }
-     ],
-     "data": 1796515994,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2304078472.jpg",
-       "fonte": "Variety"
-      },
-      {
-       "url": "https://deadline.com/wp-content/uploads/2026/12/NUP_212487_00002.jpg",
-       "fonte": "Deadline"
-      }
-     ]
     },
     {
      "id": "4ea6d5db7fa8219f",
@@ -3252,73 +3079,10 @@
        "fonte": "PC Gamer"
       }
      ]
-    },
-    {
-     "id": "d082d072602eb70c",
-     "titolo": "Elisabeth Moss Finds Her Next Big TV Show After The Handmaid’s Tale & The Testaments Role",
-     "link": "https://www.comingsoon.net/tv/news/2238653-elisabeth-moss-next-big-tv-show-handmaids-tale-testaments",
-     "sommario": "Elizabeth Moss is adding another leading role to her growing list of television projects. The upcoming series follows her work in major TV dramas, including The…",
-     "fonti": [
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/tv/news/2238653-elisabeth-moss-next-big-tv-show-handmaids-tale-testaments",
-       "id": "d082d072602eb70c"
-      }
-     ],
-     "data": 1796424204,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Deepesh-personal-1200-_-675-2026-12-05T035810.936-1.png?w=1024",
-       "fonte": "ComingSoon"
-      }
-     ]
-    },
-    {
-     "id": "aff02ce5eda46762",
-     "titolo": "Scream’s Courteney Cox Goes From Ghostface’s Target to Real-Life Killer in New Netflix Show",
-     "link": "https://www.comingsoon.net/tv/news/2238719-courteney-cox-dorothea-puente-netflix-series",
-     "sommario": "Courteney Cox is taking on a very different role from Gale Weathers in the Scream franchise. The actress will play real-life serial killer Dorothea Puente in Netflix‘s…",
-     "fonti": [
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/tv/news/2238719-courteney-cox-dorothea-puente-netflix-series",
-       "id": "aff02ce5eda46762"
-      }
-     ],
-     "data": 1796422804,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Courteney-Cox-Dorothea-Puente.jpg?w=1024",
-       "fonte": "ComingSoon"
-      }
-     ]
-    },
-    {
-     "id": "290083b35c062cfa",
-     "titolo": "Alan Ritchson Recalls the American Idol Audition That Ruined One Song for Him",
-     "link": "https://www.comingsoon.net/tv/news/2238704-alan-ritchson-american-idol-audition-song",
-     "sommario": "Before making a name for himself as Jack Reacher, Alan Ritchson also pursued a career in music. Few fans may know that he auditioned for American Idol in 2004 and…",
-     "fonti": [
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/tv/news/2238704-alan-ritchson-american-idol-audition-song",
-       "id": "290083b35c062cfa"
-      }
-     ],
-     "data": 1796422575,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Deepesh-personal-1200-_-675-2026-12-05T033602.223.png?w=1024",
-       "fonte": "ComingSoon"
-      }
-     ]
     }
    ],
    "argomenti": [],
-   "totale": 70
+   "totale": 64
   },
   {
    "slug": "fumetti",
@@ -3432,24 +3196,23 @@
    ],
    "altre": [
     {
-     "id": "dda40bb9b00f475b",
-     "titolo": "11 Classic 'Calvin and Hobbes' Christmas Comics That Still Capture the Magic of the Holidays",
-     "link": "https://www.polygon.com/calvin-and-hobbes-best-christmas-comics/",
-     "sommario": "Here is a collection of all 11 Calvin and Hobbes comics which ran on Christmas Day",
+     "id": "3c44e62c8dacd326",
+     "titolo": "10 Thought-Provoking Far Side Comics That'll Make You Rethink Human Civilization",
+     "link": "https://www.cbr.com/best-thought-provoking-far-side-comics/",
+     "sommario": "Gary Larson's The Far Side comic strip has been making readers laugh for decades, often making them question everything about life itself",
      "fonti": [
       {
-       "nome": "Polygon",
-       "link": "https://www.polygon.com/calvin-and-hobbes-best-christmas-comics/",
-       "id": "dda40bb9b00f475b"
+       "nome": "CBR",
+       "link": "https://www.cbr.com/best-thought-provoking-far-side-comics/",
+       "id": "3c44e62c8dacd326"
       }
      ],
-     "data": 1796551217,
-     "arg": 0,
+     "data": 1796554812,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-02-at-1-13-53-pm.jpg?w=1200&h=675&fit=crop",
-       "fonte": "Polygon"
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/03/10-thought-provoking-far-side-comics-that-ll-make-you-rethink-human-civilization.jpg?w=1600&h=900&fit=crop",
+       "fonte": "CBR"
       }
      ]
     },
@@ -3645,6 +3408,28 @@
    ],
    "resto": [
     {
+     "id": "dda40bb9b00f475b",
+     "titolo": "11 Classic 'Calvin and Hobbes' Christmas Comics That Still Capture the Magic of the Holidays",
+     "link": "https://www.polygon.com/calvin-and-hobbes-best-christmas-comics/",
+     "sommario": "Here is a collection of all 11 Calvin and Hobbes comics which ran on Christmas Day",
+     "fonti": [
+      {
+       "nome": "Polygon",
+       "link": "https://www.polygon.com/calvin-and-hobbes-best-christmas-comics/",
+       "id": "dda40bb9b00f475b"
+      }
+     ],
+     "data": 1796551217,
+     "arg": 0,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-02-at-1-13-53-pm.jpg",
+       "fonte": "Polygon"
+      }
+     ]
+    },
+    {
      "id": "418e740d16db47c7",
      "titolo": "Calvin and Hobbes' Best Babysitter Quote Is Still Among the Funniest in Comic Strip History",
      "link": "https://www.polygon.com/calvin-and-hobbes-best-rosalyn-quote-babysitter/",
@@ -3685,27 +3470,6 @@
       {
        "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/11/10-smartest-calvin-and-hobbes-comic-strips-ranked.jpg",
        "fonte": "CBR"
-      }
-     ]
-    },
-    {
-     "id": "27cde70eebea2183",
-     "titolo": "9 Great Books Recommended by Ursula K. Le Guin",
-     "link": "https://collider.com/best-books-recommended-by-ursula-k-le-guin/",
-     "sommario": "Ursula K. Le Guin was passionate about all forms of literature, recommending iconic classics like Jane Eyre and modern gems like The Name of the Wind.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/best-books-recommended-by-ursula-k-le-guin/",
-       "id": "27cde70eebea2183"
-      }
-     ],
-     "data": 1796530872,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/man-with-sword-in-cover-of-the-shadow-of-the-torturer-from-the-book-of-the-new-sun.jpg",
-       "fonte": "Collider"
       }
      ]
     }
@@ -3898,6 +3662,27 @@
    ],
    "altre": [
     {
+     "id": "53911459ca64248b",
+     "titolo": "Xbox Game Pass Adds Another Day-One Game For Free On December 9",
+     "link": "https://screenrant.com/xbox-game-pass-day-one-game-no-ghosts-grand/",
+     "sommario": "Xbox Game Pass has already received quite a few day-one releases this month, but it’s getting yet another day-one game for free on December 9.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/xbox-game-pass-day-one-game-no-ghosts-grand/",
+       "id": "53911459ca64248b"
+      }
+     ],
+     "data": 1796551218,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/xbox-game-pass-day-one-game-no-ghosts-grand.jpg?w=1600&h=900&fit=crop",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
      "id": "ba078fc8f3690ff5",
      "titolo": "Mouse: P.I. For Hire Unveils 'The Invincible Trio' DLC, Out February 2027",
      "link": "https://www.nintendolife.com/news/2026/12/mouse-p-i-for-hire-unveils-the-invincible-trio-dlc-out-february-2027",
@@ -3919,27 +3704,6 @@
       {
        "url": "https://images.nintendolife.com/2b11b4f6c67cd/small.jpg",
        "fonte": "Nintendo Life"
-      }
-     ]
-    },
-    {
-     "id": "3138cf27f42f0ec2",
-     "titolo": "Anya Taylor-Joy’s Action-Adventure Blockbuster 'Super Mario Galaxy' Officially Conquers Netflix",
-     "link": "https://collider.com/anya-taylor-joy-super-mario-galaxy-netflix-number-one-december-2026/",
-     "sommario": "The video game movie renaissance was confirmed by Anya Taylor-Joy's Super Mario Galaxy, which debuted on Netflix as the platform's #1 movie.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/anya-taylor-joy-super-mario-galaxy-netflix-number-one-december-2026/",
-       "id": "3138cf27f42f0ec2"
-      }
-     ],
-     "data": 1796532132,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/anya-taylor-joy.jpg?w=1600&h=900&fit=crop",
-       "fonte": "Collider"
       }
      ]
     },
@@ -4130,23 +3894,86 @@
    ],
    "resto": [
     {
-     "id": "53911459ca64248b",
-     "titolo": "Xbox Game Pass Adds Another Day-One Game For Free On December 9",
-     "link": "https://screenrant.com/xbox-game-pass-day-one-game-no-ghosts-grand/",
-     "sommario": "Xbox Game Pass has already received quite a few day-one releases this month, but it’s getting yet another day-one game for free on December 9.",
+     "id": "24066094239ba6ad",
+     "titolo": "Transformers: Danger At Dinobot Island Is Out Now",
+     "link": "https://screenrant.com/transformers-rpg-danger-dinobot-island-play-now/",
+     "sommario": "We might be waiting a while for the next Transformers movie, but there are other adaptations that continue to keep the franchise alive.",
      "fonti": [
       {
        "nome": "ScreenRant",
-       "link": "https://screenrant.com/xbox-game-pass-day-one-game-no-ghosts-grand/",
-       "id": "53911459ca64248b"
+       "link": "https://screenrant.com/transformers-rpg-danger-dinobot-island-play-now/",
+       "id": "24066094239ba6ad"
       }
      ],
-     "data": 1796551218,
+     "data": 1796554818,
      "testo": false,
      "img": [
       {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/xbox-game-pass-day-one-game-no-ghosts-grand.jpg",
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/grimlock-transformers.jpg",
        "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "febabb3a9f5c91f9",
+     "titolo": "What is the Best Truck in GTA 6? How to Get The Vapid Truth & Justice Caracara & Where to Find It",
+     "link": "https://comicbook.com/gaming/feature/what-is-the-best-truck-in-gta-6-how-to-get-the-vapid-truth-justice-caracara-where-to-find-it/",
+     "sommario": "Courtesy of Rockstar Games Players in Grand Theft Auto 6 can argue about what their favorite car is, but when it comes to trucks, the Vapid Truth & Justice Caracara is…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/gaming/feature/what-is-the-best-truck-in-gta-6-how-to-get-the-vapid-truth-justice-caracara-where-to-find-it/",
+       "id": "febabb3a9f5c91f9"
+      }
+     ],
+     "data": 1796553600,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/GTA-6-Truth-and-Justice-Caracara-truck-vehicle.jpg?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "aa93af8d5e01f72f",
+     "titolo": "The Legend Of Zelda: Hero Of Time Is The Perfect 40th Anniversary Release",
+     "link": "https://screenrant.com/legend-of-zelda-hero-of-time-40th-anniversary-release/",
+     "sommario": "The Hero of Time is one of the most iconic forms of Link that we have seen, and a new release celebrates that further.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/legend-of-zelda-hero-of-time-40th-anniversary-release/",
+       "id": "aa93af8d5e01f72f"
+      }
+     ],
+     "data": 1796553019,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/link-master-sword-ocarina-of-time-remake.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "61f4ac23c6df71ab",
+     "titolo": "Poll: Which 999: Nine Hours, Nine Persons, Nine Doors Box Art Is The Best?",
+     "link": "https://www.nintendolife.com/features/poll-which-999-nine-hours-nine-persons-nine-doors-box-art-is-the-best",
+     "sommario": "By the Nine! Welcome, folks, to another edition of Box Art Brawl ! Last time, we looked at Kirby: Canvas Curse for the DS, with North America and Europe teaming up to…",
+     "fonti": [
+      {
+       "nome": "Nintendo Life",
+       "link": "https://www.nintendolife.com/features/poll-which-999-nine-hours-nine-persons-nine-doors-box-art-is-the-best",
+       "id": "61f4ac23c6df71ab"
+      }
+     ],
+     "data": 1796551200,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://images.nintendolife.com/8cbc6da5de7bd/small.jpg",
+       "fonte": "Nintendo Life"
       }
      ]
     },
@@ -4209,27 +4036,6 @@
      ]
     },
     {
-     "id": "0f736a810a7baf1d",
-     "titolo": "Ghost In The Shell Official RPG Releasing May 2027",
-     "link": "https://screenrant.com/ghost-in-the-shell-official-rpg-releasing-may-2027/",
-     "sommario": "While the recent anime adaptation of Ghost In The Shell just wrapped up, the series is returning for more action in May 2027.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/ghost-in-the-shell-official-rpg-releasing-may-2027/",
-       "id": "0f736a810a7baf1d"
-      }
-     ],
-     "data": 1796540418,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/03/ghost-in-26.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
      "id": "715d9f097d3c69ce",
      "titolo": "Digimon Story: Time Stranger, Resident Evil Requiem, More Games Win 2026 PlayStation Partner Awards",
      "link": "https://www.animenewsnetwork.com/news/2026-12-06/digimon-story-time-stranger-resident-evil-requiem-more-games-win-2026-playstation-partner-awards/.244509",
@@ -4262,27 +4068,6 @@
      "img": [
       {
        "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/04/gg3wuqww0aazdip.jpg",
-       "fonte": "CBR"
-      }
-     ]
-    },
-    {
-     "id": "a42015f4a60dec8c",
-     "titolo": "10 Hardest Arcade Games of All Time, Ranked",
-     "link": "https://www.cbr.com/hardest-arcade-games-of-all-time-ranked-list/",
-     "sommario": "Arcade games like Sinistar were famous for their difficulty.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/hardest-arcade-games-of-all-time-ranked-list/",
-       "id": "a42015f4a60dec8c"
-      }
-     ],
-     "data": 1796528711,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/sinistar-logo.jpg",
        "fonte": "CBR"
       }
      ]
@@ -4348,28 +4133,6 @@
       {
        "url": "https://images.nintendolife.com/2991eb0c5ab9c/small.jpg",
        "fonte": "Nintendo Life"
-      }
-     ]
-    },
-    {
-     "id": "cd301236154d5676",
-     "titolo": "All new map and weapon loot pool changes in Fortnite Infinite Season 1",
-     "link": "https://www.polygon.com/fortnite-infinite-season-1-map-weapons-loot-pool-poi/",
-     "sommario": "Here's a rundown of everything new in Fortnite Infinite Season 1, from POIs to the weapon loot pool.",
-     "fonti": [
-      {
-       "nome": "Polygon",
-       "link": "https://www.polygon.com/fortnite-infinite-season-1-map-weapons-loot-pool-poi/",
-       "id": "cd301236154d5676"
-      }
-     ],
-     "data": 1796519097,
-     "arg": 0,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hyzpcdhbkaep8qj.jpg",
-       "fonte": "Polygon"
       }
      ]
     },
@@ -5681,103 +5444,19 @@
        "fonte": "Kotaku"
       }
      ]
-    },
-    {
-     "id": "3adfc8e6cda8fedb",
-     "titolo": "Crusader Kings 3 Game Director Used AI To Write Silk And Silver DLC Content And It Turned Out Badly",
-     "link": "https://kotaku.com/crusader-kings-3-game-director-used-ai-to-write-silk-and-silver-dlc-content-and-it-turned-out-badly-2001004250",
-     "sommario": "'A portion of the events have writing that is significantly below our quality standards'",
-     "fonti": [
-      {
-       "nome": "Kotaku",
-       "link": "https://kotaku.com/crusader-kings-3-game-director-used-ai-to-write-silk-and-silver-dlc-content-and-it-turned-out-badly-2001004250",
-       "id": "3adfc8e6cda8fedb"
-      }
-     ],
-     "data": 1796425221,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://kotaku.com/app/uploads/2021/08/2ffa4c8330047f4325d1c492631ba02d.jpg",
-       "fonte": "Kotaku"
-      }
-     ]
-    },
-    {
-     "id": "13d4f1498b37ebf4",
-     "titolo": "Diablo 4 players are tracking the season 16 changes Blizzard didn't mention",
-     "link": "https://www.gamesradar.com/games/diablo/diablo-4-players-are-tracking-the-season-16-changes-blizzard-didnt-mention-like-mythics-dropping-way-more-consistently/",
-     "sommario": "Watch out for the Butcher the next time you're running the Pit",
-     "fonti": [
-      {
-       "nome": "GamesRadar",
-       "link": "https://www.gamesradar.com/games/diablo/diablo-4-players-are-tracking-the-season-16-changes-blizzard-didnt-mention-like-mythics-dropping-way-more-consistently/",
-       "id": "13d4f1498b37ebf4"
-      }
-     ],
-     "data": 1796423475,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/6gs9xWpbm99UuooztWNErh-1920-80.jpg",
-       "fonte": "GamesRadar"
-      }
-     ]
-    },
-    {
-     "id": "4cb4c93fbc5bdeb7",
-     "titolo": "Square Enix hears your demands for more classic JRPGs: \"I see the many expectations\"",
-     "link": "https://www.gamesradar.com/games/jrpg/square-enix-hears-your-demands-for-more-classic-jrpgs-i-see-the-many-expectations-that-people-have-been-voicing/",
-     "sommario": "\"Octopath Traveler 3 reveal will literally make me cry,\" says one fan",
-     "fonti": [
-      {
-       "nome": "GamesRadar",
-       "link": "https://www.gamesradar.com/games/jrpg/square-enix-hears-your-demands-for-more-classic-jrpgs-i-see-the-many-expectations-that-people-have-been-voicing/",
-       "id": "4cb4c93fbc5bdeb7"
-      }
-     ],
-     "data": 1796422465,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/gBmNXst3wRMVoj4ar5nCLJ-1920-80.jpg",
-       "fonte": "GamesRadar"
-      }
-     ]
-    },
-    {
-     "id": "a9f0793214cd568f",
-     "titolo": "PUBG creator's studio quietly filed for bankruptcy and ceased operations in August",
-     "link": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/",
-     "sommario": "A government filing says PlayerUnknown Productions had been looking for new financial backers since early 2025, but had come up empty.",
-     "fonti": [
-      {
-       "nome": "PC Gamer",
-       "link": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/",
-       "id": "a9f0793214cd568f"
-      }
-     ],
-     "data": 1796422406,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg",
-       "fonte": "PC Gamer"
-      }
-     ]
     }
    ],
    "argomenti": [
     {
      "nome": "Fortnite Infinite",
-     "quante": 8
+     "quante": 7
     },
     {
      "nome": "Power Rangers",
      "quante": 3
     }
    ],
-   "totale": 95
+   "totale": 91
   },
   {
    "slug": "anime-manga",
@@ -5921,6 +5600,31 @@
     }
    ],
    "altre": [
+    {
+     "id": "39c2f72d1574603d",
+     "titolo": "The Guy She Was Interested In Wasn't a Guy at All Anime Releases Main Trailer",
+     "link": "https://crunchyroll.com/news/latest/2026/12/6/the-guy-she-was-interested-in-wasnt-a-guy-at-all-anime-main-trailer",
+     "sommario": "Crunchyroll will stream the series when it premieres next year",
+     "fonti": [
+      {
+       "nome": "Crunchyroll News",
+       "link": "https://crunchyroll.com/news/latest/2026/12/6/the-guy-she-was-interested-in-wasnt-a-guy-at-all-anime-main-trailer",
+       "id": "39c2f72d1574603d"
+      }
+     ],
+     "data": 1796554080,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
+       "fonte": "Crunchyroll News"
+      },
+      {
+       "url": "https://a.storyblok.com/f/178900/960x540/379cbdbc6d/the-guy-she-was-interested-in-wasnt-a-guy-at-all.jpg",
+       "fonte": "Crunchyroll News"
+      }
+     ]
+    },
     {
      "id": "9cb6fa156dd4f55e",
      "titolo": "Animal Crossing Meets Persona in New '90s-Inspired Adventure Game Coming January 2027",
@@ -6115,31 +5819,25 @@
        "fonte": "ComicBook"
       }
      ]
-    },
-    {
-     "id": "64267e37c78cd4ce",
-     "titolo": "Dragon Ball’s Evil Saiyan Is the Key to the Next Ultra Transformation",
-     "link": "https://comicbook.com/anime/feature/dragon-balls-evil-saiyan-is-the-key-to-the-next-ultra-transformation/",
-     "sommario": "Image Courtesy of Toei Animation Canon characters got first dibs on the ultra transformations, but it’s time to add the first ultra transformation to a non-canon…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/anime/feature/dragon-balls-evil-saiyan-is-the-key-to-the-next-ultra-transformation/",
-       "id": "64267e37c78cd4ce"
-      }
-     ],
-     "data": 1796492400,
-     "arg": 0,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2025/11/Dragon-Ball-Cumber.jpeg?resize=2000,1125",
-       "fonte": "ComicBook"
-      }
-     ]
     }
    ],
    "resto": [
+    {
+     "id": "e8fb633c6c53e733",
+     "titolo": "Hollywood Reporter: Ichi the Killer Has AI-Animated Adaptation in Development",
+     "link": "https://www.animenewsnetwork.com/news/2026-12-06/hollywood-reporter-ichi-the-killer-has-ai-animated-adaptation-in-development/.244505",
+     "sommario": "Staff plan to use AI tools at every step of production",
+     "fonti": [
+      {
+       "nome": "Anime News Network",
+       "link": "https://www.animenewsnetwork.com/news/2026-12-06/hollywood-reporter-ichi-the-killer-has-ai-animated-adaptation-in-development/.244505",
+       "id": "e8fb633c6c53e733"
+      }
+     ],
+     "data": 1796552100,
+     "testo": false,
+     "img": []
+    },
     {
      "id": "a634f3f6ac5ede55",
      "titolo": "Kemono Jihen Manga Ends in 2 Chapters",
@@ -6231,6 +5929,28 @@
      "img": [
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/11/Seraph-of-the-End-Shonen-Jump-Manga-Logo.jpg?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "64267e37c78cd4ce",
+     "titolo": "Dragon Ball’s Evil Saiyan Is the Key to the Next Ultra Transformation",
+     "link": "https://comicbook.com/anime/feature/dragon-balls-evil-saiyan-is-the-key-to-the-next-ultra-transformation/",
+     "sommario": "Image Courtesy of Toei Animation Canon characters got first dibs on the ultra transformations, but it’s time to add the first ultra transformation to a non-canon…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/anime/feature/dragon-balls-evil-saiyan-is-the-key-to-the-next-ultra-transformation/",
+       "id": "64267e37c78cd4ce"
+      }
+     ],
+     "data": 1796492400,
+     "arg": 0,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2025/11/Dragon-Ball-Cumber.jpeg?w=1056",
        "fonte": "ComicBook"
       }
      ]
@@ -6422,7 +6142,7 @@
      "quante": 3
     }
    ],
-   "totale": 30
+   "totale": 32
   },
   {
    "slug": "tecnologia",
@@ -7525,94 +7245,10 @@
        "fonte": "The Verge"
       }
      ]
-    },
-    {
-     "id": "5cb6c03e01549b71",
-     "titolo": "9to5Mac Daily: December 4, 2026 – Apple’s agentic plans, more",
-     "link": "https://9to5mac.com/2026/12/04/daily-december-4-2026/",
-     "sommario": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/04/daily-december-4-2026/",
-       "id": "5cb6c03e01549b71"
-      }
-     ],
-     "data": 1796425119,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&strip=all&w=1600",
-       "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
-     "id": "e288ead76589abb1",
-     "titolo": "AppleCare+ for Mac gets multiple price hikes, but some plans are getting cheaper",
-     "link": "https://9to5mac.com/2026/12/04/applecare-for-mac-gets-multiple-price-hikes-but-some-plans-are-getting-cheaper/",
-     "sommario": "Apple has revised its AppleCare+ pricing for several Mac models, with monthly and annual plans seeing price increases of up to $5, while several fixed-term plans are now…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/04/applecare-for-mac-gets-multiple-price-hikes-but-some-plans-are-getting-cheaper/",
-       "id": "e288ead76589abb1"
-      }
-     ],
-     "data": 1796424899,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/m6-mac-mini-lifestyle.jpg?quality=82&strip=all&w=1600",
-       "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
-     "id": "b1dfc84a95238f35",
-     "titolo": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-     "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
-     "sommario": "Large companies must offer a real person within 15 minutes or schedule a call.",
-     "fonti": [
-      {
-       "nome": "Ars Technica",
-       "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
-       "id": "b1dfc84a95238f35"
-      }
-     ],
-     "data": 1796424723,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg",
-       "fonte": "Ars Technica"
-      }
-     ]
-    },
-    {
-     "id": "ffe471c205ef6283",
-     "titolo": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
-     "link": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
-     "sommario": "LA used 100+ people and 2 helicopters in search for man.",
-     "fonti": [
-      {
-       "nome": "Ars Technica",
-       "link": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
-       "id": "ffe471c205ef6283"
-      }
-     ],
-     "data": 1796422455,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/influencer-la-river-1152x648-1796422261.jpg",
-       "fonte": "Ars Technica"
-      }
-     ]
     }
    ],
    "argomenti": [],
-   "totale": 55
+   "totale": 51
   },
   {
    "slug": "giochi-da-tavolo",
@@ -7714,7 +7350,7 @@
   },
   {
    "nome": "The Direct",
-   "voci": 17,
+   "voci": 16,
    "errore": null
   },
   {
@@ -7749,12 +7385,12 @@
   },
   {
    "nome": "SuperHeroHype",
-   "voci": 8,
+   "voci": 4,
    "errore": null
   },
   {
    "nome": "ComingSoon",
-   "voci": 18,
+   "voci": 11,
    "errore": null
   },
   {
@@ -7789,12 +7425,12 @@
   },
   {
    "nome": "IGN",
-   "voci": 13,
+   "voci": 11,
    "errore": null
   },
   {
    "nome": "GamesRadar",
-   "voci": 12,
+   "voci": 10,
    "errore": null
   },
   {
@@ -7824,12 +7460,12 @@
   },
   {
    "nome": "PC Gamer",
-   "voci": 15,
+   "voci": 14,
    "errore": null
   },
   {
    "nome": "Nintendo Life",
-   "voci": 9,
+   "voci": 10,
    "errore": null
   },
   {
@@ -7839,7 +7475,7 @@
   },
   {
    "nome": "Kotaku",
-   "voci": 6,
+   "voci": 5,
    "errore": null
   },
   {
@@ -7849,7 +7485,7 @@
   },
   {
    "nome": "Crunchyroll News",
-   "voci": 10,
+   "voci": 11,
    "errore": null
   },
   {
@@ -7864,7 +7500,7 @@
   },
   {
    "nome": "Ars Technica",
-   "voci": 4,
+   "voci": 2,
    "errore": null
   },
   {
@@ -7874,7 +7510,7 @@
   },
   {
    "nome": "9to5Mac",
-   "voci": 11,
+   "voci": 9,
    "errore": null
   },
   {
