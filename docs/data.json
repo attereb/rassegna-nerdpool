@@ -1,16 +1,21 @@
 {
- "aggiornato": 1796634073,
+ "aggiornato": 1796637670,
  "sezioni": [
   {
    "slug": "film",
    "nome": "Film",
    "top": [
     {
-     "id": "a57a3cef7b8e945a",
-     "titolo": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero",
-     "link": "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero",
-     "sommario": "The first trailer for Spider-Man: Beyond the Spider-Verse has arrived, and instead of focusing on the film's sprawling multiverse of Spider-Men, it's more interested in…",
+     "id": "8be32fbfee5f7e23",
+     "titolo": "Spider-Man: Beyond the Spider-Verse – Official Trailer Plus 4 Images",
+     "link": "https://bleedingcool.com/movies/spider-man-beyond-the-spider-verse-official-trailer-plus-4-images/",
+     "sommario": "Sony has finally shared the official trailer for Spider-Man: Beyond the Spider-Verse, and we should probably start prepping now for this movie to wreck us all.",
      "fonti": [
+      {
+       "nome": "Bleeding Cool",
+       "link": "https://bleedingcool.com/movies/spider-man-beyond-the-spider-verse-official-trailer-plus-4-images/",
+       "id": "8be32fbfee5f7e23"
+      },
       {
        "nome": "The Verge",
        "link": "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero",
@@ -37,7 +42,11 @@
      "testo": true,
      "img": [
       {
-       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/spider-man-beyond-the-spider-verse.jpeg?quality=90&strip=all&crop=0%2C12.561057650121%2C100%2C74.877884699757&w=1200",
+       "url": "https://bleedingcool.com/wp-content/uploads/2026/12/spider-man-beyond-the-spider-verse-post-feature-image-2000x1125.jpg",
+       "fonte": "Bleeding Cool"
+      },
+      {
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/spider-man-beyond-the-spider-verse.jpeg?quality=90&strip=all&crop=0,0,100,100",
        "fonte": "The Verge"
       },
       {
@@ -45,7 +54,7 @@
        "fonte": "GamesRadar"
       },
       {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/miles-morales-and-his-team-in-spider-man-beyond-the-spider-verse-trailer.jpg",
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/miles-morales-and-his-team-in-the-first-spider-man-beyond-the-spider-verse-trailer.jpg",
        "fonte": "ScreenRant"
       }
      ]
@@ -103,16 +112,11 @@
      ]
     },
     {
-     "id": "758f34c7afb08192",
+     "id": "799d504386882fba",
      "titolo": "David Corenswet Makes Feelings Known on Superman’s Future After James Gunn’s Exit",
-     "link": "https://www.comingsoon.net/movies/news/2238889-david-corenswet-superman-future-after-james-gunn-dc-exit",
+     "link": "https://www.superherohype.com/news/712627-david-corenswet-superman-future-after-james-gunn-dc-exit",
      "sommario": "David Corenswet isn’t chasing clarity on his Superman tenure, and he isn’t losing sleep over the silence either. The actor spoke plainly about where his DC future stands…",
      "fonti": [
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/movies/news/2238889-david-corenswet-superman-future-after-james-gunn-dc-exit",
-       "id": "758f34c7afb08192"
-      },
       {
        "nome": "SuperHeroHype",
        "link": "https://www.superherohype.com/news/712627-david-corenswet-superman-future-after-james-gunn-dc-exit",
@@ -139,11 +143,7 @@
      "testo": true,
      "img": [
       {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/10/10_03b7b8.jpg?resize=1200,630",
-       "fonte": "ComingSoon"
-      },
-      {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/10/10_4432a9.jpg?w=1024",
+       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/10/10_4432a9.jpg?resize=1200,630",
        "fonte": "SuperHeroHype"
       },
       {
@@ -408,6 +408,90 @@
    ],
    "resto": [
     {
+     "id": "14cd85b5106722ef",
+     "titolo": "‘NAZA’ Directors on Backlash, Including Calls to Revoke Their Israeli Citizenship, and Releasing Their Hot-Button Doc for Free Online",
+     "link": "https://variety.com/2026/film/global/naza-directors-backlash-releasing-doc-free-online-1236964027/",
+     "sommario": "“NAZA,” the hot-button Gaza doc that made a big splash after launching from Venice Film Festival, is being released globally for free on Monday via the The Guardian…",
+     "fonti": [
+      {
+       "nome": "Variety",
+       "link": "https://variety.com/2026/film/global/naza-directors-backlash-releasing-doc-free-online-1236964027/",
+       "id": "14cd85b5106722ef"
+      }
+     ],
+     "data": 1796637600,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://variety.com/wp-content/uploads/2025/08/Naza.jpg",
+       "fonte": "Variety"
+      }
+     ]
+    },
+    {
+     "id": "14b55bd50afaa999",
+     "titolo": "The British Independent Film Awards: Mike Leigh, Bill Nighy & Olivia Wilde Rub Shoulders On A Big Night For Clio Barnard",
+     "link": "https://deadline.com/2026/12/british-independent-film-awards-mike-leigh-bill-nighy-olivia-wilde-1237242296/",
+     "sommario": "In the last few years the British Independent Film Awards have become their own thing, much like the Independent Spirit Awards, which was once a cool, humane way to…",
+     "fonti": [
+      {
+       "nome": "Deadline",
+       "link": "https://deadline.com/2026/12/british-independent-film-awards-mike-leigh-bill-nighy-olivia-wilde-1237242296/",
+       "id": "14b55bd50afaa999"
+      }
+     ],
+     "data": 1796637600,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2308579357.jpg",
+       "fonte": "Deadline"
+      }
+     ]
+    },
+    {
+     "id": "d071483bb31e66ca",
+     "titolo": "Ruben Ostlund’s Jury Takes the Stage as Hainan Island Film Festival Opens With Nod to China’s Crossover Hits",
+     "link": "https://variety.com/2026/film/festivals/ruben-ostlund-jury-hainan-island-film-festival-opens-1236967501/",
+     "sommario": "Ruben Ostlund’s jury took the stage as the 8th Hainan Island International Film Festival (HIIFF) opened Sunday in Sanya, China, with a spotlight on “Once Upon a Time in…",
+     "fonti": [
+      {
+       "nome": "Variety",
+       "link": "https://variety.com/2026/film/festivals/ruben-ostlund-jury-hainan-island-film-festival-opens-1236967501/",
+       "id": "d071483bb31e66ca"
+      }
+     ],
+     "data": 1796636985,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://variety.com/wp-content/uploads/2026/12/Hainan-jury.jpg",
+       "fonte": "Variety"
+      }
+     ]
+    },
+    {
+     "id": "c8fd00d6c6911005",
+     "titolo": "Tokyo Grand Prix Winner ‘Sister Brother Manhole Cover’ Lands Japan, India and Brazil Deals for Coccinelle Film Sales (EXCLUSIVE)",
+     "link": "https://variety.com/2026/film/news/sister-brother-manhole-cover-japan-india-brazil-deals-1236967488/",
+     "sommario": "“Sister Brother Manhole Cover,” the dark comedy from Venice Golden Lion winner Milcho Manchevski, has landed distribution in Japan, India and Brazil after taking the…",
+     "fonti": [
+      {
+       "nome": "Variety",
+       "link": "https://variety.com/2026/film/news/sister-brother-manhole-cover-japan-india-brazil-deals-1236967488/",
+       "id": "c8fd00d6c6911005"
+      }
+     ],
+     "data": 1796634167,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://variety.com/wp-content/uploads/2026/10/Sister-Brother-Manhole-Cover1.jpg",
+       "fonte": "Variety"
+      }
+     ]
+    },
+    {
      "id": "7a2c23192ac6c373",
      "titolo": "Anjali Patil’s Anahat Films Follows Busan Winner ‘Selvi’ With Sci-Fi, Crime Thriller and Documentaries (EXCLUSIVE)",
      "link": "https://variety.com/2026/film/news/anjali-patil-anahat-films-new-slate-1236967483/",
@@ -430,7 +514,7 @@
     },
     {
      "id": "b738ea0cd8c4944c",
-     "titolo": "Investigation Into Ruby Rose’s Claims of Sexual Assault by Katy Perry Reaches Its End",
+     "titolo": "Investigation Into Ruby Rose’s Claims on Katy Perry’s Sexual Assault Reaches Its End",
      "link": "https://www.comingsoon.net/movies/news/2239055-ruby-rose-katy-perry-sexual-assault-investigation-closed",
      "sommario": "The Ruby Rose and Katy Perry sexual assault case just took a major turn that nobody saw coming. Here’s what Victoria Police officially revealed about the months-long…",
      "fonti": [
@@ -451,7 +535,7 @@
     },
     {
      "id": "eb86b4bc3338e89b",
-     "titolo": "Korea Box Office: Mystery Thriller ‘White Blast’ Crosses One Million Admissions to Hold Top Spot Over ‘Crayon Shin-chan’",
+     "titolo": "Korea Box Office: Mystery Thriller ‘White Blast’ Crosses 1 Million Admissions to Hold Top Spot Over ‘Crayon Shin-chan’",
      "link": "https://variety.com/2026/film/box-office/korea-box-office-white-blast-crayon-shin-chan-1236967464/",
      "sommario": "Showbox’s snowbound mystery thriller “White Blast” retained the No. 1 position at the South Korean box office over the weekend of Dec. 4–6, claiming its third…",
      "fonti": [
@@ -672,27 +756,6 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/the-secret-history-the-song-of-achilles-books.jpg?w=1056",
        "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "fa36eb4f3fb2bd95",
-     "titolo": "Martin McDonagh’s Star-Studded Spy Thriller Officially Hits a Box Office Turning Point",
-     "link": "https://collider.com/sam-rockwell-john-malkovich-wild-horse-nine-removed-from-1500-theaters-box-office/",
-     "sommario": "Director Martin McDonagh's critically acclaimed new film, Wild Horse Nine, has been removed from more than 1,000 theaters nationwide. Find out more.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/sam-rockwell-john-malkovich-wild-horse-nine-removed-from-1500-theaters-box-office/",
-       "id": "fa36eb4f3fb2bd95"
-      }
-     ],
-     "data": 1796608812,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/wild_horse_nine.jpg",
-       "fonte": "Collider"
       }
      ]
     },
@@ -1052,27 +1115,6 @@
       {
        "url": "https://www.slashfilm.com/img/gallery/before-marvel-and-dc-james-gunn-made-this-r-rated-superhero-movie-with-rainn-wilson/intro-1796315716.jpg",
        "fonte": "SlashFilm"
-      }
-     ]
-    },
-    {
-     "id": "1cc1cdea947910a6",
-     "titolo": "Indies Flex With ‘Josephine’, ‘Minotaur’, ‘Cameron Winter’ Concert Film — Specialty Box Office",
-     "link": "https://deadline.com/2026/12/indie-film-box-office-josephine-minotaur-cameron-winter-1237241962/",
-     "sommario": "A handful of indies, expanding and new and sprinkled with awards and nominations, are standing tall this weekend. Sumerian Pictures’ release of Josephine expanded…",
-     "fonti": [
-      {
-       "nome": "Deadline",
-       "link": "https://deadline.com/2026/12/indie-film-box-office-josephine-minotaur-cameron-winter-1237241962/",
-       "id": "1cc1cdea947910a6"
-      }
-     ],
-     "data": 1796588100,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://deadline.com/wp-content/uploads/2026/08/Josephine-2.jpg",
-       "fonte": "Deadline"
       }
      ]
     },
@@ -1511,27 +1553,6 @@
      ]
     },
     {
-     "id": "c65c9794b87a9057",
-     "titolo": "Big Changes Are Coming To Star Wars In 2027",
-     "link": "https://www.slashfilm.com/2332833/star-wars-2027-changes-explained/",
-     "sommario": "A New Hope turning 50 in 2027 and returning to theaters in its original form isn't the only major Star Wars event on the docket for next year.",
-     "fonti": [
-      {
-       "nome": "SlashFilm",
-       "link": "https://www.slashfilm.com/2332833/star-wars-2027-changes-explained/",
-       "id": "c65c9794b87a9057"
-      }
-     ],
-     "data": 1796518800,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.slashfilm.com/img/gallery/big-changes-are-coming-to-star-wars-in-2027/intro-1796156394.jpg",
-       "fonte": "SlashFilm"
-      }
-     ]
-    },
-    {
      "id": "96b02ab7a4740228",
      "titolo": "Road House 2: Jake Gyllenhaal’s action-packed sequel finally gets a release date",
      "link": "https://www.joblo.com/road-house-2-release-date/",
@@ -1549,27 +1570,6 @@
       {
        "url": "https://www.joblo.com/wp-content/uploads/2026/12/road-house-2-poster-1-836x1024.jpg",
        "fonte": "JoBlo"
-      }
-     ]
-    },
-    {
-     "id": "6a8ab34d633953fe",
-     "titolo": "New Transformers, G.I. Joe, Marvel, and Star Wars among Hasbro CCXP Brazil 2026 reveals",
-     "link": "https://www.comicsbeat.com/hasbro-ccxp-2026-toy-reveals/",
-     "sommario": "Hasbro showcases its latest collectibles at CCXP 2026, with new reveals spanning four of its biggest action figure brands.",
-     "fonti": [
-      {
-       "nome": "Comics Beat",
-       "link": "https://www.comicsbeat.com/hasbro-ccxp-2026-toy-reveals/",
-       "id": "6a8ab34d633953fe"
-      }
-     ],
-     "data": 1796506243,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/Hasbro-CCXP-feature-1000x581.jpg",
-       "fonte": "Comics Beat"
       }
      ]
     }
@@ -1595,6 +1595,28 @@
    "nome": "Serie TV",
    "top": [
     {
+     "id": "087f1829a8e026f9",
+     "titolo": "‘Band of Brothers’ Fans Officially Have a New World War II Series to Stream",
+     "link": "https://collider.com/josh-brolin-world-war-ii-behind-enemy-lines-streaming-netflix-december-2026/",
+     "sommario": "Netflix's new four-part documentary World War II: Behind Enemy Lines, narrated by Josh Brolin, revisits the history of the 101st Airborne Division.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/josh-brolin-world-war-ii-behind-enemy-lines-streaming-netflix-december-2026/",
+       "id": "087f1829a8e026f9"
+      }
+     ],
+     "data": 1796637612,
+     "arg": 0,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/netflix-logo.jpg?w=1600&h=900&fit=crop",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
      "id": "95cfb16228e8fa69",
      "titolo": "Marvel Studios Takes Its First Step Toward Retconning Ms. Marvel Following Disney+ Series' Indefinite Delay and The X-Men Reboot’s Mutant Roster Introduction",
      "link": "https://thedirect.com/article/marvel-studios-ms-marvel-disney-plus-series-x-men-reboot-mutant-roster",
@@ -1612,27 +1634,6 @@
       {
        "url": "https://images.thedirect.com/media/article_full/1000014864.jpg",
        "fonte": "The Direct"
-      }
-     ]
-    },
-    {
-     "id": "4f5729de0ac1964e",
-     "titolo": "Check Out This Iconic Crime Series Before Netflix Adapts The Next Book",
-     "link": "https://screenrant.com/dept-q-jussi-adler-olsen-netflix/",
-     "sommario": "Netflix is known for incredible literary adaptations, and this nine-episode crime show is a hidden gem audiences must watch before season 2.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/dept-q-jussi-adler-olsen-netflix/",
-       "id": "4f5729de0ac1964e"
-      }
-     ],
-     "data": 1796630418,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/dept-q.jpg?w=1600&h=900&fit=crop",
-       "fonte": "ScreenRant"
       }
      ]
     },
@@ -1701,14 +1702,14 @@
        "id": "00b0dab65b217061"
       },
       {
+       "nome": "Crunchyroll News",
+       "link": "https://crunchyroll.com/news/latest/2026/12/7/because-i-the-true-saint-was-banished-that-country-is-done-for-anime-january-10-2027-release-date-trailer-key-visual",
+       "id": "4bc11abc81d83807"
+      },
+      {
        "nome": "Anime News Network",
        "link": "https://www.animenewsnetwork.com/news/2026-12-06/the-fledgling-demon-lord-starter-shop-anime-reveals-more-cast-theme-songs-january-4-debut/.244523",
        "id": "e8142d7c471aecc2"
-      },
-      {
-       "nome": "Crunchyroll News",
-       "link": "https://crunchyroll.com/news/latest/2026/12/6/the-fledgling-demon-lords-starter-shop-anime-january-4-2027-release-date-theme-songs-trailer",
-       "id": "9109a10f01d044fe"
       }
      ],
      "data": 1796557800,
@@ -1728,13 +1729,34 @@
        "fonte": "Comics Beat"
       },
       {
-       "url": "https://a.storyblok.com/f/178900/960x540/bddfcf88a9/the-fledling-demon-lords-starter-shop.jpg",
+       "url": "https://a.storyblok.com/f/178900/960x540/b22f87f5a9/because-i-the-true-saint-was-banished-that-country-is-done-for.jpg",
        "fonte": "Crunchyroll News"
       }
      ]
     }
    ],
    "altre": [
+    {
+     "id": "4f5729de0ac1964e",
+     "titolo": "Check Out This Iconic Crime Series Before Netflix Adapts The Next Book",
+     "link": "https://screenrant.com/dept-q-jussi-adler-olsen-netflix/",
+     "sommario": "Netflix is known for incredible literary adaptations, and this nine-episode crime show is a hidden gem audiences must watch before season 2.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/dept-q-jussi-adler-olsen-netflix/",
+       "id": "4f5729de0ac1964e"
+      }
+     ],
+     "data": 1796630418,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/dept-q.jpg?w=1600&h=900&fit=crop",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
     {
      "id": "c659765fbaec8c4e",
      "titolo": "HBO's 93-Episode Dark Fantasy Adaptation Is So Good, It Has 6 Different Spinoffs",
@@ -1795,27 +1817,6 @@
       {
        "url": "https://images.thedirect.com/media/article_full/1000014853.jpg",
        "fonte": "The Direct"
-      }
-     ]
-    },
-    {
-     "id": "d8f8b85b3335f36d",
-     "titolo": "Tracker Season 4 Episode 10 Trailer Reveals Colter’s Return After He Nearly Dies",
-     "link": "https://www.comingsoon.net/tv/news/2238948-tracker-season-4-episode-10-midseason-finale-colter-shaw-death",
-     "sommario": "In Tracker Season 4, Colter Shaw has a rough road ahead after a dangerous rescue mission leaves him badly hurt. His next appearance will pick up the pieces. The upcoming…",
-     "fonti": [
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/tv/news/2238948-tracker-season-4-episode-10-midseason-finale-colter-shaw-death",
-       "id": "d8f8b85b3335f36d"
-      }
-     ],
-     "data": 1796625152,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/edited-image-2026-12-07T112545.244.webp?resize=1200,630",
-       "fonte": "ComingSoon"
       }
      ]
     },
@@ -1957,6 +1958,27 @@
     }
    ],
    "resto": [
+    {
+     "id": "d23a875b0caf9fb2",
+     "titolo": "The Best Disney+ Show of 2026 Can Be Watched in a Single Afternoon, And That’s the Right Way",
+     "link": "https://comicbook.com/tv-shows/feature/the-best-disney-show-of-2026-can-be-watched-in-a-single-afternoon-and-thats-the-right-way/",
+     "sommario": "Image Courtesy of Marvel Studios Disney+ has had a major year when it comes to TV shows, with the platform being home to new releases like Star Wars: Maul – Shadow Lord…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/tv-shows/feature/the-best-disney-show-of-2026-can-be-watched-in-a-single-afternoon-and-thats-the-right-way/",
+       "id": "d23a875b0caf9fb2"
+      }
+     ],
+     "data": 1796635140,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/02/Trevor-Slattery-being-confronted-by-drug-dealer-on-Wonder-Man.jpg?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
     {
      "id": "dff305fa4d3252e7",
      "titolo": "All 4 Seasons Of Alan Tudyk's Best Sci-Fi Role Since Firefly Are Perfect From Start To Finish",
@@ -2165,23 +2187,23 @@
      ]
     },
     {
-     "id": "3986766ee5bb4215",
-     "titolo": "HBO's 14-Part Masterpiece Has One Of Its Best Casts & It's The Perfect Binge",
-     "link": "https://screenrant.com/big-little-lies-hbo-ensemble-cast-binge/",
-     "sommario": "Big Little Lies is one of HBO's best (and most star-studded) shows, led by Reese Witherspoon, and its 14 episodes make for a nice, breezy binge.",
+     "id": "d8f8b85b3335f36d",
+     "titolo": "Tracker Season 4 Episode 10 Trailer Reveals Colter’s Return After He Nearly Dies",
+     "link": "https://www.comingsoon.net/tv/news/2238948-tracker-season-4-episode-10-midseason-finale-colter-shaw-death",
+     "sommario": "In Tracker Season 4, Colter Shaw has a rough road ahead after a dangerous rescue mission leaves him badly hurt. His next appearance will pick up the pieces. The upcoming…",
      "fonti": [
       {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/big-little-lies-hbo-ensemble-cast-binge/",
-       "id": "3986766ee5bb4215"
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/tv/news/2238948-tracker-season-4-episode-10-midseason-finale-colter-shaw-death",
+       "id": "d8f8b85b3335f36d"
       }
      ],
-     "data": 1796626818,
+     "data": 1796625152,
      "testo": false,
      "img": [
       {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/big-little-lies_nqxe7p.jpg",
-       "fonte": "ScreenRant"
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/edited-image-2026-12-07T112545.244.webp?w=1024",
+       "fonte": "ComingSoon"
       }
      ]
     },
@@ -2552,22 +2574,6 @@
      ]
     },
     {
-     "id": "8a347dbfecde9373",
-     "titolo": "Marshals S02 Midseason Finale: Our S02E09: \"Off The Rails\" Preview",
-     "link": "https://bleedingcool.com/tv/marshals-s02-midseason-finale-our-s02e09-off-the-rails-preview/",
-     "sommario": "CBS's Luke Grimes-starring Marshals heads into its midseason finale in a big way tonight. Here's our preview for S02E09: \"Off the Rails.\"",
-     "fonti": [
-      {
-       "nome": "Bleeding Cool",
-       "link": "https://bleedingcool.com/tv/marshals-s02-midseason-finale-our-s02e09-off-the-rails-preview/",
-       "id": "8a347dbfecde9373"
-      }
-     ],
-     "data": 1796602028,
-     "testo": false,
-     "img": []
-    },
-    {
      "id": "ab45763df01428c2",
      "titolo": "Italian American Civil Rights League Condemns NBC for Allegedly Censoring Christopher Columbus in ‘Frosty the Snowman’",
      "link": "https://www.thewrap.com/creative-content/tv-shows/italian-american-civil-rights-league-nbc-frosty-the-snowman-christopher-columbus/",
@@ -2596,7 +2602,6 @@
       }
      ],
      "data": 1796601120,
-     "arg": 0,
      "testo": false,
      "img": [
       {
@@ -2640,7 +2645,6 @@
       }
      ],
      "data": 1796598720,
-     "arg": 0,
      "testo": false,
      "img": [
       {
@@ -2725,6 +2729,7 @@
       }
      ],
      "data": 1796594400,
+     "arg": 0,
      "testo": false,
      "img": [
       {
@@ -2986,7 +2991,7 @@
    ],
    "argomenti": [
     {
-     "nome": "Sci Series",
+     "nome": "Series Stream",
      "quante": 3
     },
     {
@@ -3026,6 +3031,27 @@
       {
        "url": "https://bleedingcool.com/wp-content/uploads/2026/12/pva-41d24d40a235a17a6ffb3982456d4a23-2001x1126.jpg",
        "fonte": "Bleeding Cool"
+      }
+     ]
+    },
+    {
+     "id": "7ec51d15f68ec5ef",
+     "titolo": "Star Trek's Nyota Uhura Officially Met Martin Luther King in This Special One-Shot Story",
+     "link": "https://www.cbr.com/star-trek-nyota-uhura-martin-luther-king/",
+     "sommario": "Earlier this year, Star Trek celebrated Black History Month by having Nyota Uhura officially meet Martin Luther King in a bold alternate reality story",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/star-trek-nyota-uhura-martin-luther-king/",
+       "id": "7ec51d15f68ec5ef"
+      }
+     ],
+     "data": 1796619395,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/star-trek-deviations-threads-header.jpg?w=1600&h=900&fit=crop",
+       "fonte": "CBR"
       }
      ]
     },
@@ -3091,30 +3117,30 @@
        "fonte": "Bleeding Cool"
       }
      ]
-    },
-    {
-     "id": "f0153e61093a0954",
-     "titolo": "DNX is Fixing the Big Problem of Modern X-Men that Nobody Talks About",
-     "link": "https://comicbook.com/comics/feature/dnx-is-fixing-the-big-problem-of-modern-x-men-that-nobody-talks-about/",
-     "sommario": "Image Courtesy of Marvel Comics The most recent era of X-Men comics has not been without its fair share of criticism. Going from a place of mutant power in Krakoa to…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/comics/feature/dnx-is-fixing-the-big-problem-of-modern-x-men-that-nobody-talks-about/",
-       "id": "f0153e61093a0954"
-      }
-     ],
-     "data": 1796603880,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/08/X-Men-DNX-Variant-Cover.jpg?resize=2000,1125",
-       "fonte": "ComicBook"
-      }
-     ]
     }
    ],
    "altre": [
+    {
+     "id": "4c279a9de89bcc44",
+     "titolo": "Batman vs. Deathstroke: Who Wins & Who’s Got the Best Gadgets",
+     "link": "https://comicbook.com/comics/feature/batman-vs-deathstroke-who-wins-whos-got-the-best-gadgets/",
+     "sommario": "Image Courtesy of DC Comics So, when it comes who’s the greatest fighter in the DC Multiverse, there are lots of names that rise to the top – Bronze Tiger, Richard…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/comics/feature/batman-vs-deathstroke-who-wins-whos-got-the-best-gadgets/",
+       "id": "4c279a9de89bcc44"
+      }
+     ],
+     "data": 1796632500,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Deathstroke-vs-Batman.jpg?resize=2000,1125",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
     {
      "id": "3a8991f091714207",
      "titolo": "10 Elite Thriller Books That Are Perfect From Start to Finish",
@@ -3174,6 +3200,27 @@
      "img": [
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2025/07/Batman-RIP-Batmobile.jpg?resize=2000,1125",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "f0153e61093a0954",
+     "titolo": "DNX is Fixing the Big Problem of Modern X-Men that Nobody Talks About",
+     "link": "https://comicbook.com/comics/feature/dnx-is-fixing-the-big-problem-of-modern-x-men-that-nobody-talks-about/",
+     "sommario": "Image Courtesy of Marvel Comics The most recent era of X-Men comics has not been without its fair share of criticism. Going from a place of mutant power in Krakoa to…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/comics/feature/dnx-is-fixing-the-big-problem-of-modern-x-men-that-nobody-talks-about/",
+       "id": "f0153e61093a0954"
+      }
+     ],
+     "data": 1796603880,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/08/X-Men-DNX-Variant-Cover.jpg?resize=2000,1125",
        "fonte": "ComicBook"
       }
      ]
@@ -3265,7 +3312,7 @@
    ],
    "resto": [],
    "argomenti": [],
-   "totale": 12
+   "totale": 14
   },
   {
    "slug": "videogiochi",
@@ -3416,6 +3463,27 @@
    ],
    "altre": [
     {
+     "id": "efc341e23c5c74c8",
+     "titolo": "GTA 6 already has snow, modders discover, sparking even more speculation there's a festive holiday event waiting to happen",
+     "link": "https://www.eurogamer.net/grand-theft-auto-6-snow-weather-tech-modder",
+     "sommario": "Of all the different weather scenarios possible in Grand Theft Auto 6 , snow is not among them. That is, in part, because it doesn't snow in Florida, the real-world…",
+     "fonti": [
+      {
+       "nome": "Eurogamer",
+       "link": "https://www.eurogamer.net/grand-theft-auto-6-snow-weather-tech-modder",
+       "id": "efc341e23c5c74c8"
+      }
+     ],
+     "data": 1796635280,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-10.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+       "fonte": "Eurogamer"
+      }
+     ]
+    },
+    {
      "id": "6f12541b2baf6cca",
      "titolo": "Elden Ring's Malenia & Radahn Are Back In New December Collection",
      "link": "https://screenrant.com/elden-ring-magnet-mascot-collection-december-2026/",
@@ -3565,27 +3633,6 @@
      ]
     },
     {
-     "id": "9e7f667af906357f",
-     "titolo": "GTA 6 Officially No Longer the #1 Highest-Rated Game of All Time",
-     "link": "https://comicbook.com/gaming/news/gta-6-the-legend-of-zelda-ocarina-of-time-highest-rated-game/",
-     "sommario": "GTA 6 is officially no longer the highest-rated game on Metacritic, after shooting to the #1 spot at launch. It still has a 99 on Metacritic, but its score is clearly…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/gaming/news/gta-6-the-legend-of-zelda-ocarina-of-time-highest-rated-game/",
-       "id": "9e7f667af906357f"
-      }
-     ],
-     "data": 1796575711,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/06/g-t-a-6.png?resize=2000,1125",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
      "id": "850b56484390dd67",
      "titolo": "Silver Palace's Resident Evil-Inspired Gothic Multiplayer Mode Fully Revealed for PS5",
      "link": "https://www.pushsquare.com/news/2026/12/silver-palaces-resident-evil-inspired-gothic-multiplayer-mode-fully-revealed-for-ps5",
@@ -3638,6 +3685,43 @@
     }
    ],
    "resto": [
+    {
+     "id": "170d0faad4c10f52",
+     "titolo": "Contexto Hints & Answer For December 7, 2026",
+     "link": "https://insider-gaming.com/contexto-hints-answer-for-december-7-2026/",
+     "sommario": "Are you stuck trying to guess today’s Contexto answer? Get today’s hints and full answer for December 7, 2026. The post Contexto Hints & Answer For December 7, 2026…",
+     "fonti": [
+      {
+       "nome": "Insider Gaming",
+       "link": "https://insider-gaming.com/contexto-hints-answer-for-december-7-2026/",
+       "id": "170d0faad4c10f52"
+      }
+     ],
+     "data": 1796637145,
+     "testo": false,
+     "img": []
+    },
+    {
+     "id": "853f296cb10a1a6e",
+     "titolo": "Cast N Chill Sequel Is Venturing Onto Switch 1 & 2 In 2027",
+     "link": "https://www.nintendolife.com/news/2026/12/cast-n-chill-sequel-is-venturing-onto-switch-1-and-2-in-2027",
+     "sommario": "Time to go wild. Developer and publisher Wombat Brawler has announced that its sequel to Cast n Chill , appropriately titled Wild n Chill , will be making its way to…",
+     "fonti": [
+      {
+       "nome": "Nintendo Life",
+       "link": "https://www.nintendolife.com/news/2026/12/cast-n-chill-sequel-is-venturing-onto-switch-1-and-2-in-2027",
+       "id": "853f296cb10a1a6e"
+      }
+     ],
+     "data": 1796635800,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://images.nintendolife.com/915d2fe6217c7/small.jpg",
+       "fonte": "Nintendo Life"
+      }
+     ]
+    },
     {
      "id": "bdb51bea7648c23a",
      "titolo": "Disney Dreamlight Valley Brings Ohana Holidays on December 9",
@@ -3854,27 +3938,6 @@
       {
        "url": "https://www.videogameschronicle.com/files/2026/12/gta-6-fully-catered-walkthrough-3.jpg",
        "fonte": "VGC"
-      }
-     ]
-    },
-    {
-     "id": "bb7f1d87dac46b0b",
-     "titolo": "5 Single-Player RPGs With Virtually Perfect Character Progression",
-     "link": "https://www.cbr.com/single-player-rpgs-virtually-perfect-character-progression/",
-     "sommario": "RPGs like Elden Ring take players on perfectly satisfying journeys.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/single-player-rpgs-virtually-perfect-character-progression/",
-       "id": "bb7f1d87dac46b0b"
-      }
-     ],
-     "data": 1796612421,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/12/elden-ring-tarnished.jpg",
-       "fonte": "CBR"
       }
      ]
     },
@@ -5063,22 +5126,6 @@
      "img": []
     },
     {
-     "id": "e3641247940970ad",
-     "titolo": "NYT Connections Hints Today (#1274)—Answers for Sunday, December 6",
-     "link": "https://insider-gaming.com/nyt-connections-hints-solutions-december-6-1274/",
-     "sommario": "Welcome to another NYT Connections guide! In this handy walkthrough, you'll find the best NYT Connections hints, answers, and tips anywhere. The post NYT Connections…",
-     "fonti": [
-      {
-       "nome": "Insider Gaming",
-       "link": "https://insider-gaming.com/nyt-connections-hints-solutions-december-6-1274/",
-       "id": "e3641247940970ad"
-      }
-     ],
-     "data": 1796515345,
-     "testo": false,
-     "img": []
-    },
-    {
      "id": "52b829604b1426d5",
      "titolo": "The Best Deals Today: Nintendo Switch 2 Console, Onimusha: Way of the Sword, Metaphor: ReFantazio, and More",
      "link": "https://www.ign.com/articles/best-deals-for-december-5-2026",
@@ -5140,27 +5187,6 @@
        "fonte": "IGN"
       }
      ]
-    },
-    {
-     "id": "c31f9957d583e933",
-     "titolo": "Thief: The Tarnished Mirror co-director says continuing the series is 'a privilege words can't describe'",
-     "link": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-co-director-says-continuing-the-series-is-a-privilege-words-cant-describe/",
-     "sommario": "\"Never had I expected to, one day, contribute to adding new things to my favorite game of all time in an official capacity.\"",
-     "fonti": [
-      {
-       "nome": "PC Gamer",
-       "link": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-co-director-says-continuing-the-series-is-a-privilege-words-cant-describe/",
-       "id": "c31f9957d583e933"
-      }
-     ],
-     "data": 1796504534,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg",
-       "fonte": "PC Gamer"
-      }
-     ]
     }
    ],
    "argomenti": [
@@ -5181,7 +5207,7 @@
      "quante": 3
     }
    ],
-   "totale": 90
+   "totale": 89
   },
   {
    "slug": "anime-manga",
@@ -5235,6 +5261,7 @@
       }
      ],
      "data": 1796603940,
+     "arg": 0,
      "testo": false,
      "img": [
       {
@@ -5295,6 +5322,7 @@
       }
      ],
      "data": 1796554080,
+     "arg": 0,
      "testo": true,
      "img": [
       {
@@ -5537,27 +5565,24 @@
      ]
     },
     {
-     "id": "8f1dbde03567ec26",
-     "titolo": "Bride of the Barrier Master Anime Publishes Shikigami Character Trailer",
-     "link": "https://crunchyroll.com/news/latest/2026/12/6/bride-of-the-barrier-master-anime-shikigami-character-trailer",
-     "sommario": "Fantasy light novel adaptation premieres on January 6",
+     "id": "9d2a50a1460dba26",
+     "titolo": "Cardfight!! Vanguard Veil Lift Anime Reveals Promo Video, Main Cast & Staff, Theme Song Artists, January 9 Debut",
+     "link": "https://www.animenewsnetwork.com/news/2026-12-07/cardfight-vanguard-veil-lift-anime-reveals-promo-video-main-cast-and-staff-theme-song-artists-/.244546",
+     "sommario": "Seiji Maeda, VTuber Sango Suo, Tomokazu Sugita, more star in new anime",
      "fonti": [
       {
-       "nome": "Crunchyroll News",
-       "link": "https://crunchyroll.com/news/latest/2026/12/6/bride-of-the-barrier-master-anime-shikigami-character-trailer",
-       "id": "8f1dbde03567ec26"
+       "nome": "Anime News Network",
+       "link": "https://www.animenewsnetwork.com/news/2026-12-07/cardfight-vanguard-veil-lift-anime-reveals-promo-video-main-cast-and-staff-theme-song-artists-/.244546",
+       "id": "9d2a50a1460dba26"
       }
      ],
-     "data": 1796562540,
-     "testo": false,
+     "data": 1796529838,
+     "arg": 0,
+     "testo": true,
      "img": [
       {
-       "url": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
-       "fonte": "Crunchyroll News"
-      },
-      {
-       "url": "https://a.storyblok.com/f/178900/960x540/494b47b07c/bride_of_the_barrier_master_shikigami_header.jpg",
-       "fonte": "Crunchyroll News"
+       "url": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFC/cms/news.10/244546/veil.jpg",
+       "fonte": "Anime News Network"
       }
      ]
     }
@@ -5738,27 +5763,6 @@
      ]
     },
     {
-     "id": "3ac0be4a6afa2c9c",
-     "titolo": "Netflix’s One Piece Season 3 Gets Major Tease From Original Creator “A True Masterpiece”",
-     "link": "https://comicbook.com/anime/news/netflixs-one-piece-season-3-gets-major-tease-from-original-creator-a-true-masterpiece/",
-     "sommario": "Courtesy of Netflix One Piece is now in the works on returning to Netflix next year with the third season of its live-action series, and the creator behind it all has…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/anime/news/netflixs-one-piece-season-3-gets-major-tease-from-original-creator-a-true-masterpiece/",
-       "id": "3ac0be4a6afa2c9c"
-      }
-     ],
-     "data": 1796575460,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/09/One-Piece-Netflix-Live-Action-Season-3-Straw-Hats.png?w=1056",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
      "id": "ee69e6a9763f3d88",
      "titolo": "How Well Do You Know Beerus, the God of Destruction?",
      "link": "https://crunchyroll.com/news/quizzes/2026/12/6/dragon-ball-super-beerus-quiz",
@@ -5794,6 +5798,27 @@
      "data": 1796566500,
      "testo": false,
      "img": []
+    },
+    {
+     "id": "8f1dbde03567ec26",
+     "titolo": "Bride of the Barrier Master Anime Publishes Shikigami Character Trailer",
+     "link": "https://crunchyroll.com/news/latest/2026/12/6/bride-of-the-barrier-master-anime-shikigami-character-trailer",
+     "sommario": "Fantasy light novel adaptation premieres on January 6",
+     "fonti": [
+      {
+       "nome": "Crunchyroll News",
+       "link": "https://crunchyroll.com/news/latest/2026/12/6/bride-of-the-barrier-master-anime-shikigami-character-trailer",
+       "id": "8f1dbde03567ec26"
+      }
+     ],
+     "data": 1796562540,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://a.storyblok.com/f/178900/960x540/494b47b07c/bride_of_the_barrier_master_shikigami_header.jpg",
+       "fonte": "Crunchyroll News"
+      }
+     ]
     },
     {
      "id": "f37344bae27dba57",
@@ -5856,22 +5881,6 @@
       }
      ],
      "data": 1796531459,
-     "testo": false,
-     "img": []
-    },
-    {
-     "id": "9b32cf20eb7d5ba0",
-     "titolo": "Maiden Blood Original Anime Reveals April Debut, More Cast in Video",
-     "link": "https://www.animenewsnetwork.com/news/2026-12-05/maiden-blood-original-anime-reveals-april-debut-more-cast-in-video/.244515",
-     "sommario": "Hina Kino, Ami Koshimizu, Kenta Miyake join cast",
-     "fonti": [
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-05/maiden-blood-original-anime-reveals-april-debut-more-cast-in-video/.244515",
-       "id": "9b32cf20eb7d5ba0"
-      }
-     ],
-     "data": 1796529838,
      "testo": false,
      "img": []
     },
@@ -5945,8 +5954,13 @@
      "img": []
     }
    ],
-   "argomenti": [],
-   "totale": 36
+   "argomenti": [
+    {
+     "nome": "Song Main",
+     "quante": 3
+    }
+   ],
+   "totale": 35
   },
   {
    "slug": "tecnologia",
@@ -6958,7 +6972,7 @@
   },
   {
    "nome": "SuperHeroHype",
-   "voci": 3,
+   "voci": 4,
    "errore": null
   },
   {
@@ -6993,7 +7007,7 @@
   },
   {
    "nome": "Comics Beat",
-   "voci": 2,
+   "voci": 1,
    "errore": null
   },
   {
@@ -7018,7 +7032,7 @@
   },
   {
    "nome": "Eurogamer",
-   "voci": 1,
+   "voci": 2,
    "errore": null
   },
   {
@@ -7033,12 +7047,12 @@
   },
   {
    "nome": "PC Gamer",
-   "voci": 14,
+   "voci": 13,
    "errore": null
   },
   {
    "nome": "Nintendo Life",
-   "voci": 6,
+   "voci": 7,
    "errore": null
   },
   {
@@ -7053,12 +7067,12 @@
   },
   {
    "nome": "Anime News Network",
-   "voci": 21,
+   "voci": 22,
    "errore": null
   },
   {
    "nome": "Crunchyroll News",
-   "voci": 13,
+   "voci": 14,
    "errore": null
   },
   {
