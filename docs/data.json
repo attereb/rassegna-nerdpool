@@ -1,10 +1,41 @@
 {
- "aggiornato": 1796713281,
+ "aggiornato": 1796716870,
  "sezioni": [
   {
    "slug": "film",
    "nome": "Film",
    "top": [
+    {
+     "id": "5b2240eb318fe8ca",
+     "titolo": "Avengers: Doomsday Has Many Cast Members We Still Don’t Know",
+     "link": "https://www.comingsoon.net/movies/news/2240176-avengers-doomsday-cast-many-more-characters",
+     "sommario": "Avengers: Doomsday director Joe Russo recently confirmed that the movie will feature more cast members, some of whom fans don’t even know about yet. Doomsday hits…",
+     "fonti": [
+      {
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/movies/news/2240176-avengers-doomsday-cast-many-more-characters",
+       "id": "5b2240eb318fe8ca"
+      },
+      {
+       "nome": "SuperHeroHype",
+       "link": "https://www.superherohype.com/news/713149-avengers-doomsday-cast-many-more-characters",
+       "id": "e6e9efd5546c964e"
+      }
+     ],
+     "data": 1796713449,
+     "arg": 0,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/08/Untitled-Design-2026-08-20T011558.485.png?resize=1200,630",
+       "fonte": "ComingSoon"
+      },
+      {
+       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/08/Untitled-Design-2026-08-20T011558.485.png?w=1024",
+       "fonte": "SuperHeroHype"
+      }
+     ]
+    },
     {
      "id": "c64f4c34f650930f",
      "titolo": "Avengers: Secret Wars’ Exact Filming Date Revealed After Kevin Feige’s Confirmation",
@@ -116,33 +147,6 @@
      ]
     },
     {
-     "id": "0f96edf622e19920",
-     "titolo": "Kevin Feige on his hopes for the next ten years of the MCU",
-     "link": "https://www.joblo.com/kevin-feige-mcu-future/",
-     "sommario": "With the imminent release of Avengers: Doomsday, Marvel Studios president Kevin Feige shares his hopes for the next ten years of the MCU. The post Kevin Feige on his…",
-     "fonti": [
-      {
-       "nome": "JoBlo",
-       "link": "https://www.joblo.com/kevin-feige-mcu-future/",
-       "id": "0f96edf622e19920"
-      },
-      {
-       "nome": "GamesRadar",
-       "link": "https://www.gamesradar.com/entertainment/marvel-movies/kevin-feige-outlines-what-he-wants-to-see-from-the-mcu-in-the-next-10-years/",
-       "id": "a04ba4630f9c97fe"
-      }
-     ],
-     "data": 1796642401,
-     "arg": 3,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/tNDLdVRZrxiNYN3D3HbeKF-1920-80.jpg",
-       "fonte": "GamesRadar"
-      }
-     ]
-    },
-    {
      "id": "2078e57c49fa43a7",
      "titolo": "Will Miles Morales Be In Avengers: Secret Wars After Beyond the Spider-Verse? New Trailer Sparks Theories",
      "link": "https://comicbook.com/movies/feature/will-miles-morales-be-in-avengers-secret-wars-after-beyond-the-spider-verse-new-trailer-sparks-theories/",
@@ -193,6 +197,66 @@
     }
    ],
    "altre": [
+    {
+     "id": "12fdc4bf14ce886c",
+     "titolo": "Mahershala Ali’s Most-Overlooked 97% RT Fantasy Movie Makes Its Way To Your Homes",
+     "link": "https://www.superherohype.com/news/713195-mahershala-ali-wildwood-digital-hd-release-date-today",
+     "sommario": "Mahershala Ali’s highest-rated animated film just quietly left theaters and made its way to your living room. The two-time Oscar winner’s Golden Globe-nominated fantasy…",
+     "fonti": [
+      {
+       "nome": "SuperHeroHype",
+       "link": "https://www.superherohype.com/news/713195-mahershala-ali-wildwood-digital-hd-release-date-today",
+       "id": "12fdc4bf14ce886c"
+      },
+      {
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/movies/news/2240215-mahershala-ali-wildwood-digital-hd-release-date-today",
+       "id": "23bfc7ba991fa263"
+      }
+     ],
+     "data": 1796716320,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Mahershala-Alis-Blade-Fans-May-Have-Finally-Got-Something-to-Cherish.jpg.webp?resize=1200,630",
+       "fonte": "SuperHeroHype"
+      },
+      {
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Mahershala-Alis-Blade-Fans-May-Have-Finally-Got-Something-to-Cherish.jpg.webp?w=1024",
+       "fonte": "ComingSoon"
+      }
+     ]
+    },
+    {
+     "id": "bb30af5d3fded11a",
+     "titolo": "DC’s $135M One-of-Its-Kind Horror Movie Is Finally Out on Digital Streaming Today",
+     "link": "https://www.comingsoon.net/movies/news/2240177-clayface-digital-streaming-release-date-today",
+     "sommario": "One of DC’s latest horror experiments is now available for home viewing after its theatrical run. Viewers can now rent or buy it digitally, including through Amazon…",
+     "fonti": [
+      {
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/movies/news/2240177-clayface-digital-streaming-release-date-today",
+       "id": "bb30af5d3fded11a"
+      },
+      {
+       "nome": "SuperHeroHype",
+       "link": "https://www.superherohype.com/news/713156-clayface-digital-streaming-release-date-today",
+       "id": "50560dfd16cdcebf"
+      }
+     ],
+     "data": 1796713607,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/edited-image-2026-12-08T122240.872.webp?resize=1200,630",
+       "fonte": "ComingSoon"
+      },
+      {
+       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/edited-image-2026-12-08T122240.872.webp?w=1024",
+       "fonte": "SuperHeroHype"
+      }
+     ]
+    },
     {
      "id": "73cca242f2ef80be",
      "titolo": "Anne Hathaway’s Apple TV Remake Is Officially One of the Biggest Movies in the World",
@@ -279,54 +343,6 @@
      ]
     },
     {
-     "id": "e335fda36b34e236",
-     "titolo": "Violent Night 2 originally took major inspiration from Die Hard 3",
-     "link": "https://www.joblo.com/violent-night-2-die-hard-3/",
-     "sommario": "Violent Night 2 director Tommy Wirkola on the original Die Hard 3-inspired plot and what he wants to include in the third movie. The post Violent Night 2 originally took…",
-     "fonti": [
-      {
-       "nome": "JoBlo",
-       "link": "https://www.joblo.com/violent-night-2-die-hard-3/",
-       "id": "e335fda36b34e236"
-      },
-      {
-       "nome": "Hollywood Reporter",
-       "link": "https://www.hollywoodreporter.com/movies/movie-features/violent-night-2-tommy-wirkola-third-film-1236771383/",
-       "id": "a4a3f0aa949139f6"
-      }
-     ],
-     "data": 1796686444,
-     "testo": false,
-     "img": []
-    },
-    {
-     "id": "cda0b2af653d33d6",
-     "titolo": "Tom Cruise Gives His Honest Verdict on Golden Globe Nom After Returning 3 Awards in Protest",
-     "link": "https://www.comingsoon.net/movies/news/2240004-tom-cruise-golden-globe-nomination-reaction",
-     "sommario": "Tom Cruise received a Golden Globe nomination on Monday morning, his first since 2021. That year, he sent back three trophies he had won from the Hollywood Foreign Press…",
-     "fonti": [
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/movies/news/2240004-tom-cruise-golden-globe-nomination-reaction",
-       "id": "cda0b2af653d33d6"
-      },
-      {
-       "nome": "JoBlo",
-       "link": "https://www.joblo.com/tom-cruise-digger-golden-globes/",
-       "id": "3548ca4f81bf1c76"
-      }
-     ],
-     "data": 1796673362,
-     "arg": 1,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/edited-image-2026-12-08T085239.872.webp?resize=1200,630",
-       "fonte": "ComingSoon"
-      }
-     ]
-    },
-    {
      "id": "21c0b4bc78066515",
      "titolo": "Steve Rogers’ son has a surprising name in Avengers: Doomsday and fans are discussing its meaning",
      "link": "https://www.gamesradar.com/entertainment/marvel-movies/the-name-of-steve-rogers-son-in-avengers-doomsday-has-been-revealed-and-marvel-fans-are-discussing-its-connection-to-one-dead-avenger/",
@@ -358,32 +374,6 @@
      ]
     },
     {
-     "id": "88931971549ca8ff",
-     "titolo": "Japan Box Office: Godzilla Minus Zero Moves to No. 3 in 5th Weekend",
-     "link": "https://crunchyroll.com/news/latest/2026/12/8/godzilla-minus-zero-number-3-5th-weekend-japan-box-office",
-     "sommario": "Onee-chan no Midori-kun live-action film debuts in fifth",
-     "fonti": [
-      {
-       "nome": "Crunchyroll News",
-       "link": "https://crunchyroll.com/news/latest/2026/12/8/godzilla-minus-zero-number-3-5th-weekend-japan-box-office",
-       "id": "88931971549ca8ff"
-      }
-     ],
-     "data": 1796657340,
-     "arg": 1,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
-       "fonte": "Crunchyroll News"
-      },
-      {
-       "url": "https://a.storyblok.com/f/178900/960x540/b7e3a49310/godzilla-minus-zero.png",
-       "fonte": "Crunchyroll News"
-      }
-     ]
-    },
-    {
      "id": "05ad83056c573053",
      "titolo": "Jake Gyllenhaal Takes his Fighting on the Road in the New Trailer for Prime Video’s Road House 2",
      "link": "https://www.joblo.com/road-house-2-trailer/",
@@ -410,6 +400,33 @@
       {
        "url": "https://www.slashfilm.com/img/gallery/road-house-2-trailer-jake-gyllenhaal-is-back-as-bouncer-elwood-dalton/intro-1796653613.jpg",
        "fonte": "SlashFilm"
+      }
+     ]
+    },
+    {
+     "id": "0f96edf622e19920",
+     "titolo": "Kevin Feige on his hopes for the next ten years of the MCU",
+     "link": "https://www.joblo.com/kevin-feige-mcu-future/",
+     "sommario": "With the imminent release of Avengers: Doomsday, Marvel Studios president Kevin Feige shares his hopes for the next ten years of the MCU. The post Kevin Feige on his…",
+     "fonti": [
+      {
+       "nome": "JoBlo",
+       "link": "https://www.joblo.com/kevin-feige-mcu-future/",
+       "id": "0f96edf622e19920"
+      },
+      {
+       "nome": "GamesRadar",
+       "link": "https://www.gamesradar.com/entertainment/marvel-movies/kevin-feige-outlines-what-he-wants-to-see-from-the-mcu-in-the-next-10-years/",
+       "id": "a04ba4630f9c97fe"
+      }
+     ],
+     "data": 1796642401,
+     "arg": 3,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/tNDLdVRZrxiNYN3D3HbeKF-1920-80.jpg",
+       "fonte": "GamesRadar"
       }
      ]
     },
@@ -446,6 +463,27 @@
     }
    ],
    "resto": [
+    {
+     "id": "e0a6eed0bd81c5b8",
+     "titolo": "George Miller Quits as Australian Film Institute Patron, Plans Rival Awards Body",
+     "link": "https://variety.com/2026/film/news/george-miller-quits-afi-patron-role-plans-rival-australian-awards-1236968526/",
+     "sommario": "George Miller is stepping down as patron of the Australian Film Institute after 25 years. With producer Doug Mitchell and Tropfest founder John Polson, he is setting up…",
+     "fonti": [
+      {
+       "nome": "Variety",
+       "link": "https://variety.com/2026/film/news/george-miller-quits-afi-patron-role-plans-rival-australian-awards-1236968526/",
+       "id": "e0a6eed0bd81c5b8"
+      }
+     ],
+     "data": 1796716122,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://variety.com/wp-content/uploads/2025/10/GettyImages-2153210322.jpg",
+       "fonte": "Variety"
+      }
+     ]
+    },
     {
      "id": "881fa9d259106ce5",
      "titolo": "‘The Happiest Cell’ Delivers Year-End Hit As Vietnam’s Box Office On Course For Another Strong Year",
@@ -718,6 +756,22 @@
      ]
     },
     {
+     "id": "e335fda36b34e236",
+     "titolo": "Violent Night 2 originally took major inspiration from Die Hard 3",
+     "link": "https://www.joblo.com/violent-night-2-die-hard-3/",
+     "sommario": "Violent Night 2 director Tommy Wirkola on the original Die Hard 3-inspired plot and what he wants to include in the third movie. The post Violent Night 2 originally took…",
+     "fonti": [
+      {
+       "nome": "JoBlo",
+       "link": "https://www.joblo.com/violent-night-2-die-hard-3/",
+       "id": "e335fda36b34e236"
+      }
+     ],
+     "data": 1796691607,
+     "testo": false,
+     "img": []
+    },
+    {
      "id": "48f681e38959c390",
      "titolo": "How ‘Coyote Vs. Acme’ Prevailed Against Warner Bros Axing & Merger With Golden Globe Nomination & $124M Global Box Office",
      "link": "https://deadline.com/2026/12/coyote-vs-acme-golden-globe-nomination-1237243018/",
@@ -828,27 +882,6 @@
      "data": 1796687831,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "ccc1e80af0f35483",
-     "titolo": "Home Alone’s Streaming Resurgence Can’t Overpower This Jacob Elordi Movie",
-     "link": "https://www.comingsoon.net/movies/news/2239928-home-alone-streaming-resurgence-jacob-elordi-movie",
-     "sommario": "Home Alone is enjoying its annual streaming comeback, but its holiday popularity hasn’t been enough to secure the top spot on Disney+’s movie rankings. The 1990…",
-     "fonti": [
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/movies/news/2239928-home-alone-streaming-resurgence-jacob-elordi-movie",
-       "id": "ccc1e80af0f35483"
-      }
-     ],
-     "data": 1796686582,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Home-Alones-Streaming-Resurgence-Cant-Overpower-This-Jacob-Elordi-Movie.jpg?w=1024",
-       "fonte": "ComingSoon"
-      }
-     ]
     },
     {
      "id": "46e2fe9bd6c89c62",
@@ -1346,25 +1379,21 @@
      ]
     },
     {
-     "id": "5a637023130d956b",
-     "titolo": "‘F—ing Chaotic’: David Corenswet Says Man of Tomorrow Is ‘Bigger & Louder’ Than Superman",
-     "link": "https://www.superherohype.com/movies/712920-david-corenswet-man-of-tomorrow-bigger-louder-superman",
-     "sommario": "David Corenswet has teased how Man of Tomorrow will be bigger in scale than its predecessor, Superman. The actor discussed how the film’s creative team approached the…",
+     "id": "3548ca4f81bf1c76",
+     "titolo": "Tom Cruise Responds to His First Golden Globe Acting Nomination Since Returning Three Trophies in Protest",
+     "link": "https://www.joblo.com/tom-cruise-digger-golden-globes/",
+     "sommario": "Five years after returning his three Golden Globes in protest, Tom Cruise celebrates his Best Actor nomination for Digger, and more. The post Tom Cruise Responds to His…",
      "fonti": [
       {
-       "nome": "SuperHeroHype",
-       "link": "https://www.superherohype.com/movies/712920-david-corenswet-man-of-tomorrow-bigger-louder-superman",
-       "id": "5a637023130d956b"
+       "nome": "JoBlo",
+       "link": "https://www.joblo.com/tom-cruise-digger-golden-globes/",
+       "id": "3548ca4f81bf1c76"
       }
      ],
-     "data": 1796673400,
+     "data": 1796673362,
+     "arg": 1,
      "testo": false,
-     "img": [
-      {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/‘F-ing-Chaotic-David-Corenswet-Says-Man-of-Tomorrow-Is-‘Bigger-Louder-Than-Superman.jpg?w=1024",
-       "fonte": "SuperHeroHype"
-      }
-     ]
+     "img": []
     },
     {
      "id": "4b14adc9005117ee",
@@ -1719,6 +1748,28 @@
      ]
     },
     {
+     "id": "88931971549ca8ff",
+     "titolo": "Japan Box Office: Godzilla Minus Zero Moves to No. 3 in 5th Weekend",
+     "link": "https://crunchyroll.com/news/latest/2026/12/8/godzilla-minus-zero-number-3-5th-weekend-japan-box-office",
+     "sommario": "Onee-chan no Midori-kun live-action film debuts in fifth",
+     "fonti": [
+      {
+       "nome": "Crunchyroll News",
+       "link": "https://crunchyroll.com/news/latest/2026/12/8/godzilla-minus-zero-number-3-5th-weekend-japan-box-office",
+       "id": "88931971549ca8ff"
+      }
+     ],
+     "data": 1796657340,
+     "arg": 1,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://a.storyblok.com/f/178900/960x540/b7e3a49310/godzilla-minus-zero.png",
+       "fonte": "Crunchyroll News"
+      }
+     ]
+    },
+    {
      "id": "9fe69ec207f115e4",
      "titolo": "Kevin Feige says Marvel has \"no interest\" in AI-generated scripts or performances",
      "link": "https://www.gamesradar.com/entertainment/marvel-movies/kevin-feige-says-marvel-has-no-interest-in-ai-generated-scripts-or-performances-but-is-open-to-using-creative-tools-that-can-advance-the-artform/",
@@ -2065,28 +2116,12 @@
      "data": 1796590800,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "8251fead4c796aef",
-     "titolo": "Seth MacFarlane Reveals the One Condition Under Which He’ll Make a Family Guy Movie",
-     "link": "https://www.joblo.com/family-guy-movie/",
-     "sommario": "Seth MacFarlane admits he already has an idea for a theatrical movie, though he’s saving it as an emergency reset if another project flops. The post Seth MacFarlane…",
-     "fonti": [
-      {
-       "nome": "JoBlo",
-       "link": "https://www.joblo.com/family-guy-movie/",
-       "id": "8251fead4c796aef"
-      }
-     ],
-     "data": 1796587200,
-     "testo": false,
-     "img": []
     }
    ],
    "argomenti": [
     {
      "nome": "Avengers Doomsday",
-     "quante": 16
+     "quante": 17
     },
     {
      "nome": "Golden Nomination",
@@ -2101,7 +2136,7 @@
      "quante": 4
     }
    ],
-   "totale": 96
+   "totale": 97
   },
   {
    "slug": "serie-tv",
@@ -2238,6 +2273,48 @@
    ],
    "altre": [
     {
+     "id": "a8cb8fddbb43d2a9",
+     "titolo": "All 36 Episodes Of Netflix's One-Of-A-Kind Sci-Fi Series Deliver Peak Worldbuilding",
+     "link": "https://screenrant.com/the-umbrella-academy-netflix-sci-fi-worldbuilding/",
+     "sommario": "A glossy superhero saga that pairs surreal moments with meticulous worldbuilding and poignant character work, Netflix's classic is unmissable.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/the-umbrella-academy-netflix-sci-fi-worldbuilding/",
+       "id": "a8cb8fddbb43d2a9"
+      }
+     ],
+     "data": 1796714899,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/genesis-rodriguez-and-cazzie-davis-in-the-umbrella-academy.jpg?w=1600&h=900&fit=crop",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "e4b0a607f0c0d07b",
+     "titolo": "Tom Ellis’ CIA Season 2 Shows the Grand Theft in Episode 10 Trailer",
+     "link": "https://www.comingsoon.net/tv/news/2240175-cia-season-2-episode-10-trailer-tom-ellis-grand-theft",
+     "sommario": "CBS’ CIA dropped its Season 2 Episode 10 trailer, and Colin Glass is about to become his own agency’s most wanted target. The mid-season finale promo teases a dangerous…",
+     "fonti": [
+      {
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/tv/news/2240175-cia-season-2-episode-10-trailer-tom-ellis-grand-theft",
+       "id": "e4b0a607f0c0d07b"
+      }
+     ],
+     "data": 1796714745,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/edited-image-2026-12-08T124543.353.webp?resize=1200,630",
+       "fonte": "ComingSoon"
+      }
+     ]
+    },
+    {
      "id": "fcd4f041d33fea86",
      "titolo": "Magnolia Network’s Hit Renovation Series Gets Season 14 Renewed & Release Date",
      "link": "https://www.comingsoon.net/tv/news/2240097-maine-cabin-masters-renewed-for-season-14-magnolia-network-series",
@@ -2275,48 +2352,6 @@
      "img": [
       {
        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/cbsresignation.webp?resize=1200,630",
-       "fonte": "ComingSoon"
-      }
-     ]
-    },
-    {
-     "id": "22783ce1ebd879db",
-     "titolo": "Tracker Season 4 Boss Reveals No. of Jensen Ackles’ Returning Episodes & Plot",
-     "link": "https://www.comingsoon.net/tv/news/2240088-tracker-season-4-jensen-ackles-returning-episodes-russell-plot",
-     "sommario": "Tracker Season 4 keeps Colter Shaw on the move, solving cases across the country. Yet one question still hangs over the season: what is Russell hiding? Jensen Ackles‘…",
-     "fonti": [
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/tv/news/2240088-tracker-season-4-jensen-ackles-returning-episodes-russell-plot",
-       "id": "22783ce1ebd879db"
-      }
-     ],
-     "data": 1796708464,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Untitled-design-37.jpg?resize=1200,630",
-       "fonte": "ComingSoon"
-      }
-     ]
-    },
-    {
-     "id": "53f4f53fa71ff426",
-     "titolo": "Hulu’s No. 1 True Crime Show Just Got Renewed for Season 2",
-     "link": "https://www.comingsoon.net/tv/news/2240086-squatters-get-the-f-out-of-my-house-hulu-crime-series-renewed",
-     "sommario": "Kelly Ripa and Mark Consuelos have another season of true crime stories coming to Hulu. Their latest producing project is returning after finding a strong audience on…",
-     "fonti": [
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/tv/news/2240086-squatters-get-the-f-out-of-my-house-hulu-crime-series-renewed",
-       "id": "53f4f53fa71ff426"
-      }
-     ],
-     "data": 1796707967,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/edited-image-2026-12-08T105516.429.webp?resize=1200,630",
        "fonte": "ComingSoon"
       }
      ]
@@ -2460,6 +2495,48 @@
    ],
    "resto": [
     {
+     "id": "3309fcd4a4e447a9",
+     "titolo": "All 218 Episodes Of This Near-Perfect Thriller Deliver An Acting Masterclass",
+     "link": "https://screenrant.com/the-blacklist-james-spader-acting-masterclass/",
+     "sommario": "Ten seasons of tense alliances, secret pasts, and moral ambiguity: NBC's crime thriller was anchored by an antihero with charm, menace, and wit.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/the-blacklist-james-spader-acting-masterclass/",
+       "id": "3309fcd4a4e447a9"
+      }
+     ],
+     "data": 1796716819,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/famke-janssen-in-the-blacklist.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "d8ba12f4cafede35",
+     "titolo": "Prime Video’s 8-Part Space Sci-Fi Fantasy Delivers A Brilliant Twist On Interplanetary Travel",
+     "link": "https://screenrant.com/prime-video-night-sky-8-part-space-sci-fi-fantasy-series-watch/",
+     "sommario": "Prime Video’s space sci-fi series Night Sky delivers an inventive twist on interplanetary travel in 8 episodes starring J.K. Simmons and Sissy Spacek.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/prime-video-night-sky-8-part-space-sci-fi-fantasy-series-watch/",
+       "id": "d8ba12f4cafede35"
+      }
+     ],
+     "data": 1796715918,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/prime-video-night-sky.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
      "id": "11a946a4d68d8c86",
      "titolo": "Netflix’s 34-Episode Dystopian Sci-Fi Masterpiece Deserves Its Perfect Rotten Tomatoes Score",
      "link": "https://screenrant.com/netflix-travelers-dystopian-sci-fi-series-perfect-rotten-tomatoes-score/",
@@ -2523,27 +2600,6 @@
      ]
     },
     {
-     "id": "48740a4fdd30ddb4",
-     "titolo": "HBO's 6-Part Thriller Has One Of Its Best Casts & It's The Perfect Binge",
-     "link": "https://screenrant.com/the-undoing-hbo-thriller-cast-perfect-binge/",
-     "sommario": "A taut six part thriller anchored by performances from Hugh Grant and Nicole Kidman pulls viewers into dark secrets, suspicion and sharp tension.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/the-undoing-hbo-thriller-cast-perfect-binge/",
-       "id": "48740a4fdd30ddb4"
-      }
-     ],
-     "data": 1796709618,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/hugh-grant-s-jonathan-in-the-undoing-2020.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
      "id": "8fead94cee41122f",
      "titolo": "Jon Stewart Roasts Chuck Schumer’s Tearful Retirement Speech: ‘What the F—?’",
      "link": "https://www.thewrap.com/culture-lifestyle/culture/jon-stewart-roasts-chuck-schumers-tearful-retirement-speech-the-daily-show/",
@@ -2558,6 +2614,48 @@
      "data": 1796709026,
      "testo": false,
      "img": []
+    },
+    {
+     "id": "22783ce1ebd879db",
+     "titolo": "Tracker Season 4 Boss Reveals No. of Jensen Ackles’ Returning Episodes & Plot",
+     "link": "https://www.comingsoon.net/tv/news/2240088-tracker-season-4-jensen-ackles-returning-episodes-russell-plot",
+     "sommario": "Tracker Season 4 keeps Colter Shaw on the move, solving cases across the country. Yet one question still hangs over the season: what is Russell hiding? Jensen Ackles‘…",
+     "fonti": [
+      {
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/tv/news/2240088-tracker-season-4-jensen-ackles-returning-episodes-russell-plot",
+       "id": "22783ce1ebd879db"
+      }
+     ],
+     "data": 1796708464,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Untitled-design-37.jpg?w=1024",
+       "fonte": "ComingSoon"
+      }
+     ]
+    },
+    {
+     "id": "53f4f53fa71ff426",
+     "titolo": "Hulu’s No. 1 True Crime Show Just Got Renewed for Season 2",
+     "link": "https://www.comingsoon.net/tv/news/2240086-squatters-get-the-f-out-of-my-house-hulu-crime-series-renewed",
+     "sommario": "Kelly Ripa and Mark Consuelos have another season of true crime stories coming to Hulu. Their latest producing project is returning after finding a strong audience on…",
+     "fonti": [
+      {
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/tv/news/2240086-squatters-get-the-f-out-of-my-house-hulu-crime-series-renewed",
+       "id": "53f4f53fa71ff426"
+      }
+     ],
+     "data": 1796707967,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/edited-image-2026-12-08T105516.429.webp?w=1024",
+       "fonte": "ComingSoon"
+      }
+     ]
     },
     {
      "id": "b82bba443f86abb8",
@@ -2745,27 +2843,6 @@
       {
        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/supernatural-jared-padalecki-jensen-ackles.jpg",
        "fonte": "Collider"
-      }
-     ]
-    },
-    {
-     "id": "dc95edb1dcb6e66d",
-     "titolo": "2 Graphic TV-MA Streaming Shows Were No. 1 & No. 2 With Over 2.2 Billion Minutes Watched",
-     "link": "https://www.comingsoon.net/tv/news/2240019-horror-shows-the-body-from-nielsen-streaming-no-1-2-november",
-     "sommario": "Netflix dominated Nielsen’s latest streaming rankings for the week of November 16 to 22, listing the two most-watched titles in the U.S. The data, which the aggregator…",
-     "fonti": [
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/tv/news/2240019-horror-shows-the-body-from-nielsen-streaming-no-1-2-november",
-       "id": "dc95edb1dcb6e66d"
-      }
-     ],
-     "data": 1796702857,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/edited-image-2026-12-08T092201.212.webp?w=1024",
-       "fonte": "ComingSoon"
       }
      ]
     },
@@ -3110,50 +3187,6 @@
       {
        "url": "https://www.tvline.com/img/gallery/the-white-lotus-eyes-a-final-season-with-returning-all-stars-who-would-you-bring-back/intro-1796676009.jpg",
        "fonte": "TVLine"
-      }
-     ]
-    },
-    {
-     "id": "aaf3ce635c70ba28",
-     "titolo": "Harry Potter TV Show Takes Fans to Places the Original Movies Never Showed",
-     "link": "https://www.superherohype.com/news/712879-harry-potter-tv-show-new-locations-original-movies",
-     "sommario": "HBO's Harry Potter TV show has afforded its creators one crucial advantage.",
-     "fonti": [
-      {
-       "nome": "SuperHeroHype",
-       "link": "https://www.superherohype.com/news/712879-harry-potter-tv-show-new-locations-original-movies",
-       "id": "aaf3ce635c70ba28"
-      }
-     ],
-     "data": 1796673494,
-     "arg": 0,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/11/6_38d88b.jpg?w=1024",
-       "fonte": "SuperHeroHype"
-      }
-     ]
-    },
-    {
-     "id": "242ce54576886575",
-     "titolo": "HBO’s Harry Potter Adds a Major New Dumbledore Plot Not in the Books",
-     "link": "https://www.superherohype.com/tv/712822-harry-potter-hbo-dumbledore-new-plot-gringotts-mystery",
-     "sommario": "HBO’s Harry Potter series will expand the Wizarding World with storylines that go beyond the original novels. The upcoming adaptation will introduce a mystery for Albus…",
-     "fonti": [
-      {
-       "nome": "SuperHeroHype",
-       "link": "https://www.superherohype.com/tv/712822-harry-potter-hbo-dumbledore-new-plot-gringotts-mystery",
-       "id": "242ce54576886575"
-      }
-     ],
-     "data": 1796673293,
-     "arg": 0,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Deepesh-personal-1200-_-675-2026-12-08T012149.715.png?w=1024",
-       "fonte": "SuperHeroHype"
       }
      ]
     },
@@ -3637,7 +3670,7 @@
    "argomenti": [
     {
      "nome": "Harry Potter",
-     "quante": 9
+     "quante": 7
     }
    ],
    "totale": 73
@@ -3668,16 +3701,11 @@
      ]
     },
     {
-     "id": "cdbe0a1ee888164f",
+     "id": "06d807be4258cf34",
      "titolo": "X-Men: Marvel Just Issued a Major Storm Warning for New Release Fans Won’t Want to Ignore",
-     "link": "https://www.comingsoon.net/comics/news/2239989-marvel-x-men-horrific-storm-red-event",
-     "sommario": "Marvel's X-Men comic series features a major warning for the Storm fans. The post X-Men: Marvel Just Issued a Major Storm Warning for New Release Fans Won’t Want to…",
+     "link": "https://www.superherohype.com/news/713074-marvel-x-men-horrific-storm-red-event",
+     "sommario": "Marvel's X-Men comic series features a major warning for the Storm fans.",
      "fonti": [
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/comics/news/2239989-marvel-x-men-horrific-storm-red-event",
-       "id": "cdbe0a1ee888164f"
-      },
       {
        "nome": "SuperHeroHype",
        "link": "https://www.superherohype.com/news/713074-marvel-x-men-horrific-storm-red-event",
@@ -3688,11 +3716,7 @@
      "testo": true,
      "img": [
       {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/11/halle-berry-x-men-still.png?resize=1200,630",
-       "fonte": "ComingSoon"
-      },
-      {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/11/halle-berry-x-men-still.png?w=1024",
+       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/11/halle-berry-x-men-still.png?resize=1200,630",
        "fonte": "SuperHeroHype"
       }
      ]
@@ -4452,27 +4476,6 @@
      ]
     },
     {
-     "id": "237d37e63a332029",
-     "titolo": "Game Of Thrones: The Last Storm Officially Announced",
-     "link": "https://screenrant.com/game-of-thrones-conquest-last-storm-december-2026/",
-     "sommario": "Game of Thrones: Last Storm is a brand-new release arriving in December 2026 that takes fans back to the Aegon's Conquest era.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/game-of-thrones-conquest-last-storm-december-2026/",
-       "id": "237d37e63a332029"
-      }
-     ],
-     "data": 1796706019,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/white-walkers-and-night-king-in-game-of-thrones.jpg?w=1600&h=900&fit=crop",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
      "id": "48d3b0a12595a754",
      "titolo": "PlayStation Game Will Officially Shut Down December 18",
      "link": "https://www.cbr.com/playstation-game-official-shutdown-december-18/",
@@ -4491,6 +4494,31 @@
       {
        "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/09/playstation-5-dualsense-controllers.jpg?w=1600&h=900&fit=crop",
        "fonte": "CBR"
+      }
+     ]
+    },
+    {
+     "id": "1c6bd4743ef06511",
+     "titolo": "After GTA 6, Ananta Reveals Enormous Open World in 8 Minutes of PS5 Gameplay",
+     "link": "https://www.pushsquare.com/news/2026/12/after-gta-6-ananta-reveals-enormous-open-world-in-8-minutes-of-ps5-gameplay",
+     "sommario": "Pre-order packs available on PS Store today. Open world fans are having the time of their life on the PS5 right now. GTA 6 literally just set a new standard for sandbox…",
+     "fonti": [
+      {
+       "nome": "Push Square",
+       "link": "https://www.pushsquare.com/news/2026/12/after-gta-6-ananta-reveals-enormous-open-world-in-8-minutes-of-ps5-gameplay",
+       "id": "1c6bd4743ef06511"
+      }
+     ],
+     "data": 1796695200,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://images.pushsquare.com/1b8ce74592c2f/1280x720.jpg",
+       "fonte": "Push Square"
+      },
+      {
+       "url": "https://images.pushsquare.com/1b8ce74592c2f/small.jpg",
+       "fonte": "Push Square"
       }
      ]
     },
@@ -4722,6 +4750,27 @@
    ],
    "resto": [
     {
+     "id": "7ad202f15e46175c",
+     "titolo": "Elden Ring: Path Of The Elden Lord Gets Surprise Reveal",
+     "link": "https://screenrant.com/elden-ring-path-of-the-elden-lord-reveal/",
+     "sommario": "Elden Ring: Path of the Elden Lord just got an official major reveal with an exclusive release for hardcore Tarnished.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/elden-ring-path-of-the-elden-lord-reveal/",
+       "id": "7ad202f15e46175c"
+      }
+     ],
+     "data": 1796715019,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2024/03/scagdq.jpeg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
      "id": "4cebfd4ea1bb1ed9",
      "titolo": "The Walking Dead: Aftermath Officially Brings Back Michonne",
      "link": "https://screenrant.com/walking-dead-aftermath-michonne-return/",
@@ -4850,27 +4899,6 @@
      ]
     },
     {
-     "id": "21828c9e8d87db4c",
-     "titolo": "Battlestar Galactica: Solaria Officially Announced",
-     "link": "https://screenrant.com/battlestar-galactica-solaria-set-announced/",
-     "sommario": "Battlestar Galactica is returning to one of its most iconic battlestars of the classic continuity with a new Solaria release.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/battlestar-galactica-solaria-set-announced/",
-       "id": "21828c9e8d87db4c"
-      }
-     ],
-     "data": 1796707818,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/11/battlestar-galactica-women-starbuck-number-six-and-sharon.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
      "id": "5763fe46a09bf58b",
      "titolo": "5 Dreamcast Games Better Than Sonic Adventure",
      "link": "https://www.cbr.com/dreamcast-games-better-than-sonic-adventure/",
@@ -4951,27 +4979,6 @@
       {
        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/sharedimages/2024/09/link-facing-dark-link-in-the-water-temple.jpg",
        "fonte": "Collider"
-      }
-     ]
-    },
-    {
-     "id": "1c6bd4743ef06511",
-     "titolo": "After GTA 6, Ananta Reveals Enormous Open World in 8 Minutes of PS5 Gameplay",
-     "link": "https://www.pushsquare.com/news/2026/12/after-gta-6-ananta-reveals-enormous-open-world-in-8-minutes-of-ps5-gameplay",
-     "sommario": "Pre-order packs available on PS Store today. Open world fans are having the time of their life on the PS5 right now. GTA 6 literally just set a new standard for sandbox…",
-     "fonti": [
-      {
-       "nome": "Push Square",
-       "link": "https://www.pushsquare.com/news/2026/12/after-gta-6-ananta-reveals-enormous-open-world-in-8-minutes-of-ps5-gameplay",
-       "id": "1c6bd4743ef06511"
-      }
-     ],
-     "data": 1796695200,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://images.pushsquare.com/1b8ce74592c2f/small.jpg",
-       "fonte": "Push Square"
       }
      ]
     },
@@ -7977,27 +7984,6 @@
        "fonte": "Push Square"
       }
      ]
-    },
-    {
-     "id": "b5dac5bd613967d4",
-     "titolo": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's still on track for a record-breaking 2026",
-     "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/",
-     "sommario": "It's a weird time for enjoying games on the personal computer.",
-     "fonti": [
-      {
-       "nome": "PC Gamer",
-       "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/",
-       "id": "b5dac5bd613967d4"
-      }
-     ],
-     "data": 1796585950,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/kkNtsnEsZiTdgmuFTn4pJ6-1920-80.jpg",
-       "fonte": "PC Gamer"
-      }
-     ]
     }
    ],
    "argomenti": [
@@ -8038,7 +8024,7 @@
      "quante": 3
     }
    ],
-   "totale": 170
+   "totale": 168
   },
   {
    "slug": "anime-manga",
@@ -10610,27 +10596,6 @@
    "nome": "Giochi da Tavolo",
    "top": [
     {
-     "id": "6aaa3ce63d69c1df",
-     "titolo": "Brandon Sanderson's Mistborn: The Iron Escape Officially Releasing June 2027",
-     "link": "https://screenrant.com/brandon-sanderson-mistborn-iron-escape-2027-release-date/",
-     "sommario": "The legendary Mistborn series is set to grow even further next year with a new release called The Iron Escape, scheduled to arrive in June 2027.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/brandon-sanderson-mistborn-iron-escape-2027-release-date/",
-       "id": "6aaa3ce63d69c1df"
-      }
-     ],
-     "data": 1796709618,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/mistborn-handbook-brandon-sanderson-release-2026-vin.jpg?w=1600&h=900&fit=crop",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
      "id": "96e5120a7c0e1f3f",
      "titolo": "Warhammer 40K: The Iron Hands, Sons of the Gorgon",
      "link": "https://www.belloflostsouls.net/2026/12/warhammer-40k-the-iron-hands-sons-of-the-gorgon.html",
@@ -10677,6 +10642,32 @@
       },
       {
        "url": "https://www.belloflostsouls.net/wp-content/uploads/2026/12/lego-built-bricks-space-marine-helmet-header-300x150.jpeg",
+       "fonte": "Bell of Lost Souls"
+      }
+     ]
+    },
+    {
+     "id": "c23052764baa61b2",
+     "titolo": "Warhammer 40k: The Life Cycle Of A Game – How Often Do We Really Need A New Edition?",
+     "link": "https://www.belloflostsouls.net/2026/12/warhammer-40k-the-life-cycle-of-a-game-how-often-do-we-really-need-a-new-edition.html",
+     "sommario": "New editions of Warhammer 40k come and go, but why? And can they come too often? …in this world nothing can be said to be certain, except death and taxes.— Benjamin…",
+     "fonti": [
+      {
+       "nome": "Bell of Lost Souls",
+       "link": "https://www.belloflostsouls.net/2026/12/warhammer-40k-the-life-cycle-of-a-game-how-often-do-we-really-need-a-new-edition.html",
+       "id": "c23052764baa61b2"
+      }
+     ],
+     "data": 1796670000,
+     "arg": 0,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.belloflostsouls.net/wp-content/uploads/2020/03/40k-editions-rulebooks-1-8.jpg",
+       "fonte": "Bell of Lost Souls"
+      },
+      {
+       "url": "https://www.belloflostsouls.net/wp-content/uploads/2020/03/40k-editions-rulebooks-1-8-600x300.jpg",
        "fonte": "Bell of Lost Souls"
       }
      ]
@@ -10778,32 +10769,6 @@
       {
        "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/04/dnd-strixhaven-a-curriculum-of-chaos-release-date-2.jpg?w=1200&h=675&fit=crop",
        "fonte": "Polygon"
-      }
-     ]
-    },
-    {
-     "id": "c23052764baa61b2",
-     "titolo": "Warhammer 40k: The Life Cycle Of A Game – How Often Do We Really Need A New Edition?",
-     "link": "https://www.belloflostsouls.net/2026/12/warhammer-40k-the-life-cycle-of-a-game-how-often-do-we-really-need-a-new-edition.html",
-     "sommario": "New editions of Warhammer 40k come and go, but why? And can they come too often? …in this world nothing can be said to be certain, except death and taxes.— Benjamin…",
-     "fonti": [
-      {
-       "nome": "Bell of Lost Souls",
-       "link": "https://www.belloflostsouls.net/2026/12/warhammer-40k-the-life-cycle-of-a-game-how-often-do-we-really-need-a-new-edition.html",
-       "id": "c23052764baa61b2"
-      }
-     ],
-     "data": 1796670000,
-     "arg": 0,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.belloflostsouls.net/wp-content/uploads/2020/03/40k-editions-rulebooks-1-8.jpg",
-       "fonte": "Bell of Lost Souls"
-      },
-      {
-       "url": "https://www.belloflostsouls.net/wp-content/uploads/2020/03/40k-editions-rulebooks-1-8-600x300.jpg",
-       "fonte": "Bell of Lost Souls"
       }
      ]
     },
@@ -10947,6 +10912,32 @@
      ]
     },
     {
+     "id": "ff86355f97a50e48",
+     "titolo": "Warhammer 40K: The Feast of Blades – Ceremonial Battle of the Best of Dorn’s Sons",
+     "link": "https://www.belloflostsouls.net/2026/12/warhammer-40k-the-feast-of-blades-ceremonial-battle-of-the-best-of-dorns-sons.html",
+     "sommario": "Present your blade and step forward Brothers! Learn of one of the oldest Astartes traditions. The centennial Feast of Blades. The Feast of Blades is a centennial…",
+     "fonti": [
+      {
+       "nome": "Bell of Lost Souls",
+       "link": "https://www.belloflostsouls.net/2026/12/warhammer-40k-the-feast-of-blades-ceremonial-battle-of-the-best-of-dorns-sons.html",
+       "id": "ff86355f97a50e48"
+      }
+     ],
+     "data": 1796637657,
+     "arg": 0,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.belloflostsouls.net/wp-content/uploads/2019/10/feastofblades.jpg",
+       "fonte": "Bell of Lost Souls"
+      },
+      {
+       "url": "https://www.belloflostsouls.net/wp-content/uploads/2019/10/feastofblades-600x300.jpg",
+       "fonte": "Bell of Lost Souls"
+      }
+     ]
+    },
+    {
      "id": "95cd826f61078329",
      "titolo": "Joy to the World (of PAXU)",
      "link": "https://boardgamegeek.com/blog/1/blogpost/194531/joy-to-the-world-of-paxu",
@@ -10968,37 +10959,14 @@
      ]
     }
    ],
-   "resto": [
-    {
-     "id": "ff86355f97a50e48",
-     "titolo": "Warhammer 40K: The Feast of Blades – Ceremonial Battle of the Best of Dorn’s Sons",
-     "link": "https://www.belloflostsouls.net/2026/12/warhammer-40k-the-feast-of-blades-ceremonial-battle-of-the-best-of-dorns-sons.html",
-     "sommario": "Present your blade and step forward Brothers! Learn of one of the oldest Astartes traditions. The centennial Feast of Blades. The Feast of Blades is a centennial…",
-     "fonti": [
-      {
-       "nome": "Bell of Lost Souls",
-       "link": "https://www.belloflostsouls.net/2026/12/warhammer-40k-the-feast-of-blades-ceremonial-battle-of-the-best-of-dorns-sons.html",
-       "id": "ff86355f97a50e48"
-      }
-     ],
-     "data": 1796637657,
-     "arg": 0,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.belloflostsouls.net/wp-content/uploads/2019/10/feastofblades-600x300.jpg",
-       "fonte": "Bell of Lost Souls"
-      }
-     ]
-    }
-   ],
+   "resto": [],
    "argomenti": [
     {
      "nome": "Warhammer 40k",
      "quante": 6
     }
    ],
-   "totale": 16
+   "totale": 15
   }
  ],
  "fonti": [
@@ -11069,7 +11037,7 @@
   },
   {
    "nome": "JoBlo",
-   "voci": 22,
+   "voci": 21,
    "errore": null
   },
   {
@@ -11129,7 +11097,7 @@
   },
   {
    "nome": "PC Gamer",
-   "voci": 17,
+   "voci": 16,
    "errore": null
   },
   {
