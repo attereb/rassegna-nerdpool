@@ -1,5 +1,5 @@
 {
- "aggiornato": 1796756152,
+ "aggiornato": 1796756473,
  "sezioni": [
   {
    "slug": "film",
@@ -206,11 +206,6 @@
        "id": "712b2755c47a3471"
       },
       {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/movies/trailers/2239783-godzilla-x-kong-supernova-trailer-monsterverse-threat",
-       "id": "a2decec98b4e8f5a"
-      },
-      {
        "nome": "SlashFilm",
        "link": "https://www.slashfilm.com/2339506/godzilla-x-kong-supernova-trailer/",
        "id": "a8894f71886d0fa2"
@@ -239,6 +234,32 @@
     }
    ],
    "altre": [
+    {
+     "id": "745724cf896ffe9a",
+     "titolo": "Avengers: Doomsday Cast On What It's Like To Be Directed By The Russo Brothers",
+     "link": "https://www.slashfilm.com/2339785/avengers-doomsday-cast-russo-brothers-direction-explained/",
+     "sommario": "Working with Anthony and Joe Russo on Avengers: Doomsday, the film's cast could tell why the directors have enjoyed so much success in the MCU already.",
+     "fonti": [
+      {
+       "nome": "SlashFilm",
+       "link": "https://www.slashfilm.com/2339785/avengers-doomsday-cast-russo-brothers-direction-explained/",
+       "id": "745724cf896ffe9a"
+      }
+     ],
+     "data": 1796755757,
+     "arg": 0,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.slashfilm.com/img/gallery/avengers-doomsday-cast-on-what-its-like-to-be-directed-by-the-russo-brothers/l-intro-1796755492.jpg",
+       "fonte": "SlashFilm"
+      },
+      {
+       "url": "https://www.slashfilm.com/img/gallery/avengers-doomsday-cast-on-what-its-like-to-be-directed-by-the-russo-brothers/intro-1796755492.jpg",
+       "fonte": "SlashFilm"
+      }
+     ]
+    },
     {
      "id": "49844919d6c42389",
      "titolo": "Cars’ Owen Wilson Reveals How He Accidentally Improvised Lightning McQueen’s Most Famous Line",
@@ -394,27 +415,6 @@
      ]
     },
     {
-     "id": "444efc7dd43bee5e",
-     "titolo": "Millie Bobby Brown’s New Netflix Movie Marks a Major First, Release Date & First Look Set",
-     "link": "https://www.comingsoon.net/movies/news/2240429-millie-bobby-brown-just-picture-it-netflix-release-date-first-look",
-     "sommario": "Netflix has revealed the release date for Millie Bobby Brown‘s first modern-day romantic comedy. The upcoming film also dropped several first-look images, which also…",
-     "fonti": [
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/movies/news/2240429-millie-bobby-brown-just-picture-it-netflix-release-date-first-look",
-       "id": "444efc7dd43bee5e"
-      }
-     ],
-     "data": 1796749618,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Millie-Bobby-Browns-New-Netflix-Movie-Marks-a-Major-First-Release-Date-First-Look-Set.jpg?resize=1200,630",
-       "fonte": "ComingSoon"
-      }
-     ]
-    },
-    {
      "id": "d4001e9418bee1e8",
      "titolo": "Godzilla x Kong: Supernova Trailer Reveals First Look at Next Big Titan Clash – Watch",
      "link": "https://comicbook.com/movies/news/godzilla-x-kong-supernova-trailer-reveals-first-look-at-next-big-titan-clash-watch/",
@@ -503,6 +503,27 @@
     }
    ],
    "resto": [
+    {
+     "id": "ecd67eac12227f72",
+     "titolo": "Sarah Goldberg To Star In Supernatural Horror Film ‘Contact’ From ‘Obsession’ Producers",
+     "link": "https://deadline.com/2026/12/sarah-goldberg-to-star-contact-obsession-producers-1237243669/",
+     "sommario": "EXCLUSIVE: Sarah Goldberg, the Emmy-nominated star of HBO’s Barry, has signed on to star in Contact, a new supernatural horror film from the producers who brought you…",
+     "fonti": [
+      {
+       "nome": "Deadline",
+       "link": "https://deadline.com/2026/12/sarah-goldberg-to-star-contact-obsession-producers-1237243669/",
+       "id": "ecd67eac12227f72"
+      }
+     ],
+     "data": 1796756400,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://deadline.com/wp-content/uploads/2026/12/Pip_SG_0476.jpg",
+       "fonte": "Deadline"
+      }
+     ]
+    },
     {
      "id": "bf15c9ed7a839495",
      "titolo": "The 65 Greatest Christmas Movies of All Time, Ranked",
@@ -815,27 +836,6 @@
      ]
     },
     {
-     "id": "06a1ff0b418b6a22",
-     "titolo": "Liam Neeson's 99-Minute Action Thriller Still 1 of the World's Most-Watched Movies After 1 Month",
-     "link": "https://www.cbr.com/liam-neeson-the-mongoose-action-thriller-most-watched-streaming/",
-     "sommario": "The film bombed at the box office but now has streaming in an absolute chokehold.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/liam-neeson-the-mongoose-action-thriller-most-watched-streaming/",
-       "id": "06a1ff0b418b6a22"
-      }
-     ],
-     "data": 1796752481,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/liam-neeson-sitting-in-a-car-in-the-mongoose.jpeg",
-       "fonte": "CBR"
-      }
-     ]
-    },
-    {
      "id": "3cfd7ebeea0b9c35",
      "titolo": "Painter Trailer: Amber Midthunder and Walton Goggins Team Up in James Cameron-Produced Hulu Action Thriller",
      "link": "https://www.joblo.com/painter-trailer-amber-midthunder-action-movie/",
@@ -942,28 +942,6 @@
      ]
     },
     {
-     "id": "cbb5f8d9fa540d14",
-     "titolo": "Sonic the Hedgehog 4 Announces Historic Format Change 3 Months Before Release",
-     "link": "https://www.cbr.com/sonic-the-hedgehog-4-imax-release/",
-     "sommario": "The new hybrid live-action film will hit theaters in March.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/sonic-the-hedgehog-4-imax-release/",
-       "id": "cbb5f8d9fa540d14"
-      }
-     ],
-     "data": 1796750701,
-     "arg": 3,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/12/sonic-the-hedgehog-eggman.jpg",
-       "fonte": "CBR"
-      }
-     ]
-    },
-    {
      "id": "ba02078b8fda1e9d",
      "titolo": "Iconic Drew Barrymore Horror Movie Is Now Streaming for Free, But It’s Not Scream",
      "link": "https://www.comingsoon.net/movies/news/2240465-drew-barrymore-horror-movie-streaming-free-not-scream",
@@ -1003,6 +981,27 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Avengers-Doomsday-Shuri-Black-Panther-Changes-Explained.jpg?w=1056",
        "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "444efc7dd43bee5e",
+     "titolo": "Millie Bobby Brown’s New Netflix Movie Marks a Major First, Release Date & First Look Set",
+     "link": "https://www.comingsoon.net/movies/news/2240429-millie-bobby-brown-just-picture-it-netflix-release-date-first-look",
+     "sommario": "Netflix has revealed the release date for Millie Bobby Brown‘s first modern-day romantic comedy. The upcoming film also dropped several first-look images, which also…",
+     "fonti": [
+      {
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/movies/news/2240429-millie-bobby-brown-just-picture-it-netflix-release-date-first-look",
+       "id": "444efc7dd43bee5e"
+      }
+     ],
+     "data": 1796749618,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Millie-Bobby-Browns-New-Netflix-Movie-Marks-a-Major-First-Release-Date-First-Look-Set.jpg?w=1024",
+       "fonte": "ComingSoon"
       }
      ]
     },
@@ -1105,7 +1104,7 @@
       }
      ],
      "data": 1796748732,
-     "arg": 3,
+     "arg": 4,
      "testo": false,
      "img": [
       {
@@ -1139,7 +1138,7 @@
      "id": "d2267e3d52a78e46",
      "titolo": "X-Men Director Names 3 Iconic Comic Runs He Keeps Revisiting Ahead of MCU Reboot Movie",
      "link": "https://www.superherohype.com/movies/713258-x-men-director-3-iconic-comic-runs-revisiting-mcu-reboot-movie",
-     "sommario": "X-Men Reboot‘s director has revealed which comic book runs the creative team is revisiting while developing the film. Director Jake Schreier recently discussed the…",
+     "sommario": "X-Men reboot‘s director has revealed which comic book runs the creative team is revisiting while developing the film. Director Jake Schreier recently discussed the…",
      "fonti": [
       {
        "nome": "SuperHeroHype",
@@ -1229,7 +1228,7 @@
       }
      ],
      "data": 1796745669,
-     "arg": 3,
+     "arg": 4,
      "testo": false,
      "img": []
     },
@@ -1268,7 +1267,7 @@
       }
      ],
      "data": 1796744177,
-     "arg": 3,
+     "arg": 4,
      "testo": false,
      "img": []
     },
@@ -2058,7 +2057,7 @@
       }
      ],
      "data": 1796673362,
-     "arg": 4,
+     "arg": 3,
      "testo": false,
      "img": []
     },
@@ -2139,30 +2138,9 @@
       }
      ],
      "data": 1796670168,
-     "arg": 4,
+     "arg": 3,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "a54cea182334f54b",
-     "titolo": "Supergirl's Box Office Failure Looks A Little Less Disastrous After New Budget Details",
-     "link": "https://www.slashfilm.com/2338256/supergirl-box-office-failure-less-disastrous-budget-details/",
-     "sommario": "It turns out Supergirl's budget was significantly lower than previously thought. Unfortunately, though, it's still a box office failure.",
-     "fonti": [
-      {
-       "nome": "SlashFilm",
-       "link": "https://www.slashfilm.com/2338256/supergirl-box-office-failure-less-disastrous-budget-details/",
-       "id": "a54cea182334f54b"
-      }
-     ],
-     "data": 1796667510,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.slashfilm.com/img/gallery/supergirls-box-office-failure-looks-a-little-less-disastrous-after-new-budget-details/intro-1796667485.jpg",
-       "fonte": "SlashFilm"
-      }
-     ]
     },
     {
      "id": "9b875540c8b5f03f",
@@ -2327,7 +2305,7 @@
       }
      ],
      "data": 1796657340,
-     "arg": 4,
+     "arg": 3,
      "testo": false,
      "img": [
       {
@@ -2412,7 +2390,7 @@
       }
      ],
      "data": 1796650787,
-     "arg": 4,
+     "arg": 3,
      "testo": false,
      "img": []
     },
@@ -2478,7 +2456,7 @@
    "argomenti": [
     {
      "nome": "Avengers Doomsday",
-     "quante": 19
+     "quante": 20
     },
     {
      "nome": "Secret Wars",
@@ -2489,24 +2467,55 @@
      "quante": 4
     },
     {
-     "nome": "Sonic Hedgehog",
+     "nome": "Golden Nomination",
      "quante": 4
     },
     {
-     "nome": "Golden Nomination",
-     "quante": 4
+     "nome": "Sonic Hedgehog",
+     "quante": 3
     },
     {
      "nome": "Die Hard",
      "quante": 3
     }
    ],
-   "totale": 112
+   "totale": 111
   },
   {
    "slug": "serie-tv",
    "nome": "Serie TV",
    "top": [
+    {
+     "id": "5024df6ca250b68a",
+     "titolo": "‘Doesn’t Sound Right’: Harry Potter Trailer Has Fans Angry Over This Character’s Portrayal",
+     "link": "https://www.comingsoon.net/tv/news/2240734-hbo-harry-potter-trailer-hagrid-nick-frost-fan-backlash",
+     "sommario": "Harry Potter fans have expressed disappointment with one of Hogwarts’ professors following the release of the new trailer. With HBO’s Harry Potter reboot set to premiere…",
+     "fonti": [
+      {
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/tv/news/2240734-hbo-harry-potter-trailer-hagrid-nick-frost-fan-backlash",
+       "id": "5024df6ca250b68a"
+      },
+      {
+       "nome": "SuperHeroHype",
+       "link": "https://www.superherohype.com/tv/713363-hbo-harry-potter-trailer-hagrid-nick-frost-fan-backlash",
+       "id": "9054e0ec82ecbcdf"
+      }
+     ],
+     "data": 1796755869,
+     "arg": 0,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Deepesh-personal-1200-_-675-2026-12-09T001915.616.png?resize=1200,630",
+       "fonte": "ComingSoon"
+      },
+      {
+       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Deepesh-personal-1200-_-675-2026-12-09T001915.616.png?w=1024",
+       "fonte": "SuperHeroHype"
+      }
+     ]
+    },
     {
      "id": "dd220ff7f697a7b8",
      "titolo": "Alden Ehrenreich Joins Meryl Streep, Kevin Kline in ‘The Corrections’ at Netflix",
@@ -2568,7 +2577,7 @@
      "testo": true,
      "img": [
       {
-       "url": "https://www.tvline.com/img/gallery/outlander-blood-of-my-blood-renewed-for-season-3-at-starz/l-intro-1795051873.jpg",
+       "url": "https://www.tvline.com/img/gallery/outlander-blood-of-my-blood-renewed-for-season-3-at-starz/l-intro-1796756310.jpg",
        "fonte": "TVLine"
       },
       {
@@ -2582,37 +2591,6 @@
       {
        "url": "https://variety.com/wp-content/uploads/2026/11/OutlanderBOMB-finale.1.jpg",
        "fonte": "Variety"
-      }
-     ]
-    },
-    {
-     "id": "24206f4db66eb1e2",
-     "titolo": "Bosch: Start of Watch Trailer Unveils Titus Welliver Franchise & Cameron Monaghan’s New Show",
-     "link": "https://www.comingsoon.net/tv/trailers/2240624-bosch-start-of-watch-trailer-young-harry-bosch",
-     "sommario": "The Bosch: Start of Watch trailer takes viewers back to the early days of Harry Bosch The post Bosch: Start of Watch Trailer Unveils Titus Welliver Franchise & Cameron…",
-     "fonti": [
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/tv/trailers/2240624-bosch-start-of-watch-trailer-young-harry-bosch",
-       "id": "24206f4db66eb1e2"
-      },
-      {
-       "nome": "Bleeding Cool",
-       "link": "https://bleedingcool.com/tv/bosch-start-of-watch-takes-harry-back-to-where-it-all-began-trailer/",
-       "id": "059caa21ee6975f9"
-      },
-      {
-       "nome": "Hollywood Reporter",
-       "link": "https://www.hollywoodreporter.com/tv/tv-news/bosch-prequel-start-of-watch-trailer-cameron-monaghan-1236771980/",
-       "id": "c43ed51e5a44c08b"
-      }
-     ],
-     "data": 1796747829,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Bosch.jpg?resize=1200,630",
-       "fonte": "ComingSoon"
       }
      ]
     },
@@ -2656,11 +2634,16 @@
      ]
     },
     {
-     "id": "fa4c9d43eae6adbe",
-     "titolo": "HBO’s Final Harry Potter Trailer Unveils Second Peak At New Voldemort Design",
-     "link": "https://thedirect.com/article/hbo-final-harry-potter-trailer-second-voldemort-design",
-     "sommario": "HBO's Harry Potter just teased Voldemort's scary redesign again in its new trailer.",
+     "id": "b7b035ba55677f1d",
+     "titolo": "HBO’s Harry Potter Confirms Two Major New Season 2 Location Designs",
+     "link": "https://screenrant.com/harry-potter-season-2-knockturn-alley-flourish-blotts-designs/",
+     "sommario": "Harry Potter season 2 is further expanding the Wizarding World, as two major new location designs are unveiled ahead of season 1's release.",
      "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/harry-potter-season-2-knockturn-alley-flourish-blotts-designs/",
+       "id": "b7b035ba55677f1d"
+      },
       {
        "nome": "The Direct",
        "link": "https://thedirect.com/article/hbo-final-harry-potter-trailer-second-voldemort-design",
@@ -2707,6 +2690,10 @@
      "testo": true,
      "img": [
       {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/albus-dumbledore-john-lithgow-and-other-hogwarts-professors-in-harry-potter-tv-series.jpg?w=1600&h=900&fit=crop",
+       "fonte": "ScreenRant"
+      },
+      {
        "url": "https://images.thedirect.com/media/article_full/voldhbo.jpg",
        "fonte": "The Direct"
       },
@@ -2717,10 +2704,6 @@
       {
        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/hp.jpg?w=1024",
        "fonte": "ComingSoon"
-      },
-      {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/hp.jpg?w=1024",
-       "fonte": "SuperHeroHype"
       }
      ]
     }
@@ -2745,28 +2728,6 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Harry-Potter-TV-Series-First-Look-At-Peeves.jpg?resize=2000,1047",
        "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "9054e0ec82ecbcdf",
-     "titolo": "‘Doesn’t Sound Right’: Harry Potter Trailer Has Fans Angry Over This Character’s Portrayal",
-     "link": "https://www.superherohype.com/tv/713363-hbo-harry-potter-trailer-hagrid-nick-frost-fan-backlash",
-     "sommario": "Harry Potter fans have expressed disappointment with one of Hogwarts’ professors following the release of the new trailer. With HBO’s Harry Potter reboot set to premiere…",
-     "fonti": [
-      {
-       "nome": "SuperHeroHype",
-       "link": "https://www.superherohype.com/tv/713363-hbo-harry-potter-trailer-hagrid-nick-frost-fan-backlash",
-       "id": "9054e0ec82ecbcdf"
-      }
-     ],
-     "data": 1796755869,
-     "arg": 0,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Deepesh-personal-1200-_-675-2026-12-09T001915.616.png?resize=1200,630",
-       "fonte": "SuperHeroHype"
       }
      ]
     },
@@ -2895,6 +2856,32 @@
      ]
     },
     {
+     "id": "24206f4db66eb1e2",
+     "titolo": "Bosch: Start of Watch Trailer Unveils Titus Welliver Franchise & Cameron Monaghan’s New Show",
+     "link": "https://www.comingsoon.net/tv/trailers/2240624-bosch-start-of-watch-trailer-young-harry-bosch",
+     "sommario": "The Bosch: Start of Watch trailer takes viewers back to the early days of Harry Bosch The post Bosch: Start of Watch Trailer Unveils Titus Welliver Franchise & Cameron…",
+     "fonti": [
+      {
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/tv/trailers/2240624-bosch-start-of-watch-trailer-young-harry-bosch",
+       "id": "24206f4db66eb1e2"
+      },
+      {
+       "nome": "Bleeding Cool",
+       "link": "https://bleedingcool.com/tv/bosch-start-of-watch-takes-harry-back-to-where-it-all-began-trailer/",
+       "id": "059caa21ee6975f9"
+      }
+     ],
+     "data": 1796747829,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Bosch.jpg?resize=1200,630",
+       "fonte": "ComingSoon"
+      }
+     ]
+    },
+    {
      "id": "5ee7f03cf0f34b4d",
      "titolo": "Harry Potter Trailer Delivers New Footage From HBO’s Massive Reboot – WATCH",
      "link": "https://comicbook.com/tv-shows/news/harry-potter-trailer-delivers-new-footage-from-hbos-massive-reboot-watch/",
@@ -2973,6 +2960,59 @@
     }
    ],
    "resto": [
+    {
+     "id": "bc62644b5714646e",
+     "titolo": "Skydance CEO David Ellison Says Combined Company Will Be ‘Disciplined’ With Content Spend",
+     "link": "https://www.thewrap.com/industry-news/business/skydance-paramount-warner-bros-discovery-content-spending-david-ellison-ynon-kreiz/",
+     "sommario": "\"Some of the mistakes that were made at Warners — and they were also made at Paramount — was addressing the budget to the addressable audience,\" Ellison tells a UBS…",
+     "fonti": [
+      {
+       "nome": "TheWrap",
+       "link": "https://www.thewrap.com/industry-news/business/skydance-paramount-warner-bros-discovery-content-spending-david-ellison-ynon-kreiz/",
+       "id": "bc62644b5714646e"
+      }
+     ],
+     "data": 1796756444,
+     "testo": false,
+     "img": []
+    },
+    {
+     "id": "1ec7bfea54dbb49f",
+     "titolo": "10 Masterpiece Fantasy Books to Read This Holiday Season",
+     "link": "https://www.cbr.com/best-fantasy-books-read-2026-holiday-season/",
+     "sommario": "Here are the best 10 fantasy books, from cozy to creepy, to get you into the winter, holiday mood.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/best-fantasy-books-read-2026-holiday-season/",
+       "id": "1ec7bfea54dbb49f"
+      }
+     ],
+     "data": 1796756412,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/12/the-white-witch-talking-to-a-young-edward-in-the-chronicles-of-narnia.jpeg",
+       "fonte": "CBR"
+      }
+     ]
+    },
+    {
+     "id": "06918d7de5da7d5c",
+     "titolo": "The Vengeful Woman Is Back on TV. This Time It’s Impersonal",
+     "link": "https://www.hollywoodreporter.com/tv/tv-features/vengeful-women-tv-critics-take-1236766417/",
+     "sommario": "Unlike ‘Killing Eve,’ the archetype in shows like ‘Furious,’ ‘Industry’ and ‘East of Eden’ is forged of a new cynical age — and she has nothing to lose.",
+     "fonti": [
+      {
+       "nome": "Hollywood Reporter",
+       "link": "https://www.hollywoodreporter.com/tv/tv-features/vengeful-women-tv-critics-take-1236766417/",
+       "id": "06918d7de5da7d5c"
+      }
+     ],
+     "data": 1796756400,
+     "testo": false,
+     "img": []
+    },
     {
      "id": "c34a43125dd53e4f",
      "titolo": "Why Star Wars Fans Are Suddenly Demanding a Spin-Off Show for This Beloved Character",
@@ -3224,27 +3264,6 @@
      "img": [
       {
        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/emmy-rossum-in-furious.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
-     "id": "ce6cf7bfe3673c03",
-     "titolo": "NBC Is Fixing Chicago Fire Season 15’s Single Episode Mistake Before 2026 Ends",
-     "link": "https://screenrant.com/chicago-fire-season-15-severide-kidd-isolated-episode-fix-midseason-finale/",
-     "sommario": "Despite Chicago Fire's fall finale preview indicating an episode all about Severide and Kidd, the show is ending on a strong note for the full cast.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/chicago-fire-season-15-severide-kidd-isolated-episode-fix-midseason-finale/",
-       "id": "ce6cf7bfe3673c03"
-      }
-     ],
-     "data": 1796753780,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/mixcollage-15-oct-2026-12-19-pm-2843.jpg",
        "fonte": "ScreenRant"
       }
      ]
@@ -3563,22 +3582,6 @@
       }
      ],
      "data": 1796746028,
-     "testo": false,
-     "img": []
-    },
-    {
-     "id": "5e39946c0bdb8e97",
-     "titolo": "Bryan Cranston, Gary Oldman Among Children’s and Family Emmy Nominees",
-     "link": "https://www.thewrap.com/industry-news/awards/childrens-family-emmy-nominees-2027-complete-list/",
-     "sommario": "Miley Cyrus also makes the cut for the 2027 awards at the National Academy of Television Arts & Sciences' nominee announcement The post Bryan Cranston, Gary Oldman Among…",
-     "fonti": [
-      {
-       "nome": "TheWrap",
-       "link": "https://www.thewrap.com/industry-news/awards/childrens-family-emmy-nominees-2027-complete-list/",
-       "id": "5e39946c0bdb8e97"
-      }
-     ],
-     "data": 1796745600,
      "testo": false,
      "img": []
     },
@@ -4168,7 +4171,7 @@
      "quante": 3
     }
    ],
-   "totale": 74
+   "totale": 75
   },
   {
    "slug": "fumetti",
@@ -4343,6 +4346,27 @@
     }
    ],
    "altre": [
+    {
+     "id": "5f86c0aceab679f1",
+     "titolo": "The Power Rangers Are Forced To Face A Deep-Space Horror Trap That Changes The Franchise Forever",
+     "link": "https://www.cbr.com/power-rangers-unlimited-8-release-date-confirmed/",
+     "sommario": "The biggest team of Power Rangers in franchise history is heading for a whole new kind of sci-fi horror story that could very well be their last.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/power-rangers-unlimited-8-release-date-confirmed/",
+       "id": "5f86c0aceab679f1"
+      }
+     ],
+     "data": 1796756412,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/power-rangers-unlimited-8-cover-a-header.jpg?w=1600&h=900&fit=crop",
+       "fonte": "CBR"
+      }
+     ]
+    },
     {
      "id": "5767ce6ca4de2030",
      "titolo": "Winners of the 2026 Velma Awards announced",
@@ -4559,27 +4583,6 @@
        "fonte": "Comics Beat"
       }
      ]
-    },
-    {
-     "id": "3b07648dd5a02ac0",
-     "titolo": "WEBTOON Expands CANVAS Translation Beta to 7 Regions",
-     "link": "https://www.animenewsnetwork.com/news/2026-12-07/webtoon-expands-canvas-translation-beta-to-7-regions/.244544",
-     "sommario": "Program allows eligible creators to make their series available in English, Spanish, French, German, Indonesian, Thai, Traditional Chinese",
-     "fonti": [
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-07/webtoon-expands-canvas-translation-beta-to-7-regions/.244544",
-       "id": "3b07648dd5a02ac0"
-      }
-     ],
-     "data": 1796651100,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJC/cms/news.8/224522/thumb_basic.png.jpg",
-       "fonte": "Anime News Network"
-      }
-     ]
     }
    ],
    "resto": [
@@ -4669,6 +4672,22 @@
      ]
     },
     {
+     "id": "3b07648dd5a02ac0",
+     "titolo": "WEBTOON Expands CANVAS Translation Beta to 7 Regions",
+     "link": "https://www.animenewsnetwork.com/news/2026-12-07/webtoon-expands-canvas-translation-beta-to-7-regions/.244544",
+     "sommario": "Program allows eligible creators to make their series available in English, Spanish, French, German, Indonesian, Thai, Traditional Chinese",
+     "fonti": [
+      {
+       "nome": "Anime News Network",
+       "link": "https://www.animenewsnetwork.com/news/2026-12-07/webtoon-expands-canvas-translation-beta-to-7-regions/.244544",
+       "id": "3b07648dd5a02ac0"
+      }
+     ],
+     "data": 1796651100,
+     "testo": false,
+     "img": []
+    },
+    {
      "id": "8bba71640c00c38f",
      "titolo": "2026 World Webtoon Festival Draws More Than 30,000 Visitors",
      "link": "https://www.animenewsnetwork.com/news/2026-12-07/2026-world-webtoon-festival-draws-more-than-30000-visitors/.244542",
@@ -4691,7 +4710,7 @@
      "quante": 3
     }
    ],
-   "totale": 20
+   "totale": 21
   },
   {
    "slug": "videogiochi",
@@ -5190,7 +5209,7 @@
      "id": "586b19e2f0f184f9",
      "titolo": "Grand Theft Auto VI Dominates the 2027 BAFTA Game Awards Nominees With 12 Nods",
      "link": "https://www.joblo.com/grand-theft-auto-6-bafta-awards/",
-     "sommario": "Weeks after its momentous release, Rockstar’s Grand Theft Auto VI (read our early review here) is taking this year’s BAFTA Awards by storm. The nominees for the 2027…",
+     "sommario": "Grand Theft Auto VI leads the 2027 BAFTA Game Awards with 12 nominations, including Best Game and dual Lead Performer nods. The post Grand Theft Auto VI Dominates the…",
      "fonti": [
       {
        "nome": "JoBlo",
@@ -8761,11 +8780,16 @@
      ]
     },
     {
-     "id": "1037ea5f84a3fd0c",
-     "titolo": "Major January 2027 Anime Confirms Netflix Release Date – Watch New Trailer",
-     "link": "https://comicbook.com/anime/news/major-january-2027-anime-confirms-netflix-release-date-watch-new-trailer/",
-     "sommario": "©Keigo Shinzo / Shogakukan / Hirayasumi Production Committee The Winter 2027 anime slate is fast approaching to kick off a new year of anime releases, and one of the…",
+     "id": "75fbe6fc7c9c87fe",
+     "titolo": "Crunchyroll Officially Reveals First Look at Ghost of Tsushima Anime Ahead of 2028 Release",
+     "link": "https://www.cbr.com/ghost-of-tsushima-anime-trailer-2028-release/",
+     "sommario": "PlayStation's hit open-world samurai game reveals the first official look at its highly anticipated 2028 anime adaptation on Crunchyroll.",
      "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/ghost-of-tsushima-anime-trailer-2028-release/",
+       "id": "75fbe6fc7c9c87fe"
+      },
       {
        "nome": "ComicBook",
        "link": "https://comicbook.com/anime/news/major-january-2027-anime-confirms-netflix-release-date-watch-new-trailer/",
@@ -8786,7 +8810,11 @@
      "testo": true,
      "img": [
       {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Hirayasumi-January-2027-Netflix-Viz-Media-Anime.jpg?resize=2000,1125",
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/08/ghost-of-tsushima.jpg?w=1200&h=675&fit=crop",
+       "fonte": "CBR"
+      },
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Hirayasumi-January-2027-Netflix-Viz-Media-Anime.jpg?w=1056",
        "fonte": "ComicBook"
       },
       {
@@ -9658,6 +9686,22 @@
     }
    ],
    "resto": [
+    {
+     "id": "ac064055080b22ad",
+     "titolo": "Ynon Kreiz Says Skydance “Can Compete With YouTube” in Viewers",
+     "link": "https://www.hollywoodreporter.com/business/business-news/ynon-kreiz-skydance-vs-youtube-david-ellison-talks-ai-1236772112/",
+     "sommario": "And David Ellison declares: \"AI enhances the value of IP.\"",
+     "fonti": [
+      {
+       "nome": "Hollywood Reporter",
+       "link": "https://www.hollywoodreporter.com/business/business-news/ynon-kreiz-skydance-vs-youtube-david-ellison-talks-ai-1236772112/",
+       "id": "ac064055080b22ad"
+      }
+     ],
+     "data": 1796756295,
+     "testo": false,
+     "img": []
+    },
     {
      "id": "21e46bc44c898a27",
      "titolo": "A data center trade group set new standards for companies",
@@ -12023,7 +12067,7 @@
      "quante": 3
     }
    ],
-   "totale": 126
+   "totale": 127
   },
   {
    "slug": "giochi-da-tavolo",
@@ -12126,11 +12170,6 @@
        "nome": "Wargamer",
        "link": "https://www.wargamer.com/magic-the-gathering/star-wars",
        "id": "ede0d99d64088f9a"
-      },
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/star-wars-official-mtg-crossover-2027/",
-       "id": "344892410c8297a2"
       },
       {
        "nome": "ComicBook",
@@ -12600,27 +12639,6 @@
        "fonte": "Wargamer"
       }
      ]
-    },
-    {
-     "id": "95cd826f61078329",
-     "titolo": "Joy to the World (of PAXU)",
-     "link": "https://boardgamegeek.com/blog/1/blogpost/194531/joy-to-the-world-of-paxu",
-     "sommario": "by Justin Bell This past weekend, I spent Friday and part of Saturday at PAX Unplugged , the tabletop convention at the Pennsylvania Convention Center (PCC) in the heart…",
-     "fonti": [
-      {
-       "nome": "BoardGameGeek News",
-       "link": "https://boardgamegeek.com/blog/1/blogpost/194531/joy-to-the-world-of-paxu",
-       "id": "95cd826f61078329"
-      }
-     ],
-     "data": 1796626801,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cf.geekdo-images.com/J0qx7LOStCqhtYU_M74Dgw__small/img/outWO7vVtY8mSrYiH5exF8Ip0bk=/fit-in/200x150/filters:strip_icc()/pic9969229.jpg",
-       "fonte": "BoardGameGeek News"
-      }
-     ]
     }
    ],
    "argomenti": [
@@ -12629,7 +12647,7 @@
      "quante": 7
     }
    ],
-   "totale": 24
+   "totale": 23
   }
  ],
  "fonti": [
@@ -12825,7 +12843,7 @@
   },
   {
    "nome": "BoardGameGeek News",
-   "voci": 2,
+   "voci": 1,
    "errore": null
   }
  ]
