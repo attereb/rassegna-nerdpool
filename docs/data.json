@@ -1,10 +1,41 @@
 {
- "aggiornato": 1796803275,
+ "aggiornato": 1796806879,
  "sezioni": [
   {
    "slug": "film",
    "nome": "Film",
    "top": [
+    {
+     "id": "d9d1cefe98b220e3",
+     "titolo": "Avengers: Doomsday Fans Can’t Believe Mystique Looks Younger Than Her Son Nightcrawler",
+     "link": "https://www.comingsoon.net/movies/news/2241286-avengers-doomsday-mystique-younger-nightcrawler",
+     "sommario": "A new Avengers: Doomsday clip has reignited debate online, but not over action sequences or villain reveals. Instead, Marvel fans are questioning how Rebecca Romijn’s…",
+     "fonti": [
+      {
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/movies/news/2241286-avengers-doomsday-mystique-younger-nightcrawler",
+       "id": "d9d1cefe98b220e3"
+      },
+      {
+       "nome": "SuperHeroHype",
+       "link": "https://www.superherohype.com/news/713780-avengers-doomsday-mystique-younger-nightcrawler",
+       "id": "6a0a2d706aa79937"
+      }
+     ],
+     "data": 1796796604,
+     "arg": 0,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/edited-image-2026-12-09T114410.964.webp?resize=1200,630",
+       "fonte": "ComingSoon"
+      },
+      {
+       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/edited-image-2026-12-09T114410.964.webp?w=1024",
+       "fonte": "SuperHeroHype"
+      }
+     ]
+    },
     {
      "id": "9ee11cb90389bf7e",
      "titolo": "Will Robert Pattinson’s Batman Join the Main DCU? New Report Reveals Even James Gunn Considered It",
@@ -71,41 +102,6 @@
      "arg": 5,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "af425b2cdcee5e96",
-     "titolo": "Maggie Gyllenhaal Calls Out Hollywood’s Double Standards After Her Box Office Bomb",
-     "link": "https://www.comingsoon.net/movies/news/2241203-maggie-gyllenhaal-calls-out-hollywood-after-the-bride-flopped",
-     "sommario": "Maggie Gyllenhaal refuses to let a financial flop silence her. Speaking at the Academy and Chanel Women’s Luncheon on Tuesday, the director used her keynote moment to…",
-     "fonti": [
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/movies/news/2241203-maggie-gyllenhaal-calls-out-hollywood-after-the-bride-flopped",
-       "id": "af425b2cdcee5e96"
-      },
-      {
-       "nome": "Hollywood Reporter",
-       "link": "https://www.hollywoodreporter.com/movies/movie-news/maggie-gyllenhaal-reacts-the-bride-box-office-flop-1236772473/",
-       "id": "9f440dc66b1a3e73"
-      },
-      {
-       "nome": "Variety",
-       "link": "https://variety.com/2026/film/news/maggie-gyllenhaal-the-bride-flop-1236969509/",
-       "id": "2c2690992720eb09"
-      }
-     ],
-     "data": 1796775669,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/edited-image-2026-12-09T103604.561.webp?resize=1200,630",
-       "fonte": "ComingSoon"
-      },
-      {
-       "url": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2308376625.jpg",
-       "fonte": "Variety"
-      }
-     ]
     },
     {
      "id": "f04c1da8ca048608",
@@ -237,37 +233,6 @@
    ],
    "altre": [
     {
-     "id": "d9d1cefe98b220e3",
-     "titolo": "Avengers: Doomsday Fans Can’t Believe Mystique Looks Younger Than Her Son Nightcrawler",
-     "link": "https://www.comingsoon.net/movies/news/2241286-avengers-doomsday-mystique-younger-nightcrawler",
-     "sommario": "A new Avengers: Doomsday clip has reignited debate online, but not over action sequences or villain reveals. Instead, Marvel fans are questioning how Rebecca Romijn’s…",
-     "fonti": [
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/movies/news/2241286-avengers-doomsday-mystique-younger-nightcrawler",
-       "id": "d9d1cefe98b220e3"
-      },
-      {
-       "nome": "SuperHeroHype",
-       "link": "https://www.superherohype.com/news/713780-avengers-doomsday-mystique-younger-nightcrawler",
-       "id": "6a0a2d706aa79937"
-      }
-     ],
-     "data": 1796796604,
-     "arg": 0,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/edited-image-2026-12-09T114410.964.webp?resize=1200,630",
-       "fonte": "ComingSoon"
-      },
-      {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/edited-image-2026-12-09T114410.964.webp?w=1024",
-       "fonte": "SuperHeroHype"
-      }
-     ]
-    },
-    {
      "id": "45088f904cce5282",
      "titolo": "Sue Storm’s Villainous Alter Ego Transformation Just Got a Major Avengers: Doomsday Tease",
      "link": "https://www.comingsoon.net/movies/news/2241266-avengers-doomsday-vanessa-kirby-sue-storm-villainous-alter-ego-malice",
@@ -388,6 +353,32 @@
       {
        "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Untitled-design-55.jpg?w=1024",
        "fonte": "SuperHeroHype"
+      }
+     ]
+    },
+    {
+     "id": "af425b2cdcee5e96",
+     "titolo": "Maggie Gyllenhaal Calls Out Hollywood’s Double Standards After Her Box Office Bomb",
+     "link": "https://www.comingsoon.net/movies/news/2241203-maggie-gyllenhaal-calls-out-hollywood-after-the-bride-flopped",
+     "sommario": "Maggie Gyllenhaal refuses to let a financial flop silence her. Speaking at the Academy and Chanel Women’s Luncheon on Tuesday, the director used her keynote moment to…",
+     "fonti": [
+      {
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/movies/news/2241203-maggie-gyllenhaal-calls-out-hollywood-after-the-bride-flopped",
+       "id": "af425b2cdcee5e96"
+      },
+      {
+       "nome": "Hollywood Reporter",
+       "link": "https://www.hollywoodreporter.com/movies/movie-news/maggie-gyllenhaal-reacts-the-bride-box-office-flop-1236772473/",
+       "id": "9f440dc66b1a3e73"
+      }
+     ],
+     "data": 1796778876,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/edited-image-2026-12-09T103604.561.webp?resize=1200,630",
+       "fonte": "ComingSoon"
       }
      ]
     },
@@ -555,6 +546,22 @@
    ],
    "resto": [
     {
+     "id": "7956895a5497b5cf",
+     "titolo": "Jonathan Rhys Meyers to Star in Psychological Horror Film ‘The Waif’ (Exclusive)",
+     "link": "https://www.hollywoodreporter.com/movies/movie-news/jonathan-rhys-meyers-star-in-horror-film-the-waif-exclusive-1236771984/",
+     "sommario": "Written by Adam Hampton and selected by the online community of Kinolime, the feature just started shooting in Budapest and is being directed by Stephen Fingleton.",
+     "fonti": [
+      {
+       "nome": "Hollywood Reporter",
+       "link": "https://www.hollywoodreporter.com/movies/movie-news/jonathan-rhys-meyers-star-in-horror-film-the-waif-exclusive-1236771984/",
+       "id": "7956895a5497b5cf"
+      }
+     ],
+     "data": 1796803260,
+     "testo": false,
+     "img": []
+    },
+    {
      "id": "5c77bbc4b39d851b",
      "titolo": "Lord Of The Rings' Real Replacement Will Fail To Repeat Its Biggest Feat 9 Months Before The 2027 Movie",
      "link": "https://screenrant.com/lord-of-the-rings-replacement-dune-3-oscars-return-of-the-king/",
@@ -645,7 +652,7 @@
      "testo": false,
      "img": [
       {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Untitled-design-59.jpg?w=1024",
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Untitled-design-64.jpg?w=1024",
        "fonte": "ComingSoon"
       }
      ]
@@ -797,6 +804,22 @@
        "fonte": "Deadline"
       }
      ]
+    },
+    {
+     "id": "4ac30d91da211064",
+     "titolo": "Taylor Swift Makes Surprise Appearance at Academy Women’s Luncheon Presented by Chanel",
+     "link": "https://www.hollywoodreporter.com/movies/movie-news/taylor-swift-appearance-academy-womens-luncheon-chanel-1236772552/",
+     "sommario": "The superstar singer mingled with guests like Jessica Alba, Rita Wilson and Leslie Mann while spending time with the Academy's Gold Fellowship recipients on a sunny…",
+     "fonti": [
+      {
+       "nome": "Hollywood Reporter",
+       "link": "https://www.hollywoodreporter.com/movies/movie-news/taylor-swift-appearance-academy-womens-luncheon-chanel-1236772552/",
+       "id": "4ac30d91da211064"
+      }
+     ],
+     "data": 1796786963,
+     "testo": false,
+     "img": []
     },
     {
      "id": "97a7ca63455f17e0",
@@ -955,32 +978,6 @@
       {
        "url": "https://a.storyblok.com/f/178900/960x540/01cc280696/rascal-does-not-dream-of-a-dear-friend.jpg",
        "fonte": "Crunchyroll News"
-      }
-     ]
-    },
-    {
-     "id": "4ac30d91da211064",
-     "titolo": "Taylor Swift Makes Surprise Appearance at Academy Women’s Luncheon Presented by Chanel",
-     "link": "https://www.hollywoodreporter.com/movies/movie-news/taylor-swift-appearance-academy-womens-luncheon-chanel-1236772552/",
-     "sommario": "The superstar singer mingled with guests like Jessica Alba, Rita Wilson and Leslie Mann while spending time with the Academy's Gold Fellowship recipients on a sunny…",
-     "fonti": [
-      {
-       "nome": "Hollywood Reporter",
-       "link": "https://www.hollywoodreporter.com/movies/movie-news/taylor-swift-appearance-academy-womens-luncheon-chanel-1236772552/",
-       "id": "4ac30d91da211064"
-      },
-      {
-       "nome": "Variety",
-       "link": "https://variety.com/2026/film/columns/taylor-swift-surprise-appearance-academy-chanel-womens-luncheon-1236969465/",
-       "id": "0d7c1127db987880"
-      }
-     ],
-     "data": 1796778043,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://variety.com/wp-content/uploads/2026/12/Academy-Womens-Luncheon-Presented-By-CHANEL-At-The-Academy-Museum-Of-Motion-Pictures-1000.jpg",
-       "fonte": "Variety"
       }
      ]
     },
@@ -1455,27 +1452,6 @@
      "img": [
       {
        "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Avengers-Doomsday-New-Poster-Offers-a-Completely-Different-Look-at-Captain-America-More.jpg?w=1024",
-       "fonte": "SuperHeroHype"
-      }
-     ]
-    },
-    {
-     "id": "a2fe57c09a0696f5",
-     "titolo": "Sam Raimi’s New Horror Video Game Movie Gets Big Update, Beloved Director Joins Project",
-     "link": "https://www.superherohype.com/movies/713587-sam-raimi-horror-video-game-movie-update-director",
-     "sommario": "Sam Raimi is bringing another horror project to the big screen, this time based on one of Roblox's most popular survival games",
-     "fonti": [
-      {
-       "nome": "SuperHeroHype",
-       "link": "https://www.superherohype.com/movies/713587-sam-raimi-horror-video-game-movie-update-director",
-       "id": "a2fe57c09a0696f5"
-      }
-     ],
-     "data": 1796760559,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/99-Nights.jpg?w=1024",
        "fonte": "SuperHeroHype"
       }
      ]
@@ -2270,22 +2246,6 @@
      "data": 1796680121,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "638af48f7d4b8ffd",
-     "titolo": "Jessica Rothe faces a terrifying mystery in Imposters trailer",
-     "link": "https://www.joblo.com/imposters-trailer/",
-     "sommario": "Jessica Rothe stars in Imposters, a psychological horror thriller written and directed by Caleb Phillips. Watch the official trailer here The post Jessica Rothe faces a…",
-     "fonti": [
-      {
-       "nome": "JoBlo",
-       "link": "https://www.joblo.com/imposters-trailer/",
-       "id": "638af48f7d4b8ffd"
-      }
-     ],
-     "data": 1796674560,
-     "testo": false,
-     "img": []
     }
    ],
    "argomenti": [
@@ -2314,12 +2274,54 @@
      "quante": 3
     }
    ],
-   "totale": 101
+   "totale": 100
   },
   {
    "slug": "serie-tv",
    "nome": "Serie TV",
    "top": [
+    {
+     "id": "4ec9fe69a5cd0849",
+     "titolo": "‘Stick’ Season 2's Latest Episode Officially Marks the End of an Era, Stars Owen Wilson and Rhea Seehorn Confirm",
+     "link": "https://collider.com/stick-season-2-episode-7-pryce-amanda-breakup-owen-wilson-rhea-seehorn/",
+     "sommario": "Owen Wilson and Rhea Seehorn discuss Stick Season 2, Pryce and Amanda's complicated relationship, playing strip golf, and that wedding confession.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/stick-season-2-episode-7-pryce-amanda-breakup-owen-wilson-rhea-seehorn/",
+       "id": "4ec9fe69a5cd0849"
+      }
+     ],
+     "data": 1796806812,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/stick-season-2-rhea-seehorn-owen-wilson.jpg?w=1600&h=900&fit=crop",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
+     "id": "0f9fd2104f8e932c",
+     "titolo": "Jake Gyllenhaal's 8-Part Apple TV Series Is Officially Switching Casts",
+     "link": "https://screenrant.com/presumed-innocent-season-2-jake-gyllenhaal-cast-change/",
+     "sommario": "Jake Gyllenhaal's acclaimed courtroom drama sheds its entire original A-list lineup for fresh stars as a new, standalone legal tale unfolds.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/presumed-innocent-season-2-jake-gyllenhaal-cast-change/",
+       "id": "0f9fd2104f8e932c"
+      }
+     ],
+     "data": 1796803459,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/jake-gyllenhaal-s-rusty-in-presumed-innocent-2024.jpg?w=1600&h=900&fit=crop",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
     {
      "id": "8c580cb1ff39e64a",
      "titolo": "Cote De Pablo Officially Sets Return As Ziva On NCIS: Origins — Get A First Look",
@@ -2374,28 +2376,6 @@
      ]
     },
     {
-     "id": "22d66ef0c43a5e0d",
-     "titolo": "Netflix’s 2-Part Crime Thriller Is Officially the Most-Watched Series on Streaming Right Now",
-     "link": "https://collider.com/the-hunting-wives-season-2-netflix-streaming-charts-december-2026/",
-     "sommario": "Both seasons of The Hunting Wives have returned to Netflix's U.S. Top 10, with the second season racking up 32 million hours watched in four days.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/the-hunting-wives-season-2-netflix-streaming-charts-december-2026/",
-       "id": "22d66ef0c43a5e0d"
-      }
-     ],
-     "data": 1796781612,
-     "arg": 1,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/netflix-logo.jpg?w=1600&h=900&fit=crop",
-       "fonte": "Collider"
-      }
-     ]
-    },
-    {
      "id": "ee7efc7b182fe075",
      "titolo": "Coyote Vs. Acme Finally Sets Paramount+ Streaming Release Date & It’s Soon",
      "link": "https://www.superherohype.com/news/713708-coyote-vs-acme-paramount-streaming-release-date",
@@ -2422,40 +2402,6 @@
       {
        "url": "https://deadline.com/wp-content/uploads/2026/12/MCDCOVS_EC013.jpg",
        "fonte": "Deadline"
-      }
-     ]
-    },
-    {
-     "id": "bd4479603dd8689e",
-     "titolo": "Charlie Sheen And Selma Blair's Record-Breaking Sitcom Is Streaming For Free",
-     "link": "https://www.tvline.com/2334224/charlie-sheen-sitcom-adam-sandler-movie-streaming-free-anger-management/",
-     "sommario": "Charlie Sheen and Selma Blair's FX sitcom got off to a record-setting start in 2012, and an unusual renewal agreement helped it reach 100 episodes.",
-     "fonti": [
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2334224/charlie-sheen-sitcom-adam-sandler-movie-streaming-free-anger-management/",
-       "id": "bd4479603dd8689e"
-      },
-      {
-       "nome": "SlashFilm",
-       "link": "https://www.slashfilm.com/2339123/charlie-sheen-90s-top-gun-parody-streaming-free-hot-shots/",
-       "id": "af84bc8eeafb1395"
-      }
-     ],
-     "data": 1796752800,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.tvline.com/img/gallery/charlie-sheen-and-selma-blairs-record-breaking-sitcom-is-streaming-for-free/l-intro-1796245590.jpg",
-       "fonte": "TVLine"
-      },
-      {
-       "url": "https://www.tvline.com/img/gallery/charlie-sheen-and-selma-blairs-record-breaking-sitcom-is-streaming-for-free/intro-1796245590.jpg",
-       "fonte": "TVLine"
-      },
-      {
-       "url": "https://www.slashfilm.com/img/gallery/charlie-sheens-90s-top-gun-parody-movie-is-streaming-for-free/intro-1796738333.jpg",
-       "fonte": "SlashFilm"
       }
      ]
     },
@@ -2544,7 +2490,6 @@
       }
      ],
      "data": 1796764094,
-     "arg": 1,
      "testo": true,
      "img": [
       {
@@ -2644,6 +2589,40 @@
      ]
     },
     {
+     "id": "bd4479603dd8689e",
+     "titolo": "Charlie Sheen And Selma Blair's Record-Breaking Sitcom Is Streaming For Free",
+     "link": "https://www.tvline.com/2334224/charlie-sheen-sitcom-adam-sandler-movie-streaming-free-anger-management/",
+     "sommario": "Charlie Sheen and Selma Blair's FX sitcom got off to a record-setting start in 2012, and an unusual renewal agreement helped it reach 100 episodes.",
+     "fonti": [
+      {
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2334224/charlie-sheen-sitcom-adam-sandler-movie-streaming-free-anger-management/",
+       "id": "bd4479603dd8689e"
+      },
+      {
+       "nome": "SlashFilm",
+       "link": "https://www.slashfilm.com/2339123/charlie-sheen-90s-top-gun-parody-streaming-free-hot-shots/",
+       "id": "af84bc8eeafb1395"
+      }
+     ],
+     "data": 1796752800,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.tvline.com/img/gallery/charlie-sheen-and-selma-blairs-record-breaking-sitcom-is-streaming-for-free/l-intro-1796245590.jpg",
+       "fonte": "TVLine"
+      },
+      {
+       "url": "https://www.tvline.com/img/gallery/charlie-sheen-and-selma-blairs-record-breaking-sitcom-is-streaming-for-free/intro-1796245590.jpg",
+       "fonte": "TVLine"
+      },
+      {
+       "url": "https://www.slashfilm.com/img/gallery/charlie-sheens-90s-top-gun-parody-movie-is-streaming-for-free/intro-1796738333.jpg",
+       "fonte": "SlashFilm"
+      }
+     ]
+    },
+    {
      "id": "707e59c23b1d61f8",
      "titolo": "Frank Miller, Comic Book Legend Whose Work Inspired Marvel's Daredevil, Dead At 69",
      "link": "https://www.tvline.com/2339464/frank-miller-comic-book-writer-artist-marvel-daredevil-dead-obituary/",
@@ -2712,27 +2691,6 @@
       {
        "url": "https://www.tvline.com/img/gallery/fallout-reality-series-trailer-release-date/intro-1796746251.jpg",
        "fonte": "TVLine"
-      }
-     ]
-    },
-    {
-     "id": "6ad8850465d4ffc6",
-     "titolo": "First Fallout Shelter: The Experiment trailer sees contestants navigate the Wasteland for $1 million",
-     "link": "https://www.gamesradar.com/entertainment/sci-fi-shows/fallout-shelter-the-experiment-trailer-is-hopefully-the-closest-we-get-to-real-life-fallout-as-contestants-navigate-the-wasteland-for-a-usd1-million-prize/",
-     "sommario": "The reality TV competition show was first announced last January",
-     "fonti": [
-      {
-       "nome": "GamesRadar",
-       "link": "https://www.gamesradar.com/entertainment/sci-fi-shows/fallout-shelter-the-experiment-trailer-is-hopefully-the-closest-we-get-to-real-life-fallout-as-contestants-navigate-the-wasteland-for-a-usd1-million-prize/",
-       "id": "6ad8850465d4ffc6"
-      }
-     ],
-     "data": 1796743133,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/A2s9FCSJw3EuwS8FUyfVUT-1920-80.jpg",
-       "fonte": "GamesRadar"
       }
      ]
     }
@@ -2856,6 +2814,7 @@
       }
      ],
      "data": 1796800579,
+     "arg": 1,
      "testo": false,
      "img": [
       {
@@ -2902,27 +2861,6 @@
      "img": [
       {
        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/michiel-huisman-in-orphan-black.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
-     "id": "486f197ede21b9e9",
-     "titolo": "Netflix's 10-Part Sci-Fi Miniseries Has One Of Its Best Casts & It's The Perfect Binge",
-     "link": "https://screenrant.com/maniac-netflix-sci-fi-miniseries-cast-perfect-binge/",
-     "sommario": "Seeing A-listers in Netflix shows may be old news these days, but back when it was still a bold move one miniseries pulled together a top-tier cast.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/maniac-netflix-sci-fi-miniseries-cast-perfect-binge/",
-       "id": "486f197ede21b9e9"
-      }
-     ],
-     "data": 1796797818,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/emma-stone-in-maniac-on-netflix.jpg",
        "fonte": "ScreenRant"
       }
      ]
@@ -3003,6 +2941,7 @@
       }
      ],
      "data": 1796790611,
+     "arg": 1,
      "testo": false,
      "img": [
       {
@@ -3027,7 +2966,7 @@
      "testo": false,
      "img": [
       {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Untitled-design-52.jpg?w=1024",
+       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Untitled-design-65.jpg?w=1024",
        "fonte": "SuperHeroHype"
       }
      ]
@@ -3655,6 +3594,27 @@
      ]
     },
     {
+     "id": "6ad8850465d4ffc6",
+     "titolo": "First Fallout Shelter: The Experiment trailer sees contestants navigate the Wasteland for $1 million",
+     "link": "https://www.gamesradar.com/entertainment/sci-fi-shows/fallout-shelter-the-experiment-trailer-is-hopefully-the-closest-we-get-to-real-life-fallout-as-contestants-navigate-the-wasteland-for-a-usd1-million-prize/",
+     "sommario": "The reality TV competition show was first announced last January",
+     "fonti": [
+      {
+       "nome": "GamesRadar",
+       "link": "https://www.gamesradar.com/entertainment/sci-fi-shows/fallout-shelter-the-experiment-trailer-is-hopefully-the-closest-we-get-to-real-life-fallout-as-contestants-navigate-the-wasteland-for-a-usd1-million-prize/",
+       "id": "6ad8850465d4ffc6"
+      }
+     ],
+     "data": 1796743133,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/A2s9FCSJw3EuwS8FUyfVUT-1920-80.jpg",
+       "fonte": "GamesRadar"
+      }
+     ]
+    },
+    {
      "id": "f0b34e76b85ef464",
      "titolo": "A Big Bang Theory Spin-Off Was One Of HBO Max's Biggest Streaming Hits Of 2026",
      "link": "https://www.slashfilm.com/2339089/the-big-bang-theory-spin-off-georgie-and-mandy-2026-hbo-max-streaming-hit/",
@@ -3766,7 +3726,7 @@
      "quante": 4
     },
     {
-     "nome": "Thriller Streaming",
+     "nome": "Psychological Thriller",
      "quante": 3
     }
    ],
@@ -4123,6 +4083,27 @@
    ],
    "resto": [
     {
+     "id": "035d3b53d8f043ee",
+     "titolo": "5 Best Forgotten 'Peanuts' Characters Who Deserved Better",
+     "link": "https://www.polygon.com/peanuts-best-forgotten-characters/",
+     "sommario": "Charles Schulz’s comic strip Peanuts featured many characters that were only there for a short time. Here are the 5 best forgotten characters.",
+     "fonti": [
+      {
+       "nome": "Polygon",
+       "link": "https://www.polygon.com/peanuts-best-forgotten-characters/",
+       "id": "035d3b53d8f043ee"
+      }
+     ],
+     "data": 1796806818,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/violet-patty-shermy-the-snoopy-show.avif",
+       "fonte": "Polygon"
+      }
+     ]
+    },
+    {
      "id": "cdbf49ad298ba3b2",
      "titolo": "10 Best Action Books of 2026, Ranked",
      "link": "https://collider.com/best-action-books-2026-ranked/",
@@ -4256,7 +4237,7 @@
      "quante": 4
     }
    ],
-   "totale": 21
+   "totale": 22
   },
   {
    "slug": "videogiochi",
@@ -4289,36 +4270,6 @@
       {
        "url": "https://a.storyblok.com/f/178900/960x540/9af0acdfa2/corpse-party-2-date.jpg",
        "fonte": "Crunchyroll News"
-      }
-     ]
-    },
-    {
-     "id": "f383ea0c8e0a159c",
-     "titolo": "New PS5 Report Reveals PlayStation’s Cutoff Date for Physical Games",
-     "link": "https://comicbook.com/gaming/news/ps5-playstation-physical-games-2027-report/",
-     "sommario": "A new report has revealed the cutoff date that PlayStation is looking to implement when it comes to the end of manufacturing physical games for PS5 and future consoles.…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/gaming/news/ps5-playstation-physical-games-2027-report/",
-       "id": "f383ea0c8e0a159c"
-      },
-      {
-       "nome": "GamesRadar",
-       "link": "https://www.gamesradar.com/games/playstation-devs-have-until-december-2027-to-make-their-final-physical-games-according-to-new-report/",
-       "id": "8c6a16b398e2d9c9"
-      }
-     ],
-     "data": 1796754103,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2024/11/p-s-5_515db7.png?resize=2000,1125",
-       "fonte": "ComicBook"
-      },
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/iNipzX2RDFsdYhFLAA7SiY-1920-80.jpg",
-       "fonte": "GamesRadar"
       }
      ]
     },
@@ -4416,6 +4367,51 @@
      ]
     },
     {
+     "id": "a33349e8343532a3",
+     "titolo": "Injustice 3 Screenshots Leak Ahead Of The Game Awards",
+     "link": "https://insider-gaming.com/injustice-3-screenshots-leak-ahead-of-the-game-awards/",
+     "sommario": "On the day before The Game Awards 2026 takes place, screenshots have leaked for Injustice 3, the long-awaited fighting-game sequel. The post Injustice 3 Screenshots Leak…",
+     "fonti": [
+      {
+       "nome": "Insider Gaming",
+       "link": "https://insider-gaming.com/injustice-3-screenshots-leak-ahead-of-the-game-awards/",
+       "id": "a33349e8343532a3"
+      },
+      {
+       "nome": "Eurogamer",
+       "link": "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr",
+       "id": "778722c08aa30051"
+      },
+      {
+       "nome": "Push Square",
+       "link": "https://www.pushsquare.com/news/2026/12/rumour-star-wars-kotor-remake-at-the-game-awards-with-re-reveal",
+       "id": "74bee5bbabeff980"
+      },
+      {
+       "nome": "Star Wars News Net",
+       "link": "https://www.starwarsnewsnet.com/2026/12/bafta-game-awards-nominates-star-wars-galactic-racer-for-best-game-category-zero-company-also-recognized.html",
+       "id": "c3b0e561a121c30a"
+      }
+     ],
+     "data": 1796732390,
+     "arg": 10,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://insider-gaming.com/wp-content/uploads/2026/08/Injustice-2-sales.jpg",
+       "fonte": "Insider Gaming"
+      },
+      {
+       "url": "https://assetsio.gnwcdn.com/kotor-remake-trailer-revan.png?width=690&quality=85&format=jpg&auto=webp",
+       "fonte": "Eurogamer"
+      },
+      {
+       "url": "https://images.pushsquare.com/e8a33c7c034ae/small.jpg",
+       "fonte": "Push Square"
+      }
+     ]
+    },
+    {
      "id": "05494bc35a43ae5c",
      "titolo": "Despite being mostly overlooked at The Game Awards, Capcom has just announced Onimusha: Way of the Sword has passed 2 million sales",
      "link": "https://www.eurogamer.net/despite-being-mostly-overlooked-at-the-game-awards-capcom-has-just-announced-onimusha-way-of-the-sword-has-passed-2-million-sales",
@@ -4471,6 +4467,27 @@
    ],
    "altre": [
     {
+     "id": "0b466cfc5f272838",
+     "titolo": "All Confirmed & Rumored Games For The Game Awards 2026",
+     "link": "https://insider-gaming.com/all-confirmed-rumored-games-for-the-game-awards-2026/",
+     "sommario": "Here's every confirmed and rumored game set to appear at The Game Awards 2026, based on rumors and a little bit of speculation. The post All Confirmed & Rumored Games…",
+     "fonti": [
+      {
+       "nome": "Insider Gaming",
+       "link": "https://insider-gaming.com/all-confirmed-rumored-games-for-the-game-awards-2026/",
+       "id": "0b466cfc5f272838"
+      }
+     ],
+     "data": 1796805703,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://insider-gaming.com/wp-content/uploads/2026/11/56601a04-2026_tga_keyart_16x9-copy-scaled-1.webp",
+       "fonte": "Insider Gaming"
+      }
+     ]
+    },
+    {
      "id": "0d47b01e96c6efd0",
      "titolo": "Legend Of Zelda: Majora's Mask Officially Returning In New Collection",
      "link": "https://screenrant.com/zelda-majoras-mask-master-collecting-trading-cards/",
@@ -4509,28 +4526,6 @@
       {
        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/steam.jpg?w=1600&h=900&fit=crop",
        "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
-     "id": "17d93ae83b93869a",
-     "titolo": "Grand Theft Auto 6 Is Now Officially Playable Without a Console",
-     "link": "https://www.cbr.com/gta-grand-theft-auto-6-no-console/",
-     "sommario": "As modern gaming tech continues to evolve, a physical console is no longer required to play GTA 6.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/gta-grand-theft-auto-6-no-console/",
-       "id": "17d93ae83b93869a"
-      }
-     ],
-     "data": 1796792217,
-     "arg": 3,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/lucia-and-jason-getting-into-a-car-in-gta-6.jpg?w=1600&h=900&fit=crop",
-       "fonte": "CBR"
       }
      ]
     },
@@ -4582,6 +4577,36 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/back-4-blood.jpg?w=1056",
        "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "f383ea0c8e0a159c",
+     "titolo": "New PS5 Report Reveals PlayStation’s Cutoff Date for Physical Games",
+     "link": "https://comicbook.com/gaming/news/ps5-playstation-physical-games-2027-report/",
+     "sommario": "A new report has revealed the cutoff date that PlayStation is looking to implement when it comes to the end of manufacturing physical games for PS5 and future consoles.…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/gaming/news/ps5-playstation-physical-games-2027-report/",
+       "id": "f383ea0c8e0a159c"
+      },
+      {
+       "nome": "GamesRadar",
+       "link": "https://www.gamesradar.com/games/playstation-devs-have-until-december-2027-to-make-their-final-physical-games-according-to-new-report/",
+       "id": "8c6a16b398e2d9c9"
+      }
+     ],
+     "data": 1796754103,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2024/11/p-s-5_515db7.png?resize=2000,1125",
+       "fonte": "ComicBook"
+      },
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/iNipzX2RDFsdYhFLAA7SiY-1920-80.jpg",
+       "fonte": "GamesRadar"
       }
      ]
     },
@@ -4642,42 +4667,6 @@
       {
        "url": "https://kotaku.com/app/uploads/2022/10/280e5d17d4846d4c1ba3b9dff3d66a78-1280x720.jpg",
        "fonte": "Kotaku"
-      }
-     ]
-    },
-    {
-     "id": "778722c08aa30051",
-     "titolo": "Leaked Star Wars KOTOR remake screenshots appear ahead of rumoured Game Awards reveal",
-     "link": "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr",
-     "sommario": "Screenshots allegedly from the Star Wars: Knights of the Old Republic remake have appeared online ahead of the game's rumoured re-reveal at The Game Awards later this…",
-     "fonti": [
-      {
-       "nome": "Eurogamer",
-       "link": "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr",
-       "id": "778722c08aa30051"
-      },
-      {
-       "nome": "Push Square",
-       "link": "https://www.pushsquare.com/news/2026/12/rumour-star-wars-kotor-remake-at-the-game-awards-with-re-reveal",
-       "id": "74bee5bbabeff980"
-      },
-      {
-       "nome": "Star Wars News Net",
-       "link": "https://www.starwarsnewsnet.com/2026/12/bafta-game-awards-nominates-star-wars-galactic-racer-for-best-game-category-zero-company-also-recognized.html",
-       "id": "c3b0e561a121c30a"
-      }
-     ],
-     "data": 1796732390,
-     "arg": 10,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://assetsio.gnwcdn.com/kotor-remake-trailer-revan.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-       "fonte": "Eurogamer"
-      },
-      {
-       "url": "https://images.pushsquare.com/e8a33c7c034ae/small.jpg",
-       "fonte": "Push Square"
       }
      ]
     },
@@ -4749,6 +4738,22 @@
     }
    ],
    "resto": [
+    {
+     "id": "59c45a9561323158",
+     "titolo": "Contexto Hints & Answer For December 9, 2026",
+     "link": "https://insider-gaming.com/contexto-hints-answer-for-december-9-2026/",
+     "sommario": "Are you stuck trying to guess today’s Contexto answer? Get today’s hints and full answer for December 9, 2026. The post Contexto Hints & Answer For December 9, 2026…",
+     "fonti": [
+      {
+       "nome": "Insider Gaming",
+       "link": "https://insider-gaming.com/contexto-hints-answer-for-december-9-2026/",
+       "id": "59c45a9561323158"
+      }
+     ],
+     "data": 1796806112,
+     "testo": false,
+     "img": []
+    },
     {
      "id": "fa4aeeae0b06931e",
      "titolo": "Minecraft's 'Deep Freeze' Content Drop Adds Two Welcome Updates On Switch 2",
@@ -4841,6 +4846,28 @@
       {
        "url": "https://images.nintendolife.com/9de88e194254e/small.jpg",
        "fonte": "Nintendo Life"
+      }
+     ]
+    },
+    {
+     "id": "17d93ae83b93869a",
+     "titolo": "Grand Theft Auto 6 Is Now Officially Playable Without a Console",
+     "link": "https://www.cbr.com/gta-grand-theft-auto-6-no-console/",
+     "sommario": "As modern gaming tech continues to evolve, a physical console is no longer required to play GTA 6.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/gta-grand-theft-auto-6-no-console/",
+       "id": "17d93ae83b93869a"
+      }
+     ],
+     "data": 1796792217,
+     "arg": 3,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/lucia-and-jason-getting-into-a-car-in-gta-6.jpg",
+       "fonte": "CBR"
       }
      ]
     },
@@ -5712,6 +5739,23 @@
      ]
     },
     {
+     "id": "6858cc57c1693a71",
+     "titolo": "LoL Patch 26.24: Huge List of Buffs and Nerfs in Final Patch Notes of 2026",
+     "link": "https://insider-gaming.com/lol-patch-26-24-champion-buffs-nerfs/",
+     "sommario": "LoL Patch 26.24 has a total of 18 different champions getting either buffed or nerfed for the end of the 2026 League of Legends ranked season. The post LoL Patch 26.24:…",
+     "fonti": [
+      {
+       "nome": "Insider Gaming",
+       "link": "https://insider-gaming.com/lol-patch-26-24-champion-buffs-nerfs/",
+       "id": "6858cc57c1693a71"
+      }
+     ],
+     "data": 1796759398,
+     "arg": 0,
+     "testo": false,
+     "img": []
+    },
+    {
      "id": "c7df633305ed0059",
      "titolo": "FlatOut 4: Total Insanity VR for PS VR2 launches December 15",
      "link": "https://www.gematsu.com/2026/12/flatout-4-total-insanity-vr-for-ps-vr2-launches-december-15",
@@ -5797,22 +5841,6 @@
      ]
     },
     {
-     "id": "d161777e96040336",
-     "titolo": "Sony Could Turn Iconic Streamer Moments Into Playable Game Experiences",
-     "link": "https://insider-gaming.com/sony-patent-playable-streamer-moments/",
-     "sommario": "Sony's latest patent could allow you to experience streamer gameplay moments yourself though a watermark embedded in the clips. The post Sony Could Turn Iconic Streamer…",
-     "fonti": [
-      {
-       "nome": "Insider Gaming",
-       "link": "https://insider-gaming.com/sony-patent-playable-streamer-moments/",
-       "id": "d161777e96040336"
-      }
-     ],
-     "data": 1796757481,
-     "testo": false,
-     "img": []
-    },
-    {
      "id": "495ac526cc4f6ae3",
      "titolo": "METEORA: The Race Against Spacetime launches in spring 2027",
      "link": "https://www.gematsu.com/2026/12/meteora-the-race-against-spacetime-launches-in-spring-2027",
@@ -5832,22 +5860,6 @@
        "fonte": "Gematsu"
       }
      ]
-    },
-    {
-     "id": "39a9c4fdf486a399",
-     "titolo": "How to See Discord Checkpoint Lab 2026—All Stats & How To Create Checkpoint Character",
-     "link": "https://insider-gaming.com/discord-checkpoint-lab-2026-all-stats-create-character/",
-     "sommario": "Discord's Checkpoint Lab 2026 has arrived already and this time you also get to create a character. Here are more details. The post How to See Discord Checkpoint Lab…",
-     "fonti": [
-      {
-       "nome": "Insider Gaming",
-       "link": "https://insider-gaming.com/discord-checkpoint-lab-2026-all-stats-create-character/",
-       "id": "39a9c4fdf486a399"
-      }
-     ],
-     "data": 1796757175,
-     "testo": false,
-     "img": []
     },
     {
      "id": "e1c56802476ec74a",
@@ -5890,23 +5902,6 @@
        "fonte": "Gematsu"
       }
      ]
-    },
-    {
-     "id": "92ad072e6226a8a2",
-     "titolo": "Marvel Rivals Season 11.5 Patch Notes—All Buffs & Nerfs",
-     "link": "https://insider-gaming.com/marvel-rivals-season-11-5-patch-notes-all-buffs-nerfs/",
-     "sommario": "Season 11.5 is almost here for Marvel Rivals, and with it comes a brand new sweep of buffs and nerfs for a host of characters. The post Marvel Rivals Season 11.5 Patch…",
-     "fonti": [
-      {
-       "nome": "Insider Gaming",
-       "link": "https://insider-gaming.com/marvel-rivals-season-11-5-patch-notes-all-buffs-nerfs/",
-       "id": "92ad072e6226a8a2"
-      }
-     ],
-     "data": 1796756636,
-     "arg": 0,
-     "testo": false,
-     "img": []
     },
     {
      "id": "80e090ee7df3abf6",
@@ -6007,28 +6002,6 @@
       {
        "url": "https://cdn.mos.cms.futurecdn.net/R4UAoyCLM246CLeZy7wBXb-1920-80.jpg",
        "fonte": "PC Gamer"
-      }
-     ]
-    },
-    {
-     "id": "b4c185c26e45910e",
-     "titolo": "Black Eagle warehouse safe code location in GTA 6",
-     "link": "https://www.polygon.com/gta-6-black-eagle-warehouse-safe-code-location/",
-     "sommario": "Here's where to find the Black Eagle warehouse safe code in GTA 6 and how to get the Black Eagle Import M306 TMR rifle",
-     "fonti": [
-      {
-       "nome": "Polygon",
-       "link": "https://www.polygon.com/gta-6-black-eagle-warehouse-safe-code-location/",
-       "id": "b4c185c26e45910e"
-      }
-     ],
-     "data": 1796755214,
-     "arg": 2,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_blackeaglesafecode_lead.jpg",
-       "fonte": "Polygon"
       }
      ]
     },
@@ -7992,27 +7965,6 @@
        "fonte": "PC Gamer"
       }
      ]
-    },
-    {
-     "id": "90abe109c55f591e",
-     "titolo": "Overwatch confirms a collaboration with Bethesda's Fallout series, right in time for the shooter's new robot detective hero",
-     "link": "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration",
-     "sommario": "Overwatch is continuing its hot streak of unexpected collaborations, this time with an upcoming Fallout crossover that should be landing during the shooter's Season 6:…",
-     "fonti": [
-      {
-       "nome": "Eurogamer",
-       "link": "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration",
-       "id": "90abe109c55f591e"
-      }
-     ],
-     "data": 1796674690,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://assetsio.gnwcdn.com/Overwatch-Hudson.png?width=690&quality=85&format=jpg&auto=webp",
-       "fonte": "Eurogamer"
-      }
-     ]
     }
    ],
    "argomenti": [
@@ -8026,7 +7978,7 @@
     },
     {
      "nome": "locations GTA",
-     "quante": 6
+     "quante": 5
     },
     {
      "nome": "Grand Theft",
@@ -8061,7 +8013,7 @@
      "quante": 3
     }
    ],
-   "totale": 170
+   "totale": 168
   },
   {
    "slug": "anime-manga",
@@ -8754,26 +8706,10 @@
      "data": 1796680800,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "8432e0eba7ceae39",
-     "titolo": "Japan Times: Japanese Government Confirms Dissolution of Cool Japan Fund by 2028",
-     "link": "https://www.animenewsnetwork.com/news/2026-12-07/japan-times-japanese-government-confirms-dissolution-of-cool-japan-fund-by-2028/.244533",
-     "sommario": "Fund to promote Japanese culture abroad amassed 54 billion yen in losses since 2013",
-     "fonti": [
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-07/japan-times-japanese-government-confirms-dissolution-of-cool-japan-fund-by-2028/.244533",
-       "id": "8432e0eba7ceae39"
-      }
-     ],
-     "data": 1796677200,
-     "testo": false,
-     "img": []
     }
    ],
    "argomenti": [],
-   "totale": 30
+   "totale": 29
   },
   {
    "slug": "tecnologia",
@@ -9139,6 +9075,27 @@
     }
    ],
    "resto": [
+    {
+     "id": "2b039a27c5fb9b78",
+     "titolo": "AI Microdrama ‘My Boyfriend Is a Black Cat’ Heads to NetShort as Plans Unveiled for Up to 1,000 AI Dramas for Indonesia (EXCLUSIVE)",
+     "link": "https://variety.com/2026/tv/news/ai-microdrama-my-boyfriend-is-a-black-cat-netshort-1236969817/",
+     "sommario": "“My Boyfriend Is a Black Cat,” a Korean-language romantic fantasy comedy conceived in Singapore and made with generative AI, will launch worldwide on microdrama platform…",
+     "fonti": [
+      {
+       "nome": "Variety",
+       "link": "https://variety.com/2026/tv/news/ai-microdrama-my-boyfriend-is-a-black-cat-netshort-1236969817/",
+       "id": "2b039a27c5fb9b78"
+      }
+     ],
+     "data": 1796806407,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://variety.com/wp-content/uploads/2026/12/My-Boyfriend-Is-a-Black-Cat.jpg",
+       "fonte": "Variety"
+      }
+     ]
+    },
     {
      "id": "e468ad3ff5bbab61",
      "titolo": "Skydance CEO Ellison: AI \"Enhances\" IPs, \"Should Be Artist's Decision\"",
@@ -11074,48 +11031,6 @@
        "fonte": "9to5Mac"
       }
      ]
-    },
-    {
-     "id": "352332959ef17fcd",
-     "titolo": "Docusign forced to move 300 TB of data to the cloud due to hardware shortages",
-     "link": "https://www.tomshardware.com/tech-industry/data-centers/docusign-forced-to-move-300-tb-of-data-to-the-cloud-due-to-hardware-shortages-contracting-data-moved-to-azure-as-server-demand-squeezes-enterprise",
-     "sommario": "When looking to refactor the way it stored 300 TB of contracting data, Docusign found that its inability to get its hands on new server hardware meant it had to ditch…",
-     "fonti": [
-      {
-       "nome": "Tom's Hardware",
-       "link": "https://www.tomshardware.com/tech-industry/data-centers/docusign-forced-to-move-300-tb-of-data-to-the-cloud-due-to-hardware-shortages-contracting-data-moved-to-azure-as-server-demand-squeezes-enterprise",
-       "id": "352332959ef17fcd"
-      }
-     ],
-     "data": 1796677200,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/Ff8qW7gTwUZFZmPvceeLFd-1920-80.png",
-       "fonte": "Tom's Hardware"
-      }
-     ]
-    },
-    {
-     "id": "2e8247b989c21145",
-     "titolo": "Apple reportedly looking into touchscreen MacBook Pro eye discomfort complaints",
-     "link": "https://9to5mac.com/2026/12/07/apple-reportedly-looking-into-touchscreen-macbook-pro-eye-discomfort-complaints/",
-     "sommario": "Apple is reportedly reaching out to owners of the new MacBook Pro with PROLED XDR Display following complaints of eye strain and other symptoms experienced while using…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/07/apple-reportedly-looking-into-touchscreen-macbook-pro-eye-discomfort-complaints/",
-       "id": "2e8247b989c21145"
-      }
-     ],
-     "data": 1796674847,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/macbook-pro-proled-xdr-hero-angle-2.jpg?quality=82&strip=all&w=1600",
-       "fonte": "9to5Mac"
-      }
-     ]
     }
    ],
    "argomenti": [
@@ -11132,7 +11047,7 @@
      "quante": 3
     }
    ],
-   "totale": 109
+   "totale": 108
   },
   {
    "slug": "giochi-da-tavolo",
@@ -11665,7 +11580,7 @@
   },
   {
    "nome": "JoBlo",
-   "voci": 22,
+   "voci": 21,
    "errore": null
   },
   {
@@ -11710,7 +11625,7 @@
   },
   {
    "nome": "Eurogamer",
-   "voci": 7,
+   "voci": 6,
    "errore": null
   },
   {
@@ -11745,7 +11660,7 @@
   },
   {
    "nome": "Anime News Network",
-   "voci": 30,
+   "voci": 29,
    "errore": null
   },
   {
@@ -11770,12 +11685,12 @@
   },
   {
    "nome": "Tom's Hardware",
-   "voci": 22,
+   "voci": 21,
    "errore": null
   },
   {
    "nome": "9to5Mac",
-   "voci": 48,
+   "voci": 47,
    "errore": null
   },
   {
