@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797076872,
+ "aggiornato": 1797080471,
  "sezioni": [
   {
    "slug": "film",
@@ -85,7 +85,6 @@
       }
      ],
      "data": 1797023254,
-     "arg": 4,
      "testo": true,
      "img": [
       {
@@ -179,27 +178,6 @@
      ]
     },
     {
-     "id": "86bb6bca08ecc8f0",
-     "titolo": "Netflix’s ‘Pride & Prejudice’ Replacement Is Officially Being Removed",
-     "link": "https://collider.com/mr-malcolms-list-leaving-netflix-january-2027/",
-     "sommario": "While Netflix's new Pride and Prejudice dominates the charts, a 2022 alternative is about to be removed from the service. Find out more.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/mr-malcolms-list-leaving-netflix-january-2027/",
-       "id": "86bb6bca08ecc8f0"
-      }
-     ],
-     "data": 1797070812,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2022/09/06302022_Mr-Malcoms-List_175951-(1).jpg?w=1600&h=900&fit=crop",
-       "fonte": "Collider"
-      }
-     ]
-    },
-    {
      "id": "09cbc2e5c3ec965e",
      "titolo": "Avengers: Doomsday: Russos Warn Of Spoilers While The Cast Is Clueless",
      "link": "https://bleedingcool.com/movies/avengers-doomsday-russos-warn-of-spoilers-while-the-cast-is-clueless/",
@@ -238,6 +216,28 @@
      "img": [
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2025/09/David-Corenswet-as-Superman-in-the-Fortress-of-Solitude.jpg?resize=2000,1125",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "992feeb661bb32cf",
+     "titolo": "Fantastic Four’s Vanessa Kirby Just Confirmed Another Unannounced Character Return for Doomsday",
+     "link": "https://comicbook.com/movies/news/fantastic-fours-vanessa-kirby-just-confirmed-another-unannounced-character-return-for-doomsday/",
+     "sommario": "Image Courtesy of Marvel Vanessa Kirby, the actress behind the Invisible Woman in the Marvel Cinematic Universe (MCU), accidentally let a spoiler slip on an unconfirmed…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/movies/news/fantastic-fours-vanessa-kirby-just-confirmed-another-unannounced-character-return-for-doomsday/",
+       "id": "992feeb661bb32cf"
+      }
+     ],
+     "data": 1797039725,
+     "arg": 3,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/07/The-Invisible-Woman-in-Avengers-Doomsday.jpg?resize=2000,1125",
        "fonte": "ComicBook"
       }
      ]
@@ -407,6 +407,217 @@
    ],
    "resto": [
     {
+     "id": "b53325fcbfae33cf",
+     "titolo": "Street Fighter's New Era Faces The Same Problem As Mortal Kombat",
+     "link": "https://screenrant.com/street-fighter-2-mortal-kombat-3-future-box-office/",
+     "sommario": "2026 has been an incredible year for fans of video game movies, but Street Fighter and Mortal Kombat both have a big issue to overcome.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/street-fighter-2-mortal-kombat-3-future-box-office/",
+       "id": "b53325fcbfae33cf"
+      }
+     ],
+     "data": 1797080418,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/noah-centineo-s-ken-and-andrew-koji-s-ryu-facing-a-hallway-in-fighting-poses-in-street-fighter.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "72c5de9fc3469bf9",
+     "titolo": "Tom Cruise’s Most Terrifying Sci-Fi Movie Is Free to Watch on YouTube",
+     "link": "https://www.polygon.com/war-of-the-worlds-2005-free-on-youtube/",
+     "sommario": "Steven Spielberg’s 2005 adaptation of War of the Worlds, starring Tom Cruise, is free to stream. Catch the satisfying thriller on YouTube.",
+     "fonti": [
+      {
+       "nome": "Polygon",
+       "link": "https://www.polygon.com/war-of-the-worlds-2005-free-on-youtube/",
+       "id": "72c5de9fc3469bf9"
+      }
+     ],
+     "data": 1797080417,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/tom-cruise-war-of-the-worlds-2005.png",
+       "fonte": "Polygon"
+      }
+     ]
+    },
+    {
+     "id": "8ec04d26b438ab54",
+     "titolo": "Netflix Pulls the Russell Crowe Movie That Ended a Franchise Before It Began",
+     "link": "https://collider.com/russell-crowe-the-mummy-leaving-netflix-january-2027/",
+     "sommario": "Before Digger, Tom Cruise starred in another big-budget movie that was largely seen as a misfire. It's about to be removed from Netflix soon.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/russell-crowe-the-mummy-leaving-netflix-january-2027/",
+       "id": "8ec04d26b438ab54"
+      }
+     ],
+     "data": 1797080412,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2022/02/russell-crowe-the-mummy.jpg",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
+     "id": "0ff1307c9081f58b",
+     "titolo": "Anya Taylor-Joy's New Space Opera Is the End of An Era For the Decade's Best Sci-Fi Franchise",
+     "link": "https://www.cbr.com/dune-part-three-end-of-sci-fi-franchise-era/",
+     "sommario": "One anticipated sci-fi franchise coming to end signals the conclusion of great cinema.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/dune-part-three-end-of-sci-fi-franchise-era/",
+       "id": "0ff1307c9081f58b"
+      }
+     ],
+     "data": 1797080412,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/04/anya-taylor-joy.jpg",
+       "fonte": "CBR"
+      }
+     ]
+    },
+    {
+     "id": "4d6612c6628bf69a",
+     "titolo": "7 Kids Movies From The 1990s That Have Aged Like Milk",
+     "link": "https://screenrant.com/1990s-childrens-movies-aged-like-milk/",
+     "sommario": "Remember Blank Check as the movie where a kid gets a million dollars? Find out why it’s one of seven ’90s kids movies that has aged poorly.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/1990s-childrens-movies-aged-like-milk/",
+       "id": "4d6612c6628bf69a"
+      }
+     ],
+     "data": 1797080126,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/space-jam-bill-murray-michael-jordan.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "fba939933f0bb47a",
+     "titolo": "4 Hunger Games Fan Theories That Could Change Everything We Know About the Franchise",
+     "link": "https://comicbook.com/movies/list/4-hunger-games-fan-theories-that-could-change-everything-we-know-about-the-franchise/",
+     "sommario": "One of the best things about The Hunger Games movies and books is how much room there is for fans to come up with theories about almost everything (and that’s also one…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/movies/list/4-hunger-games-fan-theories-that-could-change-everything-we-know-about-the-franchise/",
+       "id": "fba939933f0bb47a"
+      }
+     ],
+     "data": 1797079980,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/the-hunger-games-katniss.jpg?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "36e26680c389c2ba",
+     "titolo": "‘Sicario’ Meets ‘American Sniper’ in Liam Neeson’s Free-to-Stream Thriller",
+     "link": "https://collider.com/liam-neeson-the-marksman-streaming-free-roku-channel-december-2026/",
+     "sommario": "Liam Neeson's 108-minute action thriller with shades of Sicario and American Sniper is officially streaming for free.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/liam-neeson-the-marksman-streaming-free-roku-channel-december-2026/",
+       "id": "36e26680c389c2ba"
+      }
+     ],
+     "data": 1797079512,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/11/liam-neeson-the-marksman-social-1.jpg",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
+     "id": "8917ddb47504a475",
+     "titolo": "Ruben Ostlund on the Coldplay Kiss-Cam Clip, Gender Cliches and a Room Glued to Phones",
+     "link": "https://variety.com/2026/film/festivals/ruben-ostlund-coldplay-kiss-cam-clip-gender-cliches-dilemmas-1236973085/",
+     "sommario": "Ruben Ostlund, the Swedish two-time Palme d’Or winner presiding over this year’s jury at the 8th Hainan Island International Film Festival, used a masterclass at the…",
+     "fonti": [
+      {
+       "nome": "Variety",
+       "link": "https://variety.com/2026/film/festivals/ruben-ostlund-coldplay-kiss-cam-clip-gender-cliches-dilemmas-1236973085/",
+       "id": "8917ddb47504a475"
+      }
+     ],
+     "data": 1797079230,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://variety.com/wp-content/uploads/2026/12/Ostlund-masterclass.jpg",
+       "fonte": "Variety"
+      }
+     ]
+    },
+    {
+     "id": "9393d5856625b6ac",
+     "titolo": "James Cameron Slams \"Fact-Free\" Reports Of Disney Fallout",
+     "link": "https://screenrant.com/james-cameron-avatar-disney-skydance-report-reaction/",
+     "sommario": "James Cameron's big career move is the talk of Hollywood; however, a recent report about his Skydance deal has led to the filmmaker speaking out.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/james-cameron-avatar-disney-skydance-report-reaction/",
+       "id": "9393d5856625b6ac"
+      }
+     ],
+     "data": 1797078993,
+     "arg": 1,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/james-cameron-looking-to-his-left-at-his-handprint-ceremony.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "c140b0eb369c2187",
+     "titolo": "15 Best Movies Of 2026, Ranked",
+     "link": "https://www.slashfilm.com/2343145/best-movies-2026-ranked/",
+     "sommario": "Every year is a good year for movies if you know where to look. We've ranked our picks for the 15 best movies of 2026 right here.",
+     "fonti": [
+      {
+       "nome": "SlashFilm",
+       "link": "https://www.slashfilm.com/2343145/best-movies-2026-ranked/",
+       "id": "c140b0eb369c2187"
+      }
+     ],
+     "data": 1797076800,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.slashfilm.com/img/gallery/15-best-movies-of-2026-ranked/intro-1796990552.jpg",
+       "fonte": "SlashFilm"
+      }
+     ]
+    },
+    {
      "id": "a30b1332a63b6f50",
      "titolo": "38 Years Later, the Definitive Cold War Panic Thriller Is Officially Free on Tubi",
      "link": "https://www.polygon.com/miracle-mile-free-tubi/",
@@ -424,28 +635,6 @@
       {
        "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/anthony-edwards-miracle-mile.jpg",
        "fonte": "Polygon"
-      }
-     ]
-    },
-    {
-     "id": "47f3c48523416c98",
-     "titolo": "Denis Villeneuve’s Near-Perfect Sci-Fi Saga Is Soaring on HBO Max",
-     "link": "https://collider.com/dune-streaming-success-hbo-max-december-2026/",
-     "sommario": "The near-perfect sci-fi masterpiece with shades of Game of Thrones and Star Wars is soaring on streaming before the arrival of its new sequel.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/dune-streaming-success-hbo-max-december-2026/",
-       "id": "47f3c48523416c98"
-      }
-     ],
-     "data": 1797073212,
-     "arg": 4,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/dune-part-three.jpg",
-       "fonte": "Collider"
       }
      ]
     },
@@ -570,27 +759,6 @@
      "data": 1797053529,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "79c2cab63e761f07",
-     "titolo": "5 Strongest Armies in Star Wars, Ranked",
-     "link": "https://www.cbr.com/star-wars-strongest-armies-list/",
-     "sommario": "Both in canon and in the Legends continuity, the Star Wars franchise has included immensely powerful fighting forces.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/star-wars-strongest-armies-list/",
-       "id": "79c2cab63e761f07"
-      }
-     ],
-     "data": 1797050711,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/clone-trooper-closeup.jpg",
-       "fonte": "CBR"
-      }
-     ]
     },
     {
      "id": "e5ffe94a8d7a249a",
@@ -758,28 +926,6 @@
      ]
     },
     {
-     "id": "992feeb661bb32cf",
-     "titolo": "Fantastic Four’s Vanessa Kirby Just Confirmed Another Unannounced Character Return for Doomsday",
-     "link": "https://comicbook.com/movies/news/fantastic-fours-vanessa-kirby-just-confirmed-another-unannounced-character-return-for-doomsday/",
-     "sommario": "Image Courtesy of Marvel Vanessa Kirby, the actress behind the Invisible Woman in the Marvel Cinematic Universe (MCU), accidentally let a spoiler slip on an unconfirmed…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/movies/news/fantastic-fours-vanessa-kirby-just-confirmed-another-unannounced-character-return-for-doomsday/",
-       "id": "992feeb661bb32cf"
-      }
-     ],
-     "data": 1797039725,
-     "arg": 3,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/07/The-Invisible-Woman-in-Avengers-Doomsday.jpg?w=1056",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
      "id": "72bf4a90aaa3d607",
      "titolo": "NZ Post celebrates 25 years of LotR movies with new treasures",
      "link": "https://www.theonering.net/torwp/2026/12/11/122749-nz-post-celebrates-25-years-of-lotr-movies-with-new-treasures/",
@@ -867,7 +1013,7 @@
      "id": "6a581b65f3b9b101",
      "titolo": "The Surprising DCU Hit of the Year Is Now a Digital Streaming Success, But Will We Ever See the Character Again?",
      "link": "https://comicbook.com/movies/news/the-surprising-dcu-hit-of-the-year-is-now-a-digital-streaming-success-but-will-we-ever-see-the-character-again/",
-     "sommario": "Courtesy of Warner Bros. James Gunn and Peter Safran’s DCU has been one of the most tumultuous franchises for the last several decades. The pair came to DC Studios with…",
+     "sommario": "Courtesy of Warner Bros. Warner Bros. DC franchise has been one of the most tumultuous franchises for the last several decades. When James Gunn and Peter Safran came to…",
      "fonti": [
       {
        "nome": "ComicBook",
@@ -955,7 +1101,6 @@
       }
      ],
      "data": 1797035115,
-     "arg": 4,
      "testo": false,
      "img": [
       {
@@ -1818,22 +1963,22 @@
      ]
     },
     {
-     "id": "db9c894064d246ff",
-     "titolo": "34 Years Later, Jack Nicholson's A Few Good Men Line Remains The Greatest Courtroom Quote",
-     "link": "https://www.slashfilm.com/2342683/jack-nicholson-a-few-good-men-line-greatest-courtroom-quote/",
-     "sommario": "The entirety of Aaron Sorkin's A Few Good Men builds to a single line, delivered masterfully by Jack Nicholson in the film adaptation.",
+     "id": "528990e912bdcf73",
+     "titolo": "39 Years Later, Gordon Gekko's Wall Street Line Is Still The Greatest Quote On Money",
+     "link": "https://www.slashfilm.com/2337705/gordon-gekko-wall-street-line-greatest-quote-money/",
+     "sommario": "There's a clear reason why this quote from Oliver Stone's '80s classic Wall Street delivered by Michael Douglas became so iconic.",
      "fonti": [
       {
        "nome": "SlashFilm",
-       "link": "https://www.slashfilm.com/2342683/jack-nicholson-a-few-good-men-line-greatest-courtroom-quote/",
-       "id": "db9c894064d246ff"
+       "link": "https://www.slashfilm.com/2337705/gordon-gekko-wall-street-line-greatest-quote-money/",
+       "id": "528990e912bdcf73"
       }
      ],
      "data": 1796980200,
      "testo": false,
      "img": [
       {
-       "url": "https://www.slashfilm.com/img/gallery/34-years-later-jack-nicholsons-a-few-good-men-line-remains-the-greatest-courtroom-quote/intro-1797005546.jpg",
+       "url": "https://www.slashfilm.com/img/gallery/39-years-later-gordon-gekkos-wall-street-line-is-still-the-greatest-quote-on-money/intro-1796651093.jpg",
        "fonte": "SlashFilm"
       }
      ]
@@ -1867,7 +2012,7 @@
     },
     {
      "nome": "James Cameron",
-     "quante": 4
+     "quante": 5
     },
     {
      "nome": "Spider Man",
@@ -1876,13 +2021,9 @@
     {
      "nome": "Vanessa Kirby",
      "quante": 3
-    },
-    {
-     "nome": "Denis Villeneuve",
-     "quante": 3
     }
    ],
-   "totale": 84
+   "totale": 91
   },
   {
    "slug": "serie-tv",
@@ -1980,29 +2121,32 @@
      ]
     },
     {
-     "id": "8f4e4ddd543bc892",
-     "titolo": "'Percy Jackson and the Olympians' Star Ming-Na Wen Opens Up About Bringing the Greek Goddess Hera to Life: \"I Hope She's a Character That You Love to Hate But Also Root For\"",
-     "link": "https://thedirect.com/article/percy-jackson-and-the-olympians-star-ming-na-wen-opens-up-about-bringing-the-greek-goddess-hera-to",
-     "sommario": "At first, Hera seems like an ally in Percy Jackson and the Olympians, but book readers know better.",
+     "id": "359973d5c8ad6d01",
+     "titolo": "Jensen Ackles’ Very R-Rated ‘The Boys’ Spin-Off Officially Gets a 2027 Release Date",
+     "link": "https://collider.com/vought-rising-the-boys-spin-off-prime-video-release-date-march-2027/",
+     "sommario": "Prime Video has announced the premiere date for the latest spin-off of the hit sci-fi series The Boys. Get more details here.",
      "fonti": [
       {
-       "nome": "The Direct",
-       "link": "https://thedirect.com/article/percy-jackson-and-the-olympians-star-ming-na-wen-opens-up-about-bringing-the-greek-goddess-hera-to",
-       "id": "8f4e4ddd543bc892"
+       "nome": "Collider",
+       "link": "https://collider.com/vought-rising-the-boys-spin-off-prime-video-release-date-march-2027/",
+       "id": "359973d5c8ad6d01"
       },
       {
-       "nome": "Hollywood Reporter",
-       "link": "https://www.hollywoodreporter.com/tv/tv-features/percy-jackson-season-3-finale-ming-na-wen-hera-1236775097/",
-       "id": "74e9fb51a4a6b8af"
+       "nome": "VGC",
+       "link": "https://www.videogameschronicle.com/news/injustice-3-has-been-officially-confirmed-with-an-april-2027-release-date/",
+       "id": "2e81bc9126684bd5"
       }
      ],
-     "data": 1797004558,
-     "arg": 0,
+     "data": 1796961233,
      "testo": true,
      "img": [
       {
-       "url": "https://images.thedirect.com/media/article_full/Ming-na_wen_Percy_thumb_jfEt4zi.jpg",
-       "fonte": "The Direct"
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/the-boys-antony-starr-homelander.jpg?w=1600&h=900&fit=crop",
+       "fonte": "Collider"
+      },
+      {
+       "url": "https://www.videogameschronicle.com/files/2026/12/injustice-3.jpg",
+       "fonte": "VGC"
       }
      ]
     },
@@ -2043,179 +2187,158 @@
    ],
    "altre": [
     {
-     "id": "921b067ab57d13ca",
-     "titolo": "Marvel Just Changed the Name of Paul Bettany's \"White Vision,\" and Now It Sounds Better",
-     "link": "https://thedirect.com/article/marvel-paul-bettany-white-vision-name-change",
-     "sommario": "Marvel Studios just unveiled its latest “2.0” superhero ahead of Avengers: Doomsday.",
+     "id": "0e2edfff5976d091",
+     "titolo": "Marvel Studios’ Spider-Man Series Officially Unveils MCU’s Venom & Gwen Stacy 2027 Debut Details",
+     "link": "https://screenrant.com/your-friendly-neighborhood-spider-man-season-2-synopsis-venom-gwen-stacy/",
+     "sommario": "New story details have officially been revealed for the MCU's Venom and Gwen Stacy introductions in Marvel Studios' returning Spider-Man TV series.",
      "fonti": [
       {
-       "nome": "The Direct",
-       "link": "https://thedirect.com/article/marvel-paul-bettany-white-vision-name-change",
-       "id": "921b067ab57d13ca"
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/your-friendly-neighborhood-spider-man-season-2-synopsis-venom-gwen-stacy/",
+       "id": "0e2edfff5976d091"
       }
      ],
-     "data": 1797075838,
+     "data": 1797080418,
      "testo": true,
      "img": [
       {
-       "url": "https://images.thedirect.com/media/article_full/white-vision-paul-bettany.jpg",
-       "fonte": "The Direct"
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/peter-parker-s-eyes-turn-dark-in-spider-man-brand-new-day.jpg?w=1600&h=900&fit=crop",
+       "fonte": "ScreenRant"
       }
      ]
     },
     {
-     "id": "b20ec83b6b00c7d9",
-     "titolo": "Netflix's 'Blue Eye Samurai' Season 3 Could Arrive Sooner Than Fans Expect",
-     "link": "https://collider.com/blue-eye-samurai-season-3-release-window-series-finale/",
-     "sommario": "Creators Michael Green and Amber Noizumi look ahead to Season 3, share spinoff ideas, and discuss Season 2's action and 17th-century London build.",
+     "id": "b38594e6f51b5265",
+     "titolo": "Magneto Is Teaming Up With A Surprising Avenger For Next Major Series",
+     "link": "https://screenrant.com/magneto-teams-up-winter-soldier-marvel/",
+     "sommario": "Magneto forges a new alliance with an iconic Avenger in Marvel's upcoming series, which will reveal their secret twentieth-century story.",
      "fonti": [
       {
-       "nome": "Collider",
-       "link": "https://collider.com/blue-eye-samurai-season-3-release-window-series-finale/",
-       "id": "b20ec83b6b00c7d9"
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/magneto-teams-up-winter-soldier-marvel/",
+       "id": "b38594e6f51b5265"
       }
      ],
-     "data": 1797073272,
+     "data": 1797080418,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/blue-eye-samurai-season-2-maya-erskine.jpg?w=1600&h=900&fit=crop",
-       "fonte": "Collider"
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/x-men-villain-magneto-extends-his-hand-glowing-red-in-the-shadows.jpg?w=1600&h=900&fit=crop",
+       "fonte": "ScreenRant"
       }
      ]
     },
     {
-     "id": "7538fec9faa829d9",
-     "titolo": "Before ‘Doomsday,’ Chris Evans’ $250 Million Festive Disaster Officially Stages a Streaming Comeback",
-     "link": "https://collider.com/red-one-streaming-hit-prime-video-december-2026/",
-     "sommario": "Before returning in Avengers: Doomsday, Chris Evans' big-budget festive flop Red One is back on streaming. Read on for more.",
+     "id": "43b1c19e3c0a5996",
+     "titolo": "Netflix's The Body Replacement Is Gossip Girl Meets Mean Girls",
+     "link": "https://screenrant.com/netflix-the-body-replacement-poser-tv-show-2027/",
+     "sommario": "Among Netflix's 2027 releases is a TV show that's the perfect replacement for The Body, as well as a combination of Gossip Girl and Mean Girls.",
      "fonti": [
       {
-       "nome": "Collider",
-       "link": "https://collider.com/red-one-streaming-hit-prime-video-december-2026/",
-       "id": "7538fec9faa829d9"
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/netflix-the-body-replacement-poser-tv-show-2027/",
+       "id": "43b1c19e3c0a5996"
       }
      ],
-     "data": 1797072012,
+     "data": 1797080418,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/chris-evans.jpg?w=1600&h=900&fit=crop",
-       "fonte": "Collider"
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-body-netflix-smiling.jpg?w=1600&h=900&fit=crop",
+       "fonte": "ScreenRant"
       }
      ]
     },
     {
-     "id": "eb16d6b2abdedb22",
-     "titolo": "‘The Cable Guy’-Inspired Pilot Not Moving Forward At Hulu",
-     "link": "https://deadline.com/2026/12/the-cable-guy-pilot-hulu-dead-jake-johnson-damon-wayans-jr-1237248897/",
-     "sommario": "Hulu is not proceeding with its comedy pilot starring and executive produced by Jake Johnson and Damon Wayans Jr., which was inspired by the 1996 Jim Carrey movie The…",
-     "fonti": [
-      {
-       "nome": "Deadline",
-       "link": "https://deadline.com/2026/12/the-cable-guy-pilot-hulu-dead-jake-johnson-damon-wayans-jr-1237248897/",
-       "id": "eb16d6b2abdedb22"
-      },
-      {
-       "nome": "Variety",
-       "link": "https://variety.com/2026/tv/news/cable-guy-pilot-jake-johnson-damon-wayans-jr-hulu-scrapped-1236973058/",
-       "id": "25c25ccc28370b32"
-      }
-     ],
-     "data": 1797049800,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://deadline.com/wp-content/uploads/2026/06/cable-guy.jpg?w=1024",
-       "fonte": "Deadline"
-      },
-      {
-       "url": "https://variety.com/wp-content/uploads/2026/12/Cable-Guy-Pilot-Hulu-Jake-Johnson-Damon-Wayans-Jr.jpg",
-       "fonte": "Variety"
-      }
-     ]
-    },
-    {
-     "id": "db382cedbb8a961c",
-     "titolo": "Ahsoka Season 2 to Restore Ahsoka’s Most Important Memory, New Look Teases",
-     "link": "https://comicbook.com/tv-shows/news/ahsoka-season-2-to-restore-ahsokas-most-important-memory-new-look-teases/",
-     "sommario": "Image Courtesy of Lucasfilm Ahsoka season 2 is hitting Disney+ next month, and ahead of that release, a new look at the upcoming season has heavily hinted that an Ahsoka…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/tv-shows/news/ahsoka-season-2-to-restore-ahsokas-most-important-memory-new-look-teases/",
-       "id": "db382cedbb8a961c"
-      }
-     ],
-     "data": 1797049583,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/02/Rosario-Dawson-as-Ahsoka-Tano-in-Ahsoka-Season-1.jpg?resize=2000,1125",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "fe9520ca953da38d",
-     "titolo": "GOP Commentator Blames ‘GTA6’ for Deadly Milwaukee Mosque Shooting",
-     "link": "https://www.thewrap.com/culture-lifestyle/culture/gop-commentator-blames-gta6-for-deadly-milwaukee-mosque-shooting/",
-     "sommario": "\"A lot of these folks are playing these video games,\" says former Trump campaign advisor David Urban The post GOP Commentator Blames ‘GTA6’ for Deadly Milwaukee Mosque…",
-     "fonti": [
-      {
-       "nome": "TheWrap",
-       "link": "https://www.thewrap.com/culture-lifestyle/culture/gop-commentator-blames-gta6-for-deadly-milwaukee-mosque-shooting/",
-       "id": "fe9520ca953da38d"
-      }
-     ],
-     "data": 1797049410,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.thewrap.com/wp-content/uploads/2026/12/milwaukee-mosque-shooting.jpg",
-       "fonte": "TheWrap"
-      }
-     ]
-    },
-    {
-     "id": "6f3fd56ea36b3095",
-     "titolo": "‘The Body’ Stars Confirm the Show’s Iconic Dance Sequence Was Almost Set to a Different Song: ‘It’s True’",
-     "link": "https://www.thewrap.com/creative-content/tv-shows/the-body-stars-confirm-all-the-things-she-said-original-dance-song/",
-     "sommario": "“I also feel like, they maybe felt it was a little too on the nose,” actress Sara Boustany adds of the original track The post ‘The Body’ Stars Confirm the Show’s Iconic…",
-     "fonti": [
-      {
-       "nome": "TheWrap",
-       "link": "https://www.thewrap.com/creative-content/tv-shows/the-body-stars-confirm-all-the-things-she-said-original-dance-song/",
-       "id": "6f3fd56ea36b3095"
-      }
-     ],
-     "data": 1797040022,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.thewrap.com/wp-content/uploads/2026/11/the-body-sarah-boustany-netflix.jpg",
-       "fonte": "TheWrap"
-      }
-     ]
-    },
-    {
-     "id": "354421d38ee539b0",
-     "titolo": "Absolute Batman \"Going Great\"; \"Big\" Wytches Update Soon: Scott Snyder",
-     "link": "https://bleedingcool.com/tv/absolute-batman-going-great-big-wytches-update-soon-scott-snyder/",
-     "sommario": "Scott Snyder offered some quick yet promising updates on Prime Video's adaptation of Wytches and DC Studios' adaptation of Absolute Batman.",
+     "id": "58aff33dfe6a1081",
+     "titolo": "Netflix/FIFA World Cup, Absolute Batman & Wytches: BCTV Daily Dispatch",
+     "link": "https://bleedingcool.com/tv/netflix-fifa-world-cup-absolute-batman-wytches-bctv-daily-dispatch/",
+     "sommario": "In today's BCTV Daily Dispatch: Boston Blue, Absolute Batman, Wytches, SNL, Sheriff Country, World Cup/Netflix, Assassin's Creed, and more!",
      "fonti": [
       {
        "nome": "Bleeding Cool",
-       "link": "https://bleedingcool.com/tv/absolute-batman-going-great-big-wytches-update-soon-scott-snyder/",
-       "id": "354421d38ee539b0"
+       "link": "https://bleedingcool.com/tv/netflix-fifa-world-cup-absolute-batman-wytches-bctv-daily-dispatch/",
+       "id": "58aff33dfe6a1081"
       }
      ],
-     "data": 1797037630,
+     "data": 1797079028,
      "testo": true,
      "img": [
       {
-       "url": "https://bleedingcool.com/wp-content/uploads/2026/08/MixCollage-21-Aug-2026-06-36-PM-896-2000x1125.jpg",
+       "url": "https://bleedingcool.com/wp-content/uploads/2026/12/MixCollage-12-Dec-2026-12-39-AM-1750-2000x1125.jpg",
        "fonte": "Bleeding Cool"
+      }
+     ]
+    },
+    {
+     "id": "d351a086f0120f1a",
+     "titolo": "Prime Video's Upcoming 2-Part Fantasy Series Will Make Even One Piece Look Small",
+     "link": "https://screenrant.com/god-of-war-fantasy-lore-one-piece-small/",
+     "sommario": "One Piece is a massive fantasy series, but Prime Video's upcoming video game adaptation, which is already renewed for season 2, will be even bigger.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/god-of-war-fantasy-lore-one-piece-small/",
+       "id": "d351a086f0120f1a"
+      }
+     ],
+     "data": 1797078678,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/one-piece_zooqii.jpg?w=1600&h=900&fit=crop",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "1804be01cc7b8049",
+     "titolo": "‘La Bola Negra’s Guitarricadelafuente Reveals the Heartbreaking Real-Life Story Behind Netflix’s LGBTQ+ Epic",
+     "link": "https://collider.com/la-bola-negra-guitarricadelafuente-miguel-bernardeau-netflix/",
+     "sommario": "La Bola Negra stars Guitarricadelafuente and Miguel Bernardeau exclusively break down their groundbreaking new Netflix original.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/la-bola-negra-guitarricadelafuente-miguel-bernardeau-netflix/",
+       "id": "1804be01cc7b8049"
+      }
+     ],
+     "data": 1797077412,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/la-bola-negra-guitarricadelafuente-miguel-bernardeau-interview.jpg?w=1600&h=900&fit=crop",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
+     "id": "da4832e5a2f967a2",
+     "titolo": "Hulu's New TV Remake Of Jim Carrey’s Cult Classic Is No Longer Moving Forward",
+     "link": "https://screenrant.com/jim-carrey-the-cable-guy-hulu-remake-series-order-cancelled-report/",
+     "sommario": "Hulu was considering a TV remake of Jim Carrey's cult classic, but a report reveals that the streamer is no longer moving forward with the comedy.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/jim-carrey-the-cable-guy-hulu-remake-series-order-cancelled-report/",
+       "id": "da4832e5a2f967a2"
+      },
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/the-cable-guy-reboot-scrapped/",
+       "id": "95d8fe541f6056b2"
+      }
+     ],
+     "data": 1797051437,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/jim-carrey-smiling-while-having-dinner-in-the-cable-guy.jpg?w=1600&h=900&fit=crop",
+       "fonte": "ScreenRant"
+      },
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/10/the-cable-guy-starring-owen-wilson-jim-carrey.jpg",
+       "fonte": "CBR"
       }
      ]
     },
@@ -2264,27 +2387,96 @@
        "fonte": "IGN"
       }
      ]
+    },
+    {
+     "id": "8f4e4ddd543bc892",
+     "titolo": "'Percy Jackson and the Olympians' Star Ming-Na Wen Opens Up About Bringing the Greek Goddess Hera to Life: \"I Hope She's a Character That You Love to Hate But Also Root For\"",
+     "link": "https://thedirect.com/article/percy-jackson-and-the-olympians-star-ming-na-wen-opens-up-about-bringing-the-greek-goddess-hera-to",
+     "sommario": "At first, Hera seems like an ally in Percy Jackson and the Olympians, but book readers know better.",
+     "fonti": [
+      {
+       "nome": "The Direct",
+       "link": "https://thedirect.com/article/percy-jackson-and-the-olympians-star-ming-na-wen-opens-up-about-bringing-the-greek-goddess-hera-to",
+       "id": "8f4e4ddd543bc892"
+      },
+      {
+       "nome": "Hollywood Reporter",
+       "link": "https://www.hollywoodreporter.com/tv/tv-features/percy-jackson-season-3-finale-ming-na-wen-hera-1236775097/",
+       "id": "74e9fb51a4a6b8af"
+      }
+     ],
+     "data": 1797004558,
+     "arg": 0,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://images.thedirect.com/media/article_full/Ming-na_wen_Percy_thumb_jfEt4zi.jpg",
+       "fonte": "The Direct"
+      }
+     ]
     }
    ],
    "resto": [
     {
-     "id": "631a83bd3959c6d7",
-     "titolo": "12 Years Later, The Simpsons’ Worst Christmas Episode Has Aged Like Milk",
-     "link": "https://screenrant.com/the-simpsons-first-christmas-episode-worse/",
-     "sommario": "Desperate gags, a scattered plot and jarring tone shifts result in one Simpsons Christmas episode that highlights the show's biggest problem.",
+     "id": "a7140ec1461ccf7d",
+     "titolo": "9-1-1’s Most Unhinged Emergency Will Never Be Topped",
+     "link": "https://www.cbr.com/9-1-1-that-sinking-feeling-most-unhinged-emergency/",
+     "sommario": "The 9-1-1 Season 10 premiere features an outrageous volcano in LA, showcasing the show's most unhinged emergency yet.",
      "fonti": [
       {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/the-simpsons-first-christmas-episode-worse/",
-       "id": "631a83bd3959c6d7"
+       "nome": "CBR",
+       "link": "https://www.cbr.com/9-1-1-that-sinking-feeling-most-unhinged-emergency/",
+       "id": "a7140ec1461ccf7d"
       }
      ],
-     "data": 1797076818,
+     "data": 1797078611,
      "testo": false,
      "img": [
       {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/marge-looking-angry-at-homer-in-the-simpsons.jpg",
-       "fonte": "ScreenRant"
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/angela-bassett-crawls-through-a-tunnel-in-9-1-1-s-that-sinking-feeling-episode.jpg",
+       "fonte": "CBR"
+      }
+     ]
+    },
+    {
+     "id": "00c6368b09393b38",
+     "titolo": "Jodie Foster's Short-Lived '70s Sitcom Was Based On An Oscar-Winning Movie",
+     "link": "https://www.tvline.com/2339638/jodie-foster-70s-sitcom-based-oscar-winning-movie-paper-moon/",
+     "sommario": "Long before she was an Oscar-winning star in Hollywood, one of Jodie Foster's earliest acting roles came on this little-known sitcom.",
+     "fonti": [
+      {
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2339638/jodie-foster-70s-sitcom-based-oscar-winning-movie-paper-moon/",
+       "id": "00c6368b09393b38"
+      }
+     ],
+     "data": 1797077520,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.tvline.com/img/gallery/jodie-fosters-short-lived-70s-sitcom-was-based-on-an-oscar-winning-movie/intro-1796750098.jpg",
+       "fonte": "TVLine"
+      }
+     ]
+    },
+    {
+     "id": "2999471df067763f",
+     "titolo": "3 Sci-Fi TV Show Subplots That We Still Can’t Believe Actually Happened",
+     "link": "https://comicbook.com/tv-shows/list/3-sci-fi-tv-show-subplots-that-we-still-cant-believe-actually-happened/",
+     "sommario": "Science fiction television has always been a wonderful place for writers to experiment with unusual ideas, allowing them to introduce uniquely bizarre characters and…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/tv-shows/list/3-sci-fi-tv-show-subplots-that-we-still-cant-believe-actually-happened/",
+       "id": "2999471df067763f"
+      }
+     ],
+     "data": 1797077460,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/sci-fi-tv-subplots-the-x-files.jpg?w=1056",
+       "fonte": "ComicBook"
       }
      ]
     },
@@ -2352,6 +2544,27 @@
      ]
     },
     {
+     "id": "921b067ab57d13ca",
+     "titolo": "Marvel Just Changed the Name of Paul Bettany's \"White Vision,\" and Now It Sounds Better",
+     "link": "https://thedirect.com/article/marvel-paul-bettany-white-vision-name-change",
+     "sommario": "Marvel Studios just unveiled its latest “2.0” superhero ahead of Avengers: Doomsday.",
+     "fonti": [
+      {
+       "nome": "The Direct",
+       "link": "https://thedirect.com/article/marvel-paul-bettany-white-vision-name-change",
+       "id": "921b067ab57d13ca"
+      }
+     ],
+     "data": 1797075838,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://images.thedirect.com/media/article_full/white-vision-paul-bettany.jpg",
+       "fonte": "The Direct"
+      }
+     ]
+    },
+    {
      "id": "473baa8d17a34e05",
      "titolo": "The Best HBO TV Series Got a Fairy Tale Ending That Doesn’t Fit, But I Wouldn’t Have It Any Other Way",
      "link": "https://comicbook.com/tv-shows/feature/the-best-hbo-tv-series-got-a-fairy-tale-ending-that-doesnt-fit-but-i-wouldnt-have-it-any-other-way/",
@@ -2411,27 +2624,6 @@
       {
        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/dan-tetsell-and-gemma-chan-in-humans.jpg",
        "fonte": "Collider"
-      }
-     ]
-    },
-    {
-     "id": "80d4955ad88213ea",
-     "titolo": "All 4 David Fincher TV Shows, Ranked",
-     "link": "https://screenrant.com/all-4-david-fincher-tv-shows-ranked/",
-     "sommario": "David Fincher is one of the most celebrated directors working on films today, but his storytelling skills have also seen his work extend to TV shows.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/all-4-david-fincher-tv-shows-ranked/",
-       "id": "80d4955ad88213ea"
-      }
-     ],
-     "data": 1797073218,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/jonathan-groff-as-holden-ford-in-mindhunter.jpg",
-       "fonte": "ScreenRant"
       }
      ]
     },
@@ -2499,27 +2691,6 @@
      ]
     },
     {
-     "id": "ecf13a91998ce4fd",
-     "titolo": "Apple TV’s 8-Part Sci-Fi Thriller Delivers A Perfect Time-Travel Twist On The Serial Killer Genre",
-     "link": "https://screenrant.com/apple-tv-shining-girls-8-part-sci-fi-time-travel-serial-killer-thriller-watch/",
-     "sommario": "Apple TV’s 8-part Shining Girls reinvents the serial killer thriller through an inventive time-travel premise and a powerful exploration of trauma.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/apple-tv-shining-girls-8-part-sci-fi-time-travel-serial-killer-thriller-watch/",
-       "id": "ecf13a91998ce4fd"
-      }
-     ],
-     "data": 1797065118,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/elisabeth-moss-in-shining-girls.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
      "id": "1d0d74bf226d1e1a",
      "titolo": "What To Watch Saturday: Robert De Niro Hosts SNL, New Hallmark Movie, And More",
      "link": "https://www.tvline.com/2343251/what-to-watch-december-12-2026-tv-shows-movies-streaming/",
@@ -2578,67 +2749,71 @@
      ]
     },
     {
-     "id": "95d8fe541f6056b2",
-     "titolo": "Hulu Pulls the Plug on Rebooting Jim Carrey's 30-Year-Old Cult Classic",
-     "link": "https://www.cbr.com/the-cable-guy-reboot-scrapped/",
-     "sommario": "For better or for worse, the Jim Carrey cult classic is not being rebooted after all.",
+     "id": "eb16d6b2abdedb22",
+     "titolo": "‘The Cable Guy’-Inspired Pilot Not Moving Forward At Hulu",
+     "link": "https://deadline.com/2026/12/the-cable-guy-pilot-hulu-dead-jake-johnson-damon-wayans-jr-1237248897/",
+     "sommario": "Hulu is not proceeding with its comedy pilot starring and executive produced by Jake Johnson and Damon Wayans Jr., which was inspired by the 1996 Jim Carrey movie The…",
      "fonti": [
       {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/the-cable-guy-reboot-scrapped/",
-       "id": "95d8fe541f6056b2"
+       "nome": "Deadline",
+       "link": "https://deadline.com/2026/12/the-cable-guy-pilot-hulu-dead-jake-johnson-damon-wayans-jr-1237248897/",
+       "id": "eb16d6b2abdedb22"
+      },
+      {
+       "nome": "Variety",
+       "link": "https://variety.com/2026/tv/news/cable-guy-pilot-jake-johnson-damon-wayans-jr-hulu-scrapped-1236973058/",
+       "id": "25c25ccc28370b32"
       }
      ],
-     "data": 1797051437,
+     "data": 1797049800,
      "testo": false,
      "img": [
       {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/10/the-cable-guy-starring-owen-wilson-jim-carrey.jpg",
-       "fonte": "CBR"
+       "url": "https://deadline.com/wp-content/uploads/2026/06/cable-guy.jpg",
+       "fonte": "Deadline"
+      },
+      {
+       "url": "https://variety.com/wp-content/uploads/2026/12/Cable-Guy-Pilot-Hulu-Jake-Johnson-Damon-Wayans-Jr.jpg",
+       "fonte": "Variety"
       }
      ]
     },
     {
-     "id": "236a2b491988f76b",
-     "titolo": "The Wheel of Time Star Hasn't Given Up on Season 4 With New Idea to Rescue the Canceled Series",
-     "link": "https://www.cbr.com/the-wheel-of-time-season-4-rosamund-pike/",
-     "sommario": "Rosamund Pike opens up on Amazon axing The Wheel of Time too soon with a hopeful idea on how to save the series.",
+     "id": "db382cedbb8a961c",
+     "titolo": "Ahsoka Season 2 to Restore Ahsoka’s Most Important Memory, New Look Teases",
+     "link": "https://comicbook.com/tv-shows/news/ahsoka-season-2-to-restore-ahsokas-most-important-memory-new-look-teases/",
+     "sommario": "Image Courtesy of Lucasfilm Ahsoka season 2 is hitting Disney+ next month, and ahead of that release, a new look at the upcoming season has heavily hinted that an Ahsoka…",
      "fonti": [
       {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/the-wheel-of-time-season-4-rosamund-pike/",
-       "id": "236a2b491988f76b"
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/tv-shows/news/ahsoka-season-2-to-restore-ahsokas-most-important-memory-new-look-teases/",
+       "id": "db382cedbb8a961c"
       }
      ],
-     "data": 1797050252,
+     "data": 1797049583,
      "testo": false,
      "img": [
       {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/03/wheel-of-time-rosamund-pike.jpg",
-       "fonte": "CBR"
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/02/Rosario-Dawson-as-Ahsoka-Tano-in-Ahsoka-Season-1.jpg?w=1056",
+       "fonte": "ComicBook"
       }
      ]
     },
     {
-     "id": "c4a9b7d72e3f4f53",
-     "titolo": "The 8-Part Netflix Gothic Horror Series Stephen King Called a 10/10 Masterpiece",
-     "link": "https://www.cbr.com/netflix-the-fall-of-the-house-of-usher-stephen-king-recommended-masterpiece/",
-     "sommario": "Even horror legend Stephen King thinks Netflix's adaptation of Edgar Allan Poe's classic gothic horror story is too good to miss.",
+     "id": "fe9520ca953da38d",
+     "titolo": "GOP Commentator Blames ‘GTA6’ for Deadly Milwaukee Mosque Shooting",
+     "link": "https://www.thewrap.com/culture-lifestyle/culture/gop-commentator-blames-gta6-for-deadly-milwaukee-mosque-shooting/",
+     "sommario": "\"A lot of these folks are playing these video games,\" says former Trump campaign advisor David Urban The post GOP Commentator Blames ‘GTA6’ for Deadly Milwaukee Mosque…",
      "fonti": [
       {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/netflix-the-fall-of-the-house-of-usher-stephen-king-recommended-masterpiece/",
-       "id": "c4a9b7d72e3f4f53"
+       "nome": "TheWrap",
+       "link": "https://www.thewrap.com/culture-lifestyle/culture/gop-commentator-blames-gta6-for-deadly-milwaukee-mosque-shooting/",
+       "id": "fe9520ca953da38d"
       }
      ],
-     "data": 1797049811,
+     "data": 1797049410,
      "testo": false,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/06/arthur-gordon-pym-mark-hamill-sits-in-a-pew-at-a-funeral-in-netflix-s-the-fall-of-the-house-of-usher.jpg",
-       "fonte": "CBR"
-      }
-     ]
+     "img": []
     },
     {
      "id": "03b436f2b0f50d86",
@@ -2778,6 +2953,22 @@
      ]
     },
     {
+     "id": "6f3fd56ea36b3095",
+     "titolo": "‘The Body’ Stars Confirm the Show’s Iconic Dance Sequence Was Almost Set to a Different Song: ‘It’s True’",
+     "link": "https://www.thewrap.com/creative-content/tv-shows/the-body-stars-confirm-all-the-things-she-said-original-dance-song/",
+     "sommario": "“I also feel like, they maybe felt it was a little too on the nose,” actress Sara Boustany adds of the original track The post ‘The Body’ Stars Confirm the Show’s Iconic…",
+     "fonti": [
+      {
+       "nome": "TheWrap",
+       "link": "https://www.thewrap.com/creative-content/tv-shows/the-body-stars-confirm-all-the-things-she-said-original-dance-song/",
+       "id": "6f3fd56ea36b3095"
+      }
+     ],
+     "data": 1797040022,
+     "testo": false,
+     "img": []
+    },
+    {
      "id": "c5535a313e7fa563",
      "titolo": "Boston Blue Finds Itself in \"Crisis\" Mode Tonight: Our S02E07 Preview",
      "link": "https://bleedingcool.com/tv/boston-blue-finds-itself-in-crisis-mode-tonight-our-s02e07-preview/",
@@ -2815,6 +3006,22 @@
      ]
     },
     {
+     "id": "354421d38ee539b0",
+     "titolo": "Absolute Batman \"Going Great\"; \"Big\" Wytches Update Soon: Scott Snyder",
+     "link": "https://bleedingcool.com/tv/absolute-batman-going-great-big-wytches-update-soon-scott-snyder/",
+     "sommario": "Scott Snyder offered some quick yet promising updates on Prime Video's adaptation of Wytches and DC Studios' adaptation of Absolute Batman.",
+     "fonti": [
+      {
+       "nome": "Bleeding Cool",
+       "link": "https://bleedingcool.com/tv/absolute-batman-going-great-big-wytches-update-soon-scott-snyder/",
+       "id": "354421d38ee539b0"
+      }
+     ],
+     "data": 1797037630,
+     "testo": false,
+     "img": []
+    },
+    {
      "id": "70b0ed006fd94613",
      "titolo": "Why Gladys Russell From The Gilded Age Looks So Familiar",
      "link": "https://www.tvline.com/2339171/gladys-russell-the-gilded-age-actress-taissa-farmiga/",
@@ -2834,6 +3041,22 @@
        "fonte": "TVLine"
       }
      ]
+    },
+    {
+     "id": "a265f88360fbf3c3",
+     "titolo": "Fire Country Returns Tonight with S05E07: \"Fight the Future\" (Preview)",
+     "link": "https://bleedingcool.com/tv/fire-country-returns-tonight-with-s05e07-fight-the-future-preview/",
+     "sommario": "CBS's Fire Country returns tonight with S05E07: \"Fight the Future.\" Here's our preview and a look at the midseason finale, \"Let It Burn.\"",
+     "fonti": [
+      {
+       "nome": "Bleeding Cool",
+       "link": "https://bleedingcool.com/tv/fire-country-returns-tonight-with-s05e07-fight-the-future-preview/",
+       "id": "a265f88360fbf3c3"
+      }
+     ],
+     "data": 1797035828,
+     "testo": false,
+     "img": []
     },
     {
      "id": "3ee2e59753ceec51",
@@ -2934,22 +3157,6 @@
        "fonte": "TVLine"
       }
      ]
-    },
-    {
-     "id": "a265f88360fbf3c3",
-     "titolo": "Fire Country Returns Tonight with S05E07: \"Fight the Future\" (Preview)",
-     "link": "https://bleedingcool.com/tv/fire-country-returns-tonight-with-s05e07-fight-the-future-preview/",
-     "sommario": "CBS's Fire Country returns tonight with S05E07: \"Fight the Future.\" Here's our preview and a look at the midseason finale, \"Let It Burn.\"",
-     "fonti": [
-      {
-       "nome": "Bleeding Cool",
-       "link": "https://bleedingcool.com/tv/fire-country-returns-tonight-with-s05e07-fight-the-future-preview/",
-       "id": "a265f88360fbf3c3"
-      }
-     ],
-     "data": 1797032228,
-     "testo": false,
-     "img": []
     },
     {
      "id": "8b550ec94d7a2333",
@@ -3271,27 +3478,6 @@
      "img": [
       {
        "url": "https://www.tvline.com/img/gallery/netflix-secures-2030-and-2034-fifa-mens-world-cup-streaming-rights-in-massive-deal/intro-1797022082.jpg",
-       "fonte": "TVLine"
-      }
-     ]
-    },
-    {
-     "id": "a888b7ebca4ffb31",
-     "titolo": "Marshals' Arielle Kebbel Was On A Supernatural Drama Based On A Novel By True Blood's Author",
-     "link": "https://www.tvline.com/2338403/marshals-arielle-kebbel-supernatural-drama-based-on-novel-true-blood-author-midnight-texas/",
-     "sommario": "Before she was playing a U.S. marshal, Arielle Kebbel once played a very different role in this supernatural drama that features a star-studded cast.",
-     "fonti": [
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2338403/marshals-arielle-kebbel-supernatural-drama-based-on-novel-true-blood-author-midnight-texas/",
-       "id": "a888b7ebca4ffb31"
-      }
-     ],
-     "data": 1797022320,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.tvline.com/img/gallery/marshals-arielle-kebbel-starred-on-a-supernatural-drama-based-on-a-novel-by-true-bloods-author/intro-1796666401.jpg",
        "fonte": "TVLine"
       }
      ]
@@ -3698,22 +3884,6 @@
      "data": 1796955451,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "3165565559bdb57b",
-     "titolo": "Black Doves: Keira Knightley’s spy thriller renewed for season 3 at Netflix",
-     "link": "https://www.joblo.com/black-doves-season-3-renewed/",
-     "sommario": "Black Doves, the spy thriller series from Joe Barton starring Keira Knightley and Ben Whishaw, has been renewed for season 3 by Netflix. The post Black Doves: Keira…",
-     "fonti": [
-      {
-       "nome": "JoBlo",
-       "link": "https://www.joblo.com/black-doves-season-3-renewed/",
-       "id": "3165565559bdb57b"
-      }
-     ],
-     "data": 1796950077,
-     "testo": false,
-     "img": []
     }
    ],
    "argomenti": [
@@ -3722,30 +3892,51 @@
      "quante": 3
     }
    ],
-   "totale": 85
+   "totale": 86
   },
   {
    "slug": "fumetti",
    "nome": "Fumetti",
    "top": [
     {
-     "id": "7c83e2cd0f9f2b09",
-     "titolo": "Marvel's X-Force Writer Talks Officially Bringing the Team Into Its 'Fugitive' Era",
-     "link": "https://www.cbr.com/marvel-xforce-fugitive-era-interview-tim-seeley/",
-     "sommario": "In a CBR exclusive interview, Tim Seeley talks about relaunching Inglorious X-Force as the Fugitive X-Force, with Boom Boom as the new leader!",
+     "id": "421ee0aa88720d9f",
+     "titolo": "Supernatural Officially Returns In 2027 With New Releases (But There's A Catch)",
+     "link": "https://www.cbr.com/supernatural-2027-new-comic-book-releases/",
+     "sommario": "The Wayward Sons keep carrying on.",
      "fonti": [
       {
        "nome": "CBR",
-       "link": "https://www.cbr.com/marvel-xforce-fugitive-era-interview-tim-seeley/",
-       "id": "7c83e2cd0f9f2b09"
+       "link": "https://www.cbr.com/supernatural-2027-new-comic-book-releases/",
+       "id": "421ee0aa88720d9f"
       }
      ],
-     "data": 1797050434,
+     "data": 1797080412,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/fugitive-x-force-header.jpg?w=1600&h=900&fit=crop",
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/09/supernatural-sam-and-dean.avif?w=1600&h=900&fit=crop",
        "fonte": "CBR"
+      }
+     ]
+    },
+    {
+     "id": "536fa4577f0fd78b",
+     "titolo": "What If… Wonder Woman Inspired The Legion Of Super-Heroes?",
+     "link": "https://bleedingcool.com/comics/what-if-wonder-woman-inspired-the-legion-of-super-heroes/",
+     "sommario": "Wonder Woman and the Pantheon of Super-Heroes, a new Elseworlds series from Steve Orlando and Eleonora Carlini",
+     "fonti": [
+      {
+       "nome": "Bleeding Cool",
+       "link": "https://bleedingcool.com/comics/what-if-wonder-woman-inspired-the-legion-of-super-heroes/",
+       "id": "536fa4577f0fd78b"
+      }
+     ],
+     "data": 1797080230,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://bleedingcool.com/wp-content/uploads/2026/12/WWPANTHEONSH-1-preview-D-2000x1125.jpeg",
+       "fonte": "Bleeding Cool"
       }
      ]
     },
@@ -3767,28 +3958,6 @@
       {
        "url": "https://bleedingcool.com/wp-content/uploads/2026/12/pva-602578224ec5c1a3db9388c2a48a9b37-2000x1125.jpg",
        "fonte": "Bleeding Cool"
-      }
-     ]
-    },
-    {
-     "id": "8be8d38e3fd548d4",
-     "titolo": "Spider-Man’s Most Terrifying Villain Debuted 36 Years Ago But He Got Truly Horrifying a Year Later",
-     "link": "https://comicbook.com/comics/feature/spider-mans-most-terrifying-villain-debuted-36-years-ago-but-he-got-truly-horrifying-a-year-later/",
-     "sommario": "Image Courtesy of Marvel Comics Spider-Man has a laundry list of powerful, terrifying foes that he regularly fights against. Green Goblin’s obsession and maniacal…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/comics/feature/spider-mans-most-terrifying-villain-debuted-36-years-ago-but-he-got-truly-horrifying-a-year-later/",
-       "id": "8be8d38e3fd548d4"
-      }
-     ],
-     "data": 1797041040,
-     "arg": 0,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Spider-Man-villains.jpg?resize=2000,1125",
-       "fonte": "ComicBook"
       }
      ]
     },
@@ -3867,6 +4036,28 @@
      ]
     },
     {
+     "id": "8be8d38e3fd548d4",
+     "titolo": "Spider-Man’s Most Terrifying Villain Debuted 36 Years Ago But He Got Truly Horrifying a Year Later",
+     "link": "https://comicbook.com/comics/feature/spider-mans-most-terrifying-villain-debuted-36-years-ago-but-he-got-truly-horrifying-a-year-later/",
+     "sommario": "Image Courtesy of Marvel Comics Spider-Man has a laundry list of powerful, terrifying foes that he regularly fights against. Green Goblin’s obsession and maniacal…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/comics/feature/spider-mans-most-terrifying-villain-debuted-36-years-ago-but-he-got-truly-horrifying-a-year-later/",
+       "id": "8be8d38e3fd548d4"
+      }
+     ],
+     "data": 1797041040,
+     "arg": 0,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Spider-Man-villains.jpg?resize=2000,1125",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
      "id": "c417793070cf3d75",
      "titolo": "Midnight Spider-Man #3 Preview: Peter Keeps the Lights Off",
      "link": "https://bleedingcool.com/comics/midnight-spider-man-3-preview-peter-keeps-the-lights-off/",
@@ -3906,27 +4097,6 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Batman-and-Captain-America.jpg?resize=2000,1125",
        "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "a1a8b306ad93b6b2",
-     "titolo": "Absolute Batman: Beyond Ark-M #1 Preview: Class Is in Session",
-     "link": "https://bleedingcool.com/comics/absolute-batman-beyond-ark-m-1-preview-class-is-in-session/",
-     "sommario": "Absolute Batman: Beyond Ark-M #1 explores Professor Pyg's past and the Joker's worldwide Arks, where even the school curriculum is ominous.",
-     "fonti": [
-      {
-       "nome": "Bleeding Cool",
-       "link": "https://bleedingcool.com/comics/absolute-batman-beyond-ark-m-1-preview-class-is-in-session/",
-       "id": "a1a8b306ad93b6b2"
-      }
-     ],
-     "data": 1797033370,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://bleedingcool.com/wp-content/uploads/2026/12/pva-2221e0695cbc62c5469e09849f904c83-2000x1125.jpg",
-       "fonte": "Bleeding Cool"
       }
      ]
     },
@@ -4074,6 +4244,27 @@
     }
    ],
    "resto": [
+    {
+     "id": "0e440a11d5ce5f74",
+     "titolo": "35 Years Later, D&D's Darkest Campaign Setting Returns For Brutal New Adaptation",
+     "link": "https://screenrant.com/dungeons-and-dragons-dark-sun-new-adaptation-comic/",
+     "sommario": "Dungeons & Dragons is officially bringing back the darkest campaign it has ever released for a brand-new adaptation that fans don't want to miss.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/dungeons-and-dragons-dark-sun-new-adaptation-comic/",
+       "id": "0e440a11d5ce5f74"
+      }
+     ],
+     "data": 1797080418,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/dungeons-dragons_-dark-sun-a-killing-in-tyr-comic-book-art.png",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
     {
      "id": "3db33fef1c935c81",
      "titolo": "7 Mystery Books To Read Before Kicking the Bucket",
@@ -4287,7 +4478,7 @@
      "quante": 3
     }
    ],
-   "totale": 25
+   "totale": 26
   },
   {
    "slug": "videogiochi",
@@ -4577,6 +4768,63 @@
     }
    ],
    "altre": [
+    {
+     "id": "5421334b9ffd4a3f",
+     "titolo": "MCU’s Kevin Feige Has a Surprising GTA 6 Admission That Even Chris Evans Didn’t Know About",
+     "link": "https://www.comingsoon.net/games/news/2244308-marvel-studios-kevin-feige-gta-6-connection",
+     "sommario": "Marvel Studios president Kevin Feige and actor Chris Evans recently shared an amusing conversation about Grand Theft Auto VI The post MCU’s Kevin Feige Has a Surprising…",
+     "fonti": [
+      {
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/games/news/2244308-marvel-studios-kevin-feige-gta-6-connection",
+       "id": "5421334b9ffd4a3f"
+      },
+      {
+       "nome": "SuperHeroHype",
+       "link": "https://www.superherohype.com/video-games/715409-marvel-studios-kevin-feige-gta-6-connection",
+       "id": "866966ccf0bc77d6"
+      }
+     ],
+     "data": 1797028263,
+     "arg": 8,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/GT-A-6.jpg?resize=1200,630",
+       "fonte": "ComingSoon"
+      },
+      {
+       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/GT-A-6.jpg?w=1024",
+       "fonte": "SuperHeroHype"
+      }
+     ]
+    },
+    {
+     "id": "69fd37babca73937",
+     "titolo": "Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it \"misleading\"",
+     "link": "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic",
+     "sommario": "A video from YouTuber Ali-A that suggested Fortnite players could unlock the rumoured Infinite Token by entering his creator code in the item shop has been taken down,…",
+     "fonti": [
+      {
+       "nome": "Eurogamer",
+       "link": "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic",
+       "id": "69fd37babca73937"
+      },
+      {
+       "nome": "Insider Gaming",
+       "link": "https://insider-gaming.com/ali-a-fortnite-infinite-token-scam-taken-down-epic/",
+       "id": "c908400e8e75d368"
+      }
+     ],
+     "data": 1797020667,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-12-at-12.22.53.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+       "fonte": "Eurogamer"
+      }
+     ]
+    },
     {
      "id": "d08b3633311c6b7f",
      "titolo": "Injustice 3 Character Roster Revealed",
@@ -4881,45 +5129,6 @@
      ]
     },
     {
-     "id": "ed5c5108c2871255",
-     "titolo": "Lord of the Rings: Legolas game announced, from Marvel's Avengers and Tomb Raider dev Crystal Dynamics",
-     "link": "https://www.eurogamer.net/lord-of-the-rings-legolas-game-announced-crystal-dynamics",
-     "sommario": "Lord of the Rings: Legolas has been announced, and it's being developed by Tomb Raider: Legacy of Atlantis and Marvel's Avengers studio Crystal Dynamics. Read more",
-     "fonti": [
-      {
-       "nome": "Eurogamer",
-       "link": "https://www.eurogamer.net/lord-of-the-rings-legolas-game-announced-crystal-dynamics",
-       "id": "ed5c5108c2871255"
-      },
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/gaming/news/lord-of-the-rings-legolas-gets-new-info-after-shocking-game-awards-reveal/",
-       "id": "a5eda9b57c46a034"
-      },
-      {
-       "nome": "Kotaku",
-       "link": "https://kotaku.com/legolas-is-finally-going-to-be-the-star-of-his-own-lord-of-the-rings-game-2001007504",
-       "id": "4591567a18a6c578"
-      }
-     ],
-     "data": 1796955930,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://assetsio.gnwcdn.com/lotr-legolas-3.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-       "fonte": "Eurogamer"
-      },
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/04/Orlando-Bloom-Legolas-in-The-Lord-of-the-Rings.jpg?w=1056",
-       "fonte": "ComicBook"
-      },
-      {
-       "url": "https://kotaku.com/app/uploads/2026/12/Leoglas-lotr-1280x720.jpg",
-       "fonte": "Kotaku"
-      }
-     ]
-    },
-    {
      "id": "4cde4c2b4434e333",
      "titolo": "Resident Evil Veronica Remake Game Reveals 2nd Trailer",
      "link": "https://www.animenewsnetwork.com/news/2026-12-11/resident-evil-veronica-remake-game-reveals-2nd-trailer/.244667",
@@ -4967,66 +5176,90 @@
        "fonte": "PC Gamer"
       }
      ]
-    },
-    {
-     "id": "c76ccc986f616847",
-     "titolo": "Final Fantasy VII Revelation Game Reveals 'Battle for the Planet' Trailer",
-     "link": "https://www.animenewsnetwork.com/news/2026-12-10/final-fantasy-vii-revelation-game-reveals-battle-for-the-planet-trailer/.244671",
-     "sommario": "Game launches on April 8 for PS5, Xbox Series X|S, Switch 2, PC",
-     "fonti": [
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-10/final-fantasy-vii-revelation-game-reveals-battle-for-the-planet-trailer/.244671",
-       "id": "c76ccc986f616847"
-      },
-      {
-       "nome": "Crunchyroll News",
-       "link": "https://crunchyroll.com/news/latest/2026/12/11/final-fantasy-7-revelation-game-awards-2026-trailer",
-       "id": "4b42b7c55579c548"
-      },
-      {
-       "nome": "Push Square",
-       "link": "https://www.pushsquare.com/news/2026/12/final-fantasy-7s-tifa-waterkicks-street-fighter-6-on-26th-january",
-       "id": "e8cf97200c0d7c7f"
-      }
-     ],
-     "data": 1796951340,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF8/youtube/qWS8wAAXM1w.jpg",
-       "fonte": "Anime News Network"
-      },
-      {
-       "url": "https://a.storyblok.com/f/178900/960x540/40bd673c2a/ff-revelation-tga.jpg",
-       "fonte": "Crunchyroll News"
-      },
-      {
-       "url": "https://images.pushsquare.com/efff4e64ed573/small.jpg",
-       "fonte": "Push Square"
-      }
-     ]
     }
    ],
    "resto": [
     {
-     "id": "e602324640166be8",
-     "titolo": "Beloved Harry Potter RPG Officially Shutting Down Forever In 2027",
-     "link": "https://screenrant.com/harry-potter-rpg-magic-awakened-shutdown-2027/",
-     "sommario": "Harry Potter is about to be back in a big way on the television front, but another adaptation is shutting down soon.",
+     "id": "53336f0c42abae28",
+     "titolo": "Baldur's Gate 3 Shadowheart Prequel Officially Releases 2027",
+     "link": "https://screenrant.com/baldurs-gate-3-shadowheart-2027-release-date-confirmed/",
+     "sommario": "Discover the upcoming Baldur's Gate 3: Shadowheart novel releasing in 2027, exploring her dark past and adventures.",
      "fonti": [
       {
        "nome": "ScreenRant",
-       "link": "https://screenrant.com/harry-potter-rpg-magic-awakened-shutdown-2027/",
-       "id": "e602324640166be8"
+       "link": "https://screenrant.com/baldurs-gate-3-shadowheart-2027-release-date-confirmed/",
+       "id": "53336f0c42abae28"
       }
      ],
-     "data": 1797076818,
+     "data": 1797080418,
      "testo": false,
      "img": [
       {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/harry-potter-in-order-of-the-phoenix.jpg",
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/07/shadowheart-bg3-concerned.jpg",
        "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "afd7410ccfffb1d4",
+     "titolo": "Two Star Trek Veterans Were Behind A Forgotten Stephen King Remake That Critics Hated",
+     "link": "https://www.slashfilm.com/2344128/star-trek-veterans-stephen-king-remake-critics-hated-carrie-2002-movie/",
+     "sommario": "One of Stephen King's most famous stories was remade as a TV movie in the early 2000s, and critics were not pleased with it.",
+     "fonti": [
+      {
+       "nome": "SlashFilm",
+       "link": "https://www.slashfilm.com/2344128/star-trek-veterans-stephen-king-remake-critics-hated-carrie-2002-movie/",
+       "id": "afd7410ccfffb1d4"
+      }
+     ],
+     "data": 1797079500,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.slashfilm.com/img/gallery/two-star-trek-veterans-were-behind-a-forgotten-stephen-king-remake-that-critics-hated/intro-1797027100.jpg",
+       "fonte": "SlashFilm"
+      }
+     ]
+    },
+    {
+     "id": "3d9c855af2a47b5f",
+     "titolo": "PS2 RPG From 2005 Is Officially Returning With a New Remake Next Year",
+     "link": "https://comicbook.com/gaming/news/ps2-games-rpg-remake-2027-reveal/",
+     "sommario": "A cult-classic RPG that originally released on PlayStation 2 consoles in 2005 has been announced to return next year in the form of a new remake. Over the course of this…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/gaming/news/ps2-games-rpg-remake-2027-reveal/",
+       "id": "3d9c855af2a47b5f"
+      }
+     ],
+     "data": 1797078600,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/03/p-s-2-l-o-g-o-copy.png?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "8272ebfdba141e01",
+     "titolo": "The developers of Exodus are 'sad' about BioWare's closure, but want to think of it as more of an 'opportunity': 'We would love someday to be a titan in the industry'",
+     "link": "https://www.pcgamer.com/games/rpg/the-developers-of-exodus-are-sad-about-biowares-closure-but-want-to-think-of-it-as-more-of-an-opportunity-we-would-love-someday-to-be-a-titan-in-the-industry/",
+     "sommario": "\"Exodus is our first attempt and first step towards hopefully doing that.\"",
+     "fonti": [
+      {
+       "nome": "PC Gamer",
+       "link": "https://www.pcgamer.com/games/rpg/the-developers-of-exodus-are-sad-about-biowares-closure-but-want-to-think-of-it-as-more-of-an-opportunity-we-would-love-someday-to-be-a-titan-in-the-industry/",
+       "id": "8272ebfdba141e01"
+      }
+     ],
+     "data": 1797078168,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg",
+       "fonte": "PC Gamer"
       }
      ]
     },
@@ -5052,6 +5285,27 @@
      ]
     },
     {
+     "id": "3ff4c72208e074c6",
+     "titolo": "Guide: These 25+ PS5 & PS Plus Games Are Coming Out Next Week (14th-20th December)",
+     "link": "https://www.pushsquare.com/guides/these-25plus-ps5-and-ps-plus-games-are-coming-out-next-week-14th-20th-december",
+     "sommario": "Silver Palace! Sunsoft Is Back! Yooka-Laylee! This may be the last week of major PS5 releases on the PS Store , but there’s quite a lot of stuff to look forward to. I…",
+     "fonti": [
+      {
+       "nome": "Push Square",
+       "link": "https://www.pushsquare.com/guides/these-25plus-ps5-and-ps-plus-games-are-coming-out-next-week-14th-20th-december",
+       "id": "3ff4c72208e074c6"
+      }
+     ],
+     "data": 1797076800,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://images.pushsquare.com/c07bbe47d463e/small.jpg",
+       "fonte": "Push Square"
+      }
+     ]
+    },
+    {
      "id": "0214d1bea078d8c9",
      "titolo": "Xbox employees' confidence in leadership is falling, according to leaked internal survey",
      "link": "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence",
@@ -5069,27 +5323,6 @@
       {
        "url": "https://assetsio.gnwcdn.com/xbox-logo_OJRhRlL.png?width=690&quality=85&format=jpg&auto=webp",
        "fonte": "Eurogamer"
-      }
-     ]
-    },
-    {
-     "id": "263fdbe30d63d8cd",
-     "titolo": "Hogwarts Legacy 2 Officially Confirmed Alongside Major Change",
-     "link": "https://screenrant.com/hogwarts-legacy-2-major-change-officially-confirmed/",
-     "sommario": "Learn about the official confirmation and updates on Hogwarts Legacy 2 amid major industry changes.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/hogwarts-legacy-2-major-change-officially-confirmed/",
-       "id": "263fdbe30d63d8cd"
-      }
-     ],
-     "data": 1797075018,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/hogwarts-legacy-goblin-baddy-closeup-from-extended-preview-trailer.jpg",
-       "fonte": "ScreenRant"
       }
      ]
     },
@@ -5133,69 +5366,6 @@
       {
        "url": "https://cdn.mos.cms.futurecdn.net/2arKpozr7NFhMwhRwsFLW5-1920-80.jpg",
        "fonte": "GamesRadar"
-      }
-     ]
-    },
-    {
-     "id": "9d112fe60a621b65",
-     "titolo": "Metal Gear Solid: Twin Snakes Gets Long-Overdue Remaster",
-     "link": "https://screenrant.com/metal-gear-solid-twin-snakes-remaster-fan-decomp/",
-     "sommario": "Play the remastered Metal Gear Solid: The Twin Snakes on PC with stunning visuals and mechanics.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/metal-gear-solid-twin-snakes-remaster-fan-decomp/",
-       "id": "9d112fe60a621b65"
-      }
-     ],
-     "data": 1797073218,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/metal-gear-solid-twin-snakes-art-of-solid-snake-and-liquid-snake.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
-     "id": "23c6af32acd1775b",
-     "titolo": "Transformers: Shock & Mayhem Officially Partners Autobots Up With G.I. Joe",
-     "link": "https://screenrant.com/transformers-shock-mayhem-crossover-g-i-joe/",
-     "sommario": "Transformers and G.I. Joe have a long history of showing up in each other's universes, and it's about to happen once again.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/transformers-shock-mayhem-crossover-g-i-joe/",
-       "id": "23c6af32acd1775b"
-      }
-     ],
-     "data": 1797071417,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/screenshot-3542.png",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
-     "id": "45d19d593a935139",
-     "titolo": "Invincible: The Flaxan Foothold Officially Releases In 2027",
-     "link": "https://screenrant.com/invincible-flaxan-foothold-2027-release/",
-     "sommario": "Invincible is making an official return in 2027 with the release of The Flaxan Foothold, bringing back iconic heroes from across the franchise.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/invincible-flaxan-foothold-2027-release/",
-       "id": "45d19d593a935139"
-      }
-     ],
-     "data": 1797066018,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/invincible-flaxan-cover-art.jpg",
-       "fonte": "ScreenRant"
       }
      ]
     },
@@ -5577,27 +5747,6 @@
      ]
     },
     {
-     "id": "d6218d30341626ae",
-     "titolo": "Every Free Game on Steam, Epic, and Xbox Right Now (Dec. 11-17)",
-     "link": "https://www.polygon.com/free-games-right-now-steam-epic-ps-plus-dec-11-17/",
-     "sommario": "Check out the free games you can try out this week across all digital platforms.",
-     "fonti": [
-      {
-       "nome": "Polygon",
-       "link": "https://www.polygon.com/free-games-right-now-steam-epic-ps-plus-dec-11-17/",
-       "id": "d6218d30341626ae"
-      }
-     ],
-     "data": 1797029308,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/s-box.jpg",
-       "fonte": "Polygon"
-      }
-     ]
-    },
-    {
      "id": "c8098cbd77032d8f",
      "titolo": "Not Sure What Game to Get For a Switch 2 Gamer? Gift a Memory Card Instead and Save 38% Off",
      "link": "https://www.ign.com/articles/samsung-nintendo-switch-2-memory-card-deal-holiday-gift-idea-2026",
@@ -5615,37 +5764,6 @@
       {
        "url": "https://assets-prd.ignimgs.com/2026/12/07/samsungp9512-1796666771929.jpg",
        "fonte": "IGN"
-      }
-     ]
-    },
-    {
-     "id": "5421334b9ffd4a3f",
-     "titolo": "MCU’s Kevin Feige Has a Surprising GTA 6 Admission That Even Chris Evans Didn’t Know About",
-     "link": "https://www.comingsoon.net/games/news/2244308-marvel-studios-kevin-feige-gta-6-connection",
-     "sommario": "Marvel Studios president Kevin Feige and actor Chris Evans recently shared an amusing conversation about Grand Theft Auto VI The post MCU’s Kevin Feige Has a Surprising…",
-     "fonti": [
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/games/news/2244308-marvel-studios-kevin-feige-gta-6-connection",
-       "id": "5421334b9ffd4a3f"
-      },
-      {
-       "nome": "SuperHeroHype",
-       "link": "https://www.superherohype.com/video-games/715409-marvel-studios-kevin-feige-gta-6-connection",
-       "id": "866966ccf0bc77d6"
-      }
-     ],
-     "data": 1797028263,
-     "arg": 8,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/GT-A-6.jpg?w=1024",
-       "fonte": "ComingSoon"
-      },
-      {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/GT-A-6.jpg?w=1024",
-       "fonte": "SuperHeroHype"
       }
      ]
     },
@@ -5953,22 +6071,6 @@
      ]
     },
     {
-     "id": "c908400e8e75d368",
-     "titolo": "Ali-A’s Infinite Token ‘Scam’ Video Taken Down by Fortnite’s Devs",
-     "link": "https://insider-gaming.com/ali-a-fortnite-infinite-token-scam-taken-down-epic/",
-     "sommario": "Epic Games seems to have ordered Ali-A to take down a recent post attempting to 'scam' Fortnite players with an Infinite Token claim. The post Ali-A’s Infinite Token…",
-     "fonti": [
-      {
-       "nome": "Insider Gaming",
-       "link": "https://insider-gaming.com/ali-a-fortnite-infinite-token-scam-taken-down-epic/",
-       "id": "c908400e8e75d368"
-      }
-     ],
-     "data": 1797020667,
-     "testo": false,
-     "img": []
-    },
-    {
      "id": "b4b586148f349551",
      "titolo": "PlayStation Plus 4th Free Game of December 2026 Now Available",
      "link": "https://comicbook.com/gaming/news/playstation-ps-plus-free-game-new-december-2026/",
@@ -6167,27 +6269,6 @@
       {
        "url": "https://cdn.mos.cms.futurecdn.net/LYy5s8t5ZGbsasdySVPchD-1920-80.jpg",
        "fonte": "GamesRadar"
-      }
-     ]
-    },
-    {
-     "id": "fd7e2c8417ebc947",
-     "titolo": "Nintendo Reveals New Special Edition Switch 2 Console Releasing in Early 2027",
-     "link": "https://comicbook.com/gaming/news/nintendo-switch-2-console-duskbloods-2027/",
-     "sommario": "Nintendo has revealed a new special edition Switch 2 console that it will be releasing in early 2027 alongside one of its biggest games in the first part of the year.…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/gaming/news/nintendo-switch-2-console-duskbloods-2027/",
-       "id": "fd7e2c8417ebc947"
-      }
-     ],
-     "data": 1797016347,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Nintendo-Switch-2-Duskbloods.jpg?w=1056",
-       "fonte": "ComicBook"
       }
      ]
     },
@@ -7520,16 +7601,11 @@
      ]
     },
     {
-     "id": "b33839368c8eb0b9",
-     "titolo": "Capcom’s New Mega Man Game Will Reveal Its Release Date Imminently",
-     "link": "https://comicbook.com/gaming/news/capcoms-new-mega-man-game-will-reveal-its-release-date-imminently/",
-     "sommario": "Capcom is getting ready to put a date on Mega Man: Dual Override, with the publisher confirming that the upcoming action-platformer will receive its official release…",
+     "id": "47d0182806a53cf3",
+     "titolo": "Mega Man: Dual Override Release Date Coming Next Week In New Presentation",
+     "link": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-release-date-coming-next-week-in-new-presentation",
+     "sommario": "Blue bombs away! Capcom has announced that it will be hosting an Anniversary Special presentation for Mega Man on 16th December at 2 pm PT / 5pm ET / 10pm GMT / 11pm CET…",
      "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/gaming/news/capcoms-new-mega-man-game-will-reveal-its-release-date-imminently/",
-       "id": "b33839368c8eb0b9"
-      },
       {
        "nome": "Nintendo Life",
        "link": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-release-date-coming-next-week-in-new-presentation",
@@ -7539,10 +7615,6 @@
      "data": 1796982300,
      "testo": false,
      "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/08/Mega-Man-Dual-Overdrive-1.jpg?w=1056",
-       "fonte": "ComicBook"
-      },
       {
        "url": "https://images.nintendolife.com/82f20ae9c9b8f/small.jpg",
        "fonte": "Nintendo Life"
@@ -7645,16 +7717,11 @@
      ]
     },
     {
-     "id": "8e3fba1b44bc5151",
-     "titolo": "Next Legend Of Zelda Game After Ocarina Remake Is Officially A Prequel",
-     "link": "https://screenrant.com/legend-of-zelda-game-ocarina-remake-follow-up-prequel/",
-     "sommario": "Discover what Hyrule Warriors: Age of Calamity Definitive Edition offers for Zelda fans on Nintendo Switch 2.",
+     "id": "258aa2603cf6aa9f",
+     "titolo": "The Legend of Zelda: Ocarina of Time Wins Best Art Direction at The Game Awards 2026",
+     "link": "https://www.animenewsnetwork.com/news/2026-12-11/the-legend-of-zelda-ocarina-of-time-wins-best-art-direction-at-the-game-awards-2026/.244665",
+     "sommario": "Pokémon Pokopia wins 2 awards, Marvel Tōkon: Fighting Souls wins Best Fighting Game",
      "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/legend-of-zelda-game-ocarina-remake-follow-up-prequel/",
-       "id": "8e3fba1b44bc5151"
-      },
       {
        "nome": "Anime News Network",
        "link": "https://www.animenewsnetwork.com/news/2026-12-11/the-legend-of-zelda-ocarina-of-time-wins-best-art-direction-at-the-game-awards-2026/.244665",
@@ -7663,12 +7730,7 @@
      ],
      "data": 1796974843,
      "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/ocarina-of-time-link-playing-the-ocarina-next-to-navi.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
+     "img": []
     },
     {
      "id": "7c85b29697c1f32e",
@@ -8033,7 +8095,6 @@
       }
      ],
      "data": 1796961600,
-     "arg": 10,
      "testo": false,
      "img": [
       {
@@ -8076,7 +8137,6 @@
       }
      ],
      "data": 1796961490,
-     "arg": 10,
      "testo": false,
      "img": [
       {
@@ -8103,28 +8163,6 @@
       {
        "url": "https://assetsio.gnwcdn.com/Persona-6-split.jpg?width=690&quality=85&format=jpg&auto=webp",
        "fonte": "Eurogamer"
-      }
-     ]
-    },
-    {
-     "id": "2e81bc9126684bd5",
-     "titolo": "Injustice 3 has been officially confirmed, with an April 2027 release date",
-     "link": "https://www.videogameschronicle.com/news/injustice-3-has-been-officially-confirmed-with-an-april-2027-release-date/",
-     "sommario": "The DC fighter is the next game from Mortal Kombat studio NetherRealm",
-     "fonti": [
-      {
-       "nome": "VGC",
-       "link": "https://www.videogameschronicle.com/news/injustice-3-has-been-officially-confirmed-with-an-april-2027-release-date/",
-       "id": "2e81bc9126684bd5"
-      }
-     ],
-     "data": 1796961233,
-     "arg": 10,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.videogameschronicle.com/files/2026/12/injustice-3.jpg",
-       "fonte": "VGC"
       }
      ]
     },
@@ -8527,6 +8565,36 @@
       {
        "url": "https://a.storyblok.com/f/178900/960x541/c1186ae5a2/lufona.jpg",
        "fonte": "Crunchyroll News"
+      }
+     ]
+    },
+    {
+     "id": "ed5c5108c2871255",
+     "titolo": "Lord of the Rings: Legolas game announced, from Marvel's Avengers and Tomb Raider dev Crystal Dynamics",
+     "link": "https://www.eurogamer.net/lord-of-the-rings-legolas-game-announced-crystal-dynamics",
+     "sommario": "Lord of the Rings: Legolas has been announced, and it's being developed by Tomb Raider: Legacy of Atlantis and Marvel's Avengers studio Crystal Dynamics. Read more",
+     "fonti": [
+      {
+       "nome": "Eurogamer",
+       "link": "https://www.eurogamer.net/lord-of-the-rings-legolas-game-announced-crystal-dynamics",
+       "id": "ed5c5108c2871255"
+      },
+      {
+       "nome": "Kotaku",
+       "link": "https://kotaku.com/legolas-is-finally-going-to-be-the-star-of-his-own-lord-of-the-rings-game-2001007504",
+       "id": "4591567a18a6c578"
+      }
+     ],
+     "data": 1796955930,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://assetsio.gnwcdn.com/lotr-legolas-3.jpeg?width=690&quality=85&format=jpg&auto=webp",
+       "fonte": "Eurogamer"
+      },
+      {
+       "url": "https://kotaku.com/app/uploads/2026/12/Leoglas-lotr-1280x720.jpg",
+       "fonte": "Kotaku"
       }
      ]
     },
@@ -8940,6 +9008,32 @@
      ]
     },
     {
+     "id": "c76ccc986f616847",
+     "titolo": "Final Fantasy VII Revelation Game Reveals 'Battle for the Planet' Trailer",
+     "link": "https://www.animenewsnetwork.com/news/2026-12-10/final-fantasy-vii-revelation-game-reveals-battle-for-the-planet-trailer/.244671",
+     "sommario": "Game launches on April 8 for PS5, Xbox Series X|S, Switch 2, PC",
+     "fonti": [
+      {
+       "nome": "Anime News Network",
+       "link": "https://www.animenewsnetwork.com/news/2026-12-10/final-fantasy-vii-revelation-game-reveals-battle-for-the-planet-trailer/.244671",
+       "id": "c76ccc986f616847"
+      },
+      {
+       "nome": "Crunchyroll News",
+       "link": "https://crunchyroll.com/news/latest/2026/12/11/final-fantasy-7-revelation-game-awards-2026-trailer",
+       "id": "4b42b7c55579c548"
+      }
+     ],
+     "data": 1796951340,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://a.storyblok.com/f/178900/960x540/40bd673c2a/ff-revelation-tga.jpg",
+       "fonte": "Crunchyroll News"
+      }
+     ]
+    },
+    {
      "id": "51a9e018c464ec92",
      "titolo": "Chants of Sennaar studio reveals its next game: A puzzle adventure where you'll ensure a city's survival, or seal its downfall",
      "link": "https://www.pcgamer.com/games/puzzle/chants-of-sennaar-studio-reveals-its-next-game-a-puzzle-adventure-where-youll-ensure-a-citys-survival-or-seal-its-downfall/",
@@ -8975,27 +9069,6 @@
      "data": 1796951025,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "416beaf069611c66",
-     "titolo": "Besiege Together brings 4-player co-op chaos to the hit medieval destruction simulator",
-     "link": "https://www.pcgamer.com/games/action/besiege-together-brings-4-player-co-op-chaos-to-the-hit-medieval-destruction-simulator/",
-     "sommario": "The new game from Spiderling Studios was revealed tonight at The Game Awards and is slated to launch in late 2027.",
-     "fonti": [
-      {
-       "nome": "PC Gamer",
-       "link": "https://www.pcgamer.com/games/action/besiege-together-brings-4-player-co-op-chaos-to-the-hit-medieval-destruction-simulator/",
-       "id": "416beaf069611c66"
-      }
-     ],
-     "data": 1796949375,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/kkNtsnEsZiTdgmuFTn4pJ6-1920-80.jpg",
-       "fonte": "PC Gamer"
-      }
-     ]
     }
    ],
    "argomenti": [
@@ -9038,13 +9111,9 @@
     {
      "nome": "Until Dawn",
      "quante": 3
-    },
-    {
-     "nome": "Injustice April",
-     "quante": 3
     }
    ],
-   "totale": 200
+   "totale": 196
   },
   {
    "slug": "anime-manga",
@@ -9112,29 +9181,29 @@
      ]
     },
     {
-     "id": "a17b94bfda7b41a8",
-     "titolo": "The Cat and the Dragon Season 2 Anime Reveals Premiere Date, More Cast in New Trailer",
-     "link": "https://crunchyroll.com/news/latest/2026/12/12/the-cat-and-the-dragon-season-2-anime-release-date-trailer-additional-cast",
-     "sommario": "Crunchyroll will stream the new series when it airs",
+     "id": "0bc1b3ce2033f2cf",
+     "titolo": "The Cat and the Dragon Season 2's 2nd Video Unveils More Cast, January 9 TV Debut",
+     "link": "https://www.animenewsnetwork.com/news/2026-12-12/the-cat-and-the-dragon-season-2-2nd-video-unveils-more-cast-january-9-tv-debut/.244718",
+     "sommario": "Miharu Hanai, Anji Iwata, Kujira, Rikako Aikawa, Ken Narita join cast",
      "fonti": [
+      {
+       "nome": "Anime News Network",
+       "link": "https://www.animenewsnetwork.com/news/2026-12-12/the-cat-and-the-dragon-season-2-2nd-video-unveils-more-cast-january-9-tv-debut/.244718",
+       "id": "0bc1b3ce2033f2cf"
+      },
       {
        "nome": "Crunchyroll News",
        "link": "https://crunchyroll.com/news/latest/2026/12/12/the-cat-and-the-dragon-season-2-anime-release-date-trailer-additional-cast",
        "id": "a17b94bfda7b41a8"
-      },
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-11/i-got-a-cheat-skill-in-another-world-season-2-2nd-video-reveals-songs-january-12-debut/.244695",
-       "id": "4c5cc9a8d0222c22"
       }
      ],
      "data": 1796986800,
      "arg": 0,
-     "testo": false,
+     "testo": true,
      "img": [
       {
-       "url": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
-       "fonte": "Crunchyroll News"
+       "url": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKK/youtube/PPBZK_tA8C0.jpg",
+       "fonte": "Anime News Network"
       },
       {
        "url": "https://a.storyblok.com/f/178900/1560x878/642ca2364f/the-cat-and-the-dragon-season-2.jpg",
@@ -9806,27 +9875,6 @@
        "fonte": "Crunchyroll News"
       }
      ]
-    },
-    {
-     "id": "1d3dc66a0dc63c76",
-     "titolo": "Wandance Stage Play Releases Trailer, Visual and Main Cast",
-     "link": "https://crunchyroll.com/news/latest/2026/12/11/wandance-stage-play-trailer-visual-main-cast",
-     "sommario": "The play will run in Tokyo and Osaka from March to April 2027",
-     "fonti": [
-      {
-       "nome": "Crunchyroll News",
-       "link": "https://crunchyroll.com/news/latest/2026/12/11/wandance-stage-play-trailer-visual-main-cast",
-       "id": "1d3dc66a0dc63c76"
-      }
-     ],
-     "data": 1796950680,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://a.storyblok.com/f/178900/960x540/14faa588fa/wandance-stage-play-header.jpg",
-       "fonte": "Crunchyroll News"
-      }
-     ]
     }
    ],
    "argomenti": [
@@ -9835,12 +9883,37 @@
      "quante": 3
     }
    ],
-   "totale": 33
+   "totale": 32
   },
   {
    "slug": "tecnologia",
    "nome": "Tecnologia",
    "top": [
+    {
+     "id": "5302518a697e0649",
+     "titolo": "AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video",
+     "link": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+     "sommario": "Xusheng Li broke HDCP 2.x copy protection with 12 private keys left in public firmware for 303 monitors, including Samsung and LG.",
+     "fonti": [
+      {
+       "nome": "Tom's Hardware",
+       "link": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+       "id": "5302518a697e0649"
+      }
+     ],
+     "data": 1797078900,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6-1920-80.jpg",
+       "fonte": "Tom's Hardware"
+      },
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/v3VvY6ixtYHJ58LEyGRPMh-1920-80.jpg",
+       "fonte": "Tom's Hardware"
+      }
+     ]
+    },
     {
      "id": "c4d283eb67132a0e",
      "titolo": "AI fan films have none of their low-budget predecessors’ human charm",
@@ -9880,27 +9953,6 @@
       {
        "url": "https://cdn.mos.cms.futurecdn.net/weuJYZ7wRLJCvauEdrFjPP-1920-80.jpg",
        "fonte": "Tom's Hardware"
-      }
-     ]
-    },
-    {
-     "id": "9ddb058b0dd17c3d",
-     "titolo": "ReelShort Removed From Apple App Store, Reason Still Unclear",
-     "link": "https://www.thewrap.com/industry-news/tech/reelshort-removed-apple-app-store/",
-     "sommario": "The microdramas platform joins StoryReel, which was removed at the end of November The post ReelShort Removed From Apple App Store, Reason Still Unclear appeared first…",
-     "fonti": [
-      {
-       "nome": "TheWrap",
-       "link": "https://www.thewrap.com/industry-news/tech/reelshort-removed-apple-app-store/",
-       "id": "9ddb058b0dd17c3d"
-      }
-     ],
-     "data": 1797031653,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.thewrap.com/wp-content/uploads/2026/12/120826-Microdramas-Image.jpg",
-       "fonte": "TheWrap"
       }
      ]
     },
@@ -9957,6 +10009,27 @@
     }
    ],
    "altre": [
+    {
+     "id": "9ddb058b0dd17c3d",
+     "titolo": "ReelShort Removed From Apple App Store, Reason Still Unclear",
+     "link": "https://www.thewrap.com/industry-news/tech/reelshort-removed-apple-app-store/",
+     "sommario": "The microdramas platform joins StoryReel, which was removed at the end of November The post ReelShort Removed From Apple App Store, Reason Still Unclear appeared first…",
+     "fonti": [
+      {
+       "nome": "TheWrap",
+       "link": "https://www.thewrap.com/industry-news/tech/reelshort-removed-apple-app-store/",
+       "id": "9ddb058b0dd17c3d"
+      }
+     ],
+     "data": 1797031653,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.thewrap.com/wp-content/uploads/2026/12/120826-Microdramas-Image.jpg",
+       "fonte": "TheWrap"
+      }
+     ]
+    },
     {
      "id": "981a3ebf80639c63",
      "titolo": "Huawei’s take on an Apple Watch Air looks great until you see the whole thing",
@@ -10149,30 +10222,51 @@
        "fonte": "9to5Mac"
       }
      ]
-    },
-    {
-     "id": "ba1147316487b4e4",
-     "titolo": "Apple TV’s hit new thriller series is free for everyone on 12/12",
-     "link": "https://9to5mac.com/2026/12/11/apple-tvs-hit-new-thriller-series-is-free-for-everyone-on-12-12/",
-     "sommario": "Apple TV’s heist thriller series 12 12 12 , starring Anthony Mackie and Jamie Dornan, will make all of its current episodes available free for everyone on Saturday,…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/11/apple-tvs-hit-new-thriller-series-is-free-for-everyone-on-12-12/",
-       "id": "ba1147316487b4e4"
-      }
-     ],
-     "data": 1797002404,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/121212-anthony-mackie-jamie-dornan.jpg?quality=82&strip=all&resize=1200,628",
-       "fonte": "9to5Mac"
-      }
-     ]
     }
    ],
    "resto": [
+    {
+     "id": "29b74d651fbb3eed",
+     "titolo": "For sale: Custom space program, ready to launch",
+     "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+     "sommario": "Countries no longer need a national space program. What does that mean for geopolitics?",
+     "fonti": [
+      {
+       "nome": "Ars Technica",
+       "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+       "id": "29b74d651fbb3eed"
+      }
+     ],
+     "data": 1797077474,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/hst_vantor-1080x648.jpg",
+       "fonte": "Ars Technica"
+      }
+     ]
+    },
+    {
+     "id": "aa0746f844ca158b",
+     "titolo": "Ukrainian AI-guided drone smashes head-on into jet-powered 350+ mph Russian Shahed in first-of-its-kind kill",
+     "link": "https://www.tomshardware.com/tech-industry/drones/ukrainian-ai-guided-drone-shoots-down-jet-powered-russian-shahed-head-on-in-first-of-its-kind-engagement-ministry-of-defense-says-this-marks-a-frontal-interception-first-against-this-deadly-high-speed-uav",
+     "sommario": "A jet-powered Russian Shahed drone was stopped dead in its tracks by an AI-guided interceptor for the first time, reports the Ministry of Defense of Ukraine.",
+     "fonti": [
+      {
+       "nome": "Tom's Hardware",
+       "link": "https://www.tomshardware.com/tech-industry/drones/ukrainian-ai-guided-drone-shoots-down-jet-powered-russian-shahed-head-on-in-first-of-its-kind-engagement-ministry-of-defense-says-this-marks-a-frontal-interception-first-against-this-deadly-high-speed-uav",
+       "id": "aa0746f844ca158b"
+      }
+     ],
+     "data": 1797077100,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/XiT3prCHQczxaKpKF8cUE4-1920-80.jpg",
+       "fonte": "Tom's Hardware"
+      }
+     ]
+    },
     {
      "id": "80c9111e0fb7598d",
      "titolo": "Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas operations",
@@ -10846,22 +10940,22 @@
      ]
     },
     {
-     "id": "4f44937c097adf0a",
-     "titolo": "Deals: Silver (RED) AirPods Max 2 $130 off, MacBook Air $999, M5 iPad Pro $300 off, more",
-     "link": "https://9to5mac.com/2026/12/11/deals-silver-red-airpods-max-2-macbook-air-ipad-pro/",
-     "sommario": "While we are waiting on Amazon to re-stock the AirPods 5 and AirPods Pro 3 (now back in-stock at $100 off with Christmas delivery) deals, it has now dropped the new…",
+     "id": "92de00149cbb67e4",
+     "titolo": "Apple holiday weekend deals: AirPods Pro 3 $100 off, Silver (RED) $130 off, MacBook $400+ off, more from $15",
+     "link": "https://9to5mac.com/2026/12/12/apple-holiday-weekend-deals-airpods-macbook/",
+     "sommario": "As the Amazon 2026 Holiday Sale continues we have the return of AirPods Pro 3 back down at the wild $100 off (get in there before shipping slips beyond Christmas),…",
      "fonti": [
       {
        "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/11/deals-silver-red-airpods-max-2-macbook-air-ipad-pro/",
-       "id": "4f44937c097adf0a"
+       "link": "https://9to5mac.com/2026/12/12/apple-holiday-weekend-deals-airpods-macbook/",
+       "id": "92de00149cbb67e4"
       }
      ],
      "data": 1797006495,
      "testo": false,
      "img": [
       {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-deals-iPad-Pro-MacBook-Air-Silver-RED-AirPods.jpg?quality=82&strip=all&w=1600",
+       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-weekend-holiday-deals.jpg?quality=82&strip=all&w=1600",
        "fonte": "9to5Mac"
       }
      ]
@@ -11009,6 +11103,27 @@
      "img": [
       {
        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/messages-app-icon-ios-27.jpg?quality=82&strip=all&w=1600",
+       "fonte": "9to5Mac"
+      }
+     ]
+    },
+    {
+     "id": "ba1147316487b4e4",
+     "titolo": "Apple TV’s hit new thriller series is free for everyone on 12/12",
+     "link": "https://9to5mac.com/2026/12/11/apple-tvs-hit-new-thriller-series-is-free-for-everyone-on-12-12/",
+     "sommario": "Apple TV’s heist thriller series 12 12 12 , starring Anthony Mackie and Jamie Dornan, will make all of its current episodes available free for everyone on Saturday,…",
+     "fonti": [
+      {
+       "nome": "9to5Mac",
+       "link": "https://9to5mac.com/2026/12/11/apple-tvs-hit-new-thriller-series-is-free-for-everyone-on-12-12/",
+       "id": "ba1147316487b4e4"
+      }
+     ],
+     "data": 1797002404,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/121212-anthony-mackie-jamie-dornan.jpg?quality=82&strip=all&w=1600",
        "fonte": "9to5Mac"
       }
      ]
@@ -11444,7 +11559,7 @@
     }
    ],
    "argomenti": [],
-   "totale": 75
+   "totale": 78
   },
   {
    "slug": "giochi-da-tavolo",
@@ -11915,12 +12030,12 @@
   },
   {
    "nome": "SlashFilm",
-   "voci": 9,
+   "voci": 12,
    "errore": null
   },
   {
    "nome": "JoBlo",
-   "voci": 23,
+   "voci": 22,
    "errore": null
   },
   {
@@ -11965,7 +12080,7 @@
   },
   {
    "nome": "Eurogamer",
-   "voci": 29,
+   "voci": 30,
    "errore": null
   },
   {
@@ -12000,12 +12115,12 @@
   },
   {
    "nome": "Anime News Network",
-   "voci": 32,
+   "voci": 33,
    "errore": null
   },
   {
    "nome": "Crunchyroll News",
-   "voci": 32,
+   "voci": 31,
    "errore": null
   },
   {
@@ -12020,17 +12135,17 @@
   },
   {
    "nome": "Ars Technica",
-   "voci": 15,
-   "errore": null
-  },
-  {
-   "nome": "Tom's Hardware",
    "voci": 16,
    "errore": null
   },
   {
+   "nome": "Tom's Hardware",
+   "voci": 18,
+   "errore": null
+  },
+  {
    "nome": "9to5Mac",
-   "voci": 27,
+   "voci": 28,
    "errore": null
   },
   {
