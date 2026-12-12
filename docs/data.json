@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797073273,
+ "aggiornato": 1797076872,
  "sezioni": [
   {
    "slug": "film",
@@ -158,6 +158,27 @@
    ],
    "altre": [
     {
+     "id": "ffb66aea7f9a6b63",
+     "titolo": "Paramount's Next Star Trek Movie Confirms Major Genre Shift for the Franchise",
+     "link": "https://www.cbr.com/paramount-star-trek-movie-reboot-changing-genres/",
+     "sommario": "The upcoming Star Trek reboot movie is embracing a brand-new genre that no other franchise entry has tackled.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/paramount-star-trek-movie-reboot-changing-genres/",
+       "id": "ffb66aea7f9a6b63"
+      }
+     ],
+     "data": 1797075012,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/05/uss-enterprise-in-the-foreground-the-blue-genesis-planet-and-a-faint-sun-in-the-background-from-star-trek-ii-the-wrath-of-khan.jpg?w=1600&h=900&fit=crop",
+       "fonte": "CBR"
+      }
+     ]
+    },
+    {
      "id": "86bb6bca08ecc8f0",
      "titolo": "Netflix’s ‘Pride & Prejudice’ Replacement Is Officially Being Removed",
      "link": "https://collider.com/mr-malcolms-list-leaving-netflix-january-2027/",
@@ -174,27 +195,6 @@
      "img": [
       {
        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2022/09/06302022_Mr-Malcoms-List_175951-(1).jpg?w=1600&h=900&fit=crop",
-       "fonte": "Collider"
-      }
-     ]
-    },
-    {
-     "id": "747b8fd8d9601f0a",
-     "titolo": "Netflix Officially Says Goodbye to Anya Taylor-Joy’s Very R-Rated Psychological Thriller",
-     "link": "https://collider.com/anya-taylor-joy-the-menu-leaving-netflix-january-2027/",
-     "sommario": "The director of HBO's new Harry Potter series made an acclaimed dark comedy that's about to be removed from Netflix. Find out more.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/anya-taylor-joy-the-menu-leaving-netflix-january-2027/",
-       "id": "747b8fd8d9601f0a"
-      }
-     ],
-     "data": 1797066012,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/02/anya-taylor-joy-1.jpg?w=1600&h=900&fit=crop",
        "fonte": "Collider"
       }
      ]
@@ -504,55 +504,12 @@
       }
      ],
      "data": 1797069660,
-     "arg": 1,
+     "arg": 2,
      "testo": false,
      "img": [
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2025/12/thor-avengers-infinity-war.jpg?w=1056",
        "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "5d703196ab4f6c7b",
-     "titolo": "‘Reacher’ Meets ‘Jason Bourne’ in Denzel Washington’s $62 Million Action Masterpiece That's Free To Stream",
-     "link": "https://collider.com/denzel-washington-the-equalizer-2-streaming-free-december-2026/",
-     "sommario": "Denzel Washington's $62 million action masterpiece with shades of Reacher and Jason Bourne is officially free to stream.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/denzel-washington-the-equalizer-2-streaming-free-december-2026/",
-       "id": "5d703196ab4f6c7b"
-      }
-     ],
-     "data": 1797069612,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/denzel-washington-the-equalizer-2.jpg",
-       "fonte": "Collider"
-      }
-     ]
-    },
-    {
-     "id": "8c7770266fccc805",
-     "titolo": "‘Spider-Man: Brand New Day’ Swings Onto Netflix This Month",
-     "link": "https://collider.com/spider-man-brand-new-day-netflix-release-date-december-29-2026/",
-     "sommario": "Spider-Man: Brand New Day is getting the official streaming release fans have been waiting for on December 29.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/spider-man-brand-new-day-netflix-release-date-december-29-2026/",
-       "id": "8c7770266fccc805"
-      }
-     ],
-     "data": 1797067212,
-     "arg": 1,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/spider-man-brand-new-day-tom-holland.jpg",
-       "fonte": "Collider"
       }
      ]
     },
@@ -648,7 +605,7 @@
       }
      ],
      "data": 1797049555,
-     "arg": 2,
+     "arg": 1,
      "testo": false,
      "img": [
       {
@@ -1287,7 +1244,7 @@
       }
      ],
      "data": 1797023040,
-     "arg": 1,
+     "arg": 2,
      "testo": false,
      "img": [
       {
@@ -1374,7 +1331,7 @@
       }
      ],
      "data": 1797021069,
-     "arg": 2,
+     "arg": 1,
      "testo": false,
      "img": [
       {
@@ -1456,7 +1413,7 @@
       }
      ],
      "data": 1797018685,
-     "arg": 1,
+     "arg": 2,
      "testo": false,
      "img": [
       {
@@ -1553,7 +1510,7 @@
       }
      ],
      "data": 1797013185,
-     "arg": 2,
+     "arg": 1,
      "testo": false,
      "img": [
       {
@@ -1643,7 +1600,7 @@
       }
      ],
      "data": 1797008434,
-     "arg": 2,
+     "arg": 1,
      "testo": false,
      "img": [
       {
@@ -1901,27 +1858,6 @@
        "fonte": "The Direct"
       }
      ]
-    },
-    {
-     "id": "61ee96316ef85c62",
-     "titolo": "The Land Of Nod Trailer Reveals What Might Be The Scariest Movie Of 2027",
-     "link": "https://www.slashfilm.com/2342938/the-land-of-nod-trailer-2027-scariest-movie/",
-     "sommario": "The director of Skinamarink returns with the first trailer for The Land of Nod, which has strong potential to be the scariest horror movie of 2027.",
-     "fonti": [
-      {
-       "nome": "SlashFilm",
-       "link": "https://www.slashfilm.com/2342938/the-land-of-nod-trailer-2027-scariest-movie/",
-       "id": "61ee96316ef85c62"
-      }
-     ],
-     "data": 1796944946,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.slashfilm.com/img/gallery/the-land-of-nod-trailer-reveals-what-might-be-the-scariest-movie-of-2027/intro-1796944511.jpg",
-       "fonte": "SlashFilm"
-      }
-     ]
     }
    ],
    "argomenti": [
@@ -1930,12 +1866,12 @@
      "quante": 14
     },
     {
-     "nome": "Spider Man",
+     "nome": "James Cameron",
      "quante": 4
     },
     {
-     "nome": "James Cameron",
-     "quante": 4
+     "nome": "Spider Man",
+     "quante": 3
     },
     {
      "nome": "Vanessa Kirby",
@@ -1946,7 +1882,7 @@
      "quante": 3
     }
    ],
-   "totale": 87
+   "totale": 84
   },
   {
    "slug": "serie-tv",
@@ -2107,6 +2043,27 @@
    ],
    "altre": [
     {
+     "id": "921b067ab57d13ca",
+     "titolo": "Marvel Just Changed the Name of Paul Bettany's \"White Vision,\" and Now It Sounds Better",
+     "link": "https://thedirect.com/article/marvel-paul-bettany-white-vision-name-change",
+     "sommario": "Marvel Studios just unveiled its latest “2.0” superhero ahead of Avengers: Doomsday.",
+     "fonti": [
+      {
+       "nome": "The Direct",
+       "link": "https://thedirect.com/article/marvel-paul-bettany-white-vision-name-change",
+       "id": "921b067ab57d13ca"
+      }
+     ],
+     "data": 1797075838,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://images.thedirect.com/media/article_full/white-vision-paul-bettany.jpg",
+       "fonte": "The Direct"
+      }
+     ]
+    },
+    {
      "id": "b20ec83b6b00c7d9",
      "titolo": "Netflix's 'Blue Eye Samurai' Season 3 Could Arrive Sooner Than Fans Expect",
      "link": "https://collider.com/blue-eye-samurai-season-3-release-window-series-finale/",
@@ -2144,27 +2101,6 @@
      "img": [
       {
        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/chris-evans.jpg?w=1600&h=900&fit=crop",
-       "fonte": "Collider"
-      }
-     ]
-    },
-    {
-     "id": "9d868edae2c301aa",
-     "titolo": "The Creator of ‘Will Trent’ Officially Returns With Another Crime Thriller Hit",
-     "link": "https://collider.com/the-good-daughter-streaming-hit-hbo-max-december-2026/",
-     "sommario": "The creator of Will Trent's latest hit, The Good Daughter, is taking over global streaming on HBO Max. Read on for more.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/the-good-daughter-streaming-hit-hbo-max-december-2026/",
-       "id": "9d868edae2c301aa"
-      }
-     ],
-     "data": 1797068412,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/nup_207236_02462.JPG?w=1600&h=900&fit=crop",
        "fonte": "Collider"
       }
      ]
@@ -2332,6 +2268,153 @@
    ],
    "resto": [
     {
+     "id": "631a83bd3959c6d7",
+     "titolo": "12 Years Later, The Simpsons’ Worst Christmas Episode Has Aged Like Milk",
+     "link": "https://screenrant.com/the-simpsons-first-christmas-episode-worse/",
+     "sommario": "Desperate gags, a scattered plot and jarring tone shifts result in one Simpsons Christmas episode that highlights the show's biggest problem.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/the-simpsons-first-christmas-episode-worse/",
+       "id": "631a83bd3959c6d7"
+      }
+     ],
+     "data": 1797076818,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/marge-looking-angry-at-homer-in-the-simpsons.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "540d250c88c35ad0",
+     "titolo": "Guy Ritchie’s 3-Part Crime Masterpiece Is Officially a 150 Day Streaming Hit",
+     "link": "https://collider.com/mobland-streaming-hit-150-days-hbo-max-december-2026/",
+     "sommario": "Guy Ritchie’s The Sopranos alternative, MobLand, has lasted more than 150 days on the HBO Max charts. Read on for more.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/mobland-streaming-hit-150-days-hbo-max-december-2026/",
+       "id": "540d250c88c35ad0"
+      }
+     ],
+     "data": 1797076812,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/02/img_7308-1.jpg",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
+     "id": "1a961c1e411633dc",
+     "titolo": "5 Greatest HBO Shows With Fewer Than 30 Episodes",
+     "link": "https://collider.com/best-hbo-shows-under-30-episodes/",
+     "sommario": "From the supernatural mystery series The Leftovers to the sports comedy Eastbound & Down, these amazing HBO shows have less than 30 episodes.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/best-hbo-shows-under-30-episodes/",
+       "id": "1a961c1e411633dc"
+      }
+     ],
+     "data": 1797076332,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/the-leftovers-carrie-coon.jpg",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
+     "id": "29dabdd5e799a02c",
+     "titolo": "Farrah Fawcett's Final TV Role Was Playing Herself On A Tori Spelling Sitcom",
+     "link": "https://www.tvline.com/2339527/farrah-fawcett-final-tv-role-tori-spelling-sitcom-so-notorious/",
+     "sommario": "\"Charlie's Angels\" star Farrah Fawcett appeared in the first episode of Tori Spelling's forgotten sitcom \"So Notorious\" in what would be her final credit.",
+     "fonti": [
+      {
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2339527/farrah-fawcett-final-tv-role-tori-spelling-sitcom-so-notorious/",
+       "id": "29dabdd5e799a02c"
+      }
+     ],
+     "data": 1797076320,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.tvline.com/img/gallery/farrah-fawcetts-final-tv-role-was-playing-herself-on-a-tori-spelling-sitcom/intro-1796749763.jpg",
+       "fonte": "TVLine"
+      }
+     ]
+    },
+    {
+     "id": "473baa8d17a34e05",
+     "titolo": "The Best HBO TV Series Got a Fairy Tale Ending That Doesn’t Fit, But I Wouldn’t Have It Any Other Way",
+     "link": "https://comicbook.com/tv-shows/feature/the-best-hbo-tv-series-got-a-fairy-tale-ending-that-doesnt-fit-but-i-wouldnt-have-it-any-other-way/",
+     "sommario": "Image Courtesy of HBO For as long as I can remember, and that’s a pretty long time, HBO has been the home of some of the finest TV you can imagine. In the ’80s, the…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/tv-shows/feature/the-best-hbo-tv-series-got-a-fairy-tale-ending-that-doesnt-fit-but-i-wouldnt-have-it-any-other-way/",
+       "id": "473baa8d17a34e05"
+      }
+     ],
+     "data": 1797074940,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Deadwood-The-Movie.jpg?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "27a017089d026c8d",
+     "titolo": "Gilligan's Island Actor Bob Denver Had A Close Call Filming One Of His Favorite Episodes",
+     "link": "https://www.tvline.com/2337598/gilligans-island-actor-bob-denver-close-call-lion/",
+     "sommario": "Bob Denver played Gilligan on Gilligan's Island, but his time as the S.S. Minnow's first mate almost came to an early end when the star filmed this episode.",
+     "fonti": [
+      {
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2337598/gilligans-island-actor-bob-denver-close-call-lion/",
+       "id": "27a017089d026c8d"
+      }
+     ],
+     "data": 1797073920,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.tvline.com/img/gallery/gilligans-island-actor-bob-denver-had-a-close-call-filming-one-of-his-favorite-episodes/intro-1796647817.jpg",
+       "fonte": "TVLine"
+      }
+     ]
+    },
+    {
+     "id": "8d21d71f35899179",
+     "titolo": "The 7 Best Sci-Fi Shows About AI, Ranked",
+     "link": "https://collider.com/best-ai-sci-fi-shows-ranked/",
+     "sommario": "These are the best sci-fi series that delve into AI themes and narratives, from classic shows like Battlestar Galactica to modern hits like Westworld.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/best-ai-sci-fi-shows-ranked/",
+       "id": "8d21d71f35899179"
+      }
+     ],
+     "data": 1797073392,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/dan-tetsell-and-gemma-chan-in-humans.jpg",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
      "id": "80d4955ad88213ea",
      "titolo": "All 4 David Fincher TV Shows, Ranked",
      "link": "https://screenrant.com/all-4-david-fincher-tv-shows-ranked/",
@@ -2395,6 +2478,27 @@
      ]
     },
     {
+     "id": "6594a70760f31e8a",
+     "titolo": "Quote Of The Day By Taylor Sheridan: 'I Was Homeless Twice. I Lived In...'",
+     "link": "https://www.tvline.com/2342343/quote-of-the-day-taylor-sheridan-being-broke/",
+     "sommario": "Though he's pretty financially comfortable these days, Taylor Sheridan didn't always have a smash hit Western TV franchise to pay the bills.",
+     "fonti": [
+      {
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2342343/quote-of-the-day-taylor-sheridan-being-broke/",
+       "id": "6594a70760f31e8a"
+      }
+     ],
+     "data": 1797067500,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.tvline.com/img/gallery/quote-of-the-day-by-taylor-sheridan-i-was-homeless-twice-i-lived-in/intro-1796923980.jpg",
+       "fonte": "TVLine"
+      }
+     ]
+    },
+    {
      "id": "ecf13a91998ce4fd",
      "titolo": "Apple TV’s 8-Part Sci-Fi Thriller Delivers A Perfect Time-Travel Twist On The Serial Killer Genre",
      "link": "https://screenrant.com/apple-tv-shining-girls-8-part-sci-fi-time-travel-serial-killer-thriller-watch/",
@@ -2433,27 +2537,6 @@
       {
        "url": "https://www.tvline.com/img/gallery/w2w-saturday-1212/intro-1796998749.jpg",
        "fonte": "TVLine"
-      }
-     ]
-    },
-    {
-     "id": "7be2ab05b8092033",
-     "titolo": "Paul Rudd’s 8-Part Netflix Sci-Fi Masterpiece Is The Perfect One-Night Weekend Binge",
-     "link": "https://screenrant.com/netflix-living-with-yourself-paul-rudd-8-part-sci-fi-masterpiece-weekend-binge/",
-     "sommario": "Netflix’s Living With Yourself stars Paul Rudd in an inventive 8-part sci-fi comedy that explores identity & self-acceptance that's perfect to binge.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/netflix-living-with-yourself-paul-rudd-8-part-sci-fi-masterpiece-weekend-binge/",
-       "id": "7be2ab05b8092033"
-      }
-     ],
-     "data": 1797061518,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/paul-rudd-looking-at-himself-in-netflix-s-looking-at-yourself.jpg",
-       "fonte": "ScreenRant"
       }
      ]
     },
@@ -2512,27 +2595,6 @@
       {
        "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/10/the-cable-guy-starring-owen-wilson-jim-carrey.jpg",
        "fonte": "CBR"
-      }
-     ]
-    },
-    {
-     "id": "cc85c7d3a5f8f5f6",
-     "titolo": "4 Years Later, Kevin Costner’s Best ‘Yellowstone’ Line Still Hasn’t Been Beaten",
-     "link": "https://collider.com/yellowstone-kevin-costner-best-john-dutton-quote/",
-     "sommario": "Kevin Costner’s most iconic Yellowstone quote still hasn’t been topped by any other franchise series 4 years later.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/yellowstone-kevin-costner-best-john-dutton-quote/",
-       "id": "cc85c7d3a5f8f5f6"
-      }
-     ],
-     "data": 1797050892,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/yellowstone-season-5-kevin-costner.jpg",
-       "fonte": "Collider"
       }
      ]
     },
@@ -2953,22 +3015,6 @@
      ]
     },
     {
-     "id": "18bb32a2df869155",
-     "titolo": "WWE SmackDown Preview: Cody Rhodes Wants Payback in Perth",
-     "link": "https://bleedingcool.com/tv/wwe-smackdown-preview-cody-rhodes-wants-payback-in-perth/",
-     "sommario": "Cody Rhodes faces Baron Corbin, Paige takes on Blake Monroe, and The Miz and Kit Wilson meet a mystery team on WWE SmackDown from Perth.",
-     "fonti": [
-      {
-       "nome": "Bleeding Cool",
-       "link": "https://bleedingcool.com/tv/wwe-smackdown-preview-cody-rhodes-wants-payback-in-perth/",
-       "id": "18bb32a2df869155"
-      }
-     ],
-     "data": 1797030374,
-     "testo": false,
-     "img": []
-    },
-    {
      "id": "93e18653c0e18062",
      "titolo": "Today Show Intruder Who Called Craig Melvin a Racial Slur Now Facing Jail Time for Hate Crime",
      "link": "https://www.comingsoon.net/tv/news/2244320-today-show-intruder-craig-melvin-hate-crime-jail-time",
@@ -3315,27 +3361,6 @@
      ]
     },
     {
-     "id": "833b6bd639fc3ab7",
-     "titolo": "Blue Bloods' Tom Selleck Guest-Starred On The Original Rockford Files Series — Twice",
-     "link": "https://www.tvline.com/2338099/blue-bloods-tom-selleck-guest-star-twice-original-the-rockford-files/",
-     "sommario": "Over 30 years before Tom Selleck starred in the long-running police drama Blue Bloods, he played a private investigator on two episodes of The Rockford Files.",
-     "fonti": [
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2338099/blue-bloods-tom-selleck-guest-star-twice-original-the-rockford-files/",
-       "id": "833b6bd639fc3ab7"
-      }
-     ],
-     "data": 1797019920,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.tvline.com/img/gallery/blue-bloods-tom-selleck-guest-starred-on-the-original-rockford-files-series-twice/intro-1796402927.jpg",
-       "fonte": "TVLine"
-      }
-     ]
-    },
-    {
      "id": "d4bea1479f3159eb",
      "titolo": "J.K. Rowling to Skip Harry Potter TV Show Premiere Amid Anti-Trans Comments Backlash",
      "link": "https://www.superherohype.com/tv/715332-jk-rowling-miss-harry-potter-tv-premiere",
@@ -3357,27 +3382,6 @@
      ]
     },
     {
-     "id": "ec541e6869104ae7",
-     "titolo": "Geoffrey Rush Starred In An Acclaimed Show About Albert Einstein's Life",
-     "link": "https://www.tvline.com/2338218/geoffrey-rush-acclaimed-show-albert-einstein-genius/",
-     "sommario": "Back in 2017, Pirates of the Caribbean star Geoffrey Rush played Albert Einstein in the first season of this National Geographic anthology series.",
-     "fonti": [
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2338218/geoffrey-rush-acclaimed-show-albert-einstein-genius/",
-       "id": "ec541e6869104ae7"
-      }
-     ],
-     "data": 1797018720,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.tvline.com/img/gallery/geoffrey-rush-starred-in-an-acclaimed-show-about-albert-einsteins-life/intro-1796666397.jpg",
-       "fonte": "TVLine"
-      }
-     ]
-    },
-    {
      "id": "e3c43de99038b6ff",
      "titolo": "Avengers: Doomsday Just Teased Its 6th Superhero Team With Hawkeye and Ms. Marvel Additions",
      "link": "https://thedirect.com/article/avengers-doomsday-superhero-team-hailee-steinfeld-iman-vellani",
@@ -3395,27 +3399,6 @@
       {
        "url": "https://images.thedirect.com/media/article_full/hawkeye_ms_marvel.jpg",
        "fonte": "The Direct"
-      }
-     ]
-    },
-    {
-     "id": "8110a6b6d754b9d7",
-     "titolo": "James Doohan Tried To Hide His WWII Injury While Shooting Star Trek",
-     "link": "https://www.tvline.com/2338209/star-trek-james-doohan-tried-hiding-wwii-injury/",
-     "sommario": "James Doohan suffered various injuries during his time serving in World War II. One of those injuries was carefully hidden during his time on Star Trek.",
-     "fonti": [
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2338209/star-trek-james-doohan-tried-hiding-wwii-injury/",
-       "id": "8110a6b6d754b9d7"
-      }
-     ],
-     "data": 1797016320,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.tvline.com/img/gallery/james-doohan-tried-to-hide-his-wwii-injury-while-shooting-star-trek/intro-1796420565.jpg",
-       "fonte": "TVLine"
       }
      ]
     },
@@ -3739,7 +3722,7 @@
      "quante": 3
     }
    ],
-   "totale": 83
+   "totale": 85
   },
   {
    "slug": "fumetti",
@@ -3862,6 +3845,27 @@
     }
    ],
    "altre": [
+    {
+     "id": "c8597387e705a425",
+     "titolo": "Chip Zdarsky On New Doctor Doom Design: Daily LITG, 12th December 2026",
+     "link": "https://bleedingcool.com/comics/chip-zdarsky-on-new-doctor-doom-design-daily-litg-12th-december-2026/",
+     "sommario": "Chip Zdarsky on the new Doctor Doom Design was the most-read story on Bleeding Cool yesterday. Lying In The Gutters is the daily runaround.",
+     "fonti": [
+      {
+       "nome": "Bleeding Cool",
+       "link": "https://bleedingcool.com/comics/chip-zdarsky-on-new-doctor-doom-design-daily-litg-12th-december-2026/",
+       "id": "c8597387e705a425"
+      }
+     ],
+     "data": 1797076028,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://bleedingcool.com/wp-content/uploads/2026/12/doom-a-2000x1125.jpg",
+       "fonte": "Bleeding Cool"
+      }
+     ]
+    },
     {
      "id": "c417793070cf3d75",
      "titolo": "Midnight Spider-Man #3 Preview: Peter Keeps the Lights Off",
@@ -3994,27 +3998,6 @@
      ]
     },
     {
-     "id": "4ad101685ff89672",
-     "titolo": "Marvel Could Have Made Magneto the X-Men’s Doctor Doom but Threw It All Away",
-     "link": "https://comicbook.com/comics/feature/marvel-could-have-made-magneto-the-x-mens-doctor-doom-but-threw-it-all-away/",
-     "sommario": "Image Courtesy of Marvel Comics Doctor Doom is about to get the MCU Thanos treatment and Marvel Comics has been getting ready for it for the last two years, since they…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/comics/feature/marvel-could-have-made-magneto-the-x-mens-doctor-doom-but-threw-it-all-away/",
-       "id": "4ad101685ff89672"
-      }
-     ],
-     "data": 1797015660,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/11/Magneto-Rex-1.jpg?resize=2000,1125",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
      "id": "24b88059482a4dca",
      "titolo": "Wonder Woman inspires the champions of tomorrow in PANTHEON OF SUPER-HEROES Elseworlds miniseries",
      "link": "https://www.comicsbeat.com/wonder-woman-and-the-pantheon-of-super-heroes-announced/",
@@ -4091,6 +4074,27 @@
     }
    ],
    "resto": [
+    {
+     "id": "3db33fef1c935c81",
+     "titolo": "7 Mystery Books To Read Before Kicking the Bucket",
+     "link": "https://collider.com/mystery-books-to-read-bucket-list/",
+     "sommario": "The Hound of the Baskervilles, The Maltese Falcon, The Da Vinci Code, and more make up our list of mystery books to read before kicking the bucket.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/mystery-books-to-read-bucket-list/",
+       "id": "3db33fef1c935c81"
+      }
+     ],
+     "data": 1797073512,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/08/murder-on-the-orient-express_gv1yg6.jpg",
+       "fonte": "Collider"
+      }
+     ]
+    },
     {
      "id": "843d3e2ebe1219b3",
      "titolo": "The Best Far Side Comics With Ghosts and Monsters",
@@ -4170,27 +4174,6 @@
      "arg": 0,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "2a75e9858a9f8420",
-     "titolo": "Must-Read Comic Strip Collections Every Fan Needs to Own",
-     "link": "https://www.cbr.com/must-read-comic-strip-collections-every-fan-needs-to-own/",
-     "sommario": "The best comic strip collections are just that because of what the material accomplished in terms of presence, consistency, and artistic design.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/must-read-comic-strip-collections-every-fan-needs-to-own/",
-       "id": "2a75e9858a9f8420"
-      }
-     ],
-     "data": 1797049811,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/07/10-must-read-comic-strip-collections-every-fan-needs-to-own.jpg",
-       "fonte": "CBR"
-      }
-     ]
     },
     {
      "id": "d12adbadf54df483",
@@ -4745,7 +4728,6 @@
       }
      ],
      "data": 1796958832,
-     "arg": 3,
      "testo": true,
      "img": [
       {
@@ -5028,6 +5010,133 @@
    ],
    "resto": [
     {
+     "id": "e602324640166be8",
+     "titolo": "Beloved Harry Potter RPG Officially Shutting Down Forever In 2027",
+     "link": "https://screenrant.com/harry-potter-rpg-magic-awakened-shutdown-2027/",
+     "sommario": "Harry Potter is about to be back in a big way on the television front, but another adaptation is shutting down soon.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/harry-potter-rpg-magic-awakened-shutdown-2027/",
+       "id": "e602324640166be8"
+      }
+     ],
+     "data": 1797076818,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/harry-potter-in-order-of-the-phoenix.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "420332eafa38a6b7",
+     "titolo": "7 Major Changes The Game Awards Needs to Make to Be Taken Seriously",
+     "link": "https://www.polygon.com/the-game-awards-changes/",
+     "sommario": "The Game Awards is almost a serious awards show, but it should increase confidence and get rid of confusion with these fixes",
+     "fonti": [
+      {
+       "nome": "Polygon",
+       "link": "https://www.polygon.com/the-game-awards-changes/",
+       "id": "420332eafa38a6b7"
+      }
+     ],
+     "data": 1797076817,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2024/12/gettyimages-1358177637.jpg",
+       "fonte": "Polygon"
+      }
+     ]
+    },
+    {
+     "id": "0214d1bea078d8c9",
+     "titolo": "Xbox employees' confidence in leadership is falling, according to leaked internal survey",
+     "link": "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence",
+     "sommario": "Xbox employees feel less like they belong at the company and have less confidence in its leadership than they did earlier this year, according to the results of an…",
+     "fonti": [
+      {
+       "nome": "Eurogamer",
+       "link": "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence",
+       "id": "0214d1bea078d8c9"
+      }
+     ],
+     "data": 1797075880,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://assetsio.gnwcdn.com/xbox-logo_OJRhRlL.png?width=690&quality=85&format=jpg&auto=webp",
+       "fonte": "Eurogamer"
+      }
+     ]
+    },
+    {
+     "id": "263fdbe30d63d8cd",
+     "titolo": "Hogwarts Legacy 2 Officially Confirmed Alongside Major Change",
+     "link": "https://screenrant.com/hogwarts-legacy-2-major-change-officially-confirmed/",
+     "sommario": "Learn about the official confirmation and updates on Hogwarts Legacy 2 amid major industry changes.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/hogwarts-legacy-2-major-change-officially-confirmed/",
+       "id": "263fdbe30d63d8cd"
+      }
+     ],
+     "data": 1797075018,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/hogwarts-legacy-goblin-baddy-closeup-from-extended-preview-trailer.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "dadf76c1281df8b6",
+     "titolo": "The 12-Year-Old Sci-Fi Saga That Rivals ‘The Hunger Games’ Is Back in the Top 5",
+     "link": "https://collider.com/red-rising-pierce-brown-new-york-times-bestseller-december-2026/",
+     "sommario": "Pierce Brown’s Red Rising climbs back into the New York Times paperback top five, 12 years after the sci-fi saga began.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/red-rising-pierce-brown-new-york-times-bestseller-december-2026/",
+       "id": "dadf76c1281df8b6"
+      }
+     ],
+     "data": 1797075012,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/dune-3-anya-taylor-joy-2.jpg",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
+     "id": "501d3e456c39e064",
+     "titolo": "The Witcher 4 devs tease \"some truly humongous choices,\" and CD Projekt even \"tracks how you play\"",
+     "link": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-devs-tease-some-truly-humongous-choices-and-cd-projekt-red-even-tracks-how-you-play-too/",
+     "sommario": "\"We also have choices you might not even be aware you're making.\"",
+     "fonti": [
+      {
+       "nome": "GamesRadar",
+       "link": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-devs-tease-some-truly-humongous-choices-and-cd-projekt-red-even-tracks-how-you-play-too/",
+       "id": "501d3e456c39e064"
+      }
+     ],
+     "data": 1797074363,
+     "arg": 3,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/2arKpozr7NFhMwhRwsFLW5-1920-80.jpg",
+       "fonte": "GamesRadar"
+      }
+     ]
+    },
+    {
      "id": "9d112fe60a621b65",
      "titolo": "Metal Gear Solid: Twin Snakes Gets Long-Overdue Remaster",
      "link": "https://screenrant.com/metal-gear-solid-twin-snakes-remaster-fan-decomp/",
@@ -5107,27 +5216,6 @@
      "img": []
     },
     {
-     "id": "cea69c89a721ca15",
-     "titolo": "Game Of Thrones Legends: House Of The Dragon Officially Releases December 24",
-     "link": "https://screenrant.com/game-of-thrones-legends-house-of-dragon-december-2026/",
-     "sommario": "Game Of Thrones: Legends is one of the most popular ongoing adaptations of the franchise, and there's plenty of new releases on the way.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/game-of-thrones-legends-house-of-dragon-december-2026/",
-       "id": "cea69c89a721ca15"
-      }
-     ],
-     "data": 1797062418,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/rhaenyra-sitting-on-the-iron-throne-in-house-of-the-dragon-season-3.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
      "id": "30465f5179cf9bac",
      "titolo": "What we've been playing - \"If there's not a big update coming to them after launch, that'll be a real bummer\"",
      "link": "https://www.eurogamer.net/what-weve-been-playing-big-update-after-launch",
@@ -5149,27 +5237,6 @@
      ]
     },
     {
-     "id": "cd4956f7b9d599db",
-     "titolo": "Alien Franchise Returns To The Original Trilogy Era In New 2026 Game",
-     "link": "https://screenrant.com/alien-frontier-war-campaign-original-trilogy-return-2026/",
-     "sommario": "Alien is making a return to the original trilogy era in Frontier War, a brand-new release that fans of the franchise will not want to miss.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/alien-frontier-war-campaign-original-trilogy-return-2026/",
-       "id": "cd4956f7b9d599db"
-      }
-     ],
-     "data": 1797060618,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/alien-colonial-marines-cover-art.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
      "id": "094d2f1b42d21a76",
      "titolo": "007 First Light Unveils Free DLC, First '00 Mission' And Surpasses Five Million Sales",
      "link": "https://www.nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales",
@@ -5179,6 +5246,11 @@
        "nome": "Nintendo Life",
        "link": "https://www.nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales",
        "id": "094d2f1b42d21a76"
+      },
+      {
+       "nome": "Eurogamer",
+       "link": "https://www.eurogamer.net/007-first-light-5-million-copies-sold",
+       "id": "3685a2e2dccfcc74"
       }
      ],
      "data": 1797049800,
@@ -5187,6 +5259,10 @@
       {
        "url": "https://images.nintendolife.com/2ab92b6b145bb/small.jpg",
        "fonte": "Nintendo Life"
+      },
+      {
+       "url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-12-at-10.45.28.png?width=690&quality=85&format=jpg&auto=webp",
+       "fonte": "Eurogamer"
       }
      ]
     },
@@ -5710,27 +5786,6 @@
      "data": 1797023244,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "0835cfc0caf0de10",
-     "titolo": "Brilliant 'Pokémon With Guns' Game Is Completely Free to Play for a Limited Time",
-     "link": "https://www.polygon.com/palworld-free-weekend-steam-december-2026/",
-     "sommario": "Palworld is free to play on Steam this weekend. Here’s how to claim it, what the game is about, and how your save carries over.",
-     "fonti": [
-      {
-       "nome": "Polygon",
-       "link": "https://www.polygon.com/palworld-free-weekend-steam-december-2026/",
-       "id": "0835cfc0caf0de10"
-      }
-     ],
-     "data": 1797023179,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/panthalus.JPG",
-       "fonte": "Polygon"
-      }
-     ]
     },
     {
      "id": "6c0484407d00177d",
@@ -7745,27 +7800,6 @@
      ]
     },
     {
-     "id": "0ba4cf6b07a6ce49",
-     "titolo": "GTA 6 boss says players still want \"single-player experiences of all shapes and sizes\"",
-     "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-says-players-still-want-single-player-experiences-of-all-shapes-and-sizes-as-rockstar-steamrolls-the-game-awards-and-bags-goty/",
-     "sommario": "Rockstar all but sweeped the evening",
-     "fonti": [
-      {
-       "nome": "GamesRadar",
-       "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-says-players-still-want-single-player-experiences-of-all-shapes-and-sizes-as-rockstar-steamrolls-the-game-awards-and-bags-goty/",
-       "id": "0ba4cf6b07a6ce49"
-      }
-     ],
-     "data": 1796964976,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/LknmDHFCtA4v9eTgEcjHcG-1920-80.jpg",
-       "fonte": "GamesRadar"
-      }
-     ]
-    },
-    {
      "id": "24adb8dabdf142e1",
      "titolo": "BioWare gets tributes from the presenter and the winner of Best RPG at The Game Awards",
      "link": "https://www.pcgamer.com/games/mass-effect/bioware-gets-tributes-from-the-presenter-and-the-winner-of-best-rpg-at-the-game-awards/",
@@ -8962,27 +8996,6 @@
        "fonte": "PC Gamer"
       }
      ]
-    },
-    {
-     "id": "f70fb3c9e3657ffb",
-     "titolo": "The Bioshock Remasters are now Bioshock Legacy Editions, updated with 'Lore-expanding Newspaper and Journal collectibles' and some quality-of-life tweaks",
-     "link": "https://www.pcgamer.com/games/fps/the-bioshock-remasters-are-now-bioshock-legacy-editions-updated-with-lore-expanding-newspaper-and-journal-collectibles-and-some-quality-of-life-tweaks/",
-     "sommario": "Same goes for Bioshock Infinite.",
-     "fonti": [
-      {
-       "nome": "PC Gamer",
-       "link": "https://www.pcgamer.com/games/fps/the-bioshock-remasters-are-now-bioshock-legacy-editions-updated-with-lore-expanding-newspaper-and-journal-collectibles-and-some-quality-of-life-tweaks/",
-       "id": "f70fb3c9e3657ffb"
-      }
-     ],
-     "data": 1796944294,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/dmLfcTEceHMYUpsciYxiDT-1920-80.jpg",
-       "fonte": "PC Gamer"
-      }
-     ]
     }
    ],
    "argomenti": [
@@ -8999,7 +9012,7 @@
      "quante": 5
     },
     {
-     "nome": "Projekt Red",
+     "nome": "Witcher Projekt",
      "quante": 4
     },
     {
@@ -9031,7 +9044,7 @@
      "quante": 3
     }
    ],
-   "totale": 199
+   "totale": 200
   },
   {
    "slug": "anime-manga",
@@ -9814,27 +9827,6 @@
        "fonte": "Crunchyroll News"
       }
      ]
-    },
-    {
-     "id": "5a684750f2a18b3d",
-     "titolo": "Seven Seas’ 12 Days of Licenses – Day 2",
-     "link": "https://www.comicsbeat.com/seven-seas-12-days-of-licenses-day-2/",
-     "sommario": "Seven Seas continues to reveal one new license every day, and the new title for day 2 is Tokyo KINOKO: World Rank #1, Zero Social Skills!",
-     "fonti": [
-      {
-       "nome": "Comics Beat",
-       "link": "https://www.comicsbeat.com/seven-seas-12-days-of-licenses-day-2/",
-       "id": "5a684750f2a18b3d"
-      }
-     ],
-     "data": 1796947213,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/Tokyo-KINOKO-World-Rank-1-Zero-Social-Skills-by-Yuto-Yotsuba-and-Yoshie-Kato-1-1000x563.jpg",
-       "fonte": "Comics Beat"
-      }
-     ]
     }
    ],
    "argomenti": [
@@ -9843,12 +9835,54 @@
      "quante": 3
     }
    ],
-   "totale": 34
+   "totale": 33
   },
   {
    "slug": "tecnologia",
    "nome": "Tecnologia",
    "top": [
+    {
+     "id": "c4d283eb67132a0e",
+     "titolo": "AI fan films have none of their low-budget predecessors’ human charm",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+     "sommario": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their…",
+     "fonti": [
+      {
+       "nome": "The Verge",
+       "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+       "id": "c4d283eb67132a0e"
+      }
+     ],
+     "data": 1797076800,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=0%2C9.1523755470503%2C92.466247558594%2C76.601304984074&w=1200",
+       "fonte": "The Verge"
+      }
+     ]
+    },
+    {
+     "id": "e5fc24a213745257",
+     "titolo": "U.S. confirms it is testing orbital weapons in major policy reversal days after China's Shiyan-33 missile-intercept trial",
+     "link": "https://www.tomshardware.com/tech-industry/space/us-confirms-its-testing-space-weapons-revelation-comes-days-after-the-pentagon-acknowledges-beijings-space-based-interceptor-demonstration",
+     "sommario": "'It just becomes irresponsible for us not to do what we need to do to ensure that we can defend ourselves in that critical domain.'",
+     "fonti": [
+      {
+       "nome": "Tom's Hardware",
+       "link": "https://www.tomshardware.com/tech-industry/space/us-confirms-its-testing-space-weapons-revelation-comes-days-after-the-pentagon-acknowledges-beijings-space-based-interceptor-demonstration",
+       "id": "e5fc24a213745257"
+      }
+     ],
+     "data": 1797075300,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/weuJYZ7wRLJCvauEdrFjPP-1920-80.jpg",
+       "fonte": "Tom's Hardware"
+      }
+     ]
+    },
     {
      "id": "9ddb058b0dd17c3d",
      "titolo": "ReelShort Removed From Apple App Store, Reason Still Unclear",
@@ -9867,27 +9901,6 @@
       {
        "url": "https://www.thewrap.com/wp-content/uploads/2026/12/120826-Microdramas-Image.jpg",
        "fonte": "TheWrap"
-      }
-     ]
-    },
-    {
-     "id": "981a3ebf80639c63",
-     "titolo": "Huawei’s take on an Apple Watch Air looks great until you see the whole thing",
-     "link": "https://9to5mac.com/2026/12/11/apple-watch-air-huawei/",
-     "sommario": "Impressive. Huawei seems to have gotten around to copying an Apple product that Apple itself hasn’t actually made yet. Should it? more…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/11/apple-watch-air-huawei/",
-       "id": "981a3ebf80639c63"
-      }
-     ],
-     "data": 1797025310,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/watch-air.webp?resize=1200,628",
-       "fonte": "9to5Mac"
       }
      ]
     },
@@ -9922,27 +9935,6 @@
      ]
     },
     {
-     "id": "c8ced130d8a4a07b",
-     "titolo": "OpenAI updates ChatGPT with Astra GPT-6.3 model, here’s what’s new",
-     "link": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
-     "sommario": "OpenAI has officially detailed its new model, GPT-6.3 Astra. OpenAI says it’s smarter, faster, and better at collaborating. Details below. more…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
-       "id": "c8ced130d8a4a07b"
-      }
-     ],
-     "data": 1797016059,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/chatgpt-codex-gpt-6-astra-1.webp?resize=1200,628",
-       "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
      "id": "fd4557b024605db3",
      "titolo": "Next year’s iPhone Pro models will have two unique designs, per leak",
      "link": "https://9to5mac.com/2026/12/11/next-years-iphone-pro-models-will-have-two-unique-designs-per-leak/",
@@ -9966,6 +9958,27 @@
    ],
    "altre": [
     {
+     "id": "981a3ebf80639c63",
+     "titolo": "Huawei’s take on an Apple Watch Air looks great until you see the whole thing",
+     "link": "https://9to5mac.com/2026/12/11/apple-watch-air-huawei/",
+     "sommario": "Impressive. Huawei seems to have gotten around to copying an Apple product that Apple itself hasn’t actually made yet. Should it? more…",
+     "fonti": [
+      {
+       "nome": "9to5Mac",
+       "link": "https://9to5mac.com/2026/12/11/apple-watch-air-huawei/",
+       "id": "981a3ebf80639c63"
+      }
+     ],
+     "data": 1797025310,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/watch-air.webp?resize=1200,628",
+       "fonte": "9to5Mac"
+      }
+     ]
+    },
+    {
      "id": "813303107b9f042f",
      "titolo": "HomeKit Weekly: SwitchBot Hub 4 gives Apple Home a knob, buttons, and a screen",
      "link": "https://9to5mac.com/2026/12/11/switchbot-hub-4-gives-apple-home-a-knob-buttons-and-a-screen/",
@@ -9982,6 +9995,27 @@
      "img": [
       {
        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/SwitchBot-Hub-4-2.jpg?quality=82&strip=all&resize=1200,628",
+       "fonte": "9to5Mac"
+      }
+     ]
+    },
+    {
+     "id": "c8ced130d8a4a07b",
+     "titolo": "OpenAI updates ChatGPT with Astra GPT-6.3 model, here’s what’s new",
+     "link": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+     "sommario": "OpenAI has officially detailed its new model, GPT-6.3 Astra. OpenAI says it’s smarter, faster, and better at collaborating. Details below. more…",
+     "fonti": [
+      {
+       "nome": "9to5Mac",
+       "link": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+       "id": "c8ced130d8a4a07b"
+      }
+     ],
+     "data": 1797016059,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/chatgpt-codex-gpt-6-astra-1.webp?resize=1200,628",
        "fonte": "9to5Mac"
       }
      ]
@@ -10136,51 +10170,51 @@
        "fonte": "9to5Mac"
       }
      ]
-    },
-    {
-     "id": "2b2f57bfd268e303",
-     "titolo": "Amex’s new ChatGPT integration could help you find savings before you buy",
-     "link": "https://9to5mac.com/2026/12/11/amex-offers-chatgpt-integration/",
-     "sommario": "American Express announced today that eligible U.S. cardholders can now discover and enroll in Amex Offers directly in ChatGPT. more…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/11/amex-offers-chatgpt-integration/",
-       "id": "2b2f57bfd268e303"
-      }
-     ],
-     "data": 1797000788,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/amex-chatgpt.webp?resize=1200,628",
-       "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
-     "id": "8721ef2994dd4f91",
-     "titolo": "Apple Wallet: Five features I’ve been loving lately",
-     "link": "https://9to5mac.com/2026/12/11/apple-wallet-five-features-ive-been-loving-lately/",
-     "sommario": "The Apple Wallet app has come a long way since it first launched. Nowadays, I rely on the Wallet app for everything from unlocking my car to tracking flights and online…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/11/apple-wallet-five-features-ive-been-loving-lately/",
-       "id": "8721ef2994dd4f91"
-      }
-     ],
-     "data": 1796999317,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-wallet-ios-27-red-bg.jpg?quality=82&strip=all&resize=1200,628",
-       "fonte": "9to5Mac"
-      }
-     ]
     }
    ],
    "resto": [
+    {
+     "id": "80c9111e0fb7598d",
+     "titolo": "Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas operations",
+     "link": "https://www.tomshardware.com/tech-industry/manufacturing/elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-from-samsungs-texas-operations-usd200-000-pay-offers-and-stock-options-threaten-taylor-fabs-2027-2nm-ramp",
+     "sommario": "Both TSMC and Elon Musk's TeraFab are reportedly trying to poach Samsung's Texas-based engineers amid a dearth of local talent. That intense competition could threaten…",
+     "fonti": [
+      {
+       "nome": "Tom's Hardware",
+       "link": "https://www.tomshardware.com/tech-industry/manufacturing/elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-from-samsungs-texas-operations-usd200-000-pay-offers-and-stock-options-threaten-taylor-fabs-2027-2nm-ramp",
+       "id": "80c9111e0fb7598d"
+      }
+     ],
+     "data": 1797073500,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/Ff8qW7gTwUZFZmPvceeLFd-1920-80.png",
+       "fonte": "Tom's Hardware"
+      }
+     ]
+    },
+    {
+     "id": "c2bc261366ecec15",
+     "titolo": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+     "link": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+     "sommario": "95,000 pages: A transcription odyssey.",
+     "fonti": [
+      {
+       "nome": "Ars Technica",
+       "link": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+       "id": "c2bc261366ecec15"
+      }
+     ],
+     "data": 1797073257,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/news-120926a-lg-1152x648.jpg",
+       "fonte": "Ars Technica"
+      }
+     ]
+    },
     {
      "id": "e52e2f567c6fc2f5",
      "titolo": "Beyond Fest Declares “We’d Rather Fold” Than Spotlight AI-Generated Films: “Creative Theft”",
@@ -10707,27 +10741,6 @@
      ]
     },
     {
-     "id": "dadb383070afd7a5",
-     "titolo": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
-     "link": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
-     "sommario": "Over the past two days the Logitech Harmony subreddit has filled with reports from users suddenly finding their universal remotes functioning slowly, or not at all,…",
-     "fonti": [
-      {
-       "nome": "The Verge",
-       "link": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
-       "id": "dadb383070afd7a5"
-      }
-     ],
-     "data": 1797012564,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/4119046/logitech-harmony-elite-9741.0.jpg?quality=90&strip=all&crop=0,0,100,100",
-       "fonte": "The Verge"
-      }
-     ]
-    },
-    {
      "id": "c3207f1497968a34",
      "titolo": "Phones, cars, cookers and more: How Xiaomi can make so many different products",
      "link": "https://www.engadget.com/2342113/how-xiaomi-can-make-different-products-phones-cars-cookers/",
@@ -10794,7 +10807,7 @@
      "id": "ecb68439989f101f",
      "titolo": "PSA: AirPods Pro 3 are back in stock at $149, last chance for Christmas delivery",
      "link": "https://9to5mac.com/2026/12/11/psa-airpods-pro-3-are-back-in-stock-at-149-last-chance-for-christmas-delivery/",
-     "sommario": "Just when it seemed as though it might be gone for good, Amazon has now brought back the wild $100 price drop on Apple’s AirPods Pro 3 . You might want to jump in sooner…",
+     "sommario": "Update December 12, 2026: Amazon just dropped AirPods 5 with Wireless Charging Case to the lowest price ever at $104 shipped (30% off). Just when it seemed as though it…",
      "fonti": [
       {
        "nome": "9to5Mac",
@@ -11048,6 +11061,48 @@
       {
        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&strip=all&crop=0,0,100,100",
        "fonte": "The Verge"
+      }
+     ]
+    },
+    {
+     "id": "2b2f57bfd268e303",
+     "titolo": "Amex’s new ChatGPT integration could help you find savings before you buy",
+     "link": "https://9to5mac.com/2026/12/11/amex-offers-chatgpt-integration/",
+     "sommario": "American Express announced today that eligible U.S. cardholders can now discover and enroll in Amex Offers directly in ChatGPT. more…",
+     "fonti": [
+      {
+       "nome": "9to5Mac",
+       "link": "https://9to5mac.com/2026/12/11/amex-offers-chatgpt-integration/",
+       "id": "2b2f57bfd268e303"
+      }
+     ],
+     "data": 1797000788,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/amex-chatgpt.webp?w=1600",
+       "fonte": "9to5Mac"
+      }
+     ]
+    },
+    {
+     "id": "8721ef2994dd4f91",
+     "titolo": "Apple Wallet: Five features I’ve been loving lately",
+     "link": "https://9to5mac.com/2026/12/11/apple-wallet-five-features-ive-been-loving-lately/",
+     "sommario": "The Apple Wallet app has come a long way since it first launched. Nowadays, I rely on the Wallet app for everything from unlocking my car to tracking flights and online…",
+     "fonti": [
+      {
+       "nome": "9to5Mac",
+       "link": "https://9to5mac.com/2026/12/11/apple-wallet-five-features-ive-been-loving-lately/",
+       "id": "8721ef2994dd4f91"
+      }
+     ],
+     "data": 1796999317,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-wallet-ios-27-red-bg.jpg?quality=82&strip=all&w=1600",
+       "fonte": "9to5Mac"
       }
      ]
     },
@@ -11386,52 +11441,10 @@
        "fonte": "9to5Mac"
       }
      ]
-    },
-    {
-     "id": "9b6e10870e10cb94",
-     "titolo": "You’ll soon be vibe coding too, whether you know it or not",
-     "link": "https://9to5mac.com/2026/12/10/youll-soon-be-vibe-coding-too-whether-you-know-it-or-not/",
-     "sommario": "While many vocal critics of vibe coding can’t seem to get past the uninformed “ew, AI slop!” criticism, it is increasingly clear that even they will benefit from it as…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/10/youll-soon-be-vibe-coding-too-whether-you-know-it-or-not/",
-       "id": "9b6e10870e10cb94"
-      }
-     ],
-     "data": 1796947171,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/apple-developer-11.webp?w=1600",
-       "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
-     "id": "276676ba5d4501eb",
-     "titolo": "HomeView 27.3 adds fresh evidence of a major security feature",
-     "link": "https://9to5mac.com/2026/12/10/homeview-27-3-adds-fresh-evidence-of-a-major-security-feature/",
-     "sommario": "Prolific leaker pdfu notes that with HomeView Software 27.3, released earlier today, Apple has continued to lay the groundwork for the device to double as a HomeKit…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/10/homeview-27-3-adds-fresh-evidence-of-a-major-security-feature/",
-       "id": "276676ba5d4501eb"
-      }
-     ],
-     "data": 1796946657,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/homeview-wall.jpg?quality=82&strip=all&w=1600",
-       "fonte": "9to5Mac"
-      }
-     ]
     }
    ],
    "argomenti": [],
-   "totale": 74
+   "totale": 75
   },
   {
    "slug": "giochi-da-tavolo",
@@ -11902,7 +11915,7 @@
   },
   {
    "nome": "SlashFilm",
-   "voci": 10,
+   "voci": 9,
    "errore": null
   },
   {
@@ -11927,7 +11940,7 @@
   },
   {
    "nome": "Comics Beat",
-   "voci": 7,
+   "voci": 6,
    "errore": null
   },
   {
@@ -11952,7 +11965,7 @@
   },
   {
    "nome": "Eurogamer",
-   "voci": 27,
+   "voci": 29,
    "errore": null
   },
   {
@@ -11967,7 +11980,7 @@
   },
   {
    "nome": "PC Gamer",
-   "voci": 47,
+   "voci": 46,
    "errore": null
   },
   {
@@ -12007,17 +12020,17 @@
   },
   {
    "nome": "Ars Technica",
-   "voci": 14,
+   "voci": 15,
    "errore": null
   },
   {
    "nome": "Tom's Hardware",
-   "voci": 14,
+   "voci": 16,
    "errore": null
   },
   {
    "nome": "9to5Mac",
-   "voci": 29,
+   "voci": 27,
    "errore": null
   },
   {
