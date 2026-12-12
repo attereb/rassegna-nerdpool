@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797069670,
+ "aggiornato": 1797073273,
  "sezioni": [
   {
    "slug": "film",
@@ -85,6 +85,7 @@
       }
      ],
      "data": 1797023254,
+     "arg": 4,
      "testo": true,
      "img": [
       {
@@ -157,6 +158,27 @@
    ],
    "altre": [
     {
+     "id": "86bb6bca08ecc8f0",
+     "titolo": "Netflix’s ‘Pride & Prejudice’ Replacement Is Officially Being Removed",
+     "link": "https://collider.com/mr-malcolms-list-leaving-netflix-january-2027/",
+     "sommario": "While Netflix's new Pride and Prejudice dominates the charts, a 2022 alternative is about to be removed from the service. Find out more.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/mr-malcolms-list-leaving-netflix-january-2027/",
+       "id": "86bb6bca08ecc8f0"
+      }
+     ],
+     "data": 1797070812,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2022/09/06302022_Mr-Malcoms-List_175951-(1).jpg?w=1600&h=900&fit=crop",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
      "id": "747b8fd8d9601f0a",
      "titolo": "Netflix Officially Says Goodbye to Anya Taylor-Joy’s Very R-Rated Psychological Thriller",
      "link": "https://collider.com/anya-taylor-joy-the-menu-leaving-netflix-january-2027/",
@@ -216,28 +238,6 @@
      "img": [
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2025/09/David-Corenswet-as-Superman-in-the-Fortress-of-Solitude.jpg?resize=2000,1125",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "992feeb661bb32cf",
-     "titolo": "Fantastic Four’s Vanessa Kirby Just Confirmed Another Unannounced Character Return for Doomsday",
-     "link": "https://comicbook.com/movies/news/fantastic-fours-vanessa-kirby-just-confirmed-another-unannounced-character-return-for-doomsday/",
-     "sommario": "Image Courtesy of Marvel Vanessa Kirby, the actress behind the Invisible Woman in the Marvel Cinematic Universe (MCU), accidentally let a spoiler slip on an unconfirmed…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/movies/news/fantastic-fours-vanessa-kirby-just-confirmed-another-unannounced-character-return-for-doomsday/",
-       "id": "992feeb661bb32cf"
-      }
-     ],
-     "data": 1797039725,
-     "arg": 3,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/07/The-Invisible-Woman-in-Avengers-Doomsday.jpg?resize=2000,1125",
        "fonte": "ComicBook"
       }
      ]
@@ -407,6 +407,113 @@
    ],
    "resto": [
     {
+     "id": "a30b1332a63b6f50",
+     "titolo": "38 Years Later, the Definitive Cold War Panic Thriller Is Officially Free on Tubi",
+     "link": "https://www.polygon.com/miracle-mile-free-tubi/",
+     "sommario": "Racing a clock until the end of the world",
+     "fonti": [
+      {
+       "nome": "Polygon",
+       "link": "https://www.polygon.com/miracle-mile-free-tubi/",
+       "id": "a30b1332a63b6f50"
+      }
+     ],
+     "data": 1797073217,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/anthony-edwards-miracle-mile.jpg",
+       "fonte": "Polygon"
+      }
+     ]
+    },
+    {
+     "id": "47f3c48523416c98",
+     "titolo": "Denis Villeneuve’s Near-Perfect Sci-Fi Saga Is Soaring on HBO Max",
+     "link": "https://collider.com/dune-streaming-success-hbo-max-december-2026/",
+     "sommario": "The near-perfect sci-fi masterpiece with shades of Game of Thrones and Star Wars is soaring on streaming before the arrival of its new sequel.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/dune-streaming-success-hbo-max-december-2026/",
+       "id": "47f3c48523416c98"
+      }
+     ],
+     "data": 1797073212,
+     "arg": 4,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/dune-part-three.jpg",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
+     "id": "ee72d481168cd593",
+     "titolo": "10 Most Unwatchable Movie Remakes of All Time, Ranked",
+     "link": "https://www.cbr.com/most-unwatchable-movie-remakes-list/",
+     "sommario": "Hollywood is filled with sequels, prequels, reboots, spin-offs, and more, but remakes are making a comeback too, and these ten rank amongst the worst.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/most-unwatchable-movie-remakes-list/",
+       "id": "ee72d481168cd593"
+      }
+     ],
+     "data": 1797073211,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/clashofthetitans_movie.jpg",
+       "fonte": "CBR"
+      }
+     ]
+    },
+    {
+     "id": "0e45f9b1a21d44ff",
+     "titolo": "5 More Sci-Fi Movies That Every Gen X Kid Saw in the 1980s, But Are Virtually Unwatchable Now",
+     "link": "https://comicbook.com/movies/list/5-more-sci-fi-movies-that-every-gen-x-kid-saw-in-the-1980s-but-are-virtually-unwatchable-now/",
+     "sommario": "When it comes to sci-fi, while every decade has some truly legendary movies, there really is nothing quite like the 1980s. The decade saw a wide range of stories,…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/movies/list/5-more-sci-fi-movies-that-every-gen-x-kid-saw-in-the-1980s-but-are-virtually-unwatchable-now/",
+       "id": "0e45f9b1a21d44ff"
+      }
+     ],
+     "data": 1797072240,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2025/10/mac-and-me.jpg?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "6349cb6f41320240",
+     "titolo": "Before Avengers: Infinity War, Thor and Spider-Man Stars Joined Forces for an Underrated Adventure",
+     "link": "https://comicbook.com/movies/feature/before-avengers-infinity-war-thor-and-spider-man-stars-joined-forces-for-an-underrated-adventure/",
+     "sommario": "When Avengers: Infinity War arrived in theaters in 2018, it was the biggest event that superhero fans could have ever imagined. While previous films in the franchise…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/movies/feature/before-avengers-infinity-war-thor-and-spider-man-stars-joined-forces-for-an-underrated-adventure/",
+       "id": "6349cb6f41320240"
+      }
+     ],
+     "data": 1797069660,
+     "arg": 1,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2025/12/thor-avengers-infinity-war.jpg?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
      "id": "5d703196ab4f6c7b",
      "titolo": "‘Reacher’ Meets ‘Jason Bourne’ in Denzel Washington’s $62 Million Action Masterpiece That's Free To Stream",
      "link": "https://collider.com/denzel-washington-the-equalizer-2-streaming-free-december-2026/",
@@ -440,7 +547,7 @@
       }
      ],
      "data": 1797067212,
-     "arg": 2,
+     "arg": 1,
      "testo": false,
      "img": [
       {
@@ -541,33 +648,12 @@
       }
      ],
      "data": 1797049555,
-     "arg": 1,
+     "arg": 2,
      "testo": false,
      "img": [
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2025/11/Terminator-2-Judgment-Day.jpg?w=1056",
        "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "efcd6e6e5d3671e6",
-     "titolo": "Up-Inspired Balloon House Takes Flight in World Record Attempt",
-     "link": "https://www.cbr.com/up-real-life-house-world-record-attempt/",
-     "sommario": "Footage of the Up-style host floating in the air has gone viral online.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/up-real-life-house-world-record-attempt/",
-       "id": "efcd6e6e5d3671e6"
-      }
-     ],
-     "data": 1797048344,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/up-key-art.jpg",
-       "fonte": "CBR"
       }
      ]
     },
@@ -711,6 +797,49 @@
       {
        "url": "https://images.thedirect.com/media/article_full/thor-love-mcu.jpg",
        "fonte": "The Direct"
+      }
+     ]
+    },
+    {
+     "id": "992feeb661bb32cf",
+     "titolo": "Fantastic Four’s Vanessa Kirby Just Confirmed Another Unannounced Character Return for Doomsday",
+     "link": "https://comicbook.com/movies/news/fantastic-fours-vanessa-kirby-just-confirmed-another-unannounced-character-return-for-doomsday/",
+     "sommario": "Image Courtesy of Marvel Vanessa Kirby, the actress behind the Invisible Woman in the Marvel Cinematic Universe (MCU), accidentally let a spoiler slip on an unconfirmed…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/movies/news/fantastic-fours-vanessa-kirby-just-confirmed-another-unannounced-character-return-for-doomsday/",
+       "id": "992feeb661bb32cf"
+      }
+     ],
+     "data": 1797039725,
+     "arg": 3,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/07/The-Invisible-Woman-in-Avengers-Doomsday.jpg?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "72bf4a90aaa3d607",
+     "titolo": "NZ Post celebrates 25 years of LotR movies with new treasures",
+     "link": "https://www.theonering.net/torwp/2026/12/11/122749-nz-post-celebrates-25-years-of-lotr-movies-with-new-treasures/",
+     "sommario": "I feel like I'm back in the Green Dragon... Or at least, back in the heady days of the release of PJ's The Lord of the Rings trilogy. Remember those early days of…",
+     "fonti": [
+      {
+       "nome": "TheOneRing",
+       "link": "https://www.theonering.net/torwp/2026/12/11/122749-nz-post-celebrates-25-years-of-lotr-movies-with-new-treasures/",
+       "id": "72bf4a90aaa3d607"
+      }
+     ],
+     "data": 1797039558,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.theonering.net/torwp/wp-content/uploads/2026/12/LOTR-25_Boromir.jpg",
+       "fonte": "TheOneRing"
       }
      ]
     },
@@ -869,6 +998,7 @@
       }
      ],
      "data": 1797035115,
+     "arg": 4,
      "testo": false,
      "img": [
       {
@@ -1157,7 +1287,7 @@
       }
      ],
      "data": 1797023040,
-     "arg": 2,
+     "arg": 1,
      "testo": false,
      "img": [
       {
@@ -1244,7 +1374,7 @@
       }
      ],
      "data": 1797021069,
-     "arg": 1,
+     "arg": 2,
      "testo": false,
      "img": [
       {
@@ -1326,7 +1456,7 @@
       }
      ],
      "data": 1797018685,
-     "arg": 2,
+     "arg": 1,
      "testo": false,
      "img": [
       {
@@ -1390,27 +1520,6 @@
      "img": []
     },
     {
-     "id": "af8abf3b15f7553e",
-     "titolo": "First Look at Josh Gad as Spew, Son of John Candy’s Barf, in Spaceballs 2",
-     "link": "https://comicbook.com/movies/news/first-look-at-josh-gad-as-spew-son-of-john-candys-barf-in-spaceballs-2/",
-     "sommario": "Josh Gad’s character in Spaceballs: The New One is officially confirmed to be the son of John Candy’s character, Barf, from the 1987 classic. Ever since a sequel to Mel…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/movies/news/first-look-at-josh-gad-as-spew-son-of-john-candys-barf-in-spaceballs-2/",
-       "id": "af8abf3b15f7553e"
-      }
-     ],
-     "data": 1797015460,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/barf-spaceballs2.jpg?w=1056",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
      "id": "a2c59f8c8f7cbd35",
      "titolo": "Paper Tiger: How To Watch Adam Driver's Crime Thriller At Home",
      "link": "https://www.slashfilm.com/2343813/how-watch-adam-driver-crime-thriller-paper-tiger-home/",
@@ -1444,7 +1553,7 @@
       }
      ],
      "data": 1797013185,
-     "arg": 1,
+     "arg": 2,
      "testo": false,
      "img": [
       {
@@ -1534,7 +1643,7 @@
       }
      ],
      "data": 1797008434,
-     "arg": 1,
+     "arg": 2,
      "testo": false,
      "img": [
       {
@@ -1752,16 +1861,11 @@
      ]
     },
     {
-     "id": "5430b05054653667",
-     "titolo": "52 Years Later, ’Chinatown’s Best Line Is Still the Greatest Quote in Detective Movie History",
-     "link": "https://collider.com/chinatown-best-quote-detective-crime-movie/",
-     "sommario": "1974's Chinatown is considered by many to be one of the greatest detective movies of all time, and this quote redefined the entire genre.",
+     "id": "db9c894064d246ff",
+     "titolo": "34 Years Later, Jack Nicholson's A Few Good Men Line Remains The Greatest Courtroom Quote",
+     "link": "https://www.slashfilm.com/2342683/jack-nicholson-a-few-good-men-line-greatest-courtroom-quote/",
+     "sommario": "The entirety of Aaron Sorkin's A Few Good Men builds to a single line, delivered masterfully by Jack Nicholson in the film adaptation.",
      "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/chinatown-best-quote-detective-crime-movie/",
-       "id": "5430b05054653667"
-      },
       {
        "nome": "SlashFilm",
        "link": "https://www.slashfilm.com/2342683/jack-nicholson-a-few-good-men-line-greatest-courtroom-quote/",
@@ -1771,10 +1875,6 @@
      "data": 1796980200,
      "testo": false,
      "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/09/faye-dunaway-chinatown.jpg",
-       "fonte": "Collider"
-      },
       {
        "url": "https://www.slashfilm.com/img/gallery/34-years-later-jack-nicholsons-a-few-good-men-line-remains-the-greatest-courtroom-quote/intro-1797005546.jpg",
        "fonte": "SlashFilm"
@@ -1822,43 +1922,6 @@
        "fonte": "SlashFilm"
       }
      ]
-    },
-    {
-     "id": "b64f7fc0ceab05cf",
-     "titolo": "Don McLean, singer/songwriter of American Pie, has died at 81",
-     "link": "https://www.joblo.com/don-mclean-died/",
-     "sommario": "American Pie's Don McLean has died. His iconic song, inspired by the death of Buddy Holly, held a Billboard Hot 100 record for 50 years. The post Don McLean,…",
-     "fonti": [
-      {
-       "nome": "JoBlo",
-       "link": "https://www.joblo.com/don-mclean-died/",
-       "id": "b64f7fc0ceab05cf"
-      }
-     ],
-     "data": 1796943577,
-     "testo": false,
-     "img": []
-    },
-    {
-     "id": "ebe1fc65cf24a81b",
-     "titolo": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-     "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
-     "sommario": "Jay Bhattacharya says another investigation will be conducted outside NIH.",
-     "fonti": [
-      {
-       "nome": "Ars Technica",
-       "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
-       "id": "ebe1fc65cf24a81b"
-      }
-     ],
-     "data": 1796941882,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.arstechnica.net/wp-content/uploads/2018/03/GettyImages-855580870-1152x648.jpg",
-       "fonte": "Ars Technica"
-      }
-     ]
     }
    ],
    "argomenti": [
@@ -1867,19 +1930,23 @@
      "quante": 14
     },
     {
+     "nome": "Spider Man",
+     "quante": 4
+    },
+    {
      "nome": "James Cameron",
      "quante": 4
     },
     {
-     "nome": "Spider Man",
+     "nome": "Vanessa Kirby",
      "quante": 3
     },
     {
-     "nome": "Vanessa Kirby",
+     "nome": "Denis Villeneuve",
      "quante": 3
     }
    ],
-   "totale": 84
+   "totale": 87
   },
   {
    "slug": "serie-tv",
@@ -2040,6 +2107,48 @@
    ],
    "altre": [
     {
+     "id": "b20ec83b6b00c7d9",
+     "titolo": "Netflix's 'Blue Eye Samurai' Season 3 Could Arrive Sooner Than Fans Expect",
+     "link": "https://collider.com/blue-eye-samurai-season-3-release-window-series-finale/",
+     "sommario": "Creators Michael Green and Amber Noizumi look ahead to Season 3, share spinoff ideas, and discuss Season 2's action and 17th-century London build.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/blue-eye-samurai-season-3-release-window-series-finale/",
+       "id": "b20ec83b6b00c7d9"
+      }
+     ],
+     "data": 1797073272,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/blue-eye-samurai-season-2-maya-erskine.jpg?w=1600&h=900&fit=crop",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
+     "id": "7538fec9faa829d9",
+     "titolo": "Before ‘Doomsday,’ Chris Evans’ $250 Million Festive Disaster Officially Stages a Streaming Comeback",
+     "link": "https://collider.com/red-one-streaming-hit-prime-video-december-2026/",
+     "sommario": "Before returning in Avengers: Doomsday, Chris Evans' big-budget festive flop Red One is back on streaming. Read on for more.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/red-one-streaming-hit-prime-video-december-2026/",
+       "id": "7538fec9faa829d9"
+      }
+     ],
+     "data": 1797072012,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/chris-evans.jpg?w=1600&h=900&fit=crop",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
      "id": "9d868edae2c301aa",
      "titolo": "The Creator of ‘Will Trent’ Officially Returns With Another Crime Thriller Hit",
      "link": "https://collider.com/the-good-daughter-streaming-hit-hbo-max-december-2026/",
@@ -2057,27 +2166,6 @@
       {
        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/nup_207236_02462.JPG?w=1600&h=900&fit=crop",
        "fonte": "Collider"
-      }
-     ]
-    },
-    {
-     "id": "3853af26135a81f4",
-     "titolo": "Apple TV's 20-Episode Kaiju Show Is An S-Tier Sci-Fi Series",
-     "link": "https://screenrant.com/monarch-legacy-of-monsters-apple-tv-kaiju-sci-fi-show/",
-     "sommario": "A sprawling, multigenerational kaiju saga, Apple TV's unmissable sci-fi show blends intimate family drama with colossal creature spectacle and action.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/monarch-legacy-of-monsters-apple-tv-kaiju-sci-fi-show/",
-       "id": "3853af26135a81f4"
-      }
-     ],
-     "data": 1797060618,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/a-giant-kaiju-in-monarch-legacy-of-monsters.jpg?w=1600&h=900&fit=crop",
-       "fonte": "ScreenRant"
       }
      ]
     },
@@ -2154,48 +2242,6 @@
      ]
     },
     {
-     "id": "7b663d6b0ba28f70",
-     "titolo": "Batman’s 100-Episode Prequel Series Is Officially Climbing Apple TV’s Charts",
-     "link": "https://collider.com/batman-best-series-gotham-apple-tv-streaming-charts/",
-     "sommario": "Gotham is charting on Apple TV Store, proving that audiences still love the fresh stories about Batman's origins and his iconic cast of villains.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/batman-best-series-gotham-apple-tv-streaming-charts/",
-       "id": "7b663d6b0ba28f70"
-      }
-     ],
-     "data": 1797048732,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/gotham-1.jpg?w=1600&h=900&fit=crop",
-       "fonte": "Collider"
-      }
-     ]
-    },
-    {
-     "id": "5318e29f04470425",
-     "titolo": "Apple TV’s Forgotten 10/10 Thriller Miniseries Gets Under Your Skin in 3 Hours",
-     "link": "https://collider.com/apple-tv-calls-fede-alvarez-thriller-miniseries/",
-     "sommario": "Fede Álvarez’s Calls is a nine-episode Apple TV thriller starring Pedro Pascal and Riley Keough that builds a mystery through phone conversations.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/apple-tv-calls-fede-alvarez-thriller-miniseries/",
-       "id": "5318e29f04470425"
-      }
-     ],
-     "data": 1797046992,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/riley-keough-paterno-hbo.jpeg?w=1600&h=900&fit=crop",
-       "fonte": "Collider"
-      }
-     ]
-    },
-    {
      "id": "6f3fd56ea36b3095",
      "titolo": "‘The Body’ Stars Confirm the Show’s Iconic Dance Sequence Was Almost Set to a Different Song: ‘It’s True’",
      "link": "https://www.thewrap.com/creative-content/tv-shows/the-body-stars-confirm-all-the-things-she-said-original-dance-song/",
@@ -2213,6 +2259,27 @@
       {
        "url": "https://www.thewrap.com/wp-content/uploads/2026/11/the-body-sarah-boustany-netflix.jpg",
        "fonte": "TheWrap"
+      }
+     ]
+    },
+    {
+     "id": "354421d38ee539b0",
+     "titolo": "Absolute Batman \"Going Great\"; \"Big\" Wytches Update Soon: Scott Snyder",
+     "link": "https://bleedingcool.com/tv/absolute-batman-going-great-big-wytches-update-soon-scott-snyder/",
+     "sommario": "Scott Snyder offered some quick yet promising updates on Prime Video's adaptation of Wytches and DC Studios' adaptation of Absolute Batman.",
+     "fonti": [
+      {
+       "nome": "Bleeding Cool",
+       "link": "https://bleedingcool.com/tv/absolute-batman-going-great-big-wytches-update-soon-scott-snyder/",
+       "id": "354421d38ee539b0"
+      }
+     ],
+     "data": 1797037630,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://bleedingcool.com/wp-content/uploads/2026/08/MixCollage-21-Aug-2026-06-36-PM-896-2000x1125.jpg",
+       "fonte": "Bleeding Cool"
       }
      ]
     },
@@ -2264,6 +2331,69 @@
     }
    ],
    "resto": [
+    {
+     "id": "80d4955ad88213ea",
+     "titolo": "All 4 David Fincher TV Shows, Ranked",
+     "link": "https://screenrant.com/all-4-david-fincher-tv-shows-ranked/",
+     "sommario": "David Fincher is one of the most celebrated directors working on films today, but his storytelling skills have also seen his work extend to TV shows.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/all-4-david-fincher-tv-shows-ranked/",
+       "id": "80d4955ad88213ea"
+      }
+     ],
+     "data": 1797073218,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/jonathan-groff-as-holden-ford-in-mindhunter.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "8d014befe1d8e9c6",
+     "titolo": "Netflix’s 30-Part Zombie-Thriller Series Is a Masterpiece From Start to Finish",
+     "link": "https://www.polygon.com/santa-clarita-diet-netflix-zombie-comedy/",
+     "sommario": "If you want to watch a TV series that changes everything you know about zombies, run to Netflix right now.",
+     "fonti": [
+      {
+       "nome": "Polygon",
+       "link": "https://www.polygon.com/santa-clarita-diet-netflix-zombie-comedy/",
+       "id": "8d014befe1d8e9c6"
+      }
+     ],
+     "data": 1797073217,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/santa-clarita-diet-gary.jpg",
+       "fonte": "Polygon"
+      }
+     ]
+    },
+    {
+     "id": "65398876657fd301",
+     "titolo": "Yellowstone Is Quietly Moving Beyond Kayce Dutton in Marshals Season 2",
+     "link": "https://www.cbr.com/yellowstone-moving-beyond-kayce-dutton-marshals/",
+     "sommario": "The tension builds as secrets unravel, while Marshals hints at a bold shift away from Kayce Dutton's role as the series lead to new intriguing arcs.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/yellowstone-moving-beyond-kayce-dutton-marshals/",
+       "id": "65398876657fd301"
+      }
+     ],
+     "data": 1797073211,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/luke-grimes-faces-off-as-kayce-dutton-in-marshals.jpg",
+       "fonte": "CBR"
+      }
+     ]
+    },
     {
      "id": "ecf13a91998ce4fd",
      "titolo": "Apple TV’s 8-Part Sci-Fi Thriller Delivers A Perfect Time-Travel Twist On The Serial Killer Genre",
@@ -2323,48 +2453,6 @@
      "img": [
       {
        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/paul-rudd-looking-at-himself-in-netflix-s-looking-at-yourself.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
-     "id": "c79f75474dabafae",
-     "titolo": "All 40 Episodes Of Apple TV’s Psychological Thriller Masterpiece Are Perfect From Start To Finish",
-     "link": "https://screenrant.com/apple-tv-servant-40-episode-psychological-thriller-masterpiece-watch/",
-     "sommario": "Apple TV’s Servant sustains an extraordinary sense of psychological tension and supernatural dread throughout its exceptional 40-episode run.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/apple-tv-servant-40-episode-psychological-thriller-masterpiece-watch/",
-       "id": "c79f75474dabafae"
-      }
-     ],
-     "data": 1797059718,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/nell-tiger-free-in-servant-on-apple-tv.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
-     "id": "e7fcd3557fad6dc7",
-     "titolo": "All 47 Episodes Of Jensen Ackles's Crime Thriller Series Are Worth Watching",
-     "link": "https://screenrant.com/big-sky-tv-show-every-episode-worth-watching/",
-     "sommario": "Jensen Ackles brings restrained, haunted depth to a taut ABC thriller where moral ambiguity and small town secrets slowly upend expectations.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/big-sky-tv-show-every-episode-worth-watching/",
-       "id": "e7fcd3557fad6dc7"
-      }
-     ],
-     "data": 1797058818,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/jensen-ackles-in-big-sky.jpg",
        "fonte": "ScreenRant"
       }
      ]
@@ -2444,27 +2532,6 @@
      "img": [
       {
        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/yellowstone-season-5-kevin-costner.jpg",
-       "fonte": "Collider"
-      }
-     ]
-    },
-    {
-     "id": "ab2a5a6c89206049",
-     "titolo": "ABC Gave a Masterclass in ‘A Christmas Carol’ in Just 25 Minutes",
-     "link": "https://collider.com/abc-a-christmas-carol-1971-masterclass/",
-     "sommario": "The haunting allure of the 1971 animated A Christmas Carol makes it a must-watch this holiday season.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/abc-a-christmas-carol-1971-masterclass/",
-       "id": "ab2a5a6c89206049"
-      }
-     ],
-     "data": 1797050472,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/04/abc-logo-1.jpg",
        "fonte": "Collider"
       }
      ]
@@ -2684,22 +2751,6 @@
        "fonte": "TVLine"
       }
      ]
-    },
-    {
-     "id": "354421d38ee539b0",
-     "titolo": "Absolute Batman \"Going Great\"; \"Big\" Wytches Update Soon: Scott Snyder",
-     "link": "https://bleedingcool.com/tv/absolute-batman-going-great-big-wytches-update-soon-scott-snyder/",
-     "sommario": "Scott Snyder offered some quick yet promising updates on Prime Video's adaptation of Wytches and DC Studios' adaptation of Absolute Batman.",
-     "fonti": [
-      {
-       "nome": "Bleeding Cool",
-       "link": "https://bleedingcool.com/tv/absolute-batman-going-great-big-wytches-update-soon-scott-snyder/",
-       "id": "354421d38ee539b0"
-      }
-     ],
-     "data": 1797037630,
-     "testo": false,
-     "img": []
     },
     {
      "id": "70b0ed006fd94613",
@@ -3158,27 +3209,6 @@
      ]
     },
     {
-     "id": "f8609bc8691f90da",
-     "titolo": "27 Years Later, Science-Fiction's Groundbreaking 4-Part Saga Is Free to Watch on Streaming",
-     "link": "https://www.polygon.com/the-matrix-movies-streaming-free-pluto-tv-december-2026/",
-     "sommario": "Rediscover the groundbreaking sci-fi saga that changed action cinema forever, now streaming free on Pluto TV.",
-     "fonti": [
-      {
-       "nome": "Polygon",
-       "link": "https://www.polygon.com/the-matrix-movies-streaming-free-pluto-tv-december-2026/",
-       "id": "f8609bc8691f90da"
-      }
-     ],
-     "data": 1797023057,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/mcdmare_ec116.jpg",
-       "fonte": "Polygon"
-      }
-     ]
-    },
-    {
      "id": "6a02b4d0277e82e2",
      "titolo": "Netflix Secures 2030 And 2034 FIFA Men's World Cup Streaming Rights In Massive Deal",
      "link": "https://www.tvline.com/2344021/netflix-fifa-mens-world-cup-streaming-rights/",
@@ -3411,27 +3441,6 @@
      ]
     },
     {
-     "id": "15ad0592775cdf02",
-     "titolo": "5 Modern TV Shows With Christmas Episodes That Will Be Considered Classics One Day",
-     "link": "https://comicbook.com/tv-shows/list/5-modern-tv-shows-with-christmas-episodes-that-will-be-considered-classics-one-day/",
-     "sommario": "Christmas episodes of our favorite TV shows just don’t come around all that often anymore. In the past, we all grew up with our favorite shows having these episodes as…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/tv-shows/list/5-modern-tv-shows-with-christmas-episodes-that-will-be-considered-classics-one-day/",
-       "id": "15ad0592775cdf02"
-      }
-     ],
-     "data": 1797015360,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Bobs-Burgers-Christmas-Gifts.jpg?w=1056",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
      "id": "6ddedb917640489a",
      "titolo": "Netflix will stream the next two FIFA World Cups in the US",
      "link": "https://www.engadget.com/2343776/netflix-will-stream-the-next-two-fifa-world-cups-in-the-us/",
@@ -3631,11 +3640,6 @@
        "id": "9f3dcad964d22986"
       },
       {
-       "nome": "Polygon",
-       "link": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-december-11-13/",
-       "id": "d6616ce5e5e3374c"
-      },
-      {
        "nome": "GamesRadar",
        "link": "https://www.gamesradar.com/entertainment/streaming-services/the-4-best-new-shows-and-movies-streaming-this-week-netflix-apple-tv-hbo-max-december-11-13/",
        "id": "ad39913e7559d1b2"
@@ -3647,10 +3651,6 @@
       {
        "url": "https://www.slashfilm.com/img/gallery/5-best-new-movies-and-shows-to-stream-this-weekend-on-netflix-prime-video-hbo-max-and-more-december-11-13/intro-1796995843.jpg",
        "fonte": "SlashFilm"
-      },
-      {
-       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/how-to-rob-a-bank-1.jpg",
-       "fonte": "Polygon"
       },
       {
        "url": "https://cdn.mos.cms.futurecdn.net/cNDE9P2LB8ahvifcXey8wE-1920-80.jpg",
@@ -3739,7 +3739,7 @@
      "quante": 3
     }
    ],
-   "totale": 86
+   "totale": 83
   },
   {
    "slug": "fumetti",
@@ -4065,32 +4065,53 @@
      ]
     },
     {
-     "id": "d6bbe19c961d5cc8",
-     "titolo": "INDIANA JONES AND THE CULT OF THE IMPALER to replace SWORD OF PANDEMONIUM as Marvel’s first new Indy comic",
-     "link": "https://www.comicsbeat.com/indiana-jones-cult-of-the-impaler/",
-     "sommario": "Benjamin Percy and Federico Vicentini's Dracula-inspired Cult of the Impaler will become Marvel's first new Indiana Jones comic next year, instead of the now-delayed…",
+     "id": "1e52a3c146f90b6d",
+     "titolo": "CHAINKATA sells half a million issues, heads back to the printer again",
+     "link": "https://www.comicsbeat.com/chainkata-sells-half-a-million-issues-heads-back-to-the-printer-again/",
+     "sommario": "Daniel Warren Johnson's newest series, CHAINKATA, has sold over half a million copies and the first two issues are being rushed back to print.",
      "fonti": [
       {
        "nome": "Comics Beat",
-       "link": "https://www.comicsbeat.com/indiana-jones-cult-of-the-impaler/",
-       "id": "d6bbe19c961d5cc8"
+       "link": "https://www.comicsbeat.com/chainkata-sells-half-a-million-issues-heads-back-to-the-printer-again/",
+       "id": "1e52a3c146f90b6d"
       }
      ],
-     "data": 1796942699,
+     "data": 1796997627,
      "testo": true,
      "img": [
       {
-       "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/Indiana-Jones-and-the-Cult-of-the-Impaler-1-featured.jpg",
+       "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/Chainkata-1-third-printing-Cover-A-by-Johnson-e1796943357284.jpg",
        "fonte": "Comics Beat"
       },
       {
-       "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/Indiana-Jones-and-the-Cult-of-the-Impaler-1-featured-1000x583.jpg",
+       "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/Chainkata-1-third-printing-Cover-A-by-Johnson-669x1028.jpg",
        "fonte": "Comics Beat"
       }
      ]
     }
    ],
    "resto": [
+    {
+     "id": "843d3e2ebe1219b3",
+     "titolo": "The Best Far Side Comics With Ghosts and Monsters",
+     "link": "https://www.cbr.com/best-far-side-comics-with-ghosts-and-monsters/",
+     "sommario": "From poltergeists to Frankenstein's monster, Gary Larson's The Far Side found ways to make even the scariest creatures funny.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/best-far-side-comics-with-ghosts-and-monsters/",
+       "id": "843d3e2ebe1219b3"
+      }
+     ],
+     "data": 1797073211,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/01/the-best-far-side-comics-with-ghosts-and-monsters.jpg",
+       "fonte": "CBR"
+      }
+     ]
+    },
     {
      "id": "474b11fdaee99bab",
      "titolo": "10 Funniest 'Far Side' Comics About Penguins That Prove Gary Larson Is Unbeatable",
@@ -4275,27 +4296,6 @@
        "fonte": "Comics Beat"
       }
      ]
-    },
-    {
-     "id": "1e52a3c146f90b6d",
-     "titolo": "CHAINKATA sells half a million issues, heads back to the printer again",
-     "link": "https://www.comicsbeat.com/chainkata-sells-half-a-million-issues-heads-back-to-the-printer-again/",
-     "sommario": "Daniel Warren Johnson's newest series, CHAINKATA, has sold over half a million copies and the first two issues are being rushed back to print.",
-     "fonti": [
-      {
-       "nome": "Comics Beat",
-       "link": "https://www.comicsbeat.com/chainkata-sells-half-a-million-issues-heads-back-to-the-printer-again/",
-       "id": "1e52a3c146f90b6d"
-      }
-     ],
-     "data": 1796997627,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/Chainkata-1-third-printing-Cover-A-by-Johnson-669x1028.jpg",
-       "fonte": "Comics Beat"
-      }
-     ]
     }
    ],
    "argomenti": [
@@ -4424,50 +4424,55 @@
      ]
     },
     {
-     "id": "fd7e2c8417ebc947",
-     "titolo": "Nintendo Reveals New Special Edition Switch 2 Console Releasing in Early 2027",
-     "link": "https://comicbook.com/gaming/news/nintendo-switch-2-console-duskbloods-2027/",
-     "sommario": "Nintendo has revealed a new special edition Switch 2 console that it will be releasing in early 2027 alongside one of its biggest games in the first part of the year.…",
+     "id": "5bf551b7288d9d4b",
+     "titolo": "After 24 years and cancellation worries, The Simpsons: Hit & Run remaster is real and coming from Activision's Crash Team Racing studio",
+     "link": "https://www.eurogamer.net/simpsons-hit-and-run-remake-activision",
+     "sommario": "The internet's most-wanted remake/remaster/revival is really, finally, real. Activision announced \"a modern take\" on The Simpsons: Hit & Run at last night's The Game…",
      "fonti": [
       {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/gaming/news/nintendo-switch-2-console-duskbloods-2027/",
-       "id": "fd7e2c8417ebc947"
+       "nome": "Eurogamer",
+       "link": "https://www.eurogamer.net/simpsons-hit-and-run-remake-activision",
+       "id": "5bf551b7288d9d4b"
       },
       {
        "nome": "Nintendo Life",
-       "link": "https://www.nintendolife.com/news/2026/12/the-duskbloods-and-limited-edition-switch-2-console-launch-march-2027",
-       "id": "61d40079756523dd"
+       "link": "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027",
+       "id": "ea8466b5204b6b1b"
       },
       {
-       "nome": "VGC",
-       "link": "https://www.videogameschronicle.com/news/the-duskbloods-is-getting-a-limited-edition-nintendo-switch-2-console-collectors-edition-and-amiibo/",
-       "id": "e01899204a91d79b"
+       "nome": "PC Gamer",
+       "link": "https://www.pcgamer.com/games/the-simpsons-hit-and-run-remaster-is-real-not-cancelled-and-coming-next-year/",
+       "id": "628d6d452c425228"
       },
       {
-       "nome": "Eurogamer",
-       "link": "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
-       "id": "5a13de85564df243"
+       "nome": "Push Square",
+       "link": "https://www.pushsquare.com/news/2026/12/the-simpsons-hit-and-run-remaster-schedules-next-info-drop-for-april",
+       "id": "c33be1feee60ddfb"
+      },
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/gaming/news/the-simpsons-hit-run-remaster-gameplay-release-april-2027/",
+       "id": "05b3fb411be8f504"
       }
      ],
-     "data": 1796954400,
+     "data": 1796956332,
      "testo": true,
      "img": [
       {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Nintendo-Switch-2-Duskbloods.jpg?resize=2000,1125",
-       "fonte": "ComicBook"
+       "url": "https://assetsio.gnwcdn.com/Simpsons-hit-and-run-remake.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+       "fonte": "Eurogamer"
       },
       {
-       "url": "https://images.nintendolife.com/bc17ff16ce4a3/small.jpg",
+       "url": "https://images.nintendolife.com/fad55eac23613/small.jpg",
        "fonte": "Nintendo Life"
       },
       {
-       "url": "https://www.videogameschronicle.com/files/2026/12/NS2_TheDuskbloods_LimitedEditionSystem_01.jpg",
-       "fonte": "VGC"
+       "url": "https://cdn.mos.cms.futurecdn.net/JCq4qbXHDeuSq5FxYFQUXT-1920-80.png",
+       "fonte": "PC Gamer"
       },
       {
-       "url": "https://assetsio.gnwcdn.com/The-Duskbloods-%E2%80%93-Nintendo-Direct-_-Nintendo-Switch-2-1-58-screenshot.png?width=690&quality=85&format=jpg&auto=webp",
-       "fonte": "Eurogamer"
+       "url": "https://images.pushsquare.com/416ccd49cbb41/small.jpg",
+       "fonte": "Push Square"
       }
      ]
     },
@@ -4589,6 +4594,40 @@
     }
    ],
    "altre": [
+    {
+     "id": "d08b3633311c6b7f",
+     "titolo": "Injustice 3 Character Roster Revealed",
+     "link": "https://www.nintendolife.com/news/2026/12/injustice-3-character-roster-revealed",
+     "sommario": "Including DLC and rumoured characters. Following a leak, Ed Boon and the team at NetherRealm Studios yesterday officially announced Injustice 3 would be coming to Switch…",
+     "fonti": [
+      {
+       "nome": "Nintendo Life",
+       "link": "https://www.nintendolife.com/news/2026/12/injustice-3-character-roster-revealed",
+       "id": "d08b3633311c6b7f"
+      },
+      {
+       "nome": "Kotaku",
+       "link": "https://kotaku.com/injustice-3-playable-characters-collectors-edition-reveal-2001007899",
+       "id": "068d8c591d1c5d64"
+      }
+     ],
+     "data": 1797017423,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://images.nintendolife.com/61a6df59ac074/1280x720.jpg",
+       "fonte": "Nintendo Life"
+      },
+      {
+       "url": "https://images.nintendolife.com/61a6df59ac074/small.jpg",
+       "fonte": "Nintendo Life"
+      },
+      {
+       "url": "https://kotaku.com/app/uploads/2026/12/constantine.jpg",
+       "fonte": "Kotaku"
+      }
+     ]
+    },
     {
      "id": "7f744b0d84e96033",
      "titolo": "Hollow Knight: Silksong player counts explode on PC to celebrate the launch of Sea of Sorrow DLC",
@@ -4860,59 +4899,6 @@
      ]
     },
     {
-     "id": "5bf551b7288d9d4b",
-     "titolo": "After 24 years and cancellation worries, The Simpsons: Hit & Run remaster is real and coming from Activision's Crash Team Racing studio",
-     "link": "https://www.eurogamer.net/simpsons-hit-and-run-remake-activision",
-     "sommario": "The internet's most-wanted remake/remaster/revival is really, finally, real. Activision announced \"a modern take\" on The Simpsons: Hit & Run at last night's The Game…",
-     "fonti": [
-      {
-       "nome": "Eurogamer",
-       "link": "https://www.eurogamer.net/simpsons-hit-and-run-remake-activision",
-       "id": "5bf551b7288d9d4b"
-      },
-      {
-       "nome": "Nintendo Life",
-       "link": "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027",
-       "id": "ea8466b5204b6b1b"
-      },
-      {
-       "nome": "PC Gamer",
-       "link": "https://www.pcgamer.com/games/the-simpsons-hit-and-run-remaster-is-real-not-cancelled-and-coming-next-year/",
-       "id": "628d6d452c425228"
-      },
-      {
-       "nome": "Push Square",
-       "link": "https://www.pushsquare.com/news/2026/12/the-simpsons-hit-and-run-remaster-schedules-next-info-drop-for-april",
-       "id": "c33be1feee60ddfb"
-      },
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/gaming/news/the-simpsons-hit-run-remaster-gameplay-release-april-2027/",
-       "id": "05b3fb411be8f504"
-      }
-     ],
-     "data": 1796956332,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://assetsio.gnwcdn.com/Simpsons-hit-and-run-remake.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-       "fonte": "Eurogamer"
-      },
-      {
-       "url": "https://images.nintendolife.com/fad55eac23613/small.jpg",
-       "fonte": "Nintendo Life"
-      },
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/JCq4qbXHDeuSq5FxYFQUXT-1920-80.png",
-       "fonte": "PC Gamer"
-      },
-      {
-       "url": "https://images.pushsquare.com/416ccd49cbb41/small.jpg",
-       "fonte": "Push Square"
-      }
-     ]
-    },
-    {
      "id": "ed5c5108c2871255",
      "titolo": "Lord of the Rings: Legolas game announced, from Marvel's Avengers and Tomb Raider dev Crystal Dynamics",
      "link": "https://www.eurogamer.net/lord-of-the-rings-legolas-game-announced-crystal-dynamics",
@@ -5042,6 +5028,48 @@
    ],
    "resto": [
     {
+     "id": "9d112fe60a621b65",
+     "titolo": "Metal Gear Solid: Twin Snakes Gets Long-Overdue Remaster",
+     "link": "https://screenrant.com/metal-gear-solid-twin-snakes-remaster-fan-decomp/",
+     "sommario": "Play the remastered Metal Gear Solid: The Twin Snakes on PC with stunning visuals and mechanics.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/metal-gear-solid-twin-snakes-remaster-fan-decomp/",
+       "id": "9d112fe60a621b65"
+      }
+     ],
+     "data": 1797073218,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/metal-gear-solid-twin-snakes-art-of-solid-snake-and-liquid-snake.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "23c6af32acd1775b",
+     "titolo": "Transformers: Shock & Mayhem Officially Partners Autobots Up With G.I. Joe",
+     "link": "https://screenrant.com/transformers-shock-mayhem-crossover-g-i-joe/",
+     "sommario": "Transformers and G.I. Joe have a long history of showing up in each other's universes, and it's about to happen once again.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/transformers-shock-mayhem-crossover-g-i-joe/",
+       "id": "23c6af32acd1775b"
+      }
+     ],
+     "data": 1797071417,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/screenshot-3542.png",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
      "id": "45d19d593a935139",
      "titolo": "Invincible: The Flaxan Foothold Officially Releases In 2027",
      "link": "https://screenrant.com/invincible-flaxan-foothold-2027-release/",
@@ -5159,27 +5187,6 @@
       {
        "url": "https://images.nintendolife.com/2ab92b6b145bb/small.jpg",
        "fonte": "Nintendo Life"
-      }
-     ]
-    },
-    {
-     "id": "5feb3a2082865277",
-     "titolo": "5 Single-Player RPGs With Virtually Perfect Dialogue Systems",
-     "link": "https://www.cbr.com/single-player-rpgs-perfect-dialogue-systems/",
-     "sommario": "The best single-player RPGs feature perfect dialogue systems that force players to make tough choices that have memorable consequences",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/single-player-rpgs-perfect-dialogue-systems/",
-       "id": "5feb3a2082865277"
-      }
-     ],
-     "data": 1797048911,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/07/the-player-in-the-witcher-3-confronting-bandits.jpg",
-       "fonte": "CBR"
       }
      ]
     },
@@ -5331,15 +5338,15 @@
      ]
     },
     {
-     "id": "a42de8f6d857c6ba",
-     "titolo": "How to Find and Complete M7 Weed Grow in GTA 6—Location & All Key Valuables",
-     "link": "https://insider-gaming.com/how-to-find-and-complete-m7-weed-grow-in-gta-6-location-all-key-valuables/",
-     "sommario": "Here’s a detailed guide to finding the M7 Weed Grow illegal operation in GTA 6 and grabbing all its key valuables. The post How to Find and Complete M7 Weed Grow in GTA…",
+     "id": "e4c0b1b3528f333b",
+     "titolo": "How to Find and Complete Lake Tallaloko House in GTA 6—All Key Valuables",
+     "link": "https://insider-gaming.com/gta-6-lake-tallaloko-house-all-key-valuables/",
+     "sommario": "Here’s a detailed guide to finding the mysterious Lake Tallaloko House in GTA 6 and grabbing all its key valuables. The post How to Find and Complete Lake Tallaloko…",
      "fonti": [
       {
        "nome": "Insider Gaming",
-       "link": "https://insider-gaming.com/how-to-find-and-complete-m7-weed-grow-in-gta-6-location-all-key-valuables/",
-       "id": "a42de8f6d857c6ba"
+       "link": "https://insider-gaming.com/gta-6-lake-tallaloko-house-all-key-valuables/",
+       "id": "e4c0b1b3528f333b"
       }
      ],
      "data": 1797036812,
@@ -5400,11 +5407,16 @@
      ]
     },
     {
-     "id": "a1f297a6395f3ff8",
-     "titolo": "Talking Point: What Are You Playing This Weekend? - Issue 662",
-     "link": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-662",
-     "sommario": "Coin pushers. Forgive us but it's a short and sweet WAYP this time. Our team's had a very busy week. Help us out in the comments, eh? Jamie O'Neill I'll be karting my…",
+     "id": "8a8bf13143ef7124",
+     "titolo": "Talking Point: What Are You Playing This Weekend? (12th December)",
+     "link": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-12th-december",
+     "sommario": "Rapturous. Welcome folks, to another edition of Box Art Br The Weekend! Gosh, it's been a busy one, huh? The Game Awards happened, and Nintendo scooped up a few prizes ,…",
      "fonti": [
+      {
+       "nome": "Nintendo Life",
+       "link": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-12th-december",
+       "id": "8a8bf13143ef7124"
+      },
       {
        "nome": "Push Square",
        "link": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-662",
@@ -5414,6 +5426,10 @@
      "data": 1797033600,
      "testo": false,
      "img": [
+      {
+       "url": "https://images.nintendolife.com/823504359de4a/small.jpg",
+       "fonte": "Nintendo Life"
+      },
       {
        "url": "https://images.pushsquare.com/5a059122d1fa2/small.jpg",
        "fonte": "Push Square"
@@ -6078,22 +6094,6 @@
      ]
     },
     {
-     "id": "cc85a86276f3f55f",
-     "titolo": "NYT Connections Hints Today (#1280)—Answers for Saturday, December 12",
-     "link": "https://insider-gaming.com/nyt-connections-hints-solutions-december-12-1280/",
-     "sommario": "Welcome to another NYT Connections guide! In this handy walkthrough, you'll find the best NYT Connections hints, answers, and tips anywhere. The post NYT Connections…",
-     "fonti": [
-      {
-       "nome": "Insider Gaming",
-       "link": "https://insider-gaming.com/nyt-connections-hints-solutions-december-12-1280/",
-       "id": "cc85a86276f3f55f"
-      }
-     ],
-     "data": 1797018475,
-     "testo": false,
-     "img": []
-    },
-    {
      "id": "8814860bce993ec2",
      "titolo": "God of War lead calls GTA 6 a \"masterpiece that didn’t have to be\"",
      "link": "https://www.gamesradar.com/games/open-world/god-of-war-lead-says-gta-6-is-a-masterpiece-that-didnt-have-to-be-and-you-almost-wonder-how-it-was-achievable/",
@@ -6116,32 +6116,23 @@
      ]
     },
     {
-     "id": "d08b3633311c6b7f",
-     "titolo": "Injustice 3 Character Roster Revealed",
-     "link": "https://www.nintendolife.com/news/2026/12/injustice-3-character-roster-revealed",
-     "sommario": "Including DLC and rumoured characters. Following a leak, Ed Boon and the team at NetherRealm Studios yesterday officially announced Injustice 3 would be coming to Switch…",
+     "id": "fd7e2c8417ebc947",
+     "titolo": "Nintendo Reveals New Special Edition Switch 2 Console Releasing in Early 2027",
+     "link": "https://comicbook.com/gaming/news/nintendo-switch-2-console-duskbloods-2027/",
+     "sommario": "Nintendo has revealed a new special edition Switch 2 console that it will be releasing in early 2027 alongside one of its biggest games in the first part of the year.…",
      "fonti": [
       {
-       "nome": "Nintendo Life",
-       "link": "https://www.nintendolife.com/news/2026/12/injustice-3-character-roster-revealed",
-       "id": "d08b3633311c6b7f"
-      },
-      {
-       "nome": "Kotaku",
-       "link": "https://kotaku.com/injustice-3-playable-characters-collectors-edition-reveal-2001007899",
-       "id": "068d8c591d1c5d64"
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/gaming/news/nintendo-switch-2-console-duskbloods-2027/",
+       "id": "fd7e2c8417ebc947"
       }
      ],
-     "data": 1797017423,
+     "data": 1797016347,
      "testo": false,
      "img": [
       {
-       "url": "https://images.nintendolife.com/61a6df59ac074/small.jpg",
-       "fonte": "Nintendo Life"
-      },
-      {
-       "url": "https://kotaku.com/app/uploads/2026/12/constantine.jpg",
-       "fonte": "Kotaku"
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Nintendo-Switch-2-Duskbloods.jpg?w=1056",
+       "fonte": "ComicBook"
       }
      ]
     },
@@ -7500,6 +7491,36 @@
       {
        "url": "https://images.nintendolife.com/82f20ae9c9b8f/small.jpg",
        "fonte": "Nintendo Life"
+      }
+     ]
+    },
+    {
+     "id": "e01899204a91d79b",
+     "titolo": "The Duskbloods is getting a limited edition Nintendo Switch 2 console, Collector’s Edition and amiibo",
+     "link": "https://www.videogameschronicle.com/news/the-duskbloods-is-getting-a-limited-edition-nintendo-switch-2-console-collectors-edition-and-amiibo/",
+     "sommario": "FromSoftware's multiplayer game is released in March 2027",
+     "fonti": [
+      {
+       "nome": "VGC",
+       "link": "https://www.videogameschronicle.com/news/the-duskbloods-is-getting-a-limited-edition-nintendo-switch-2-console-collectors-edition-and-amiibo/",
+       "id": "e01899204a91d79b"
+      },
+      {
+       "nome": "Eurogamer",
+       "link": "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
+       "id": "5a13de85564df243"
+      }
+     ],
+     "data": 1796981960,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.videogameschronicle.com/files/2026/12/NS2_TheDuskbloods_LimitedEditionSystem_01.jpg",
+       "fonte": "VGC"
+      },
+      {
+       "url": "https://assetsio.gnwcdn.com/The-Duskbloods-%E2%80%93-Nintendo-Direct-_-Nintendo-Switch-2-1-58-screenshot.png?width=690&quality=85&format=jpg&auto=webp",
+       "fonte": "Eurogamer"
       }
      ]
     },
@@ -9010,7 +9031,7 @@
      "quante": 3
     }
    ],
-   "totale": 198
+   "totale": 199
   },
   {
    "slug": "anime-manga",
@@ -9078,15 +9099,15 @@
      ]
     },
     {
-     "id": "f036eff73f855433",
-     "titolo": "I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too 2nd Season Anime Reveals Premiere Date, Theme Songs in New Trailer",
-     "link": "https://crunchyroll.com/news/latest/2026/12/11/i-got-a-cheat-skill-in-another-world-season-2-anime-premiere-date-theme-songs-trailer",
-     "sommario": "Crunchyroll streams adaptation based on isekai fantasy light novel series",
+     "id": "a17b94bfda7b41a8",
+     "titolo": "The Cat and the Dragon Season 2 Anime Reveals Premiere Date, More Cast in New Trailer",
+     "link": "https://crunchyroll.com/news/latest/2026/12/12/the-cat-and-the-dragon-season-2-anime-release-date-trailer-additional-cast",
+     "sommario": "Crunchyroll will stream the new series when it airs",
      "fonti": [
       {
        "nome": "Crunchyroll News",
-       "link": "https://crunchyroll.com/news/latest/2026/12/11/i-got-a-cheat-skill-in-another-world-season-2-anime-premiere-date-theme-songs-trailer",
-       "id": "f036eff73f855433"
+       "link": "https://crunchyroll.com/news/latest/2026/12/12/the-cat-and-the-dragon-season-2-anime-release-date-trailer-additional-cast",
+       "id": "a17b94bfda7b41a8"
       },
       {
        "nome": "Anime News Network",
@@ -9103,7 +9124,7 @@
        "fonte": "Crunchyroll News"
       },
       {
-       "url": "https://a.storyblok.com/f/178900/850x478/904783a373/i_got_a_cheat_skill_in_another_world_episode13_header.jpg",
+       "url": "https://a.storyblok.com/f/178900/1560x878/642ca2364f/the-cat-and-the-dragon-season-2.jpg",
        "fonte": "Crunchyroll News"
       }
      ]
@@ -9437,6 +9458,22 @@
    ],
    "resto": [
     {
+     "id": "b0d2704d5c6aae1c",
+     "titolo": "2027 Crayon Shin-chan Film's Teaser Reveals Title, Magical World Setting, Summer Debut",
+     "link": "https://www.animenewsnetwork.com/news/2026-12-12/2027-crayon-shin-chan-film-teaser-reveals-title-magical-world-setting-summer-debut/.244717",
+     "sommario": "Shinobu Sasaki helms 34th 2D anime feature",
+     "fonti": [
+      {
+       "nome": "Anime News Network",
+       "link": "https://www.animenewsnetwork.com/news/2026-12-12/2027-crayon-shin-chan-film-teaser-reveals-title-magical-world-setting-summer-debut/.244717",
+       "id": "b0d2704d5c6aae1c"
+      }
+     ],
+     "data": 1797071628,
+     "testo": false,
+     "img": []
+    },
+    {
      "id": "cdc4929934d0daf0",
      "titolo": "Greatest Adventure Anime of All Time, Ranked",
      "link": "https://www.cbr.com/greatest-adventure-anime-all-time-ranked/",
@@ -9448,7 +9485,7 @@
        "id": "cdc4929934d0daf0"
       }
      ],
-     "data": 1797047111,
+     "data": 1797050711,
      "testo": false,
      "img": [
       {
@@ -9802,11 +9839,11 @@
    ],
    "argomenti": [
     {
-     "nome": "Theme Song",
+     "nome": "Theme Songs",
      "quante": 3
     }
    ],
-   "totale": 33
+   "totale": 34
   },
   {
    "slug": "tecnologia",
@@ -9855,27 +9892,6 @@
      ]
     },
     {
-     "id": "813303107b9f042f",
-     "titolo": "HomeKit Weekly: SwitchBot Hub 4 gives Apple Home a knob, buttons, and a screen",
-     "link": "https://9to5mac.com/2026/12/11/switchbot-hub-4-gives-apple-home-a-knob-buttons-and-a-screen/",
-     "sommario": "Apple Home is great at automations, but I always love having physical control over various aspects of my smart home when possible. The SwitchBot Hub 4 puts a small color…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/11/switchbot-hub-4-gives-apple-home-a-knob-buttons-and-a-screen/",
-       "id": "813303107b9f042f"
-      }
-     ],
-     "data": 1797016394,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/SwitchBot-Hub-4-2.jpg?quality=82&strip=all&resize=1200,628",
-       "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
      "id": "8ff5a238bae99eb9",
      "titolo": "Apple explains why the new Custom EQ feature on AirPods is so simple",
      "link": "https://9to5mac.com/2026/12/11/apple-explains-why-the-new-custom-eq-feature-on-airpods-is-so-simple/",
@@ -9906,6 +9922,27 @@
      ]
     },
     {
+     "id": "c8ced130d8a4a07b",
+     "titolo": "OpenAI updates ChatGPT with Astra GPT-6.3 model, here’s what’s new",
+     "link": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+     "sommario": "OpenAI has officially detailed its new model, GPT-6.3 Astra. OpenAI says it’s smarter, faster, and better at collaborating. Details below. more…",
+     "fonti": [
+      {
+       "nome": "9to5Mac",
+       "link": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+       "id": "c8ced130d8a4a07b"
+      }
+     ],
+     "data": 1797016059,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/chatgpt-codex-gpt-6-astra-1.webp?resize=1200,628",
+       "fonte": "9to5Mac"
+      }
+     ]
+    },
+    {
      "id": "fd4557b024605db3",
      "titolo": "Next year’s iPhone Pro models will have two unique designs, per leak",
      "link": "https://9to5mac.com/2026/12/11/next-years-iphone-pro-models-will-have-two-unique-designs-per-leak/",
@@ -9929,22 +9966,22 @@
    ],
    "altre": [
     {
-     "id": "c8ced130d8a4a07b",
-     "titolo": "OpenAI updates ChatGPT with Astra GPT-6.3 model, here’s what’s new",
-     "link": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
-     "sommario": "OpenAI has officially detailed its new model, GPT-6.3 Astra. OpenAI says it’s smarter, faster, and better at collaborating. Details below. more…",
+     "id": "813303107b9f042f",
+     "titolo": "HomeKit Weekly: SwitchBot Hub 4 gives Apple Home a knob, buttons, and a screen",
+     "link": "https://9to5mac.com/2026/12/11/switchbot-hub-4-gives-apple-home-a-knob-buttons-and-a-screen/",
+     "sommario": "Apple Home is great at automations, but I always love having physical control over various aspects of my smart home when possible. The SwitchBot Hub 4 puts a small color…",
      "fonti": [
       {
        "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
-       "id": "c8ced130d8a4a07b"
+       "link": "https://9to5mac.com/2026/12/11/switchbot-hub-4-gives-apple-home-a-knob-buttons-and-a-screen/",
+       "id": "813303107b9f042f"
       }
      ],
-     "data": 1797016059,
+     "data": 1797016394,
      "testo": true,
      "img": [
       {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/chatgpt-codex-gpt-6-astra-1.webp?resize=1200,628",
+       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/SwitchBot-Hub-4-2.jpg?quality=82&strip=all&resize=1200,628",
        "fonte": "9to5Mac"
       }
      ]
@@ -11391,94 +11428,10 @@
        "fonte": "9to5Mac"
       }
      ]
-    },
-    {
-     "id": "f52f93c517f92eaa",
-     "titolo": "New Apple TV holiday video is packed with Easter eggs from 30 shows and movies",
-     "link": "https://9to5mac.com/2026/12/10/new-apple-tv-holiday-video-is-packed-with-easter-eggs-from-30-shows-and-movies/",
-     "sommario": "Apple TV’s YouTube channel published a lovely holiday video today that takes viewers on a tour of a handcrafted miniature winter village filled with nods to some of its…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/10/new-apple-tv-holiday-video-is-packed-with-easter-eggs-from-30-shows-and-movies/",
-       "id": "f52f93c517f92eaa"
-      }
-     ],
-     "data": 1796943535,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-tv-miniature.jpg?quality=82&strip=all&w=1600",
-       "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
-     "id": "a2b2624049150c55",
-     "titolo": "Meta is banning a Muse rival from WhatsApp in the US and most other countries, founder says",
-     "link": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/",
-     "sommario": "The company says it doesn't allow \"general purpose AI assistants\" like Instinct to use its platform.",
-     "fonti": [
-      {
-       "nome": "Engadget",
-       "link": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/",
-       "id": "a2b2624049150c55"
-      }
-     ],
-     "data": 1796943058,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.engadget.com/img/gallery/meta-is-banning-a-muse-rival-from-whatsapp-in-the-us-and-most-other-countries-founder-says/intro-1796942938.jpg",
-       "fonte": "Engadget"
-      }
-     ]
-    },
-    {
-     "id": "685b62ca888f97be",
-     "titolo": "YouTube rolls out new app icons on Android and iPhone, including classic favorites",
-     "link": "https://9to5google.com/2026/12/10/youtube-premium-app-icons-rolling-out/",
-     "sommario": "YouTube is now rolling out the ability to change your app icon on Android and iPhone, reviving some old favorites – but only if you pay up. more…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5google.com/2026/12/10/youtube-premium-app-icons-rolling-out/",
-       "id": "685b62ca888f97be"
-      }
-     ],
-     "data": 1796941610,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/youtube-premium-app-icon-1.jpg?quality=82&strip=all&w=1600",
-       "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
-     "id": "c97e8746930d2035",
-     "titolo": "Apple should bring the actual iPhone Duo experience to iPhone Mirroring",
-     "link": "https://9to5mac.com/2026/12/10/apple-should-bring-the-actual-iphone-duo-experience-to-iphone-mirroring/",
-     "sommario": "As a frequent iPhone Mirroring user who’s not quite ready to stomach the hardware trade-offs of the iPhone Duo (nor its nearly $3,900 starting price tag in Brazil), I’d…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/10/apple-should-bring-the-actual-iphone-duo-experience-to-iphone-mirroring/",
-       "id": "c97e8746930d2035"
-      }
-     ],
-     "data": 1796941248,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/iphone-mirroring-macOS-27.jpg?quality=82&strip=all&w=1600",
-       "fonte": "9to5Mac"
-      }
-     ]
     }
    ],
    "argomenti": [],
-   "totale": 78
+   "totale": 74
   },
   {
    "slug": "giochi-da-tavolo",
@@ -11954,7 +11907,7 @@
   },
   {
    "nome": "JoBlo",
-   "voci": 24,
+   "voci": 23,
    "errore": null
   },
   {
@@ -11969,12 +11922,12 @@
   },
   {
    "nome": "TheOneRing",
-   "voci": 0,
-   "errore": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "voci": 1,
+   "errore": null
   },
   {
    "nome": "Comics Beat",
-   "voci": 8,
+   "voci": 7,
    "errore": null
   },
   {
@@ -12034,12 +11987,12 @@
   },
   {
    "nome": "Anime News Network",
-   "voci": 31,
+   "voci": 32,
    "errore": null
   },
   {
    "nome": "Crunchyroll News",
-   "voci": 31,
+   "voci": 32,
    "errore": null
   },
   {
@@ -12049,12 +12002,12 @@
   },
   {
    "nome": "Engadget",
-   "voci": 13,
+   "voci": 12,
    "errore": null
   },
   {
    "nome": "Ars Technica",
-   "voci": 15,
+   "voci": 14,
    "errore": null
   },
   {
@@ -12064,7 +12017,7 @@
   },
   {
    "nome": "9to5Mac",
-   "voci": 32,
+   "voci": 29,
    "errore": null
   },
   {
