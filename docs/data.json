@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797058869,
+ "aggiornato": 1797062476,
  "sezioni": [
   {
    "slug": "film",
@@ -406,6 +406,27 @@
     }
    ],
    "resto": [
+    {
+     "id": "42716f5782d7ed4f",
+     "titolo": "China Film Archive Bets on AI Restoration as Thai Counterpart Warns of Fabricated Detail",
+     "link": "https://variety.com/2026/film/festivals/china-film-archive-ai-restoration-thai-caution-1236973071/",
+     "sommario": "The China Film Archive (CFA) presented AI-assisted restoration software it developed in-house at the 8th Hainan Island International Film Festival, while the Thai Film…",
+     "fonti": [
+      {
+       "nome": "Variety",
+       "link": "https://variety.com/2026/film/festivals/china-film-archive-ai-restoration-thai-caution-1236973071/",
+       "id": "42716f5782d7ed4f"
+      }
+     ],
+     "data": 1797060764,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://variety.com/wp-content/uploads/2026/12/China-restoration.jpg",
+       "fonte": "Variety"
+      }
+     ]
+    },
     {
      "id": "add3562eb9202499",
      "titolo": "The River: New Featurette Takes A Look Inside The Film",
@@ -1863,34 +1884,12 @@
        "fonte": "JoBlo"
       }
      ]
-    },
-    {
-     "id": "8d797704df88280e",
-     "titolo": "RDJ's Rumored Avengers: Doomsday Feud With Simu Liu And Ryan Reynolds, Explained",
-     "link": "https://www.slashfilm.com/2342609/robert-downey-jr-avengers-doomsday-feud-simu-liu-ryan-reynolds-explained/",
-     "sommario": "Is Robert Downey Jr. feuding with his Avengers: Doomsday co-stars Simu Liu and Ryan Reynolds? You'll never believe it, but this internet rumor may not be true.",
-     "fonti": [
-      {
-       "nome": "SlashFilm",
-       "link": "https://www.slashfilm.com/2342609/robert-downey-jr-avengers-doomsday-feud-simu-liu-ryan-reynolds-explained/",
-       "id": "8d797704df88280e"
-      }
-     ],
-     "data": 1796932197,
-     "arg": 0,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.slashfilm.com/img/gallery/rdjs-rumored-avengers-doomsday-feud-with-simu-liu-and-ryan-reynolds-explained/intro-1796931814.jpg",
-       "fonte": "SlashFilm"
-      }
-     ]
     }
    ],
    "argomenti": [
     {
      "nome": "Avengers Doomsday",
-     "quante": 15
+     "quante": 14
     },
     {
      "nome": "James Cameron",
@@ -2062,22 +2061,22 @@
    ],
    "altre": [
     {
-     "id": "05e45f91139b8925",
-     "titolo": "Netflix’s 6-Part Thriller Miniseries With An A-List Cast Was Designed To Be Binged In One Sitting",
-     "link": "https://screenrant.com/the-perfect-couple-netflix-designed-for-binging/",
-     "sommario": "Nicole Kidman leads a glittering A-list ensemble, but Netflix's sun-drenched melodramatic mystery is meant to be consumed in one feverish sitting.",
+     "id": "3853af26135a81f4",
+     "titolo": "Apple TV's 20-Episode Kaiju Show Is An S-Tier Sci-Fi Series",
+     "link": "https://screenrant.com/monarch-legacy-of-monsters-apple-tv-kaiju-sci-fi-show/",
+     "sommario": "A sprawling, multigenerational kaiju saga, Apple TV's unmissable sci-fi show blends intimate family drama with colossal creature spectacle and action.",
      "fonti": [
       {
        "nome": "ScreenRant",
-       "link": "https://screenrant.com/the-perfect-couple-netflix-designed-for-binging/",
-       "id": "05e45f91139b8925"
+       "link": "https://screenrant.com/monarch-legacy-of-monsters-apple-tv-kaiju-sci-fi-show/",
+       "id": "3853af26135a81f4"
       }
      ],
-     "data": 1797055278,
+     "data": 1797060618,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/liev-schreiber-and-nicole-kidman-in-the-perfect-couple.jpg?w=1600&h=900&fit=crop",
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/a-giant-kaiju-in-monarch-legacy-of-monsters.jpg?w=1600&h=900&fit=crop",
        "fonte": "ScreenRant"
       }
      ]
@@ -2282,6 +2281,69 @@
    ],
    "resto": [
     {
+     "id": "1d0d74bf226d1e1a",
+     "titolo": "What To Watch Saturday: Robert De Niro Hosts SNL, New Hallmark Movie, And More",
+     "link": "https://www.tvline.com/2343251/what-to-watch-december-12-2026-tv-shows-movies-streaming/",
+     "sommario": "On TV this Saturday: Robert De Niro hosts SNL, Snow Globe Town premieres on Hallmark Channel, and Ariana Grande's concert film hits Peacock.",
+     "fonti": [
+      {
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2343251/what-to-watch-december-12-2026-tv-shows-movies-streaming/",
+       "id": "1d0d74bf226d1e1a"
+      }
+     ],
+     "data": 1797062400,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.tvline.com/img/gallery/w2w-saturday-1212/intro-1796998749.jpg",
+       "fonte": "TVLine"
+      }
+     ]
+    },
+    {
+     "id": "7be2ab05b8092033",
+     "titolo": "Paul Rudd’s 8-Part Netflix Sci-Fi Masterpiece Is The Perfect One-Night Weekend Binge",
+     "link": "https://screenrant.com/netflix-living-with-yourself-paul-rudd-8-part-sci-fi-masterpiece-weekend-binge/",
+     "sommario": "Netflix’s Living With Yourself stars Paul Rudd in an inventive 8-part sci-fi comedy that explores identity & self-acceptance that's perfect to binge.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/netflix-living-with-yourself-paul-rudd-8-part-sci-fi-masterpiece-weekend-binge/",
+       "id": "7be2ab05b8092033"
+      }
+     ],
+     "data": 1797061518,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/paul-rudd-looking-at-himself-in-netflix-s-looking-at-yourself.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "c79f75474dabafae",
+     "titolo": "All 40 Episodes Of Apple TV’s Psychological Thriller Masterpiece Are Perfect From Start To Finish",
+     "link": "https://screenrant.com/apple-tv-servant-40-episode-psychological-thriller-masterpiece-watch/",
+     "sommario": "Apple TV’s Servant sustains an extraordinary sense of psychological tension and supernatural dread throughout its exceptional 40-episode run.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/apple-tv-servant-40-episode-psychological-thriller-masterpiece-watch/",
+       "id": "c79f75474dabafae"
+      }
+     ],
+     "data": 1797059718,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/nell-tiger-free-in-servant-on-apple-tv.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
      "id": "e7fcd3557fad6dc7",
      "titolo": "All 47 Episodes Of Jensen Ackles's Crime Thriller Series Are Worth Watching",
      "link": "https://screenrant.com/big-sky-tv-show-every-episode-worth-watching/",
@@ -2340,27 +2402,6 @@
      "img": [
       {
        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/morena-baccarin-and-robin-tunney-in-the-mentalist.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
-     "id": "380b2728763cc61f",
-     "titolo": "Netflix’s 8-Part Crime Thriller Based On A Bestselling Harlan Coben Novel Is One Of Its Best",
-     "link": "https://screenrant.com/netflix-the-innocent-8-part-harlan-coben-crime-thriller-best-series-watch/",
-     "sommario": "Netflix’s The Innocent is an exceptional 8-part crime thriller that brings Harlan Coben’s bestselling novel to life through intricate storytelling.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/netflix-the-innocent-8-part-harlan-coben-crime-thriller-best-series-watch/",
-       "id": "380b2728763cc61f"
-      }
-     ],
-     "data": 1797056117,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-innocent-netflix.jpg",
        "fonte": "ScreenRant"
       }
      ]
@@ -3454,27 +3495,6 @@
      ]
     },
     {
-     "id": "c72b1a9b53e7b569",
-     "titolo": "Queen Latifah Got Her TV Start On An Immensely Popular '90s Sitcom",
-     "link": "https://www.tvline.com/2338096/queen-latifah-popular-90s-sitcom-fresh-prince-of-bel-air/",
-     "sommario": "From music to movies and TV, Queen Latifah has done it all, but she got her television debut in one of the most iconic NBC sitcoms of the 1990s.",
-     "fonti": [
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2338096/queen-latifah-popular-90s-sitcom-fresh-prince-of-bel-air/",
-       "id": "c72b1a9b53e7b569"
-      }
-     ],
-     "data": 1797015120,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.tvline.com/img/gallery/queen-latifah-got-her-tv-start-on-an-immensely-popular-90s-sitcom/intro-1796321160.jpg",
-       "fonte": "TVLine"
-      }
-     ]
-    },
-    {
      "id": "6ddedb917640489a",
      "titolo": "Netflix will stream the next two FIFA World Cups in the US",
      "link": "https://www.engadget.com/2343776/netflix-will-stream-the-next-two-fifa-world-cups-in-the-us/",
@@ -3827,64 +3847,6 @@
      "data": 1796934000,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "74864937b53e19ae",
-     "titolo": "Everything New On Netflix In January 2027: Full List Of Movies & TV Shows",
-     "link": "https://www.slashfilm.com/2342557/new-netflix-movies-tv-shows-january-2027/",
-     "sommario": "Netflix's January 2027 slate includes the long-awaited new season of the sci-fi series 3 Body Problem, star-studded original movies, and much more.",
-     "fonti": [
-      {
-       "nome": "SlashFilm",
-       "link": "https://www.slashfilm.com/2342557/new-netflix-movies-tv-shows-january-2027/",
-       "id": "74864937b53e19ae"
-      }
-     ],
-     "data": 1796930546,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.slashfilm.com/img/gallery/everything-new-on-netflix-in-january-2027-full-list-of-movies-tv-shows/intro-1796930385.jpg",
-       "fonte": "SlashFilm"
-      }
-     ]
-    },
-    {
-     "id": "0b93ce60b326365e",
-     "titolo": "The Murder of JonBenét Ramsey TV Review: Clive Owen and Melissa McCarthy lead this bland true crime drama",
-     "link": "https://www.joblo.com/the-murder-of-jonbenet-ramsey-tv-review/",
-     "sommario": "The headline grabbing investigation becomes a sad and overlong limited series co-starring Garrett Hedlund and Shea Whigham. The post The Murder of JonBenét Ramsey TV…",
-     "fonti": [
-      {
-       "nome": "JoBlo",
-       "link": "https://www.joblo.com/the-murder-of-jonbenet-ramsey-tv-review/",
-       "id": "0b93ce60b326365e"
-      }
-     ],
-     "data": 1796930467,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.joblo.com/wp-content/uploads/2026/12/murder-jonbenet-review-owen-mccarthy-1024x577.jpg",
-       "fonte": "JoBlo"
-      }
-     ]
-    },
-    {
-     "id": "ef85760af4932764",
-     "titolo": "Brothers Go to War for the Throne of Norway in the Brutal First Trailer for Prime Video’s Bloodaxe",
-     "link": "https://www.joblo.com/bloodaxe-trailer-season-1/",
-     "sommario": "Vikings creator Michael Hirst returns with Bloodaxe, chronicling a war between two brothers for the \"Heart of Norway.\" The post Brothers Go to War for the Throne of…",
-     "fonti": [
-      {
-       "nome": "JoBlo",
-       "link": "https://www.joblo.com/bloodaxe-trailer-season-1/",
-       "id": "ef85760af4932764"
-      }
-     ],
-     "data": 1796929660,
-     "testo": false,
-     "img": []
     }
    ],
    "argomenti": [
@@ -3893,7 +3855,7 @@
      "quante": 3
     }
    ],
-   "totale": 93
+   "totale": 91
   },
   {
    "slug": "fumetti",
@@ -4450,27 +4412,6 @@
        "fonte": "Comics Beat"
       }
      ]
-    },
-    {
-     "id": "23a8d37c0265e7a0",
-     "titolo": "DICK TRACY turns PRIVATE EYE in Mad Cave relaunch",
-     "link": "https://www.comicsbeat.com/dick-tracy-private-eye/",
-     "sommario": "Alex Segura, Michael Moreci and Valeria Burzo will relaunch Mad Cave's Dick Tracy series, where Tracy is now working independently of the police force, in March.",
-     "fonti": [
-      {
-       "nome": "Comics Beat",
-       "link": "https://www.comicsbeat.com/dick-tracy-private-eye/",
-       "id": "23a8d37c0265e7a0"
-      }
-     ],
-     "data": 1796931894,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/Dick-Tracy-Private-Eye-1-featured-1000x583.jpg",
-       "fonte": "Comics Beat"
-      }
-     ]
     }
    ],
    "argomenti": [
@@ -4479,7 +4420,7 @@
      "quante": 3
     }
    ],
-   "totale": 26
+   "totale": 25
   },
   {
    "slug": "videogiochi",
@@ -4711,6 +4652,16 @@
        "id": "f445e14d4e99ee56"
       },
       {
+       "nome": "Gematsu",
+       "link": "https://www.gematsu.com/2026/12/for-the-stars-the-game-awards-2026-trailer-screenshots",
+       "id": "171f329e06b69930"
+      },
+      {
+       "nome": "Eurogamer",
+       "link": "https://www.eurogamer.net/back-4-blood-2-turtle-rock-reveal-the-game-awards-2026",
+       "id": "611769082fde9888"
+      },
+      {
        "nome": "JoBlo",
        "link": "https://www.joblo.com/2026-game-awards-winners/",
        "id": "a90d543fe03a3c9d"
@@ -4726,17 +4677,12 @@
        "id": "a2fccc0716580cd2"
       },
       {
-       "nome": "Gematsu",
-       "link": "https://www.gematsu.com/2026/12/the-game-awards-2026-winners-announced",
-       "id": "884f0c888b7afd62"
-      },
-      {
        "nome": "Kotaku",
        "link": "https://kotaku.com/the-internet-reacts-to-the-game-awards-2026-2001007921",
        "id": "bc511924442f0fd8"
       }
      ],
-     "data": 1796931950,
+     "data": 1796952120,
      "testo": true,
      "img": [
       {
@@ -4752,8 +4698,8 @@
        "fonte": "Nintendo Life"
       },
       {
-       "url": "https://images.pushsquare.com/fcde365fd22e6/small.jpg",
-       "fonte": "Push Square"
+       "url": "https://www.gematsu.com/wp-content/uploads/2026/12/For-the-Stars_2026_12-10-26_004.jpg",
+       "fonte": "Gematsu"
       }
      ]
     }
@@ -5212,6 +5158,69 @@
    ],
    "resto": [
     {
+     "id": "cea69c89a721ca15",
+     "titolo": "Game Of Thrones Legends: House Of The Dragon Officially Releases December 24",
+     "link": "https://screenrant.com/game-of-thrones-legends-house-of-dragon-december-2026/",
+     "sommario": "Game Of Thrones: Legends is one of the most popular ongoing adaptations of the franchise, and there's plenty of new releases on the way.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/game-of-thrones-legends-house-of-dragon-december-2026/",
+       "id": "cea69c89a721ca15"
+      }
+     ],
+     "data": 1797062418,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/rhaenyra-sitting-on-the-iron-throne-in-house-of-the-dragon-season-3.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "30465f5179cf9bac",
+     "titolo": "What we've been playing - \"If there's not a big update coming to them after launch, that'll be a real bummer\"",
+     "link": "https://www.eurogamer.net/what-weve-been-playing-big-update-after-launch",
+     "sommario": "Welcome back to our regular feature where we say a bit about the games we've been playing! This week, Bertie tries to convince his mum he is who he says he is, Connor…",
+     "fonti": [
+      {
+       "nome": "Eurogamer",
+       "link": "https://www.eurogamer.net/what-weve-been-playing-big-update-after-launch",
+       "id": "30465f5179cf9bac"
+      }
+     ],
+     "data": 1797062400,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://assetsio.gnwcdn.com/blood-ravens-lore.png?width=690&quality=85&format=jpg&auto=webp",
+       "fonte": "Eurogamer"
+      }
+     ]
+    },
+    {
+     "id": "cd4956f7b9d599db",
+     "titolo": "Alien Franchise Officially Returns To The Original Trilogy Era In New 2026 Release",
+     "link": "https://screenrant.com/alien-frontier-war-campaign-original-trilogy-return-2026/",
+     "sommario": "Alien is making a return to the original trilogy era in Frontier War, a brand-new release that fans of the franchise will not want to miss.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/alien-frontier-war-campaign-original-trilogy-return-2026/",
+       "id": "cd4956f7b9d599db"
+      }
+     ],
+     "data": 1797060618,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/alien-colonial-marines-cover-art.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
      "id": "0d5411cedbed341c",
      "titolo": "December 15 Is A Dark Day For Xbox Game Pass",
      "link": "https://screenrant.com/xbox-game-pass-games-leaving-december-15-2026/",
@@ -5249,69 +5258,6 @@
      "img": [
       {
        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/steam-purple-background.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
-     "id": "4bda4e00f31719a2",
-     "titolo": "Star Trek: Unassimilated Officially Brings Back Seven Of Nine",
-     "link": "https://screenrant.com/star-trek-seven-of-nine-unassimilated-mtg-set/",
-     "sommario": "Seven of Nine is one of the most interesting characters in Star Trek history, and a new release places her front and center again.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/star-trek-seven-of-nine-unassimilated-mtg-set/",
-       "id": "4bda4e00f31719a2"
-      }
-     ],
-     "data": 1797055217,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/06/picard_304_tp_1020_00937_rt.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
-     "id": "3e867a8666769abb",
-     "titolo": "Game Of Thrones: War For The Throne Officially Releases December 25",
-     "link": "https://screenrant.com/game-of-thrones-war-for-the-throne-december-25-2026/",
-     "sommario": "The desire to sit on the Iron Throne underpins the actions of many of Game of Thrones' biggest characters, and a new event celebrates just that.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/game-of-thrones-war-for-the-throne-december-25-2026/",
-       "id": "3e867a8666769abb"
-      }
-     ],
-     "data": 1797053417,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/luffy-and-nami-in-netflix-s-one-piece-1.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
-     "id": "9e24d678666af5af",
-     "titolo": "Brandon Sanderson's Elantris Officially Returns In 2028",
-     "link": "https://screenrant.com/brandon-sanderson-elantris-2028-sourcebook-announced/",
-     "sommario": "Brandon Sanderson's beloved Elantris is making a comeback in 2028, officially revealed in a new update from Brotherwise.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/brandon-sanderson-elantris-2028-sourcebook-announced/",
-       "id": "9e24d678666af5af"
-      }
-     ],
-     "data": 1797051618,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/sanderson-elantris-cover.jpg",
        "fonte": "ScreenRant"
       }
      ]
@@ -6317,11 +6263,16 @@
      ]
     },
     {
-     "id": "068d8c591d1c5d64",
-     "titolo": "Injustice 3’s $300 Collector’s Edition May Have Revealed More Of The Roster",
-     "link": "https://kotaku.com/injustice-3-playable-characters-collectors-edition-reveal-2001007899",
-     "sommario": "Where’s Oliver Queen, NetherRealm?",
+     "id": "d08b3633311c6b7f",
+     "titolo": "Injustice 3 Character Roster Revealed",
+     "link": "https://www.nintendolife.com/news/2026/12/injustice-3-character-roster-revealed",
+     "sommario": "Including DLC and rumoured characters. Following a leak, Ed Boon and the team at NetherRealm Studios yesterday officially announced Injustice 3 would be coming to Switch…",
      "fonti": [
+      {
+       "nome": "Nintendo Life",
+       "link": "https://www.nintendolife.com/news/2026/12/injustice-3-character-roster-revealed",
+       "id": "d08b3633311c6b7f"
+      },
       {
        "nome": "Kotaku",
        "link": "https://kotaku.com/injustice-3-playable-characters-collectors-edition-reveal-2001007899",
@@ -6331,6 +6282,10 @@
      "data": 1797017423,
      "testo": false,
      "img": [
+      {
+       "url": "https://images.nintendolife.com/61a6df59ac074/small.jpg",
+       "fonte": "Nintendo Life"
+      },
       {
        "url": "https://kotaku.com/app/uploads/2026/12/constantine.jpg",
        "fonte": "Kotaku"
@@ -8933,27 +8888,6 @@
      ]
     },
     {
-     "id": "f155585501c836a2",
-     "titolo": "Video: Sora Teams Up With A Final Fantasy Character In The New Kingdom Hearts IV Trailer",
-     "link": "https://www.nintendolife.com/news/2026/12/video-sora-teams-up-with-a-final-fantasy-character-in-the-new-kingdom-hearts-iv-trailer",
-     "sommario": "Zootopia to also feature! During the TGA 2026 broadcast this year, Square Enix lifted the lid on a new trailer for Kingdom Hearts 4 . It reveals Sora teming up with…",
-     "fonti": [
-      {
-       "nome": "Nintendo Life",
-       "link": "https://www.nintendolife.com/news/2026/12/video-sora-teams-up-with-a-final-fantasy-character-in-the-new-kingdom-hearts-iv-trailer",
-       "id": "f155585501c836a2"
-      }
-     ],
-     "data": 1796953260,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://images.nintendolife.com/76398df62ef95/small.jpg",
-       "fonte": "Nintendo Life"
-      }
-     ]
-    },
-    {
      "id": "b942ce52d72f228f",
      "titolo": "The next BioShock game, plus 'a complete ground-up remake' of the original, revealed at The Game Awards",
      "link": "https://www.pcgamer.com/games/fps/the-next-bioshock-game-and-a-complete-ground-up-remake-of-the-original-revealed-at-the-game-awards/",
@@ -9078,36 +9012,6 @@
      "img": [
       {
        "url": "https://assetsio.gnwcdn.com/THE-GAME-AWARDS-2026_-Official-4K60-Livestream-(TODAY---7_30p-ET_4_30p-PT_12_30a-GMT)-1-23-37-screenshot.png?width=690&quality=85&format=jpg&auto=webp",
-       "fonte": "Eurogamer"
-      }
-     ]
-    },
-    {
-     "id": "171f329e06b69930",
-     "titolo": "For the Stars – The Game Awards 2026 trailer, screenshots",
-     "link": "https://www.gematsu.com/2026/12/for-the-stars-the-game-awards-2026-trailer-screenshots",
-     "sommario": "Snail has released a new trailer and creenshots for intergalactic “open universe” survival game For …",
-     "fonti": [
-      {
-       "nome": "Gematsu",
-       "link": "https://www.gematsu.com/2026/12/for-the-stars-the-game-awards-2026-trailer-screenshots",
-       "id": "171f329e06b69930"
-      },
-      {
-       "nome": "Eurogamer",
-       "link": "https://www.eurogamer.net/back-4-blood-2-turtle-rock-reveal-the-game-awards-2026",
-       "id": "611769082fde9888"
-      }
-     ],
-     "data": 1796952120,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.gematsu.com/wp-content/uploads/2026/12/For-the-Stars_2026_12-10-26_004.jpg",
-       "fonte": "Gematsu"
-      },
-      {
-       "url": "https://assetsio.gnwcdn.com/HZOcJ9casAAFA5d.jpeg?width=690&quality=85&format=jpg&auto=webp",
        "fonte": "Eurogamer"
       }
      ]
@@ -9262,43 +9166,6 @@
        "fonte": "PC Gamer"
       }
      ]
-    },
-    {
-     "id": "972a53ffe211b31d",
-     "titolo": "Cygames to Migrate 5 Games to Amazon Web Services After Unauthorized Access Incident at Current Server Provider NHN Techorus",
-     "link": "https://www.animenewsnetwork.com/news/2026-12-10/cygames-to-migrate-5-games-to-amazon-web-services-after-unauthorized-access-incident-at-current-/.244657",
-     "sommario": "Affected games include Granblue Fantasy , Japanese version of Uma Musume Pretty Derby",
-     "fonti": [
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-10/cygames-to-migrate-5-games-to-amazon-web-services-after-unauthorized-access-incident-at-current-/.244657",
-       "id": "972a53ffe211b31d"
-      }
-     ],
-     "data": 1796932800,
-     "testo": false,
-     "img": []
-    },
-    {
-     "id": "f54683b29a7ccccf",
-     "titolo": "Arkheron devs kick off a last-ditch effort to save the game after player numbers spike following closure announcement",
-     "link": "https://www.pcgamer.com/games/action/arkheron-devs-kick-off-a-last-ditch-effort-to-save-the-game-after-player-numbers-spike-following-closure-announcement/",
-     "sommario": "Bonfire Studios announced its closure earlier this week, but now the team is taking one final run at it.",
-     "fonti": [
-      {
-       "nome": "PC Gamer",
-       "link": "https://www.pcgamer.com/games/action/arkheron-devs-kick-off-a-last-ditch-effort-to-save-the-game-after-player-numbers-spike-following-closure-announcement/",
-       "id": "f54683b29a7ccccf"
-      }
-     ],
-     "data": 1796932501,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/kkNtsnEsZiTdgmuFTn4pJ6-1920-80.jpg",
-       "fonte": "PC Gamer"
-      }
-     ]
     }
    ],
    "argomenti": [
@@ -9347,7 +9214,7 @@
      "quante": 3
     }
    ],
-   "totale": 206
+   "totale": 202
   },
   {
    "slug": "anime-manga",
@@ -10171,27 +10038,6 @@
      ]
     },
     {
-     "id": "813303107b9f042f",
-     "titolo": "HomeKit Weekly: SwitchBot Hub 4 gives Apple Home a knob, buttons, and a screen",
-     "link": "https://9to5mac.com/2026/12/11/switchbot-hub-4-gives-apple-home-a-knob-buttons-and-a-screen/",
-     "sommario": "Apple Home is great at automations, but I always love having physical control over various aspects of my smart home when possible. The SwitchBot Hub 4 puts a small color…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/11/switchbot-hub-4-gives-apple-home-a-knob-buttons-and-a-screen/",
-       "id": "813303107b9f042f"
-      }
-     ],
-     "data": 1797016394,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/SwitchBot-Hub-4-2.jpg?quality=82&strip=all&resize=1200,628",
-       "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
      "id": "8ff5a238bae99eb9",
      "titolo": "Apple explains why the new Custom EQ feature on AirPods is so simple",
      "link": "https://9to5mac.com/2026/12/11/apple-explains-why-the-new-custom-eq-feature-on-airpods-is-so-simple/",
@@ -10222,6 +10068,27 @@
      ]
     },
     {
+     "id": "c8ced130d8a4a07b",
+     "titolo": "OpenAI updates ChatGPT with Astra GPT-6.3 model, here’s what’s new",
+     "link": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+     "sommario": "OpenAI has officially detailed its new model, GPT-6.3 Astra. OpenAI says it’s smarter, faster, and better at collaborating. Details below. more…",
+     "fonti": [
+      {
+       "nome": "9to5Mac",
+       "link": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+       "id": "c8ced130d8a4a07b"
+      }
+     ],
+     "data": 1797016059,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/chatgpt-codex-gpt-6-astra-1.webp?resize=1200,628",
+       "fonte": "9to5Mac"
+      }
+     ]
+    },
+    {
      "id": "fd4557b024605db3",
      "titolo": "Next year’s iPhone Pro models will have two unique designs, per leak",
      "link": "https://9to5mac.com/2026/12/11/next-years-iphone-pro-models-will-have-two-unique-designs-per-leak/",
@@ -10245,22 +10112,22 @@
    ],
    "altre": [
     {
-     "id": "c8ced130d8a4a07b",
-     "titolo": "OpenAI updates ChatGPT with Astra GPT-6.3 model, here’s what’s new",
-     "link": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
-     "sommario": "OpenAI has officially detailed its new model, GPT-6.3 Astra. OpenAI says it’s smarter, faster, and better at collaborating. Details below. more…",
+     "id": "813303107b9f042f",
+     "titolo": "HomeKit Weekly: SwitchBot Hub 4 gives Apple Home a knob, buttons, and a screen",
+     "link": "https://9to5mac.com/2026/12/11/switchbot-hub-4-gives-apple-home-a-knob-buttons-and-a-screen/",
+     "sommario": "Apple Home is great at automations, but I always love having physical control over various aspects of my smart home when possible. The SwitchBot Hub 4 puts a small color…",
      "fonti": [
       {
        "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
-       "id": "c8ced130d8a4a07b"
+       "link": "https://9to5mac.com/2026/12/11/switchbot-hub-4-gives-apple-home-a-knob-buttons-and-a-screen/",
+       "id": "813303107b9f042f"
       }
      ],
-     "data": 1797016059,
+     "data": 1797016394,
      "testo": true,
      "img": [
       {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/chatgpt-codex-gpt-6-astra-1.webp?resize=1200,628",
+       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/SwitchBot-Hub-4-2.jpg?quality=82&strip=all&resize=1200,628",
        "fonte": "9to5Mac"
       }
      ]
@@ -11763,7 +11630,6 @@
       }
      ],
      "data": 1796943058,
-     "arg": 0,
      "testo": false,
      "img": [
       {
@@ -11932,7 +11798,6 @@
       }
      ],
      "data": 1796936501,
-     "arg": 0,
      "testo": false,
      "img": [
       {
@@ -12024,100 +11889,10 @@
        "fonte": "Engadget"
       }
      ]
-    },
-    {
-     "id": "63219bbe2f8f9b7d",
-     "titolo": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-     "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-     "sommario": "Panos Panay hints at smart glasses and various form factors.",
-     "fonti": [
-      {
-       "nome": "Ars Technica",
-       "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-       "id": "63219bbe2f8f9b7d"
-      }
-     ],
-     "data": 1796932102,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg",
-       "fonte": "Ars Technica"
-      }
-     ]
-    },
-    {
-     "id": "b7c6948a257d2f7a",
-     "titolo": "Adobe announces integration with Meta's Muse AI agent",
-     "link": "https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent/",
-     "sommario": "It's the latest place you can integrate Photoshop and the like into your AI workflows.",
-     "fonti": [
-      {
-       "nome": "Engadget",
-       "link": "https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent/",
-       "id": "b7c6948a257d2f7a"
-      }
-     ],
-     "data": 1796931922,
-     "arg": 0,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.engadget.com/img/gallery/adobe-announces-integration-with-metas-muse-ai-agent/intro-1796931867.jpg",
-       "fonte": "Engadget"
-      }
-     ]
-    },
-    {
-     "id": "8422aba5b4fc4d59",
-     "titolo": "Unemployment websites in at least 17 states have been hit by major cyberattacks",
-     "link": "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/",
-     "sommario": "Some of the states have taken the systems completely offline.",
-     "fonti": [
-      {
-       "nome": "Engadget",
-       "link": "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/",
-       "id": "8422aba5b4fc4d59"
-      }
-     ],
-     "data": 1796929868,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.engadget.com/img/gallery/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/intro-1796929801.jpg",
-       "fonte": "Engadget"
-      }
-     ]
-    },
-    {
-     "id": "037ff40afe419fb4",
-     "titolo": "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
-     "link": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/",
-     "sommario": "Polymarket claims speech violation after being forced to halt trading in Utah.",
-     "fonti": [
-      {
-       "nome": "Ars Technica",
-       "link": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/",
-       "id": "037ff40afe419fb4"
-      }
-     ],
-     "data": 1796929608,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/polymarket-ad-1152x648-1796928514.jpg",
-       "fonte": "Ars Technica"
-      }
-     ]
     }
    ],
-   "argomenti": [
-    {
-     "nome": "Meta Muse",
-     "quante": 3
-    }
-   ],
-   "totale": 93
+   "argomenti": [],
+   "totale": 89
   },
   {
    "slug": "giochi-da-tavolo",
@@ -12514,27 +12289,6 @@
        "fonte": "Bell of Lost Souls"
       }
      ]
-    },
-    {
-     "id": "e720547cf94ba5ab",
-     "titolo": "LEGO: Star Wars Sets Under $50 – Perfect Gifts For Your Favorite Fan",
-     "link": "https://www.belloflostsouls.net/2026/12/lego-star-wars-sets-under-50-perfect-gifts-for-your-favorite-fan.html",
-     "sommario": "Snag a new LEGO project for your favorite fan this holiday season without breaking the bank – all of these sets are under $50! Darth Vader Bust (75439) Pay homage to the…",
-     "fonti": [
-      {
-       "nome": "Bell of Lost Souls",
-       "link": "https://www.belloflostsouls.net/2026/12/lego-star-wars-sets-under-50-perfect-gifts-for-your-favorite-fan.html",
-       "id": "e720547cf94ba5ab"
-      }
-     ],
-     "data": 1796932800,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.belloflostsouls.net/wp-content/uploads/2026/05/lego-star-wars-new-darth-vader-bust-header-300x150.jpg",
-       "fonte": "Bell of Lost Souls"
-      }
-     ]
     }
    ],
    "argomenti": [
@@ -12543,7 +12297,7 @@
      "quante": 3
     }
    ],
-   "totale": 18
+   "totale": 17
   }
  ],
  "fonti": [
@@ -12609,12 +12363,12 @@
   },
   {
    "nome": "SlashFilm",
-   "voci": 12,
+   "voci": 10,
    "errore": null
   },
   {
    "nome": "JoBlo",
-   "voci": 30,
+   "voci": 28,
    "errore": null
   },
   {
@@ -12634,7 +12388,7 @@
   },
   {
    "nome": "Comics Beat",
-   "voci": 11,
+   "voci": 10,
    "errore": null
   },
   {
@@ -12659,7 +12413,7 @@
   },
   {
    "nome": "Eurogamer",
-   "voci": 26,
+   "voci": 27,
    "errore": null
   },
   {
@@ -12674,7 +12428,7 @@
   },
   {
    "nome": "PC Gamer",
-   "voci": 50,
+   "voci": 49,
    "errore": null
   },
   {
@@ -12689,12 +12443,12 @@
   },
   {
    "nome": "Kotaku",
-   "voci": 20,
+   "voci": 19,
    "errore": null
   },
   {
    "nome": "Anime News Network",
-   "voci": 30,
+   "voci": 29,
    "errore": null
   },
   {
@@ -12709,12 +12463,12 @@
   },
   {
    "nome": "Engadget",
-   "voci": 19,
+   "voci": 17,
    "errore": null
   },
   {
    "nome": "Ars Technica",
-   "voci": 18,
+   "voci": 16,
    "errore": null
   },
   {
@@ -12734,7 +12488,7 @@
   },
   {
    "nome": "Bell of Lost Souls",
-   "voci": 10,
+   "voci": 9,
    "errore": null
   },
   {
