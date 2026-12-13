@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797159678,
+ "aggiornato": 1797163272,
  "sezioni": [
   {
    "slug": "film",
@@ -18,7 +18,7 @@
       }
      ],
      "data": 1797154812,
-     "arg": 0,
+     "arg": 1,
      "testo": true,
      "img": [
       {
@@ -115,7 +115,7 @@
       }
      ],
      "data": 1797090910,
-     "arg": 1,
+     "arg": 2,
      "testo": true,
      "img": [
       {
@@ -161,6 +161,28 @@
    ],
    "altre": [
     {
+     "id": "c1048f62021c87d0",
+     "titolo": "Avengers: Doomsday Could Give the Fox X-Men a Devastating Comic Book Ending…Again",
+     "link": "https://comicbook.com/movies/feature/avengers-doomsday-could-give-the-fox-x-men-a-devastating-comic-book-endingagain/",
+     "sommario": "Image Courtesy of Marvel Fans have a lot to be excited about going into Avengers: Doomsday. Robert Downey Jr. and Chris Evans are returning to the MCU for the first time…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/movies/feature/avengers-doomsday-could-give-the-fox-x-men-a-devastating-comic-book-endingagain/",
+       "id": "c1048f62021c87d0"
+      }
+     ],
+     "data": 1797162780,
+     "arg": 0,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/11/Cyclops-in-Avengers-Doomsday.jpg?resize=2000,1125",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
      "id": "e90af9a90da49ba9",
      "titolo": "Quentin Tarantino Breaking His Own Rule Can Finally Solve Star Trek’s Movie Problem",
      "link": "https://screenrant.com/star-trek-quentin-tarantino-movie-can-happen/",
@@ -173,7 +195,7 @@
       }
      ],
      "data": 1797159618,
-     "arg": 0,
+     "arg": 1,
      "testo": true,
      "img": [
       {
@@ -330,22 +352,6 @@
      ]
     },
     {
-     "id": "10d232f49273e14a",
-     "titolo": "Real-Life Up Balloon House Flight Falls Short of World Record After Early Landing",
-     "link": "https://www.joblo.com/real-life-up-house-flight-world-record/",
-     "sommario": "A real-life Up house flight launched from California with 600 helium balloons aiming for a new record before landing after eight-ish hours. The post Real-Life Up Balloon…",
-     "fonti": [
-      {
-       "nome": "JoBlo",
-       "link": "https://www.joblo.com/real-life-up-house-flight-world-record/",
-       "id": "10d232f49273e14a"
-      }
-     ],
-     "data": 1797112280,
-     "testo": false,
-     "img": []
-    },
-    {
      "id": "5c3ea3d55b405864",
      "titolo": "Doomsday Cast Assembled for Kai Cenat’s Livestream & Then RDJ “Mistakenly” Cut It Off Early – Video",
      "link": "https://comicbook.com/movies/news/doomsday-cast-assembled-for-kai-cenats-livestream-then-rdj-mistakenly-cut-it-off-early-video/",
@@ -368,6 +374,27 @@
     }
    ],
    "resto": [
+    {
+     "id": "bac5af26adac24a2",
+     "titolo": "Cinema’s Greatest Legal Thriller Is Officially Returning to Theaters",
+     "link": "https://collider.com/to-kill-a-mockingbird-theaters-screenings-2027-65th-anniversary/",
+     "sommario": "To Kill a Mockingbird returns to theaters in remastered 4K for its 65th anniversary. See when the Gregory Peck classic returns to the big screen.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/to-kill-a-mockingbird-theaters-screenings-2027-65th-anniversary/",
+       "id": "bac5af26adac24a2"
+      }
+     ],
+     "data": 1797163212,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/to-kill-a-mockingbird-paul-fix-as-judge-john-taylor.jpg",
+       "fonte": "Collider"
+      }
+     ]
+    },
     {
      "id": "818c6a0e952a4c6d",
      "titolo": "8 Star Wars Characters Smarter Than Luke Skywalker, Ranked by Intelligence",
@@ -453,27 +480,6 @@
      ]
     },
     {
-     "id": "48892d6dfa61424b",
-     "titolo": "11 Years Later, the Movie That Launched Anya Taylor-Joy’s Career Lands on Hulu",
-     "link": "https://collider.com/anya-taylor-joy-the-witch-streaming-hulu-december-2026/",
-     "sommario": "Anya Taylor-Joy's 1.5-hour ritualistic horror movie has officially found a new streaming home on Hulu.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/anya-taylor-joy-the-witch-streaming-hulu-december-2026/",
-       "id": "48892d6dfa61424b"
-      }
-     ],
-     "data": 1797152412,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/anya-taylor-joy.jpg",
-       "fonte": "Collider"
-      }
-     ]
-    },
-    {
      "id": "d5f527022608b992",
      "titolo": "26 Years Ago, A Mega-Popular Game Became A Movie Box Office Bomb for the First of Two Times",
      "link": "https://comicbook.com/movies/feature/26-years-ago-a-mega-popular-game-became-a-box-office-film-bomb-for-the-first-of-two-times/",
@@ -549,7 +555,7 @@
       }
      ],
      "data": 1797127800,
-     "arg": 2,
+     "arg": 0,
      "testo": false,
      "img": [
       {
@@ -738,6 +744,22 @@
      ]
     },
     {
+     "id": "10d232f49273e14a",
+     "titolo": "Real-Life Up Balloon House Flight Falls Short of World Record After Early Landing",
+     "link": "https://www.joblo.com/real-life-up-house-flight-world-record/",
+     "sommario": "A real-life Up house flight launched from California with 600 helium balloons aiming for a new record before landing after eight-ish hours. The post Real-Life Up Balloon…",
+     "fonti": [
+      {
+       "nome": "JoBlo",
+       "link": "https://www.joblo.com/real-life-up-house-flight-world-record/",
+       "id": "10d232f49273e14a"
+      }
+     ],
+     "data": 1797112280,
+     "testo": false,
+     "img": []
+    },
+    {
      "id": "0de993c9a0ebba92",
      "titolo": "Andrew Garfield Gives Definitive Answer to If His Spider-Man Is in Avengers: Doomsday",
      "link": "https://comicbook.com/movies/news/andrew-garfield-gives-definitive-answer-to-if-his-spider-man-is-in-avengers-doomsday/",
@@ -750,7 +772,7 @@
       }
      ],
      "data": 1797110591,
-     "arg": 2,
+     "arg": 0,
      "testo": false,
      "img": [
       {
@@ -772,7 +794,7 @@
       }
      ],
      "data": 1797109512,
-     "arg": 1,
+     "arg": 2,
      "testo": false,
      "img": []
     },
@@ -852,7 +874,7 @@
       }
      ],
      "data": 1797107119,
-     "arg": 1,
+     "arg": 2,
      "testo": false,
      "img": []
     },
@@ -906,7 +928,7 @@
       }
      ],
      "data": 1797104326,
-     "arg": 0,
+     "arg": 1,
      "testo": false,
      "img": []
     },
@@ -1095,27 +1117,6 @@
      ]
     },
     {
-     "id": "fc214eabd03a926f",
-     "titolo": "Marvel’s Most Powerful Team in Doomsday Isn’t the One You Think, And It’s the Smallest",
-     "link": "https://comicbook.com/movies/feature/marvels-most-powerful-team-in-doomsday-isnt-the-one-you-think-and-its-the-smallest/",
-     "sommario": "Marvel has pulled together an impressive lineup of superheroes for Avengers: Doomsday. The Fantastic Four are joining the MCU officially, the X-Men are back, and a whole…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/movies/feature/marvels-most-powerful-team-in-doomsday-isnt-the-one-you-think-and-its-the-smallest/",
-       "id": "fc214eabd03a926f"
-      }
-     ],
-     "data": 1797092520,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/iron-man-mjolnir.jpg?w=1056",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
      "id": "98003ddce7a87f50",
      "titolo": "10 Marvel Cameos That Would Break The Internet In Avengers: Doomsday",
      "link": "https://www.slashfilm.com/2342419/marvel-cameos-break-internet-avengers-doomsday/",
@@ -1128,7 +1129,7 @@
       }
      ],
      "data": 1797091800,
-     "arg": 2,
+     "arg": 0,
      "testo": false,
      "img": [
       {
@@ -1264,16 +1265,11 @@
      ]
     },
     {
-     "id": "c4c05c0637f30975",
-     "titolo": "10 Best NBC TV Shows Of 2026, Ranked",
-     "link": "https://www.tvline.com/2344315/best-nbc-tv-shows-2026/",
-     "sommario": "NBC had a pretty strong 2026. Let's take a look back at the network's 10 greatest shows this year and rank them to find the best of the best.",
+     "id": "58f6ab887d5bbd7d",
+     "titolo": "15 Best Terminator Rip-Off Movies, Ranked",
+     "link": "https://www.joblo.com/best-terminator-rip-offs/",
+     "sommario": "Explore 15 movies inspired by The Terminator, from outrageous killer robot knockoffs to underrated sci-fi action classics The post 15 Best Terminator Rip-Off Movies,…",
      "fonti": [
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2344315/best-nbc-tv-shows-2026/",
-       "id": "c4c05c0637f30975"
-      },
       {
        "nome": "JoBlo",
        "link": "https://www.joblo.com/best-terminator-rip-offs/",
@@ -1288,10 +1284,6 @@
      "data": 1797076800,
      "testo": false,
      "img": [
-      {
-       "url": "https://www.tvline.com/img/gallery/10-best-nbc-tv-shows-of-2026-ranked/intro-1796700071.jpg",
-       "fonte": "TVLine"
-      },
       {
        "url": "https://www.joblo.com/wp-content/uploads/2021/07/jake-dee11.jpeg",
        "fonte": "JoBlo"
@@ -1431,51 +1423,13 @@
      "data": 1797035316,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "8f94a50dcb86d982",
-     "titolo": "Lady Gaga Films Her Witcher 4 Debut in Perfectly Creepy Behind-the-Scenes Video",
-     "link": "https://www.ign.com/articles/lady-gaga-films-her-witcher-4-debut-in-perfectly-creepy-behind-the-scenes-video",
-     "sommario": "CD Projekt Red officially cast Lady Gaga in The Witcher 4, and this creepy new behind-the-scenes video makes it look like she'll fit right in with its dark fantasy world.",
-     "fonti": [
-      {
-       "nome": "IGN",
-       "link": "https://www.ign.com/articles/lady-gaga-films-her-witcher-4-debut-in-perfectly-creepy-behind-the-scenes-video",
-       "id": "8f94a50dcb86d982"
-      }
-     ],
-     "data": 1797031229,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://assets-prd.ignimgs.com/2026/12/11/lady-gaga-in-the-witcher-4-1797030995147.png",
-       "fonte": "IGN"
-      }
-     ]
-    },
-    {
-     "id": "01622214d6f0c48d",
-     "titolo": "Surprising Movie Might Topple Hunger Games for No. 1 at Box Office Before Dunesday Arrives",
-     "link": "https://www.superherohype.com/movies/715470-surprising-movie-hunger-games-no-1-box-office-dunesday-arrives",
-     "sommario": "A new Jesus Christ movie may finally end The Hunger Games: Sunrise on the Reaping's box office reign this weekend",
-     "fonti": [
-      {
-       "nome": "SuperHeroHype",
-       "link": "https://www.superherohype.com/movies/715470-surprising-movie-hunger-games-no-1-box-office-dunesday-arrives",
-       "id": "01622214d6f0c48d"
-      }
-     ],
-     "data": 1797030127,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/The-Hunger-Games_-Sunrise-on-the-Reaping.jpg?w=1024",
-       "fonte": "SuperHeroHype"
-      }
-     ]
     }
    ],
    "argomenti": [
+    {
+     "nome": "Avengers Doomsday",
+     "quante": 4
+    },
     {
      "nome": "Quentin Tarantino",
      "quante": 3
@@ -1483,13 +1437,9 @@
     {
      "nome": "James Cameron",
      "quante": 3
-    },
-    {
-     "nome": "Avengers Doomsday",
-     "quante": 3
     }
    ],
-   "totale": 68
+   "totale": 66
   },
   {
    "slug": "serie-tv",
@@ -1513,27 +1463,6 @@
      "img": [
       {
        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/jess-hong-3-body-problem.jpg?w=1600&h=900&fit=crop",
-       "fonte": "Collider"
-      }
-     ]
-    },
-    {
-     "id": "aebb45c7b2e55dcd",
-     "titolo": "Netflix Officially Confirms Very Gritty New Series From ‘On My Block’ Creator",
-     "link": "https://collider.com/poser-netflix-release-date-january-2027/",
-     "sommario": "On My Block creator Lauren Iungerich returns to Netflix with a new teen series premiering this January. Get more details here.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/poser-netflix-release-date-january-2027/",
-       "id": "aebb45c7b2e55dcd"
-      }
-     ],
-     "data": 1797153612,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/daisy-jelley-poser.jpg?w=1600&h=900&fit=crop",
        "fonte": "Collider"
       }
      ]
@@ -1620,9 +1549,76 @@
        "fonte": "TVLine"
       }
      ]
+    },
+    {
+     "id": "9716d80555f53b70",
+     "titolo": "The cast of Widow's Bay on the great \"relief\" of the Apple TV show finding an audience, and their season 2 hopes",
+     "link": "https://www.gamesradar.com/entertainment/horror-shows/widows-bay-cast-on-the-great-relief-of-the-apple-tv-sensation-finding-an-audience-and-their-season-2-hopes/",
+     "sommario": "Year in Review 2026 | The cast of Widow's Bay look back on one of 2026's best shows, and tease what's to come",
+     "fonti": [
+      {
+       "nome": "GamesRadar",
+       "link": "https://www.gamesradar.com/entertainment/horror-shows/widows-bay-cast-on-the-great-relief-of-the-apple-tv-sensation-finding-an-audience-and-their-season-2-hopes/",
+       "id": "9716d80555f53b70"
+      }
+     ],
+     "data": 1797102000,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/cMcjJHW2eet4pPnhmKf374-1920-80.jpg",
+       "fonte": "GamesRadar"
+      },
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/nEdoocJb4J5xasZwrJgRLa-1920-80.jpg",
+       "fonte": "GamesRadar"
+      }
+     ]
     }
    ],
    "altre": [
+    {
+     "id": "a8da0a6ac5fda78b",
+     "titolo": "The BBC Sets a ‘Sherlock’ Reunion With a Very Twisted Christmas Tale",
+     "link": "https://collider.com/sherlock-reunion-mark-gatiss-martin-freeman-charles-dickens-adaptation-bbc/",
+     "sommario": "Sherlock's Martin Freeman and Mark Gatiss will join forces for a Christmas Charles Dickens adaptation. Read on for more.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/sherlock-reunion-mark-gatiss-martin-freeman-charles-dickens-adaptation-bbc/",
+       "id": "a8da0a6ac5fda78b"
+      }
+     ],
+     "data": 1797161412,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/sherlock-holmes-benedict-cumberbatch-dr-watson-martin-freeman-promotional-image-sherlock.jpg?w=1600&h=900&fit=crop",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
+     "id": "a30360325b2f54f6",
+     "titolo": "Netflix’s New Award-Winning Epic Is Breaking One of the Film Industry’s Unwritten Rules",
+     "link": "https://collider.com/la-bola-negra-directors-javier-calvo-javier-ambrossi-netflix-interview/",
+     "sommario": "Directing duo Los Javis exclusively share some of the biggest behind-the-scenes secrets of their acclaimed Netflix epic, La Bola Negra.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/la-bola-negra-directors-javier-calvo-javier-ambrossi-netflix-interview/",
+       "id": "a30360325b2f54f6"
+      }
+     ],
+     "data": 1797160212,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/guitarricadelafuente-standing-on-statue-in-la-bola-negra.jpg?w=1600&h=900&fit=crop",
+       "fonte": "Collider"
+      }
+     ]
+    },
     {
      "id": "70e760405093f6e6",
      "titolo": "'The Lincoln Lawyer' Creator's Hit Apple TV Legal Thriller Returns in 2027",
@@ -1662,27 +1658,6 @@
       {
        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/mitchell-phil-and-claire-in-modern-family.jpg?w=1600&h=900&fit=crop",
        "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
-     "id": "0af7045450f88396",
-     "titolo": "Paramount+'s Space Opera Epic 'Star Trek VI: The Undiscovered Country' Is a Masterclass in Ending a Franchise",
-     "link": "https://collider.com/star-trek-undiscovered-country-sci-fi-space-opera-ending-paramount-plus-december-2026/",
-     "sommario": "1991's Star Trek VI: The Undiscovered Country, now streaming on Paramount+, is a masterclass in ending a sci-fi franchise perfectly.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/star-trek-undiscovered-country-sci-fi-space-opera-ending-paramount-plus-december-2026/",
-       "id": "0af7045450f88396"
-      }
-     ],
-     "data": 1797136992,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2023/06/general-chang.jpg?w=1600&h=900&fit=crop",
-       "fonte": "Collider"
       }
      ]
     },
@@ -1750,6 +1725,32 @@
      ]
     },
     {
+     "id": "b3df5262b49eec4f",
+     "titolo": "This Canceled '90s Sci-Fi Series Paved The Way For Battlestar Galactica",
+     "link": "https://www.tvline.com/2332252/space-above-and-beyond-90s-sci-fi-series-paved-way-battlestar-galactica/",
+     "sommario": "One of the shows that helped keep the science fiction genre mainstream enough for the Battlestar Galactica reboot to succeed has sadly been forgotten by time.",
+     "fonti": [
+      {
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2332252/space-above-and-beyond-90s-sci-fi-series-paved-way-battlestar-galactica/",
+       "id": "b3df5262b49eec4f"
+      }
+     ],
+     "data": 1797120720,
+     "arg": 0,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.tvline.com/img/gallery/this-canceled-90s-sci-fi-series-paved-the-way-for-battlestar-galactica/l-intro-1795198171.jpg",
+       "fonte": "TVLine"
+      },
+      {
+       "url": "https://www.tvline.com/img/gallery/this-canceled-90s-sci-fi-series-paved-the-way-for-battlestar-galactica/intro-1795198171.jpg",
+       "fonte": "TVLine"
+      }
+     ]
+    },
+    {
      "id": "c71f733b29bcc281",
      "titolo": "‘Harry Potter’ Actor Dominic McLaughlin Says Daniel Radcliffe Told Him to “Be Nice to the Crew”",
      "link": "https://www.hollywoodreporter.com/tv/tv-news/daniel-radcliffe-advice-new-harry-potter-dominic-mclaughlin-1236775430/",
@@ -1768,56 +1769,6 @@
       {
        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2025/11/Daniel-Radcliffe-and-Dominic-McLaughlin-Split-Getty-H-2025.jpg?w=1296&h=730&crop=1",
        "fonte": "Hollywood Reporter"
-      }
-     ]
-    },
-    {
-     "id": "3a9ab51f4b10627e",
-     "titolo": "This Forgotten HBO Dark Comedy Miniseries Has A Seriously Twisted Premise",
-     "link": "https://www.tvline.com/2332062/the-baby-hbo-dark-comedy-miniseries-twisted-premise/",
-     "sommario": "In this 8-episode comedy-horror series, a mysterious baby boy literally drops from the sky -- one with a gruesome secret that his new caretaker must navigate.",
-     "fonti": [
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2332062/the-baby-hbo-dark-comedy-miniseries-twisted-premise/",
-       "id": "3a9ab51f4b10627e"
-      }
-     ],
-     "data": 1797106320,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.tvline.com/img/gallery/this-forgotten-hbo-dark-comedy-miniseries-has-a-seriously-twisted-premise/l-intro-1794931071.jpg",
-       "fonte": "TVLine"
-      },
-      {
-       "url": "https://www.tvline.com/img/gallery/this-forgotten-hbo-dark-comedy-miniseries-has-a-seriously-twisted-premise/intro-1794931071.jpg",
-       "fonte": "TVLine"
-      }
-     ]
-    },
-    {
-     "id": "9716d80555f53b70",
-     "titolo": "The cast of Widow's Bay on the great \"relief\" of the Apple TV show finding an audience, and their season 2 hopes",
-     "link": "https://www.gamesradar.com/entertainment/horror-shows/widows-bay-cast-on-the-great-relief-of-the-apple-tv-sensation-finding-an-audience-and-their-season-2-hopes/",
-     "sommario": "Year in Review 2026 | The cast of Widow's Bay look back on one of 2026's best shows, and tease what's to come",
-     "fonti": [
-      {
-       "nome": "GamesRadar",
-       "link": "https://www.gamesradar.com/entertainment/horror-shows/widows-bay-cast-on-the-great-relief-of-the-apple-tv-sensation-finding-an-audience-and-their-season-2-hopes/",
-       "id": "9716d80555f53b70"
-      }
-     ],
-     "data": 1797102000,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/cMcjJHW2eet4pPnhmKf374-1920-80.jpg",
-       "fonte": "GamesRadar"
-      },
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/nEdoocJb4J5xasZwrJgRLa-1920-80.jpg",
-       "fonte": "GamesRadar"
       }
      ]
     },
@@ -1844,6 +1795,111 @@
     }
    ],
    "resto": [
+    {
+     "id": "2c355148e90b65ee",
+     "titolo": "10 Clone Wars Episodes Better Than Most Star Wars Movies",
+     "link": "https://screenrant.com/clone-wars-episodes-better-than-star-wars-movies/",
+     "sommario": "The best episodes of The Clone Wars easily surpass the worst Star Wars movies, and these 10 installments could teach Disney and Lucasfilm a lesson.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/clone-wars-episodes-better-than-star-wars-movies/",
+       "id": "2c355148e90b65ee"
+      }
+     ],
+     "data": 1797163218,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-clone-wars_bb6wxw.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "2744d16bbe3bfb01",
+     "titolo": "Donnie Wahlberg Made Bridget Moynahan An Offer She Couldn't Refuse For Blue Bloods",
+     "link": "https://www.tvline.com/2340417/blue-bloods-donnie-wahlberg-bridget-moynahan-offer/",
+     "sommario": "Blue Bloods star Donnie Wahlberg kept the family together by offering a surprising deal to Bridget Moynahan to get her to join the hit police drama.",
+     "fonti": [
+      {
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2340417/blue-bloods-donnie-wahlberg-bridget-moynahan-offer/",
+       "id": "2744d16bbe3bfb01"
+      }
+     ],
+     "data": 1797162720,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.tvline.com/img/gallery/donnie-wahlberg-made-bridget-moynahan-an-offer-she-couldnt-refuse-to-get-her-on-blue-bloods/intro-1796679307.jpg",
+       "fonte": "TVLine"
+      }
+     ]
+    },
+    {
+     "id": "838ff04745a0cf3f",
+     "titolo": "Disney+'s 6-Season Cozy Mystery Series Is Perfect From Start to Finish",
+     "link": "https://collider.com/only-murders-in-the-building-cozy-mystery-perfect/",
+     "sommario": "If you love a cozy mystery, Only Murders in the Building is perfect for a long weekend on the couch.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/only-murders-in-the-building-cozy-mystery-perfect/",
+       "id": "838ff04745a0cf3f"
+      }
+     ],
+     "data": 1797162252,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/10/ren-e-zellweger-in-only-murders-in-the-building.jpg",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
+     "id": "f3aa56372cbe88aa",
+     "titolo": "5 Forgotten 1990s Cartoons That ’80s Kids Need to Rediscover Now, With a Combined 116 Episodes",
+     "link": "https://comicbook.com/tv-shows/list/5-forgotten-1990s-cartoons-that-80s-kids-need-to-rediscover-now-with-a-combined-116-episodes/",
+     "sommario": "Image Courtesy of ABC I’m not going to lie to everyone born in the ‘90s – being an ‘80s kid was amazing. The United States had come roaring out of the ’70s (by beginning…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/tv-shows/list/5-forgotten-1990s-cartoons-that-80s-kids-need-to-rediscover-now-with-a-combined-116-episodes/",
+       "id": "f3aa56372cbe88aa"
+      }
+     ],
+     "data": 1797160320,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/ReBoot-Season-One.jpg?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "9acb82d587957c28",
+     "titolo": "Why Lisa Robin Kelly's Laurie Forman Was Recast In That '70s Show",
+     "link": "https://www.tvline.com/2341114/why-lisa-robin-kelly-laurie-forman-recast-that-70s-show/",
+     "sommario": "That '70s Show star Lisa Robin Kelly only appeared as a main cast member for a few seasons. Here's why she was replaced later on in the show's run.",
+     "fonti": [
+      {
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2341114/why-lisa-robin-kelly-laurie-forman-recast-that-70s-show/",
+       "id": "9acb82d587957c28"
+      }
+     ],
+     "data": 1797160320,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.tvline.com/img/gallery/why-lisa-robin-kellys-laurie-forman-was-recast-in-that-70s-show/intro-1796782695.jpg",
+       "fonte": "TVLine"
+      }
+     ]
+    },
     {
      "id": "49f35051277c95e8",
      "titolo": "7 Sci-Fi Miniseries You Can Binge in One Sitting",
@@ -1950,23 +2006,44 @@
      ]
     },
     {
-     "id": "e921b9949214fa70",
-     "titolo": "8 Iconic TV Props That Sold For Big Money",
-     "link": "https://screenrant.com/tv-props-sold-big-money/",
-     "sommario": "TV has always had a backseat to films in terms of prestige, but these highly valuable TV props prove that audiences are just as passionate about TV.",
+     "id": "5deccaa73cfcfa53",
+     "titolo": "Quote Of The Day By William Shatner: 'I Saw The Blankness Of Space As...'",
+     "link": "https://www.tvline.com/2342524/quote-of-the-day-william-shatner-being-in-space/",
+     "sommario": "The actor known best as the original Captain Kirk gazed into the vastness of the cosmos in 2024, and his takeaway from the experience may astonish you.",
      "fonti": [
       {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/tv-props-sold-big-money/",
-       "id": "e921b9949214fa70"
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2342524/quote-of-the-day-william-shatner-being-in-space/",
+       "id": "5deccaa73cfcfa53"
       }
      ],
-     "data": 1797150617,
+     "data": 1797153900,
      "testo": false,
      "img": [
       {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/tony-soprano-and-carmela-in-the-sopranos.jpg",
-       "fonte": "ScreenRant"
+       "url": "https://www.tvline.com/img/gallery/quote-of-the-day-by-william-shatner-i-saw-the-blankness-of-space-as/intro-1796929137.jpg",
+       "fonte": "TVLine"
+      }
+     ]
+    },
+    {
+     "id": "1bd93d7d6d27bafe",
+     "titolo": "What To Watch Sunday: Chicago Med Vet's Hallmark Movie, New Gilded Age, And More",
+     "link": "https://www.tvline.com/2339231/what-to-watch-december-13-2026-tv-shows-movies-streaming/",
+     "sommario": "On TV this Sunday: Torrey DeVitto stars in Noelle Nomads, HBO airs a new Gilded Age, and The Price Is Right goes live during primetime.",
+     "fonti": [
+      {
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2339231/what-to-watch-december-13-2026-tv-shows-movies-streaming/",
+       "id": "1bd93d7d6d27bafe"
+      }
+     ],
+     "data": 1797148800,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.tvline.com/img/gallery/w2w-sunday-dec-12/intro-1796742457.jpg",
+       "fonte": "TVLine"
       }
      ]
     },
@@ -2009,27 +2086,6 @@
       {
        "url": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-12-at-9.39.34-PM.png",
        "fonte": "Deadline"
-      }
-     ]
-    },
-    {
-     "id": "a5870a9f4746bc9b",
-     "titolo": "21 Years Later, Tommy Lee Jones’ Netflix Western Thriller 'The Three Burials of Melquiades Estrada' Is Still a Masterpiece",
-     "link": "https://collider.com/tommy-lee-jones-western-three-burials-of-melquiades-estrada-streaming-netflix-december-2026/",
-     "sommario": "One of Oscar winner Tommy Lee Jones' rare directorial efforts, Western thriller The Three Burials of Melquiades Estrada, is charting on Netflix.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/tommy-lee-jones-western-three-burials-of-melquiades-estrada-streaming-netflix-december-2026/",
-       "id": "a5870a9f4746bc9b"
-      }
-     ],
-     "data": 1797139752,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/12/three-burials-tommy-lee-jones.jpg",
-       "fonte": "Collider"
       }
      ]
     },
@@ -2137,6 +2193,69 @@
      "img": []
     },
     {
+     "id": "850257b5c03cc2ec",
+     "titolo": "Kevin Smith's '90s Cult Classic Movie Got An Animated TV Spin-Off That Deserved More Love",
+     "link": "https://www.tvline.com/2332266/kevin-smith-90s-cult-classic-movie-animated-tv-spin-off-clerks/",
+     "sommario": "Kevin Smith's '90s movies are cult classics, with one even getting an animated show that, unfortunately, didn't get the attention it deserved.",
+     "fonti": [
+      {
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2332266/kevin-smith-90s-cult-classic-movie-animated-tv-spin-off-clerks/",
+       "id": "850257b5c03cc2ec"
+      }
+     ],
+     "data": 1797127920,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.tvline.com/img/gallery/kevin-smiths-90s-cult-classic-movie-got-an-animated-tv-spin-off-that-deserved-more-love/intro-1796747382.jpg",
+       "fonte": "TVLine"
+      }
+     ]
+    },
+    {
+     "id": "d92dd6cf2df50682",
+     "titolo": "10 Best British Sitcoms Of All Time, Ranked",
+     "link": "https://www.tvline.com/2339547/best-british-sitcoms-all-time-ranked/",
+     "sommario": "British television is renowned for its litany of memorable shows with wide crossover appeal, including some hilarious sitcoms that rival American productions.",
+     "fonti": [
+      {
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2339547/best-british-sitcoms-all-time-ranked/",
+       "id": "d92dd6cf2df50682"
+      }
+     ],
+     "data": 1797127320,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.tvline.com/img/gallery/10-best-british-sitcoms-of-all-time-ranked/intro-1796750411.jpg",
+       "fonte": "TVLine"
+      }
+     ]
+    },
+    {
+     "id": "4080e7d75d5ee204",
+     "titolo": "5 Failed TV Show Remakes That Deserve One More Chance",
+     "link": "https://www.tvline.com/2315040/failed-tv-show-remakes-deserve-one-more-chance/",
+     "sommario": "Not every remake is meant to be and these shows weren't able to revive their series back in the day - but they could possibly pull it off with a modern reboot.",
+     "fonti": [
+      {
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2315040/failed-tv-show-remakes-deserve-one-more-chance/",
+       "id": "4080e7d75d5ee204"
+      }
+     ],
+     "data": 1797126720,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.tvline.com/img/gallery/5-failed-tv-show-remakes-that-deserve-one-more-chance/intro-1793976927.jpg",
+       "fonte": "TVLine"
+      }
+     ]
+    },
+    {
      "id": "9d868e5fd18913d0",
      "titolo": "SNL 5 Thoughts Special Edition: Why Robert De Niro Has Me Nervous",
      "link": "https://bleedingcool.com/tv/snl-5-thoughts-special-edition-why-robert-de-niro-has-me-nervous/",
@@ -2233,28 +2352,6 @@
      "img": [
       {
        "url": "https://www.tvline.com/img/gallery/ncis-origins-actor-austin-stowell-starred-in-an-episode-of-a-rebooted-steven-spielberg-show/intro-1796747745.jpg",
-       "fonte": "TVLine"
-      }
-     ]
-    },
-    {
-     "id": "b3df5262b49eec4f",
-     "titolo": "This Canceled '90s Sci-Fi Series Paved The Way For Battlestar Galactica",
-     "link": "https://www.tvline.com/2332252/space-above-and-beyond-90s-sci-fi-series-paved-way-battlestar-galactica/",
-     "sommario": "One of the shows that helped keep the science fiction genre mainstream enough for the Battlestar Galactica reboot to succeed has sadly been forgotten by time.",
-     "fonti": [
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2332252/space-above-and-beyond-90s-sci-fi-series-paved-way-battlestar-galactica/",
-       "id": "b3df5262b49eec4f"
-      }
-     ],
-     "data": 1797120720,
-     "arg": 0,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.tvline.com/img/gallery/this-canceled-90s-sci-fi-series-paved-the-way-for-battlestar-galactica/intro-1795198171.jpg",
        "fonte": "TVLine"
       }
      ]
@@ -2556,48 +2653,6 @@
      ]
     },
     {
-     "id": "d4d8890dac4b540b",
-     "titolo": "The Twilight Zone's Rod Serling Had A Harsh Criticism Of TV As An Art Form",
-     "link": "https://www.tvline.com/2340047/the-twilight-zone-creator-rod-serling-criticism-tv-art-form/",
-     "sommario": "Rod Serling was no stranger to working in the world of television. Despite his legendary status in the medium, he had strong feelings on its status as art.",
-     "fonti": [
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2340047/the-twilight-zone-creator-rod-serling-criticism-tv-art-form/",
-       "id": "d4d8890dac4b540b"
-      }
-     ],
-     "data": 1797105120,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.tvline.com/img/gallery/the-twilight-zone-creator-rod-serling-had-a-harsh-criticism-of-television-as-an-art-form/intro-1796757574.jpg",
-       "fonte": "TVLine"
-      }
-     ]
-    },
-    {
-     "id": "031fc2c4f0d6d04d",
-     "titolo": "NCIS: Origins' Kyle Schmid Starred On A Forgotten Vampire Detective Series",
-     "link": "https://www.tvline.com/2339738/ncis-origins-kyle-schmid-star-vampire-detective-series/",
-     "sommario": "Before he was solving crimes on NCIS: Origins, Kyle Schmid starred in this little-known vampire series, which had a surprisingly large cult fanbase.",
-     "fonti": [
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2339738/ncis-origins-kyle-schmid-star-vampire-detective-series/",
-       "id": "031fc2c4f0d6d04d"
-      }
-     ],
-     "data": 1797103648,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.tvline.com/img/gallery/ncis-origins-kyle-schmid-starred-on-a-forgotten-vampire-detective-series/intro-1796750683.jpg",
-       "fonte": "TVLine"
-      }
-     ]
-    },
-    {
      "id": "40cd6ad73ae9447c",
      "titolo": "Where to Stream UFC 335: Oliveira vs. Lopes",
      "link": "https://www.hollywoodreporter.com/tv/tv-news/watch-ufc-335-live-stream-free-oliveira-vs-lopes-2026-1236775218/",
@@ -2612,70 +2667,6 @@
      "data": 1797103127,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "ca70fff62cb67f1a",
-     "titolo": "Steve Carell Nearly Starred On A Hit Fox Sitcom 5 Years Before The Office",
-     "link": "https://www.tvline.com/2331699/steve-carell-nearly-star-hit-fox-sitcom-titus-before-the-office/",
-     "sommario": "Michael Scott is arguably Steve Carell's most character, but he almost landed a role on a different fan-favorite sitcom several years before \"The Office.\"",
-     "fonti": [
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2331699/steve-carell-nearly-star-hit-fox-sitcom-titus-before-the-office/",
-       "id": "ca70fff62cb67f1a"
-      }
-     ],
-     "data": 1797102720,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.tvline.com/img/gallery/steve-carell-nearly-starred-on-a-hit-fox-sitcom-5-years-before-the-office/intro-1796076706.jpg",
-       "fonte": "TVLine"
-      }
-     ]
-    },
-    {
-     "id": "8f4f5711a11586a2",
-     "titolo": "Why Star Trek Creator Gene Roddenberry Avoided Violence In The Sci-Fi Series",
-     "link": "https://www.tvline.com/2339913/why-star-trek-creator-gene-roddenberry-avoided-violence-sci-fi-series/",
-     "sommario": "Avoiding violence was a major goal of Star Trek's Gene Roddenberry. The creator explained why it was important for his show to be different.",
-     "fonti": [
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2339913/why-star-trek-creator-gene-roddenberry-avoided-violence-sci-fi-series/",
-       "id": "8f4f5711a11586a2"
-      }
-     ],
-     "data": 1797101520,
-     "arg": 0,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.tvline.com/img/gallery/why-star-trek-creator-gene-roddenberry-avoided-violence-in-the-sci-fi-series/intro-1796420209.jpg",
-       "fonte": "TVLine"
-      }
-     ]
-    },
-    {
-     "id": "664cb7552930378d",
-     "titolo": "Michael Keaton Got His TV Start On One Of The Most Iconic Kids' Shows Ever Made",
-     "link": "https://www.tvline.com/2332234/michael-keaton-first-tv-job-mister-rogers-neighborhood/",
-     "sommario": "Before Hollywood came calling, Michael Keaton worked behind the scenes on an iconic children's show and eventually found himself making guest appearances.",
-     "fonti": [
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2332234/michael-keaton-first-tv-job-mister-rogers-neighborhood/",
-       "id": "664cb7552930378d"
-      }
-     ],
-     "data": 1797099120,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.tvline.com/img/gallery/michael-keatons-first-tv-job-was-on-one-of-the-most-iconic-kids-shows-ever-made/intro-1795649919.jpg",
-       "fonte": "TVLine"
-      }
-     ]
     },
     {
      "id": "af4166bf36af03b2",
@@ -2929,54 +2920,12 @@
        "fonte": "The Direct"
       }
      ]
-    },
-    {
-     "id": "8b550ec94d7a2333",
-     "titolo": "Meghan Markle Makes a Royal Wedding Callback With Her Latest Fashion Pick",
-     "link": "https://www.comingsoon.net/tv/news/2244284-meghan-markle-royal-wedding-fashion-callback",
-     "sommario": "Meghan Markle has revisited a familiar fashion connection during her latest public appearance. The Duchess of Sussex stepped out alongside Prince Harry, wearing a design…",
-     "fonti": [
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/tv/news/2244284-meghan-markle-royal-wedding-fashion-callback",
-       "id": "8b550ec94d7a2333"
-      }
-     ],
-     "data": 1797031491,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Deepesh-personal-1200-_-675-2026-12-12T045250.428.png?w=1024",
-       "fonte": "ComingSoon"
-      }
-     ]
-    },
-    {
-     "id": "93e18653c0e18062",
-     "titolo": "Today Show Intruder Who Called Craig Melvin a Racial Slur Now Facing Jail Time for Hate Crime",
-     "link": "https://www.comingsoon.net/tv/news/2244320-today-show-intruder-craig-melvin-hate-crime-jail-time",
-     "sommario": "Today Show intruder lands in jail for racial slur. The post Today Show Intruder Who Called Craig Melvin a Racial Slur Now Facing Jail Time for Hate Crime appeared first…",
-     "fonti": [
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/tv/news/2244320-today-show-intruder-craig-melvin-hate-crime-jail-time",
-       "id": "93e18653c0e18062"
-      }
-     ],
-     "data": 1797030350,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/cm.jpg?w=1024",
-       "fonte": "ComingSoon"
-      }
-     ]
     }
    ],
    "argomenti": [
     {
      "nome": "Sci Series",
-     "quante": 5
+     "quante": 4
     },
     {
      "nome": "Robert SNL",
@@ -3101,23 +3050,23 @@
    ],
    "altre": [
     {
-     "id": "330ba483039d2028",
-     "titolo": "10 Disturbing Far Side Comics We Can't Stop Thinking About",
-     "link": "https://www.cbr.com/most-disturbing-far-side-comics/",
-     "sommario": "The Far Side comics include a variety of comedic and artistic styles, some of which are disturbing, entertaining, and hard to stop thinking about.",
+     "id": "ecdb9796e7b89af6",
+     "titolo": "PrintWatch: Chainkata, D'Orc, Princess Murders, Creature Corps & More",
+     "link": "https://bleedingcool.com/comics/printwatch-chainkata-dorc-princess-murders-creature-corps-more/",
+     "sommario": "PrintWatch: Chainkata, D'Orc, Princess Murders, Creature Corps, Merciless and Untamed get multiple new printings",
      "fonti": [
       {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/most-disturbing-far-side-comics/",
-       "id": "330ba483039d2028"
+       "nome": "Bleeding Cool",
+       "link": "https://bleedingcool.com/comics/printwatch-chainkata-dorc-princess-murders-creature-corps-more/",
+       "id": "ecdb9796e7b89af6"
       }
      ],
-     "data": 1797159611,
+     "data": 1797163031,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/01/10-disturbing-far-side-comics-we-can-t-stop-thinking-about.jpg?w=1600&h=900&fit=crop",
-       "fonte": "CBR"
+       "url": "https://bleedingcool.com/wp-content/uploads/2026/12/1126IM8336-2000x1125.jpg",
+       "fonte": "Bleeding Cool"
       }
      ]
     },
@@ -3317,6 +3266,27 @@
    ],
    "resto": [
     {
+     "id": "330ba483039d2028",
+     "titolo": "10 Disturbing Far Side Comics We Can't Stop Thinking About",
+     "link": "https://www.cbr.com/most-disturbing-far-side-comics/",
+     "sommario": "The Far Side comics include a variety of comedic and artistic styles, some of which are disturbing, entertaining, and hard to stop thinking about.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/most-disturbing-far-side-comics/",
+       "id": "330ba483039d2028"
+      }
+     ],
+     "data": 1797159611,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/01/10-disturbing-far-side-comics-we-can-t-stop-thinking-about.jpg",
+       "fonte": "CBR"
+      }
+     ]
+    },
+    {
      "id": "eb48e7be12ef5721",
      "titolo": "38 Years Later, Calvin and Hobbes’ Funniest Running Joke About Bedtime Still Holds Up",
      "link": "https://www.polygon.com/calvin-hobbes-hamster-huey/",
@@ -3360,7 +3330,7 @@
     }
    ],
    "argomenti": [],
-   "totale": 17
+   "totale": 18
   },
   {
    "slug": "videogiochi",
@@ -3397,11 +3367,16 @@
      ]
     },
     {
-     "id": "f8938cd631a13e0b",
-     "titolo": "Witcher 4 Passes 1 Million Wishlists After Lady Gaga Reveal",
-     "link": "https://insider-gaming.com/witcher-4-million-wishlists-lady-gaga-reveal/",
-     "sommario": "The Witcher 4 has more than one million wishlists, CD Projekt Red revealed. The milestone was reached less than 24 hours after its Game Awards 2026 trailer debuted. The…",
+     "id": "a3a1122f087ff283",
+     "titolo": "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal",
+     "link": "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
+     "sommario": "The Witcher 4 has passed 1 million wishlists in less than 24 hours following the debut of its new trailer at The Game Awards. Read more",
      "fonti": [
+      {
+       "nome": "Eurogamer",
+       "link": "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
+       "id": "a3a1122f087ff283"
+      },
       {
        "nome": "Insider Gaming",
        "link": "https://insider-gaming.com/witcher-4-million-wishlists-lady-gaga-reveal/",
@@ -3417,8 +3392,8 @@
      "testo": true,
      "img": [
       {
-       "url": "https://insider-gaming.com/wp-content/uploads/2026/12/Lady-Gaga-Revealed-to-Be-in-The-Witcher-4-1.png",
-       "fonte": "Insider Gaming"
+       "url": "https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+       "fonte": "Eurogamer"
       },
       {
        "url": "https://cdn.mos.cms.futurecdn.net/pVC8CLGsxtD7u4ZFGLm2Tg-1920-80.jpg",
@@ -3531,6 +3506,27 @@
     }
    ],
    "altre": [
+    {
+     "id": "77c411ba2a96ca18",
+     "titolo": "Phasmophobia's final update of 2026 reworks 42 Edgefield Road and brings back Krampus",
+     "link": "https://www.eurogamer.net/phasmophobia-42-edgefield-road-rework-winters-jest-2026",
+     "sommario": "Phasmophobia 's final update of 2026 is out now, giving 42 Edgefield Road a makeover, overhauling how Player Characters look, and bringing Krampus back for the game's…",
+     "fonti": [
+      {
+       "nome": "Eurogamer",
+       "link": "https://www.eurogamer.net/phasmophobia-42-edgefield-road-rework-winters-jest-2026",
+       "id": "77c411ba2a96ca18"
+      }
+     ],
+     "data": 1797163240,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://assetsio.gnwcdn.com/download_INfCDDN.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+       "fonte": "Eurogamer"
+      }
+     ]
+    },
     {
      "id": "23dc2e48b8d74ed0",
      "titolo": "GTA 6 Players Obsessing Over GTA 7 Setting Teaser",
@@ -3732,43 +3728,46 @@
        "fonte": "Nintendo Life"
       }
      ]
-    },
-    {
-     "id": "8a8bf13143ef7124",
-     "titolo": "Talking Point: What Are You Playing This Weekend? (12th December)",
-     "link": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-12th-december",
-     "sommario": "Rapturous. Welcome folks, to another edition of Box Art Br The Weekend! Gosh, it's been a busy one, huh? The Game Awards happened, and Nintendo scooped up a few prizes ,…",
-     "fonti": [
-      {
-       "nome": "Nintendo Life",
-       "link": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-12th-december",
-       "id": "8a8bf13143ef7124"
-      },
-      {
-       "nome": "Push Square",
-       "link": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-662",
-       "id": "a1f297a6395f3ff8"
-      }
-     ],
-     "data": 1797033600,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://images.nintendolife.com/823504359de4a/1280x720.jpg",
-       "fonte": "Nintendo Life"
-      },
-      {
-       "url": "https://images.nintendolife.com/823504359de4a/small.jpg",
-       "fonte": "Nintendo Life"
-      },
-      {
-       "url": "https://images.pushsquare.com/5a059122d1fa2/small.jpg",
-       "fonte": "Push Square"
-      }
-     ]
     }
    ],
    "resto": [
+    {
+     "id": "9cac250d8cd8eefe",
+     "titolo": "Wordle History: Today's Answer & All Past Words",
+     "link": "https://screenrant.com/wordle-history/",
+     "sommario": "Wordle is a simple daily word game that has taken the internet by storm. With only 6 chances to get the right answer, players may need a little help.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/wordle-history/",
+       "id": "9cac250d8cd8eefe"
+      }
+     ],
+     "data": 1797163218,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2024/03/sr-wordle-every-featured-image.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "11060f74da3c30b4",
+     "titolo": "Virtus.pro PUBG Roster Speak About their Dominance, Meta Changes, and Overcoming RNG",
+     "link": "https://insider-gaming.com/virtus-pro-pubg-global-championship-2026/",
+     "sommario": "Insider Gaming speaks to the Virtus.pro PUBG roster about building to greatness, meta changes, and overcoming RNG to find consistency. The post Virtus.pro PUBG Roster…",
+     "fonti": [
+      {
+       "nome": "Insider Gaming",
+       "link": "https://insider-gaming.com/virtus-pro-pubg-global-championship-2026/",
+       "id": "11060f74da3c30b4"
+      }
+     ],
+     "data": 1797160438,
+     "testo": false,
+     "img": []
+    },
     {
      "id": "403e54c3a50db10e",
      "titolo": "Poll: Which Red Steel 2 Box Art Is The Best?",
@@ -3837,27 +3836,6 @@
      "data": 1797151769,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "e995f1b4d2dd1978",
-     "titolo": "New Dungeon Crawler Carl Adaptation Officially Releasing Summer 2027",
-     "link": "https://screenrant.com/dungeon-crawler-carl-unstoppable-rulebook-fully-voiced/",
-     "sommario": "Get ready for the Dungeon Crawler Carl RPG soundboard in 2027, voiced by Jeff Hays for immersive gaming experiences.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/dungeon-crawler-carl-unstoppable-rulebook-fully-voiced/",
-       "id": "e995f1b4d2dd1978"
-      }
-     ],
-     "data": 1797150617,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/cover-art-for-dungeon-crawler-carl-unstoppable-game.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
     },
     {
      "id": "8a80c3972ac94ea7",
@@ -4053,22 +4031,6 @@
        "fonte": "Engadget"
       }
      ]
-    },
-    {
-     "id": "c7fdf50a5c114527",
-     "titolo": "Tekken 8's Reina Is Coming To Fatal Fury: City of the Wolves",
-     "link": "https://bleedingcool.com/games/tekken-8s-reina-is-coming-to-fatal-fury-city-of-the-wolves/",
-     "sommario": "Fatal Fury: City of the Wolves is getting a new crossover character on December 17, as Reina from Tekken 8 makes an appearance.",
-     "fonti": [
-      {
-       "nome": "Bleeding Cool",
-       "link": "https://bleedingcool.com/games/tekken-8s-reina-is-coming-to-fatal-fury-city-of-the-wolves/",
-       "id": "c7fdf50a5c114527"
-      }
-     ],
-     "data": 1797118930,
-     "testo": false,
-     "img": []
     },
     {
      "id": "607295409676e9af",
@@ -4728,27 +4690,6 @@
      ]
     },
     {
-     "id": "30ae66f3feb75c1c",
-     "titolo": "One of the Best PS5 Exclusive Games of 2026 Announced for Xbox Series X",
-     "link": "https://comicbook.com/gaming/news/ps5-playstation-5-xbox-series-x-exclusive-games-announced-2026/",
-     "sommario": "One of the best PS5 exclusive games of 2026 has been announced for Xbox Series X, and it’s coming to the Xbox console in spring 2027. 2026 was not a milestone year for…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/gaming/news/ps5-playstation-5-xbox-series-x-exclusive-games-announced-2026/",
-       "id": "30ae66f3feb75c1c"
-      }
-     ],
-     "data": 1797092545,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2025/10/p-s-5.png?w=1056",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
      "id": "452b14dffaefe1ce",
      "titolo": "EXCLUSIVE: New Details on ‘VALORANT Extraction Shooter’ Revealed",
      "link": "https://insider-gaming.com/valorant-extraction-shooter-leaks-exclusive/",
@@ -4847,22 +4788,6 @@
        "fonte": "PC Gamer"
       }
      ]
-    },
-    {
-     "id": "93c97db56fbf14c2",
-     "titolo": "How to Catch the Candy Fish in GTA 6—Candy Cane Lure & Fishing Spot Locations",
-     "link": "https://insider-gaming.com/candy-fish-candy-cane-lure-gta-6/",
-     "sommario": "Here's a guide explaining how to find the Candy Cane Lure and catch the one of the rare Candy fishes in GTA 6. The post How to Catch the Candy Fish in GTA 6—Candy Cane…",
-     "fonti": [
-      {
-       "nome": "Insider Gaming",
-       "link": "https://insider-gaming.com/candy-fish-candy-cane-lure-gta-6/",
-       "id": "93c97db56fbf14c2"
-      }
-     ],
-     "data": 1797089991,
-     "testo": false,
-     "img": []
     },
     {
      "id": "5d430cf85ab17187",
@@ -5096,6 +5021,27 @@
      ]
     },
     {
+     "id": "8a8bf13143ef7124",
+     "titolo": "Talking Point: What Are You Playing This Weekend? (12th December)",
+     "link": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-12th-december",
+     "sommario": "Rapturous. Welcome folks, to another edition of Box Art Br The Weekend! Gosh, it's been a busy one, huh? The Game Awards happened, and Nintendo scooped up a few prizes ,…",
+     "fonti": [
+      {
+       "nome": "Nintendo Life",
+       "link": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-12th-december",
+       "id": "8a8bf13143ef7124"
+      }
+     ],
+     "data": 1797069600,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://images.nintendolife.com/823504359de4a/small.jpg",
+       "fonte": "Nintendo Life"
+      }
+     ]
+    },
+    {
      "id": "30465f5179cf9bac",
      "titolo": "What we've been playing - \"If there's not a big update coming to them after launch, that'll be a real bummer\"",
      "link": "https://www.eurogamer.net/what-weve-been-playing-big-update-after-launch",
@@ -5316,7 +5262,7 @@
     }
    ],
    "argomenti": [],
-   "totale": 91
+   "totale": 90
   },
   {
    "slug": "anime-manga",
@@ -5466,6 +5412,27 @@
    ],
    "altre": [
     {
+     "id": "26177ff6b9ff3e01",
+     "titolo": "Asato Asato's Yaebuki Kikan Novels Get Manga Adaptation",
+     "link": "https://www.animenewsnetwork.com/news/2026-12-13/asato-asato-yaebuki-kikan-novels-get-manga-adaptation/.244739",
+     "sommario": "Monaga Iwazu draws manga launching on December 25",
+     "fonti": [
+      {
+       "nome": "Anime News Network",
+       "link": "https://www.animenewsnetwork.com/news/2026-12-13/asato-asato-yaebuki-kikan-novels-get-manga-adaptation/.244739",
+       "id": "26177ff6b9ff3e01"
+      }
+     ],
+     "data": 1797160500,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI5/cms/news.10/244739/senmanjo.webp",
+       "fonte": "Anime News Network"
+      }
+     ]
+    },
+    {
      "id": "3c1234bf42992ef1",
      "titolo": "A Girl & Her Guard Dog Manga Resumes on January 13",
      "link": "https://www.animenewsnetwork.com/news/2026-12-13/a-girl-and-her-guard-dog-manga-resumes-on-january-13/.244736",
@@ -5482,27 +5449,6 @@
      "img": [
       {
        "url": "https://www.animenewsnetwork.com/thumbnails/crop600x315gL0/cms/news.10/244736/guard.jpg",
-       "fonte": "Anime News Network"
-      }
-     ]
-    },
-    {
-     "id": "9764eeab3c1604d5",
-     "titolo": "Avocado House Imprint Licenses Caring for a Corpse, Laplace's Movement, 2 More Novels",
-     "link": "https://www.animenewsnetwork.com/news/2026-12-12/avocado-house-imprint-licenses-caring-for-a-corpse-laplace-movement-2-more-novels/.244727",
-     "sommario": "Also announced: Love unto Sickness , Tenancy Requirement: Befriend What Resides Next Door",
-     "fonti": [
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-12/avocado-house-imprint-licenses-caring-for-a-corpse-laplace-movement-2-more-novels/.244727",
-       "id": "9764eeab3c1604d5"
-      }
-     ],
-     "data": 1797131065,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.animenewsnetwork.com/thumbnails/crop600x315gDE/cms/news.10/244727/9798855422719-higashino-laplace-s-movement-novel-hb.jpg",
        "fonte": "Anime News Network"
       }
      ]
@@ -5703,6 +5649,22 @@
      ]
     },
     {
+     "id": "9764eeab3c1604d5",
+     "titolo": "Avocado House Imprint Licenses Caring for a Corpse, Laplace's Movement, 2 More Novels",
+     "link": "https://www.animenewsnetwork.com/news/2026-12-12/avocado-house-imprint-licenses-caring-for-a-corpse-laplace-movement-2-more-novels/.244727",
+     "sommario": "Also announced: Love unto Sickness , Tenancy Requirement: Befriend What Resides Next Door",
+     "fonti": [
+      {
+       "nome": "Anime News Network",
+       "link": "https://www.animenewsnetwork.com/news/2026-12-12/avocado-house-imprint-licenses-caring-for-a-corpse-laplace-movement-2-more-novels/.244727",
+       "id": "9764eeab3c1604d5"
+      }
+     ],
+     "data": 1797131065,
+     "testo": false,
+     "img": []
+    },
+    {
      "id": "88be9717d0598a4b",
      "titolo": "The Apothecary Diaries Fans Can’t Watch the Most Crucial Anime Scene",
      "link": "https://comicbook.com/anime/news/the-apothecary-diaries-fans-cant-watch-the-most-crucial-anime-scene/",
@@ -5851,7 +5813,7 @@
     }
    ],
    "argomenti": [],
-   "totale": 23
+   "totale": 24
   },
   {
    "slug": "tecnologia",
@@ -6215,6 +6177,69 @@
    ],
    "resto": [
     {
+     "id": "ac973f7f9b22022d",
+     "titolo": "Intrepid developer releases version of Microsoft Word 1.0 running entirely on a GPU shader",
+     "link": "https://www.tomshardware.com/software/microsoft-office/intrepid-developer-releases-version-of-microsoft-word-1-0-running-entirely-on-a-gpu-shader-late-1980s-word-processor-for-windows-runs-in-any-webgpu-capable-browser",
+     "sommario": "An intrepid developer has released a version of Microsoft Word for Windows 1.0 that runs 'entirely inside WebGPU WGSL shaders.'",
+     "fonti": [
+      {
+       "nome": "Tom's Hardware",
+       "link": "https://www.tomshardware.com/software/microsoft-office/intrepid-developer-releases-version-of-microsoft-word-1-0-running-entirely-on-a-gpu-shader-late-1980s-word-processor-for-windows-runs-in-any-webgpu-capable-browser",
+       "id": "ac973f7f9b22022d"
+      }
+     ],
+     "data": 1797161700,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/boAhtyaRsjQxBiZL39tFmC-1920-80.jpg",
+       "fonte": "Tom's Hardware"
+      }
+     ]
+    },
+    {
+     "id": "719d57edb44b3d20",
+     "titolo": "AI hacking agents burn hours playing Tetris, Pong, and Frogger traps during AWS cyberattacks, giving defenders time to respond",
+     "link": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent",
+     "sommario": "The games delayed the AI agents by over 45 minutes and reduced their success rate by 21%.",
+     "fonti": [
+      {
+       "nome": "Tom's Hardware",
+       "link": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent",
+       "id": "719d57edb44b3d20"
+      }
+     ],
+     "data": 1797159900,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/xEwmcU9kNrBqfmwgVYpbMW-1920-80.png",
+       "fonte": "Tom's Hardware"
+      }
+     ]
+    },
+    {
+     "id": "ef8e2d7c5a184034",
+     "titolo": "When is buying a smartwatch with a data plan worth the extra cost?",
+     "link": "https://www.engadget.com/2335235/when-is-cellular-smartwatch-worth-it/",
+     "sommario": "Before you add another monthly bill, see what a smartwatch can do on its own and which activities might make a data plan worth the extra money.",
+     "fonti": [
+      {
+       "nome": "Engadget",
+       "link": "https://www.engadget.com/2335235/when-is-cellular-smartwatch-worth-it/",
+       "id": "ef8e2d7c5a184034"
+      }
+     ],
+     "data": 1797125400,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.engadget.com/img/gallery/when-is-buying-a-smartwatch-with-a-data-plan-worth-the-extra-cost/intro-1796324237.jpg",
+       "fonte": "Engadget"
+      }
+     ]
+    },
+    {
      "id": "a2cf5cd070467220",
      "titolo": "The biggest issues with using OLED TVs as PC monitors",
      "link": "https://www.engadget.com/2338756/biggest-issues-using-oled-tvs-as-pc-monitors/",
@@ -6567,27 +6592,6 @@
      "img": [
       {
        "url": "https://www.engadget.com/img/gallery/how-to-stop-apple-maps-from-using-so-much-storage/intro-1796663401.jpg",
-       "fonte": "Engadget"
-      }
-     ]
-    },
-    {
-     "id": "15dec3cf5354a5f1",
-     "titolo": "3 smart home speaker alternatives if Amazon isn't your cup of tea",
-     "link": "https://www.engadget.com/2338042/amazon-smart-home-speaker-alternatives/",
-     "sommario": "Amazon's Echo devices are smart home staples, but they're far from your only options.",
-     "fonti": [
-      {
-       "nome": "Engadget",
-       "link": "https://www.engadget.com/2338042/amazon-smart-home-speaker-alternatives/",
-       "id": "15dec3cf5354a5f1"
-      }
-     ],
-     "data": 1797104700,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.engadget.com/img/gallery/3-smart-home-speaker-alternatives-if-amazon-isnt-your-cup-of-tea/intro-1796661903.jpg",
        "fonte": "Engadget"
       }
      ]
@@ -7032,31 +7036,10 @@
        "fonte": "Ars Technica"
       }
      ]
-    },
-    {
-     "id": "1c8aad50fffc5ec1",
-     "titolo": "Google’s SynthID Detector is checking for C2PA metadata now",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-     "sommario": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.…",
-     "fonti": [
-      {
-       "nome": "The Verge",
-       "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-       "id": "1c8aad50fffc5ec1"
-      }
-     ],
-     "data": 1797030785,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=0,0,100,100",
-       "fonte": "The Verge"
-      }
-     ]
     }
    ],
    "argomenti": [],
-   "totale": 55
+   "totale": 56
   },
   {
    "slug": "giochi-da-tavolo",
@@ -7243,12 +7226,12 @@
   },
   {
    "nome": "SuperHeroHype",
-   "voci": 2,
+   "voci": 1,
    "errore": null
   },
   {
    "nome": "ComingSoon",
-   "voci": 6,
+   "voci": 4,
    "errore": null
   },
   {
@@ -7283,7 +7266,7 @@
   },
   {
    "nome": "IGN",
-   "voci": 13,
+   "voci": 12,
    "errore": null
   },
   {
@@ -7303,7 +7286,7 @@
   },
   {
    "nome": "Eurogamer",
-   "voci": 6,
+   "voci": 8,
    "errore": null
   },
   {
@@ -7328,7 +7311,7 @@
   },
   {
    "nome": "Push Square",
-   "voci": 9,
+   "voci": 8,
    "errore": null
   },
   {
@@ -7338,7 +7321,7 @@
   },
   {
    "nome": "Anime News Network",
-   "voci": 10,
+   "voci": 11,
    "errore": null
   },
   {
@@ -7348,7 +7331,7 @@
   },
   {
    "nome": "The Verge",
-   "voci": 10,
+   "voci": 9,
    "errore": null
   },
   {
@@ -7363,7 +7346,7 @@
   },
   {
    "nome": "Tom's Hardware",
-   "voci": 17,
+   "voci": 19,
    "errore": null
   },
   {
