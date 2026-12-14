@@ -1,37 +1,56 @@
 {
- "aggiornato": 1797280998,
+ "aggiornato": 1797282080,
  "sezioni": [
   {
    "slug": "film",
    "nome": "Film",
    "top": [
     {
-     "id": "786e8dcf3e7b9d7c",
-     "titolo": "New Spider-Man Trailer Has Daredevil Fans Hoping for a Live-Action MCU Team-Up Movie",
-     "link": "https://www.comingsoon.net/movies/news/2244974-charlie-cox-daredevil-bigger-spider-man-role-marvel-fans-demand-movie",
-     "sommario": "Marvel fans are once again hoping to see Spider-Man and Daredevil join forces in the Marvel Cinematic Universe (MCU). A new trailer has renewed fan demands for Marvel…",
+     "id": "8d8cdfec93916dd1",
+     "titolo": "‘How to Train Your Dragon 2’ Moves Up 2027 Release Date, Emma Stone Rom-Com ‘The Catch’ Removed From Universal’s Schedule",
+     "link": "https://variety.com/2026/film/box-office/how-to-train-your-dragon-2-new-release-date-emma-stone-the-catch-removed-1236974229/",
+     "sommario": "Universal’s “How to Train Your Dragon 2” will land in theaters a few weeks earlier than expected. The live-action sequel was set for June 11, 2027 and will now premiere…",
      "fonti": [
       {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/movies/news/2244974-charlie-cox-daredevil-bigger-spider-man-role-marvel-fans-demand-movie",
-       "id": "786e8dcf3e7b9d7c"
+       "nome": "Variety",
+       "link": "https://variety.com/2026/film/box-office/how-to-train-your-dragon-2-new-release-date-emma-stone-the-catch-removed-1236974229/",
+       "id": "8d8cdfec93916dd1"
       },
       {
-       "nome": "SuperHeroHype",
-       "link": "https://www.superherohype.com/movies/715945-charlie-cox-daredevil-bigger-spider-man-role-marvel-fans-demand-movie",
-       "id": "135c56adea6c7231"
+       "nome": "Hollywood Reporter",
+       "link": "https://www.hollywoodreporter.com/movies/movie-news/emma-stone-the-catch-universal-removed-train-your-dragon-2-1236776260/",
+       "id": "73c0346734417cad"
+      },
+      {
+       "nome": "TheWrap",
+       "link": "https://www.thewrap.com/creative-content/movies/how-to-train-your-dragon-2-may-release-date/",
+       "id": "b7fb0d906938213f"
+      },
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/how-to-train-your-dragon-2-release-date-change/",
+       "id": "fbd1e587197a5988"
+      },
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/how-to-train-your-dragon-2-release-date-2027-early/",
+       "id": "5aea67c591f42988"
       }
      ],
-     "data": 1797280576,
+     "data": 1797279099,
      "testo": true,
      "img": [
       {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/9_e7e14a.jpg?resize=1200,630",
-       "fonte": "ComingSoon"
+       "url": "https://variety.com/wp-content/uploads/2025/12/MCDHOTO_DW025.jpg?w=1000&h=563&crop=1",
+       "fonte": "Variety"
       },
       {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/9_747120.jpg?w=1024",
-       "fonte": "SuperHeroHype"
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/06/hiccup-touching-toothless-on-the-nose-in-how-to-train-your-dragon.jpg",
+       "fonte": "CBR"
+      },
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/toothless-staring-to-the-side-in-how-to-train-your-dragon-2.jpg",
+       "fonte": "ScreenRant"
       }
      ]
     },
@@ -114,6 +133,7 @@
       }
      ],
      "data": 1797267903,
+     "arg": 3,
      "testo": true,
      "img": [
       {
@@ -250,6 +270,57 @@
    ],
    "altre": [
     {
+     "id": "094c27e7942db34c",
+     "titolo": "Warner Bros. Unveils First Look at Anya Taylor-Joy in Spinoff of 72-Year-Old Fantasy Classic",
+     "link": "https://www.cbr.com/anya-taylor-joy-seren-lord-of-the-rings-hunt-for-gollum-trailer/",
+     "sommario": "The first look at Anya Taylor-Joy as the lef Seren in The Lord of the Rings: The Rings of Power has been released.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/anya-taylor-joy-seren-lord-of-the-rings-hunt-for-gollum-trailer/",
+       "id": "094c27e7942db34c"
+      }
+     ],
+     "data": 1797281762,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/04/anya-taylor-joy.jpg?w=1600&h=900&fit=crop",
+       "fonte": "CBR"
+      }
+     ]
+    },
+    {
+     "id": "786e8dcf3e7b9d7c",
+     "titolo": "New Spider-Man Trailer Has Daredevil Fans Hoping for a Live-Action MCU Team-Up Movie",
+     "link": "https://www.comingsoon.net/movies/news/2244974-charlie-cox-daredevil-bigger-spider-man-role-marvel-fans-demand-movie",
+     "sommario": "Marvel fans are once again hoping to see Spider-Man and Daredevil join forces in the Marvel Cinematic Universe (MCU). A new trailer has renewed fan demands for Marvel…",
+     "fonti": [
+      {
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/movies/news/2244974-charlie-cox-daredevil-bigger-spider-man-role-marvel-fans-demand-movie",
+       "id": "786e8dcf3e7b9d7c"
+      },
+      {
+       "nome": "SuperHeroHype",
+       "link": "https://www.superherohype.com/movies/715945-charlie-cox-daredevil-bigger-spider-man-role-marvel-fans-demand-movie",
+       "id": "135c56adea6c7231"
+      }
+     ],
+     "data": 1797280576,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/9_e7e14a.jpg?resize=1200,630",
+       "fonte": "ComingSoon"
+      },
+      {
+       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/9_747120.jpg?w=1024",
+       "fonte": "SuperHeroHype"
+      }
+     ]
+    },
+    {
      "id": "e413d4ef5701875f",
      "titolo": "‘Star Wars: Starfighter’ New Image Revealed, Shawn Levy Stresses No Homework Required",
      "link": "https://www.starwarsnewsnet.com/2026/12/star-wars-starfighter-new-image-revealed-shawn-levy-stresses-no-homework-required.html",
@@ -283,50 +354,6 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/secret-wars-doom.jpg?resize=2000,1125",
        "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "8d8cdfec93916dd1",
-     "titolo": "‘How to Train Your Dragon 2’ Moves Up 2027 Release Date, Emma Stone Rom-Com ‘The Catch’ Removed From Universal’s Schedule",
-     "link": "https://variety.com/2026/film/box-office/how-to-train-your-dragon-2-new-release-date-emma-stone-the-catch-removed-1236974229/",
-     "sommario": "Universal’s “How to Train Your Dragon 2” will land in theaters a few weeks earlier than expected. The live-action sequel was set for June 11, 2027 and will now premiere…",
-     "fonti": [
-      {
-       "nome": "Variety",
-       "link": "https://variety.com/2026/film/box-office/how-to-train-your-dragon-2-new-release-date-emma-stone-the-catch-removed-1236974229/",
-       "id": "8d8cdfec93916dd1"
-      },
-      {
-       "nome": "TheWrap",
-       "link": "https://www.thewrap.com/creative-content/movies/how-to-train-your-dragon-2-may-release-date/",
-       "id": "b7fb0d906938213f"
-      },
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/how-to-train-your-dragon-2-release-date-change/",
-       "id": "fbd1e587197a5988"
-      },
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/how-to-train-your-dragon-2-release-date-2027-early/",
-       "id": "5aea67c591f42988"
-      }
-     ],
-     "data": 1797279099,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://variety.com/wp-content/uploads/2025/12/MCDHOTO_DW025.jpg?w=1000&h=563&crop=1",
-       "fonte": "Variety"
-      },
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/06/hiccup-touching-toothless-on-the-nose-in-how-to-train-your-dragon.jpg",
-       "fonte": "CBR"
-      },
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/toothless-staring-to-the-side-in-how-to-train-your-dragon-2.jpg",
-       "fonte": "ScreenRant"
       }
      ]
     },
@@ -444,28 +471,6 @@
      ]
     },
     {
-     "id": "08c9562615f33d05",
-     "titolo": "New Avengers Star Confirms What the Thunderbolts Bring to Doomsday Over the OG Marvel Heroes [EXLCUSIVE]",
-     "link": "https://comicbook.com/movies/news/new-avengers-star-confirms-what-the-thunderbolts-bring-to-doomsday-over-the-og-marvel-heroes-exlcusive/",
-     "sommario": "Avengers: Doomsday star Wyatt Russell says it’s okay if you call the New Avengers the “Thunderbolts,” because he still does it too. The asterisk-filled marketing of last…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/movies/news/new-avengers-star-confirms-what-the-thunderbolts-bring-to-doomsday-over-the-og-marvel-heroes-exlcusive/",
-       "id": "08c9562615f33d05"
-      }
-     ],
-     "data": 1797274136,
-     "arg": 0,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/thunderbolts-star.jpg?resize=2000,1125",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
      "id": "b8a3ad9a354c9f86",
      "titolo": "Fantastic 4 Rumor Reveals When Sue Storm Is Returning to MCU After Avengers: Secret Wars",
      "link": "https://www.superherohype.com/news/715679-fantastic-4-rumor-sue-storm-returning-mcu-avengers-secret-wars",
@@ -483,7 +488,7 @@
       }
      ],
      "data": 1797237060,
-     "arg": 3,
+     "arg": 2,
      "testo": true,
      "img": [
       {
@@ -532,6 +537,70 @@
     }
    ],
    "resto": [
+    {
+     "id": "7167a867583444c8",
+     "titolo": "8 Masterpiece Movies That Make The Godfather Feel Small",
+     "link": "https://www.cbr.com/best-movies-that-make-the-godfather-feel-small-list/",
+     "sommario": "The Godfather might be the defining gangster epic of its time, but some of cinema's greatest stories have it beat in just how epic they are.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/best-movies-that-make-the-godfather-feel-small-list/",
+       "id": "7167a867583444c8"
+      }
+     ],
+     "data": 1797282012,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/01/the-godfather-marlon-brando.jpg",
+       "fonte": "CBR"
+      }
+     ]
+    },
+    {
+     "id": "661a136238a37f30",
+     "titolo": "First Look at New Aragorn for The Lord of the Rings Movies Revealed, And It’s Perfect",
+     "link": "https://comicbook.com/movies/news/first-look-at-new-aragorn-for-the-lord-of-the-rings-movies-revealed-and-its-perfect/",
+     "sommario": "Warner Bros. Pictures The Lord of the Rings: The Hunt for Gollum will take us back to Middle-earth for an integral story set between the events of Peter Jackson’s The…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/movies/news/first-look-at-new-aragorn-for-the-lord-of-the-rings-movies-revealed-and-its-perfect/",
+       "id": "661a136238a37f30"
+      }
+     ],
+     "data": 1797281561,
+     "arg": 3,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/The-Lord-of-the-Rings-The-Hunt-for-Gollum-Aragorn-First-Look-Jamie-Dornan_2.jpg?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "7a5f218da22214be",
+     "titolo": "Oscars Shortlist Predictions: ‘The Odyssey’ and ‘La Bola Negra’ Poised to Lead as Taylor Swift and Saoirse Ronan Vie for Spots",
+     "link": "https://variety.com/2026/film/awards/oscars-shortlist-predictions-2027-odyssey-la-bola-negra-1236974028/",
+     "sommario": "Studios and awards strategists are about to get the season’s first progress report. On Tuesday, Dec. 15, the Academy unveils its shortlists in 12 categories, offering…",
+     "fonti": [
+      {
+       "nome": "Variety",
+       "link": "https://variety.com/2026/film/awards/oscars-shortlist-predictions-2027-odyssey-la-bola-negra-1236974028/",
+       "id": "7a5f218da22214be"
+      }
+     ],
+     "data": 1797280990,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://variety.com/wp-content/uploads/2026/12/Oscars-shortlist.jpg",
+       "fonte": "Variety"
+      }
+     ]
+    },
     {
      "id": "3265501443083cf6",
      "titolo": "Pirates of the Caribbean Director Reviving Beloved Val Kilmer Movie for Paramount",
@@ -813,6 +882,22 @@
      ]
     },
     {
+     "id": "0fc7058abcdd9d09",
+     "titolo": "Best Star Wars Movies Ranked: Top Films From the Galaxy",
+     "link": "https://www.starwarsnewsnet.com/2026/12/best-star-wars-movies-ranked-top-films-from-the-galaxy.html",
+     "sommario": "Few film franchises have changed popular culture as much as Star Wars. Since the original movie arrived in 1977, the The post Best Star Wars Movies Ranked: Top Films…",
+     "fonti": [
+      {
+       "nome": "Star Wars News Net",
+       "link": "https://www.starwarsnewsnet.com/2026/12/best-star-wars-movies-ranked-top-films-from-the-galaxy.html",
+       "id": "0fc7058abcdd9d09"
+      }
+     ],
+     "data": 1797278285,
+     "testo": false,
+     "img": []
+    },
+    {
      "id": "225618eed41d9071",
      "titolo": "Chris Evans And Mckenna Grace's Emotional Drama Is One Of Netflix's Biggest Streaming Hits",
      "link": "https://www.slashfilm.com/2345763/chris-evans-mckenna-grace-drama-gifted-streaming-netflix/",
@@ -855,27 +940,6 @@
      ]
     },
     {
-     "id": "735ef67dcf3a3761",
-     "titolo": "Transformers & G.I. Joe's Futures Officially Sealed With New Paramount Deal",
-     "link": "https://www.cbr.com/transformers-gi-joe-paramount-deal/",
-     "sommario": "Big things are happening with Transformers and G.I. Joe.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/transformers-gi-joe-paramount-deal/",
-       "id": "735ef67dcf3a3761"
-      }
-     ],
-     "data": 1797277624,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/07/optimus-prime-readies-his-cannon-in-transformers-rise-of-the-beasts.jpg",
-       "fonte": "CBR"
-      }
-     ]
-    },
-    {
      "id": "6a91423e8acc73c7",
      "titolo": "After Top Gun, Glen Powell Starred In Another Fighter Pilot Movie With A Fired Marvel Actor",
      "link": "https://www.slashfilm.com/2337949/top-gun-glen-powell-fighter-pilot-movie-marvel-actor-jonathan-majors-devotion/",
@@ -909,7 +973,6 @@
       }
      ],
      "data": 1797277391,
-     "arg": 2,
      "testo": false,
      "img": [
       {
@@ -968,6 +1031,7 @@
       }
      ],
      "data": 1797276618,
+     "arg": 3,
      "testo": false,
      "img": [
       {
@@ -998,28 +1062,6 @@
      ]
     },
     {
-     "id": "4f48ff0eff9e1691",
-     "titolo": "Sydney Sweeney’s R-Rated Thriller Hits Major Filming Milestone Ahead Of 2027 Release",
-     "link": "https://screenrant.com/the-housemaids-secret-production-update-sydney-sweeney/",
-     "sommario": "Sydney Sweeney's upcoming R-rated thriller hits a major filming milestone ahead of its confirmed 2027 release.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/the-housemaids-secret-production-update-sydney-sweeney/",
-       "id": "4f48ff0eff9e1691"
-      }
-     ],
-     "data": 1797276585,
-     "arg": 2,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/sydney-sweeney-scared-in-the-housemaid.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
      "id": "cb2d0588121e4f86",
      "titolo": "Sydney Sweeney’s New Photos Put an NSFW Twist on Bridal Fashion",
      "link": "https://www.comingsoon.net/movies/news/2244741-sydney-sweeney-new-nsfw-bridal-photos",
@@ -1032,7 +1074,6 @@
       }
      ],
      "data": 1797276188,
-     "arg": 2,
      "testo": false,
      "img": [
       {
@@ -1175,6 +1216,28 @@
      ]
     },
     {
+     "id": "08c9562615f33d05",
+     "titolo": "New Avengers Star Confirms What the Thunderbolts Bring to Doomsday Over the OG Marvel Heroes [EXLCUSIVE]",
+     "link": "https://comicbook.com/movies/news/new-avengers-star-confirms-what-the-thunderbolts-bring-to-doomsday-over-the-og-marvel-heroes-exlcusive/",
+     "sommario": "Avengers: Doomsday star Wyatt Russell says it’s okay if you call the New Avengers the “Thunderbolts,” because he still does it too. The asterisk-filled marketing of last…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/movies/news/new-avengers-star-confirms-what-the-thunderbolts-bring-to-doomsday-over-the-og-marvel-heroes-exlcusive/",
+       "id": "08c9562615f33d05"
+      }
+     ],
+     "data": 1797274136,
+     "arg": 0,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/thunderbolts-star.jpg?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
      "id": "74c55a366d665514",
      "titolo": "MCU X-Men Audition Details Explain Why Magneto Isn’t In the Film Yet",
      "link": "https://comicbook.com/movies/news/mcu-x-men-audition-read-details-explain-why-magneto-isnt-in-the-film-yet/",
@@ -1192,27 +1255,6 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/04/Magneto-Marvel-Comics.png?w=1056",
        "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "c88c48e605e4042d",
-     "titolo": "Kiernan Shipka, Brittany O’Grady, Owen Thiele, Chloe Troast & More Wrap On Horror Comedy ‘You’ve Changed’ From Director Parker Seaman",
-     "link": "https://deadline.com/2026/12/kiernan-shipka-brittany-ogrady-owen-thiele-youve-changed-1237249754/",
-     "sommario": "EXCLUSIVE: Parker Seaman has wrapped on the New Zealand shoot for You’ve Changed, a new horror comedy starring Kiernan Shipka (Industry), Brittany O’Grady (Little…",
-     "fonti": [
-      {
-       "nome": "Deadline",
-       "link": "https://deadline.com/2026/12/kiernan-shipka-brittany-ogrady-owen-thiele-youve-changed-1237249754/",
-       "id": "c88c48e605e4042d"
-      }
-     ],
-     "data": 1797273423,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://deadline.com/wp-content/uploads/2026/12/Kiernan-Shipka-Brittany-OGrady-Owen-Thiele-Markella-Kavenagh-Chloe-Troast-Louise-Jiang-and-Parker-Seaman.jpg",
-       "fonte": "Deadline"
       }
      ]
     },
@@ -1324,7 +1366,7 @@
       }
      ],
      "data": 1797272207,
-     "arg": 3,
+     "arg": 2,
      "testo": false,
      "img": [
       {
@@ -1375,22 +1417,6 @@
        "fonte": "SuperHeroHype"
       }
      ]
-    },
-    {
-     "id": "4a6e281782f44deb",
-     "titolo": "Universal Hires Warner Bros. Vet Chelsey Summey as SVP of Global Communications",
-     "link": "https://www.thewrap.com/creative-content/movies/universal-hires-chelsey-summey/",
-     "sommario": "The exec previously served as Warner's comms chief under Michael De Luca and Pam Abdy The post Universal Hires Warner Bros. Vet Chelsey Summey as SVP of Global…",
-     "fonti": [
-      {
-       "nome": "TheWrap",
-       "link": "https://www.thewrap.com/creative-content/movies/universal-hires-chelsey-summey/",
-       "id": "4a6e281782f44deb"
-      }
-     ],
-     "data": 1797271200,
-     "testo": false,
-     "img": []
     },
     {
      "id": "dcc6ca284a0e16e0",
@@ -1935,7 +1961,7 @@
       }
      ],
      "data": 1797252647,
-     "arg": 3,
+     "arg": 2,
      "testo": false,
      "img": [
       {
@@ -2354,50 +2380,20 @@
      "quante": 4
     },
     {
-     "nome": "Sydney Sweeney",
+     "nome": "Secret Wars",
      "quante": 3
     },
     {
-     "nome": "Secret Wars",
+     "nome": "Lord Rings",
      "quante": 3
     }
    ],
-   "totale": 103
+   "totale": 104
   },
   {
    "slug": "serie-tv",
    "nome": "Serie TV",
    "top": [
-    {
-     "id": "69b7807ebda1c2dc",
-     "titolo": "High Potential S03 Guest Star Lineup: Judy Greer, Esai Morales & More",
-     "link": "https://bleedingcool.com/tv/high-potential-s03-guest-star-lineup-judy-greer-esai-morales-more/",
-     "sommario": "ABC's Kaitlin Olson-starring High Potential Season 3 guest star lineup includes Judy Greer, Joshua Malina, Esai Morales, and many more.",
-     "fonti": [
-      {
-       "nome": "Bleeding Cool",
-       "link": "https://bleedingcool.com/tv/high-potential-s03-guest-star-lineup-judy-greer-esai-morales-more/",
-       "id": "69b7807ebda1c2dc"
-      },
-      {
-       "nome": "Variety",
-       "link": "https://variety.com/2026/tv/news/high-potential-judy-greer-duff-goldman-esai-morales-1236974108/",
-       "id": "b50240d94044c1d6"
-      }
-     ],
-     "data": 1797278400,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://bleedingcool.com/wp-content/uploads/2026/12/HPI-S3-KA-4000x2250-v3-1-PO1-1-2000x1125.jpg",
-       "fonte": "Bleeding Cool"
-      },
-      {
-       "url": "https://variety.com/wp-content/uploads/2026/12/MixCollage-14-Dec-2026-01-35-PM-6315.jpg",
-       "fonte": "Variety"
-      }
-     ]
-    },
     {
      "id": "0e8d011788e4b1f4",
      "titolo": "The Walking Dead: Dead City Canceled by AMC, Negan Will Return in One of Several New Spin-Off Projects",
@@ -2413,11 +2409,6 @@
        "nome": "Collider",
        "link": "https://collider.com/the-walking-dead-negan-solo-spinoff-jeffrey-dean-morgan-western/",
        "id": "d4087dc05eba15bb"
-      },
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/the-walking-dead-dead-city-canceled-negan-spinoff/",
-       "id": "28b77cfc6fa4d33f"
       },
       {
        "nome": "TVLine",
@@ -2447,12 +2438,12 @@
        "fonte": "Collider"
       },
       {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/08/negan-the-walking-dead-dead-city.jpg",
-       "fonte": "CBR"
-      },
-      {
        "url": "https://www.tvline.com/img/gallery/amc-officially-cancels-the-walking-dead-dead-city-after-3-seasons/intro-1797271850.jpg",
        "fonte": "TVLine"
+      },
+      {
+       "url": "https://variety.com/wp-content/uploads/2026/12/TWDDC_302_RC_03515-RT.jpg",
+       "fonte": "Variety"
       }
      ]
     },
@@ -2586,9 +2577,90 @@
        "fonte": "GamesRadar"
       }
      ]
+    },
+    {
+     "id": "78da9df4826709d9",
+     "titolo": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
+     "link": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
+     "sommario": "The 1970s action series was a global sensation, rocketing the actor to mega-stardom.",
+     "fonti": [
+      {
+       "nome": "Ars Technica",
+       "link": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
+       "id": "78da9df4826709d9"
+      },
+      {
+       "nome": "JoBlo",
+       "link": "https://www.joblo.com/lee-majors-six-million-dollar-man-fall-guy-dead/",
+       "id": "82cf821914356ee0"
+      },
+      {
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2345128/lee-majors-first-tv-role-western-series-gunsmoke-explained/",
+       "id": "9810aac2bf58ad41"
+      }
+     ],
+     "data": 1797171658,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/majors9-1152x648-1797279441.jpg",
+       "fonte": "Ars Technica"
+      },
+      {
+       "url": "https://www.joblo.com/wp-content/uploads/2024/05/Lee-majors-the-fall-guy-1024x538.jpg",
+       "fonte": "JoBlo"
+      },
+      {
+       "url": "https://www.tvline.com/img/gallery/lee-majors-first-tv-role-was-in-one-of-the-greatest-western-series-of-all-time/intro-1797263421.jpg",
+       "fonte": "TVLine"
+      }
+     ]
     }
    ],
    "altre": [
+    {
+     "id": "d9e70e914a5df4be",
+     "titolo": "Scott Bakula's Enterprise Sequel Is Ready to Pay Off Star Trek's Canceled Romulan War Story",
+     "link": "https://www.cbr.com/scott-bakula-star-trek-enterprise-sequel-pay-off-canceled-romulan-war-story/",
+     "sommario": "A proposed sequel to Star Trek: Enterprise from Michael Sussman could finally pay off on a war story teased 60 years ago in The Original Series.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/scott-bakula-star-trek-enterprise-sequel-pay-off-canceled-romulan-war-story/",
+       "id": "d9e70e914a5df4be"
+      }
+     ],
+     "data": 1797282012,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/scott-bakula-as-captain-jonathan-archer-aboard-the-bridge-in-star-trek-enterprise.jpg?w=1600&h=900&fit=crop",
+       "fonte": "CBR"
+      }
+     ]
+    },
+    {
+     "id": "ee1216f414f44a7b",
+     "titolo": "Alex Kurtzman Leaving CBS Studios After 15 Years & 8 ‘Star Trek’ Series As He Eyes Next Chapter",
+     "link": "https://deadline.com/2026/12/alex-kurtzman-leaving-cbs-studios-star-trek-whats-next-1237248890/",
+     "sommario": "Alex Kurtzman will be leaving CBS Studios when his most recent nine-figure overall deal with the studio concludes at the end of the year. This ends a collaboration that…",
+     "fonti": [
+      {
+       "nome": "Deadline",
+       "link": "https://deadline.com/2026/12/alex-kurtzman-leaving-cbs-studios-star-trek-whats-next-1237248890/",
+       "id": "ee1216f414f44a7b"
+      }
+     ],
+     "data": 1797282000,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://deadline.com/wp-content/uploads/2026/12/Alex-Kurtzman.jpg?w=1024",
+       "fonte": "Deadline"
+      }
+     ]
+    },
     {
      "id": "a7144dafd8aa480e",
      "titolo": "HBO’s Rumored Harry Potter Spinoff Series Clarified By Showrunner Ahead Of Premiere",
@@ -2612,48 +2684,32 @@
      ]
     },
     {
-     "id": "c42daf885d973a9d",
-     "titolo": "All 25 Episodes Of Disney+'s Anakin Skywalker Series Deliver Peak Visual Storytelling",
-     "link": "https://screenrant.com/star-wars-clone-wars-2003-visual-storytelling/",
-     "sommario": "Star Wars has always been beautiful, but the franchise's visual storytelling peaked in 2003 thanks to this 25-episode masterpiece on Disney+.",
+     "id": "69b7807ebda1c2dc",
+     "titolo": "High Potential S03 Guest Star Lineup: Judy Greer, Esai Morales & More",
+     "link": "https://bleedingcool.com/tv/high-potential-s03-guest-star-lineup-judy-greer-esai-morales-more/",
+     "sommario": "ABC's Kaitlin Olson-starring High Potential Season 3 guest star lineup includes Judy Greer, Joshua Malina, Esai Morales, and many more.",
      "fonti": [
       {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/star-wars-clone-wars-2003-visual-storytelling/",
-       "id": "c42daf885d973a9d"
-      }
-     ],
-     "data": 1797276618,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/obi-wan-kenobi_t7rwoq.jpg?w=1600&h=900&fit=crop",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
-     "id": "265ba639382eb681",
-     "titolo": "Slow Horses Star Saskia Reeves Believes One Key Ingredient Makes The Show A Success",
-     "link": "https://www.tvline.com/2342821/slow-horses-star-saskia-reeves-ingredient-show-success/",
-     "sommario": "Saskia Reeves, who plays Catherine Standish in Apple TV's acclaimed spy thriller-meets-black-comedy, explains what she believes sets the show apart.",
-     "fonti": [
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2342821/slow-horses-star-saskia-reeves-ingredient-show-success/",
-       "id": "265ba639382eb681"
-      }
-     ],
-     "data": 1797275520,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.tvline.com/img/gallery/slow-horses-star-saskia-reeves-believes-one-key-ingredient-makes-the-show-a-success/l-intro-1796937649.jpg",
-       "fonte": "TVLine"
+       "nome": "Bleeding Cool",
+       "link": "https://bleedingcool.com/tv/high-potential-s03-guest-star-lineup-judy-greer-esai-morales-more/",
+       "id": "69b7807ebda1c2dc"
       },
       {
-       "url": "https://www.tvline.com/img/gallery/slow-horses-star-saskia-reeves-believes-one-key-ingredient-makes-the-show-a-success/intro-1796937649.jpg",
-       "fonte": "TVLine"
+       "nome": "Variety",
+       "link": "https://variety.com/2026/tv/news/high-potential-judy-greer-duff-goldman-esai-morales-1236974108/",
+       "id": "b50240d94044c1d6"
+      }
+     ],
+     "data": 1797278400,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://bleedingcool.com/wp-content/uploads/2026/12/HPI-S3-KA-4000x2250-v3-1-PO1-1-2000x1125.jpg",
+       "fonte": "Bleeding Cool"
+      },
+      {
+       "url": "https://variety.com/wp-content/uploads/2026/12/MixCollage-14-Dec-2026-01-35-PM-6315.jpg",
+       "fonte": "Variety"
       }
      ]
     },
@@ -2723,31 +2779,6 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/07/Harry-Potter-in-The-Deathly-Hallows.jpg?resize=2000,1125",
        "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "73550d829520f04c",
-     "titolo": "Tim Allen Wants This Legendary Marvel Actor To Guest Star On Shifting Gears",
-     "link": "https://www.tvline.com/2342397/tim-allen-wants-marvel-guest-star-shifting-gears-robert-downey-jr/",
-     "sommario": "Shifting Gears may already feature a minor Marvel actor, but star Tim Allen wants an even bigger star from the superhero franchise to appear on the show.",
-     "fonti": [
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2342397/tim-allen-wants-marvel-guest-star-shifting-gears-robert-downey-jr/",
-       "id": "73550d829520f04c"
-      }
-     ],
-     "data": 1797264720,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.tvline.com/img/gallery/tim-allen-wants-this-legendary-marvel-actor-to-guest-star-on-shifting-gears/l-intro-1796924944.jpg",
-       "fonte": "TVLine"
-      },
-      {
-       "url": "https://www.tvline.com/img/gallery/tim-allen-wants-this-legendary-marvel-actor-to-guest-star-on-shifting-gears/intro-1796924944.jpg",
-       "fonte": "TVLine"
       }
      ]
     },
@@ -2833,6 +2864,133 @@
     }
    ],
    "resto": [
+    {
+     "id": "15de02fb8ba0b1f0",
+     "titolo": "31 Years Later, South Park’s New Era Changes Kenny Forever",
+     "link": "https://screenrant.com/south-park-season-29-finale-kenny-new-era/",
+     "sommario": "A season-long absence and a supernatural twist turn an old gag into an unsolved mystery as South Park season 29 makes its oldest story new again.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/south-park-season-29-finale-kenny-new-era/",
+       "id": "15de02fb8ba0b1f0"
+      }
+     ],
+     "data": 1797282018,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/sergeant-yates-and-kenny-in-south-park.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "a49feed24c140510",
+     "titolo": "Meg Cabot’s ‘Kissing Cowboys’ Series Adaptation In Works At Hulu With Erin & Sara Foster Producing",
+     "link": "https://deadline.com/2026/12/kissing-cowboys-ya-series-adaptation-hulu-erin-sara-foster-1237249673/",
+     "sommario": "EXCLUSIVE: Nobody Wants This creator/executive producer Erin Foster and executive producer Sara Foster are expanding their romantic comedy brand into the YA arena with…",
+     "fonti": [
+      {
+       "nome": "Deadline",
+       "link": "https://deadline.com/2026/12/kissing-cowboys-ya-series-adaptation-hulu-erin-sara-foster-1237249673/",
+       "id": "a49feed24c140510"
+      }
+     ],
+     "data": 1797282000,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://deadline.com/wp-content/uploads/2026/12/Kissing-Cowboys-k.jpg",
+       "fonte": "Deadline"
+      }
+     ]
+    },
+    {
+     "id": "c4d2f9caaae4a566",
+     "titolo": "Tammy Golihew Exits as Amazon MGM Studios’ Head of Corporate and Series Communications",
+     "link": "https://variety.com/2026/biz/news/tammy-golihew-amazon-mgm-studios-communications-exit-1236954394/",
+     "sommario": "Tammy Golihew has exited her role as head of global content and communications for Amazon MGM Studios. Golihew has been on medical leave for the past few months and her…",
+     "fonti": [
+      {
+       "nome": "Variety",
+       "link": "https://variety.com/2026/biz/news/tammy-golihew-amazon-mgm-studios-communications-exit-1236954394/",
+       "id": "c4d2f9caaae4a566"
+      }
+     ],
+     "data": 1797281865,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://variety.com/wp-content/uploads/2018/02/tammy-golihew-amazon-studios.jpg",
+       "fonte": "Variety"
+      }
+     ]
+    },
+    {
+     "id": "349418c35a0f4cf0",
+     "titolo": "‘Jerk’: Jason Bateman Allegedly Bullied, Threw Garbage at Little House on the Prairie Co-Star",
+     "link": "https://www.comingsoon.net/tv/news/2244944-patrick-labyorteaux-jason-bateman-childhood-bullying",
+     "sommario": "Patrick Labyorteaux has accused Jason Bateman of bullying him when they were both child actors The post ‘Jerk’: Jason Bateman Allegedly Bullied, Threw Garbage at Little…",
+     "fonti": [
+      {
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/tv/news/2244944-patrick-labyorteaux-jason-bateman-childhood-bullying",
+       "id": "349418c35a0f4cf0"
+      }
+     ],
+     "data": 1797281168,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Jason-Bateman.jpg?w=1024",
+       "fonte": "ComingSoon"
+      }
+     ]
+    },
+    {
+     "id": "2abbf5a7a2e3616b",
+     "titolo": "Ted: The Animated Series – Why Ted Switched Formats",
+     "link": "https://www.cbr.com/video/ted-the-animated-series-why-ted-switched-formats/",
+     "sommario": "Ted: The Animated Series creators explain how production costs and an uncertain live-action future helped inspire Ted's animated return. Paul Corrigan and Brad Walsh sit…",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/video/ted-the-animated-series-why-ted-switched-formats/",
+       "id": "2abbf5a7a2e3616b"
+      }
+     ],
+     "data": 1797281111,
+     "arg": 0,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/paul-corrigan-and-brad-walsh.png",
+       "fonte": "CBR"
+      }
+     ]
+    },
+    {
+     "id": "44221d1a8bf03dac",
+     "titolo": "5 Best Lee Majors TV Shows, Ranked",
+     "link": "https://www.tvline.com/2345840/lee-majors-best-tv-shows-ranked/",
+     "sommario": "Lee Majors made a career out of playing men who could get out of just about any scrape. Let's look back at the late actor's five best TV shows.",
+     "fonti": [
+      {
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2345840/lee-majors-best-tv-shows-ranked/",
+       "id": "44221d1a8bf03dac"
+      }
+     ],
+     "data": 1797280413,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.tvline.com/img/gallery/5-best-lee-majors-tv-shows-ranked/intro-1797280101.jpg",
+       "fonte": "TVLine"
+      }
+     ]
+    },
     {
      "id": "66fa59ca5a59e0f5",
      "titolo": "‘Ghosts’ Star Danielle Pinnock Brings Viral Mrs. Claus Series to YouTube",
@@ -2930,28 +3088,6 @@
      "img": []
     },
     {
-     "id": "025c6387c9ea6fa1",
-     "titolo": "Ted: The Animated Series – Kyle Mooney on Ted's Son",
-     "link": "https://www.cbr.com/video/ted-the-animated-series-kyle-mooney-on-ted-s-son/",
-     "sommario": "Ted: The Animated Series brings back a familiar face from Ted 2! Kyle Mooney and Liz Richman introduce fans to Apollo and Ruth as Seth MacFarlane's comedy franchise…",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/video/ted-the-animated-series-kyle-mooney-on-ted-s-son/",
-       "id": "025c6387c9ea6fa1"
-      }
-     ],
-     "data": 1797277512,
-     "arg": 0,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/kyle-mooney-and-liz-richman.png",
-       "fonte": "CBR"
-      }
-     ]
-    },
-    {
      "id": "729ff8f457e9d561",
      "titolo": "RIP Lee Majors: How a Classic TV Superhero Gave Hope to a Little Boy With ‘Bionic’ Legs",
      "link": "https://www.ign.com/articles/rip-lee-majors-how-a-classic-tv-superhero-gave-hope-to-a-little-boy-with-bionic-legs",
@@ -2969,6 +3105,27 @@
       {
        "url": "https://assets-prd.ignimgs.com/2026/12/14/t6mdm-lee-majors-1280-1797277217548.jpg",
        "fonte": "IGN"
+      }
+     ]
+    },
+    {
+     "id": "c42daf885d973a9d",
+     "titolo": "All 25 Episodes Of Disney+'s Anakin Skywalker Series Deliver Peak Visual Storytelling",
+     "link": "https://screenrant.com/star-wars-clone-wars-2003-visual-storytelling/",
+     "sommario": "Star Wars has always been beautiful, but the franchise's visual storytelling peaked in 2003 thanks to this 25-episode masterpiece on Disney+.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/star-wars-clone-wars-2003-visual-storytelling/",
+       "id": "c42daf885d973a9d"
+      }
+     ],
+     "data": 1797276618,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/obi-wan-kenobi_t7rwoq.jpg",
+       "fonte": "ScreenRant"
       }
      ]
     },
@@ -3015,6 +3172,27 @@
      ]
     },
     {
+     "id": "265ba639382eb681",
+     "titolo": "Slow Horses Star Saskia Reeves Believes One Key Ingredient Makes The Show A Success",
+     "link": "https://www.tvline.com/2342821/slow-horses-star-saskia-reeves-ingredient-show-success/",
+     "sommario": "Saskia Reeves, who plays Catherine Standish in Apple TV's acclaimed spy thriller-meets-black-comedy, explains what she believes sets the show apart.",
+     "fonti": [
+      {
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2342821/slow-horses-star-saskia-reeves-ingredient-show-success/",
+       "id": "265ba639382eb681"
+      }
+     ],
+     "data": 1797275520,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.tvline.com/img/gallery/slow-horses-star-saskia-reeves-believes-one-key-ingredient-makes-the-show-a-success/intro-1796937649.jpg",
+       "fonte": "TVLine"
+      }
+     ]
+    },
+    {
      "id": "92a8be8c893a88dd",
      "titolo": "Forget ‘The Body,’ Netflix’s New 8-Part Thriller Puts a Mind-Bending Spin on Revenge",
      "link": "https://collider.com/poser-netflix-thriller-cast-plot-the-body-comparison/",
@@ -3034,43 +3212,6 @@
        "fonte": "Collider"
       }
      ]
-    },
-    {
-     "id": "e490b64a0bbab2f4",
-     "titolo": "CBS’ ‘Beyond the Gates’ Scores Best-Ever Ratings, Narrowly Edges Out ‘General Hospital’ for the First Time (EXCLUSIVE)",
-     "link": "https://variety.com/2026/tv/news/beyond-the-gates-best-ever-ratings-beats-general-hospital-1236972742/",
-     "sommario": "CBS’ new soap opera “Beyond the Gates” is enjoying some gate-busting viewership. The sudser landed its best-ever numbers the week of Nov. 30 to Dec. 4, averaging 1.864…",
-     "fonti": [
-      {
-       "nome": "Variety",
-       "link": "https://variety.com/2026/tv/news/beyond-the-gates-best-ever-ratings-beats-general-hospital-1236972742/",
-       "id": "e490b64a0bbab2f4"
-      }
-     ],
-     "data": 1797273038,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://variety.com/wp-content/uploads/2026/12/BTGS_424_SG_0001b.jpg",
-       "fonte": "Variety"
-      }
-     ]
-    },
-    {
-     "id": "f162988190a2f0aa",
-     "titolo": "Tom Brady Details “Emotional” Experience of Filming ‘The Team: Michigan Football’ Doc and Why He Chose to Include the “Tough Moments”",
-     "link": "https://www.hollywoodreporter.com/tv/tv-features/tom-brady-interview-the-team-michigan-football-documentary-1236776066/",
-     "sommario": "\"I think we just tried to recreate the feeling of being there — of being in that locker room and on that field in some of the biggest moments in college football history…",
-     "fonti": [
-      {
-       "nome": "Hollywood Reporter",
-       "link": "https://www.hollywoodreporter.com/tv/tv-features/tom-brady-interview-the-team-michigan-football-documentary-1236776066/",
-       "id": "f162988190a2f0aa"
-      }
-     ],
-     "data": 1797272492,
-     "testo": false,
-     "img": []
     },
     {
      "id": "e38c1a4289e8e168",
@@ -3094,16 +3235,11 @@
      ]
     },
     {
-     "id": "c54e8028b3977e28",
+     "id": "22dc200d812f3a83",
      "titolo": "Why Daredevil MCU Fans Won’t Hate Born Again’s Finale as Much as Netflix Show’s Ending",
-     "link": "https://www.comingsoon.net/tv/news/2244765-daredevil-born-again-finale-netflix-ending-difference",
-     "sommario": "MCU’s Daredevil: Born Again is set to conclude with its third and final season next year The post Why Daredevil MCU Fans Won’t Hate Born Again’s Finale as Much as…",
+     "link": "https://www.superherohype.com/tv/715749-daredevil-born-again-finale-netflix-ending-difference",
+     "sommario": "MCU’s Daredevil: Born Again is set to conclude with its third and final season next year",
      "fonti": [
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/tv/news/2244765-daredevil-born-again-finale-netflix-ending-difference",
-       "id": "c54e8028b3977e28"
-      },
       {
        "nome": "SuperHeroHype",
        "link": "https://www.superherohype.com/tv/715749-daredevil-born-again-finale-netflix-ending-difference",
@@ -3113,10 +3249,6 @@
      "data": 1797271543,
      "testo": false,
      "img": [
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Daredevil-Born-Again.jpg?w=1024",
-       "fonte": "ComingSoon"
-      },
       {
        "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Daredevil-Born-Again.jpg?w=1024",
        "fonte": "SuperHeroHype"
@@ -3321,6 +3453,27 @@
      "img": [
       {
        "url": "https://www.tvline.com/img/gallery/liberty-prime-fallout-season-3s-giant-combat-robot-explained/intro-1797266347.jpg",
+       "fonte": "TVLine"
+      }
+     ]
+    },
+    {
+     "id": "73550d829520f04c",
+     "titolo": "Tim Allen Wants This Legendary Marvel Actor To Guest Star On Shifting Gears",
+     "link": "https://www.tvline.com/2342397/tim-allen-wants-marvel-guest-star-shifting-gears-robert-downey-jr/",
+     "sommario": "Shifting Gears may already feature a minor Marvel actor, but star Tim Allen wants an even bigger star from the superhero franchise to appear on the show.",
+     "fonti": [
+      {
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2342397/tim-allen-wants-marvel-guest-star-shifting-gears-robert-downey-jr/",
+       "id": "73550d829520f04c"
+      }
+     ],
+     "data": 1797264720,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.tvline.com/img/gallery/tim-allen-wants-this-legendary-marvel-actor-to-guest-star-on-shifting-gears/intro-1796924944.jpg",
        "fonte": "TVLine"
       }
      ]
@@ -3557,27 +3710,6 @@
      ]
     },
     {
-     "id": "dd6a747c181104dd",
-     "titolo": "The Gilded Age Delivers Agnes And Ada's Most Explosive Fight Yet: 'The Moment Is Dire,' Cynthia Nixon Says",
-     "link": "https://www.tvline.com/2344583/the-gilded-age-season-4-episode-7-recap-ada-agnes-fight-explained/",
-     "sommario": "This week's Gilded Age ends with a shocking face-off between Agnes and Ada. Cynthia Nixon and showrunner Sonja Warfield take TVLine inside the dramatic moment.",
-     "fonti": [
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2344583/the-gilded-age-season-4-episode-7-recap-ada-agnes-fight-explained/",
-       "id": "dd6a747c181104dd"
-      }
-     ],
-     "data": 1797217200,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.tvline.com/img/gallery/the-gilded-age-serves-up-ada-and-agnes-most-explosive-showdown-yet-the-moment-is-dire-says-cynthia-nixon/intro-1797191646.jpg",
-       "fonte": "TVLine"
-      }
-     ]
-    },
-    {
      "id": "510029bffbfac911",
      "titolo": "Disney Channel Just Hit a Milestone It Hasn't Seen in 29 Years, and Not a Good One",
      "link": "https://thedirect.com/article/disney-channel-years",
@@ -3716,36 +3848,6 @@
      "data": 1797179432,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "82cf821914356ee0",
-     "titolo": "Lee Majors, Iconic Star of The Six Million Dollar Man and The Fall Guy, Dies at 87",
-     "link": "https://www.joblo.com/lee-majors-six-million-dollar-man-fall-guy-dead/",
-     "sommario": "Lee Majors, the legendary television star who became a pop culture icon with The Six Million Dollar Man, The Fall Guy and The Big Valley, has reportedly died at 87. The…",
-     "fonti": [
-      {
-       "nome": "JoBlo",
-       "link": "https://www.joblo.com/lee-majors-six-million-dollar-man-fall-guy-dead/",
-       "id": "82cf821914356ee0"
-      },
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2345128/lee-majors-first-tv-role-western-series-gunsmoke-explained/",
-       "id": "9810aac2bf58ad41"
-      }
-     ],
-     "data": 1797171658,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.joblo.com/wp-content/uploads/2024/05/Lee-majors-the-fall-guy-1024x538.jpg",
-       "fonte": "JoBlo"
-      },
-      {
-       "url": "https://www.tvline.com/img/gallery/lee-majors-first-tv-role-was-in-one-of-the-greatest-western-series-of-all-time/intro-1797263421.jpg",
-       "fonte": "TVLine"
-      }
-     ]
     }
    ],
    "argomenti": [
@@ -3762,7 +3864,7 @@
      "quante": 3
     }
    ],
-   "totale": 59
+   "totale": 63
   },
   {
    "slug": "fumetti",
@@ -4108,6 +4210,27 @@
    ],
    "resto": [
     {
+     "id": "4eb32fedad9b5ee9",
+     "titolo": "76 Years Ago, Peanuts Introduced Snoopy In A Comic That Changed Everything",
+     "link": "https://www.cbr.com/peanuts-first-snoopy-comic-changed-everything/",
+     "sommario": "No beagle has had a more impactful debut than Snoopy in Peanuts.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/peanuts-first-snoopy-comic-changed-everything/",
+       "id": "4eb32fedad9b5ee9"
+      }
+     ],
+     "data": 1797282012,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/09/charlie-brown-hugs-snoopy-in-front-of-a-classic-peanuts-strip-1.jpg",
+       "fonte": "CBR"
+      }
+     ]
+    },
+    {
      "id": "6234851e2af84b76",
      "titolo": "1 Year After Peacemaker Season 2, DC Comics Announces The Return Of A Fan-Favorite Antihero",
      "link": "https://screenrant.com/dc-vigilante-return-after-peacemaker-nightwing/",
@@ -4304,7 +4427,7 @@
     }
    ],
    "argomenti": [],
-   "totale": 25
+   "totale": 26
   },
   {
    "slug": "videogiochi",
@@ -4338,6 +4461,7 @@
       }
      ],
      "data": 1797259384,
+     "arg": 5,
      "testo": true,
      "img": [
       {
@@ -4374,11 +4498,6 @@
        "nome": "ComicBook",
        "link": "https://comicbook.com/gaming/news/divinity-developer-larian-studios-announces-gameplay-reveal-event-2027/",
        "id": "82ceee80b1bdb791"
-      },
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/divinity-gameplay-reveal-pax-east-bigger-bg3/",
-       "id": "92b94b63c115efd1"
       },
       {
        "nome": "VGC",
@@ -4423,12 +4542,12 @@
        "fonte": "ComicBook"
       },
       {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/divinity-screenshot.jpeg",
-       "fonte": "CBR"
-      },
-      {
        "url": "https://www.videogameschronicle.com/files/2025/12/Divinity-1.jpg",
        "fonte": "VGC"
+      },
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg",
+       "fonte": "PC Gamer"
       }
      ]
     },
@@ -4557,7 +4676,7 @@
       }
      ],
      "data": 1797178538,
-     "arg": 0,
+     "arg": 1,
      "testo": true,
      "img": [
       {
@@ -4823,7 +4942,7 @@
       }
      ],
      "data": 1797186600,
-     "arg": 7,
+     "arg": 8,
      "testo": true,
      "img": [
       {
@@ -4907,6 +5026,108 @@
    ],
    "resto": [
     {
+     "id": "9e945bb33461e340",
+     "titolo": "KOTOR Remake Will Add New Choices, Expand Romance, And Flesh Out The Dark Side",
+     "link": "https://kotaku.com/kotor-remake-new-choices-romance-dark-side-2001008535",
+     "sommario": "'You're not just stealing kids' money or breakfast'",
+     "fonti": [
+      {
+       "nome": "Kotaku",
+       "link": "https://kotaku.com/kotor-remake-new-choices-romance-dark-side-2001008535",
+       "id": "9e945bb33461e340"
+      }
+     ],
+     "data": 1797282015,
+     "arg": 5,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://kotaku.com/app/uploads/2026/12/yoda-kotor-1280x720.jpg",
+       "fonte": "Kotaku"
+      }
+     ]
+    },
+    {
+     "id": "ab890648eeffbb7a",
+     "titolo": "\"There wasn't a massive 90-degree turn\": Fuse's \"authentically Star Wars\" vision for Galactic Racer",
+     "link": "https://www.gamesradar.com/games/racing/there-wasnt-a-massive-90-degree-turn-on-this-one-how-star-wars-galactic-racer-merges-sci-fi-dna-with-burnout-thrills-for-an-authentically-star-wars-experience/",
+     "sommario": "Year in Review 2026 | Fuse CEO Matt Webster reflects on Star Wars Galactic Racer's unwavering core ethos",
+     "fonti": [
+      {
+       "nome": "GamesRadar",
+       "link": "https://www.gamesradar.com/games/racing/there-wasnt-a-massive-90-degree-turn-on-this-one-how-star-wars-galactic-racer-merges-sci-fi-dna-with-burnout-thrills-for-an-authentically-star-wars-experience/",
+       "id": "ab890648eeffbb7a"
+      }
+     ],
+     "data": 1797282000,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/oHuXTPCKD7jjf3VTEHSaMb-1920-80.jpg",
+       "fonte": "GamesRadar"
+      }
+     ]
+    },
+    {
+     "id": "3f768f35781e8574",
+     "titolo": "'GTA 6' Fans Are Using Poop Sprays To Pull Off Perfect Robberies",
+     "link": "https://www.polygon.com/gta-6-poop-manure-heist-robbery-trick-method-where-to-find-tractor/",
+     "sommario": "Using farm manure is the latest OP strategy for GTA 6 robberies and heists",
+     "fonti": [
+      {
+       "nome": "Polygon",
+       "link": "https://www.polygon.com/gta-6-poop-manure-heist-robbery-trick-method-where-to-find-tractor/",
+       "id": "3f768f35781e8574"
+      }
+     ],
+     "data": 1797281327,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ambrosia_06.jpg",
+       "fonte": "Polygon"
+      }
+     ]
+    },
+    {
+     "id": "9476f751f4832af3",
+     "titolo": "The Witcher 4's Lady Gaga has already played the series, but we're \"going to have to wait\" to see if she sings in CD Projekt Red's RPG",
+     "link": "https://www.eurogamer.net/witcher-4-lady-gaga-already-played-the-series",
+     "sommario": "Oscar-nominated actor, noted Bayonetta enjoyer and global pop star Lady Gaga is set to portray what appears to be a central villain in The Witcher 4 . I doubt many…",
+     "fonti": [
+      {
+       "nome": "Eurogamer",
+       "link": "https://www.eurogamer.net/witcher-4-lady-gaga-already-played-the-series",
+       "id": "9476f751f4832af3"
+      }
+     ],
+     "data": 1797281150,
+     "arg": 0,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=690&quality=85&format=jpg&auto=webp",
+       "fonte": "Eurogamer"
+      }
+     ]
+    },
+    {
+     "id": "b11779797131b808",
+     "titolo": "Escape from Tarkov Comes Back Online Quietly After 28-Hour Outage",
+     "link": "https://insider-gaming.com/tarkov-back-online-after-outage-maintenance/",
+     "sommario": "Escape from Tarkov seems to have quietly come back online after more than a day of maintenance, but Battlestate has yet to confirm. The post Escape from Tarkov Comes…",
+     "fonti": [
+      {
+       "nome": "Insider Gaming",
+       "link": "https://insider-gaming.com/tarkov-back-online-after-outage-maintenance/",
+       "id": "b11779797131b808"
+      }
+     ],
+     "data": 1797281133,
+     "testo": false,
+     "img": []
+    },
+    {
      "id": "163385636cabe3f8",
      "titolo": "Lady Gaga answers our Witcher 4 questions: 'We really love the players'",
      "link": "https://www.pcgamer.com/games/the-witcher/lady-gaga-answers-our-witcher-4-questions-we-really-love-the-players/",
@@ -4919,7 +5140,7 @@
       }
      ],
      "data": 1797280696,
-     "arg": 1,
+     "arg": 0,
      "testo": false,
      "img": [
       {
@@ -5062,7 +5283,7 @@
       }
      ],
      "data": 1797276840,
-     "arg": 8,
+     "arg": 9,
      "testo": false,
      "img": [
       {
@@ -5105,7 +5326,7 @@
       }
      ],
      "data": 1797276620,
-     "arg": 1,
+     "arg": 0,
      "testo": false,
      "img": [
       {
@@ -5227,7 +5448,7 @@
       }
      ],
      "data": 1797275104,
-     "arg": 0,
+     "arg": 1,
      "testo": false,
      "img": [
       {
@@ -5433,7 +5654,7 @@
       }
      ],
      "data": 1797271505,
-     "arg": 6,
+     "arg": 7,
      "testo": false,
      "img": [
       {
@@ -6076,7 +6297,7 @@
       }
      ],
      "data": 1797262885,
-     "arg": 6,
+     "arg": 7,
      "testo": false,
      "img": [
       {
@@ -6162,7 +6383,7 @@
       }
      ],
      "data": 1797262254,
-     "arg": 0,
+     "arg": 1,
      "testo": false,
      "img": [
       {
@@ -6369,7 +6590,7 @@
       }
      ],
      "data": 1797260299,
-     "arg": 5,
+     "arg": 6,
      "testo": false,
      "img": []
     },
@@ -6477,22 +6698,6 @@
        "fonte": "Kotaku"
       }
      ]
-    },
-    {
-     "id": "ebfb57442de65ed7",
-     "titolo": "How to Get The Fastest Car in GTA 6—Fathom FR36 Location, Explained",
-     "link": "https://insider-gaming.com/gta-6-fastest-car-fathom-fr36/",
-     "sommario": "Here's a detailed guide on how you can find the Fathom FR36 in GTA 6 and make it the fastest car in the game. The post How to Get The Fastest Car in GTA 6—Fathom FR36…",
-     "fonti": [
-      {
-       "nome": "Insider Gaming",
-       "link": "https://insider-gaming.com/gta-6-fastest-car-fathom-fr36/",
-       "id": "ebfb57442de65ed7"
-      }
-     ],
-     "data": 1797258506,
-     "testo": false,
-     "img": []
     },
     {
      "id": "2319fe0edfb9c759",
@@ -6612,7 +6817,7 @@
       }
      ],
      "data": 1797256800,
-     "arg": 0,
+     "arg": 1,
      "testo": false,
      "img": [
       {
@@ -6634,6 +6839,7 @@
       }
      ],
      "data": 1797256800,
+     "arg": 5,
      "testo": false,
      "img": [
       {
@@ -6782,7 +6988,7 @@
       }
      ],
      "data": 1797249331,
-     "arg": 5,
+     "arg": 6,
      "testo": false,
      "img": [
       {
@@ -6825,7 +7031,7 @@
       }
      ],
      "data": 1797248330,
-     "arg": 7,
+     "arg": 8,
      "testo": false,
      "img": [
       {
@@ -6847,7 +7053,7 @@
       }
      ],
      "data": 1797248129,
-     "arg": 5,
+     "arg": 6,
      "testo": false,
      "img": [
       {
@@ -7026,7 +7232,7 @@
       }
      ],
      "data": 1797210046,
-     "arg": 8,
+     "arg": 9,
      "testo": false,
      "img": [
       {
@@ -7074,27 +7280,6 @@
       {
        "url": "https://images.pushsquare.com/82a6ca7d7b64f/small.jpg",
        "fonte": "Push Square"
-      }
-     ]
-    },
-    {
-     "id": "e7254934e393e152",
-     "titolo": "Microsoft Solitaire, Once A Free Card Game, Has Doubled Its Annual Subscription Price To $20",
-     "link": "https://kotaku.com/microsoft-solitaire-formerly-free-card-game-has-doubled-annual-subscription-price-to-20-2001008328",
-     "sommario": "Once upon a time you got UNO for free",
-     "fonti": [
-      {
-       "nome": "Kotaku",
-       "link": "https://kotaku.com/microsoft-solitaire-formerly-free-card-game-has-doubled-annual-subscription-price-to-20-2001008328",
-       "id": "e7254934e393e152"
-      }
-     ],
-     "data": 1797204476,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://kotaku.com/app/uploads/2026/12/microsoftsolitaire.jpg",
-       "fonte": "Kotaku"
       }
      ]
     },
@@ -7174,7 +7359,7 @@
       }
      ],
      "data": 1797202701,
-     "arg": 1,
+     "arg": 0,
      "testo": false,
      "img": [
       {
@@ -7248,27 +7433,6 @@
      ]
     },
     {
-     "id": "176083b1f68e1b77",
-     "titolo": "The Making of Mixtape: “I knew the track, and I put it on. That first hit, my god\"",
-     "link": "https://www.gamesradar.com/games/adventure/the-making-of-mixtape-i-knew-the-track-and-i-put-it-on-that-first-hit-my-god-it-moves-the-world-doesnt-it/",
-     "sommario": "The story of the choices behind Beethoven & Dinosaur's musical darling",
-     "fonti": [
-      {
-       "nome": "GamesRadar",
-       "link": "https://www.gamesradar.com/games/adventure/the-making-of-mixtape-i-knew-the-track-and-i-put-it-on-that-first-hit-my-god-it-moves-the-world-doesnt-it/",
-       "id": "176083b1f68e1b77"
-      }
-     ],
-     "data": 1797184800,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/SMaVZ3469Pb3zf9GTZJ24j-1920-80.jpg",
-       "fonte": "GamesRadar"
-      }
-     ]
-    },
-    {
      "id": "c4cf93baf0bbe176",
      "titolo": "Ex-BioWare legends and Exodus developers want to fill the void left by Mass Effect studio closure",
      "link": "https://www.gamesradar.com/games/rpg/ex-bioware-legends-and-exodus-developers-want-to-fill-the-void-left-by-mass-effect-studio-closure-we-want-to-prove-ourselves/",
@@ -7281,7 +7445,7 @@
       }
      ],
      "data": 1797184800,
-     "arg": 6,
+     "arg": 7,
      "testo": false,
      "img": [
       {
@@ -7324,7 +7488,7 @@
       }
      ],
      "data": 1797184800,
-     "arg": 7,
+     "arg": 8,
      "testo": false,
      "img": [
       {
@@ -7346,7 +7510,7 @@
       }
      ],
      "data": 1797181200,
-     "arg": 8,
+     "arg": 9,
      "testo": false,
      "img": [
       {
@@ -7600,7 +7764,7 @@
       }
      ],
      "data": 1797161390,
-     "arg": 1,
+     "arg": 0,
      "testo": false,
      "img": [
       {
@@ -7633,11 +7797,11 @@
    ],
    "argomenti": [
     {
-     "nome": "Old Republic",
-     "quante": 4
+     "nome": "Witcher Lady",
+     "quante": 5
     },
     {
-     "nome": "Lady Witcher",
+     "nome": "Old Republic",
      "quante": 4
     },
     {
@@ -7650,6 +7814,10 @@
     },
     {
      "nome": "Silver Palace",
+     "quante": 3
+    },
+    {
+     "nome": "KOTOR Remake",
      "quante": 3
     },
     {
@@ -7669,12 +7837,33 @@
      "quante": 3
     }
    ],
-   "totale": 145
+   "totale": 147
   },
   {
    "slug": "anime-manga",
    "nome": "Anime e Manga",
    "top": [
+    {
+     "id": "782e15f649526e81",
+     "titolo": "McDonald's Officially Brings Naruto, My Hero Academia and More to the U.S. With New Happy Meal",
+     "link": "https://www.cbr.com/mcdonalds-anime-uno-happy-meal-us-release/",
+     "sommario": "McDonald's is putting Spy x Family, My Hero Academia, Naruto, and Boruto right in the middle of a fan-favorite game in the next Happy Meal collection.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/mcdonalds-anime-uno-happy-meal-us-release/",
+       "id": "782e15f649526e81"
+      }
+     ],
+     "data": 1797282012,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/mcdonald-s-officially-brings-naruto-my-hero-academia-and-more-to-the-u-s-with-new-happy-meal.jpg?w=1600&h=900&fit=crop",
+       "fonte": "CBR"
+      }
+     ]
+    },
     {
      "id": "806eef6de5642104",
      "titolo": "Spring Storm and Monster TV Anime Announced for 2027",
@@ -7761,36 +7950,6 @@
       },
       {
        "url": "https://a.storyblok.com/f/178900/1920x1080/05356026c2/zeikin_de_katta_hon_kiichi_ishidaira_header.jpg",
-       "fonte": "Crunchyroll News"
-      }
-     ]
-    },
-    {
-     "id": "683e4c0e31d6116a",
-     "titolo": "Ultimate Exorcist Kiyoshi TV Anime Announced",
-     "link": "https://crunchyroll.com/news/latest/2026/12/13/ultimate-exorcist-kiyoshi-tv-anime-announced",
-     "sommario": "Official teaser to follow on December 19",
-     "fonti": [
-      {
-       "nome": "Crunchyroll News",
-       "link": "https://crunchyroll.com/news/latest/2026/12/13/ultimate-exorcist-kiyoshi-tv-anime-announced",
-       "id": "683e4c0e31d6116a"
-      },
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-13/shoichi-usui-ultimate-exorcist-kiyoshi-manga-gets-tv-anime/.244733",
-       "id": "7e2d6da6228e4f32"
-      }
-     ],
-     "data": 1797174219,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
-       "fonte": "Crunchyroll News"
-      },
-      {
-       "url": "https://a.storyblok.com/f/178900/960x539/90ac6c6737/ultimate-exorcist-anime.jpg",
        "fonte": "Crunchyroll News"
       }
      ]
@@ -8033,23 +8192,32 @@
      ]
     },
     {
-     "id": "c8e2addb333317bb",
-     "titolo": "Magical Buffs Anime Casts Ryōta Takeuchi, Niina Nakabayashi",
-     "link": "https://www.animenewsnetwork.com/news/2026-12-14/magical-buffs-anime-casts-ryota-takeuchi-niina-nakabayashi/.244772",
-     "sommario": "Takeuchi voices Hans, Nakabayashi voices Bettina in January 4 anime",
+     "id": "683e4c0e31d6116a",
+     "titolo": "Ultimate Exorcist Kiyoshi TV Anime Announced",
+     "link": "https://crunchyroll.com/news/latest/2026/12/13/ultimate-exorcist-kiyoshi-tv-anime-announced",
+     "sommario": "Official teaser to follow on December 19",
      "fonti": [
       {
+       "nome": "Crunchyroll News",
+       "link": "https://crunchyroll.com/news/latest/2026/12/13/ultimate-exorcist-kiyoshi-tv-anime-announced",
+       "id": "683e4c0e31d6116a"
+      },
+      {
        "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-14/magical-buffs-anime-casts-ryota-takeuchi-niina-nakabayashi/.244772",
-       "id": "c8e2addb333317bb"
+       "link": "https://www.animenewsnetwork.com/news/2026-12-13/shoichi-usui-ultimate-exorcist-kiyoshi-manga-gets-tv-anime/.244733",
+       "id": "7e2d6da6228e4f32"
       }
      ],
-     "data": 1797248694,
-     "testo": true,
+     "data": 1797174219,
+     "testo": false,
      "img": [
       {
-       "url": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF1/cms/news.10/244772/buff1.png.jpg",
-       "fonte": "Anime News Network"
+       "url": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
+       "fonte": "Crunchyroll News"
+      },
+      {
+       "url": "https://a.storyblok.com/f/178900/960x539/90ac6c6737/ultimate-exorcist-anime.jpg",
+       "fonte": "Crunchyroll News"
       }
      ]
     }
@@ -8073,27 +8241,6 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Boruto-Final-2026-Chapter-Preview.jpg?w=1056",
        "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "6f9452ec7e6037ec",
-     "titolo": "7 Strongest Saiyans Who Never Achieved Super Saiyan 3",
-     "link": "https://www.cbr.com/strongest-saiyans-who-never-achieved-super-saiyan-3/",
-     "sommario": "Dragon Ball's Super Saiyan 3 transformation is a surprisingly fringe form that's yet to be reached by some of the series' strongest Saiyans.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/strongest-saiyans-who-never-achieved-super-saiyan-3/",
-       "id": "6f9452ec7e6037ec"
-      }
-     ],
-     "data": 1797275712,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/10/9db49195-287f-4cdc-8ccb-745916c16a84.JPEG",
-       "fonte": "CBR"
       }
      ]
     },
@@ -8267,6 +8414,22 @@
      "img": []
     },
     {
+     "id": "c8e2addb333317bb",
+     "titolo": "Magical Buffs Anime Casts Ryōta Takeuchi, Niina Nakabayashi",
+     "link": "https://www.animenewsnetwork.com/news/2026-12-14/magical-buffs-anime-casts-ryota-takeuchi-niina-nakabayashi/.244772",
+     "sommario": "Takeuchi voices Hans, Nakabayashi voices Bettina in January 4 anime",
+     "fonti": [
+      {
+       "nome": "Anime News Network",
+       "link": "https://www.animenewsnetwork.com/news/2026-12-14/magical-buffs-anime-casts-ryota-takeuchi-niina-nakabayashi/.244772",
+       "id": "c8e2addb333317bb"
+      }
+     ],
+     "data": 1797248694,
+     "testo": false,
+     "img": []
+    },
+    {
      "id": "9f793ce982041066",
      "titolo": "Oblivion Battery Manga Goes on Hiatus, to Return on March 4",
      "link": "https://www.animenewsnetwork.com/news/2026-12-14/oblivion-battery-manga-goes-on-hiatus-to-return-on-march-4/.244761",
@@ -8334,27 +8497,6 @@
      "data": 1797223496,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "c633245ea3d40f87",
-     "titolo": "5 Things One Piece Fans Need to Look Forward to in 2027",
-     "link": "https://comicbook.com/anime/list/5-things-one-piece-fans-need-to-look-forward-to-in-2027/",
-     "sommario": "Image Courtesy of Toei Animation Now that 2026 is all set to wrap up, fans are looking forward to all the exciting updates for 2027. Interestingly enough, One Piece will…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/anime/list/5-things-one-piece-fans-need-to-look-forward-to-in-2027/",
-       "id": "c633245ea3d40f87"
-      }
-     ],
-     "data": 1797220937,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/One-Piece-Luffy.jpg?w=1056",
-       "fonte": "ComicBook"
-      }
-     ]
     },
     {
      "id": "a4c1290e8a00571b",
@@ -8511,7 +8653,7 @@
     }
    ],
    "argomenti": [],
-   "totale": 39
+   "totale": 38
   },
   {
    "slug": "tecnologia",
@@ -8841,23 +8983,22 @@
      ]
     },
     {
-     "id": "37387314e5d63339",
-     "titolo": "Here are Apple’s full iOS 27.3 release notes for iPhone",
-     "link": "https://9to5mac.com/2026/12/14/ios-27-3-release-notes/",
-     "sommario": "Apple has released iOS 27.3 for iPhone with a redesigned Health app, Vertical Tabs in Safari, and a long list of new tricks for Siri AI. Here are Apple’s full iOS 27.3…",
+     "id": "2c1866e95b57a44d",
+     "titolo": "Apple releases macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4",
+     "link": "https://9to5mac.com/2026/12/14/apple-releases-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4/",
+     "sommario": "In addition to macOS 27.3 Golden Gate , Apple is also rolling out system updates to older macOS versions. Here are the details. more…",
      "fonti": [
       {
        "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/14/ios-27-3-release-notes/",
-       "id": "37387314e5d63339"
+       "link": "https://9to5mac.com/2026/12/14/apple-releases-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4/",
+       "id": "2c1866e95b57a44d"
       }
      ],
-     "data": 1797272743,
-     "arg": 3,
+     "data": 1797271992,
      "testo": true,
      "img": [
       {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/iphone-duo-siri-ai-orb.jpg?quality=82&strip=all&resize=1200,628",
+       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2025/07/macOS-Tahoe.jpg?quality=82&strip=all&resize=1200,628",
        "fonte": "9to5Mac"
       }
      ]
@@ -8886,6 +9027,27 @@
     }
    ],
    "resto": [
+    {
+     "id": "e5a75c64fc5877f0",
+     "titolo": "The EPA is about to pull the plug on 30 years of environmental records",
+     "link": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
+     "sommario": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records,…",
+     "fonti": [
+      {
+       "nome": "The Verge",
+       "link": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
+       "id": "e5a75c64fc5877f0"
+      }
+     ],
+     "data": 1797281324,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK438_CLIMATE_CHANGE_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+       "fonte": "The Verge"
+      }
+     ]
+    },
     {
      "id": "46cd30052a669d1e",
      "titolo": "iOS 27.3 gives Shortcuts app these new and improved features",
@@ -9118,6 +9280,28 @@
      ]
     },
     {
+     "id": "37387314e5d63339",
+     "titolo": "Here are Apple’s full iOS 27.3 release notes for iPhone",
+     "link": "https://9to5mac.com/2026/12/14/ios-27-3-release-notes/",
+     "sommario": "Apple has released iOS 27.3 for iPhone with a redesigned Health app, Vertical Tabs in Safari, and a long list of new tricks for Siri AI. Here are Apple’s full iOS 27.3…",
+     "fonti": [
+      {
+       "nome": "9to5Mac",
+       "link": "https://9to5mac.com/2026/12/14/ios-27-3-release-notes/",
+       "id": "37387314e5d63339"
+      }
+     ],
+     "data": 1797272743,
+     "arg": 3,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/iphone-duo-siri-ai-orb.jpg?quality=82&strip=all&w=1500",
+       "fonte": "9to5Mac"
+      }
+     ]
+    },
+    {
      "id": "68b2584e374dcb29",
      "titolo": "Bipartisan SAFE and TRACE bills target AI with strict developer liability",
      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface",
@@ -9299,27 +9483,6 @@
      "img": [
       {
        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/Sound-Glow-HomePod-mini-Orange.jpg?quality=82&strip=all&w=1600",
-       "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
-     "id": "2c1866e95b57a44d",
-     "titolo": "Apple releases macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4",
-     "link": "https://9to5mac.com/2026/12/14/apple-releases-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4/",
-     "sommario": "In addition to macOS 27.3 Golden Gate , Apple is also rolling out system updates to older macOS versions. Here are the details. more…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/14/apple-releases-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4/",
-       "id": "2c1866e95b57a44d"
-      }
-     ],
-     "data": 1797271992,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2025/07/macOS-Tahoe.jpg?quality=82&strip=all&w=1600",
        "fonte": "9to5Mac"
       }
      ]
@@ -9720,27 +9883,6 @@
      "img": [
       {
        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_1_Meta-1.jpg?quality=90&strip=all&crop=0,0,100,100",
-       "fonte": "The Verge"
-      }
-     ]
-    },
-    {
-     "id": "764fda784ae2921f",
-     "titolo": "Stack Overflow’s boss insists it isn’t dying",
-     "link": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
-     "sommario": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack…",
-     "fonti": [
-      {
-       "nome": "The Verge",
-       "link": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
-       "id": "764fda784ae2921f"
-      }
-     ],
-     "data": 1797260400,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/decoder-1.jpg?quality=90&strip=all&crop=0,0,100,100",
        "fonte": "The Verge"
       }
      ]
@@ -11255,7 +11397,7 @@
   },
   {
    "nome": "Star Wars News Net",
-   "voci": 8,
+   "voci": 9,
    "errore": null
   },
   {
@@ -11290,7 +11432,7 @@
   },
   {
    "nome": "Eurogamer",
-   "voci": 16,
+   "voci": 17,
    "errore": null
   },
   {
@@ -11345,7 +11487,7 @@
   },
   {
    "nome": "Ars Technica",
-   "voci": 11,
+   "voci": 12,
    "errore": null
   },
   {
