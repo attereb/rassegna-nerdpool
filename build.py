@@ -14,6 +14,7 @@ import gzip
 import hashlib
 import html
 import json
+import math
 import os
 import re
 import sys
@@ -285,6 +286,41 @@ def punteggio_voce(v, adesso):
     return p
 
 
+SOGLIA_STESSA = 0.42          # somiglianza tra due segnalazioni per considerarle la stessa notizia
+SOGLIA_STESSA_FONTE = 0.55    # più severa se c'è di mezzo la stessa testata: di rado ripete una notizia
+
+
+def parole_testo(testo):
+    t = re.sub(r"[’']s\b", "", testo.lower())
+    return [radice(p) for p in re.findall(r"[^\W_][\w&+]*", t) if len(p) > 2 and p not in VUOTE]
+
+
+def impronte(voci):
+    """Dà a ogni voce un'impronta di parole pesate, da titolo e sommario.
+
+    Due testate titolano in modo diverso la stessa notizia, ma nel sommario tornano gli
+    stessi nomi e gli stessi numeri: è lì che si riconosce che parlano della stessa cosa.
+    """
+    conti = [Counter(parole_testo(v["titolo"]) * 2 + parole_testo((v.get("sommario") or "")[:400])) for v in voci]
+    presenze = Counter(p for c in conti for p in c)
+    quante = len(voci)
+    for v, c in zip(voci, conti):
+        pesi = {p: (1 + math.log(k)) * math.log(quante / presenze[p])
+                for p, k in c.items() if presenze[p] < quante * 0.2}
+        v["impronta"] = normalizza(pesi)
+
+
+def normalizza(pesi):
+    lunghezza = math.sqrt(sum(x * x for x in pesi.values())) or 1
+    return {p: x / lunghezza for p, x in pesi.items()}
+
+
+def somiglianza(a, b):
+    if len(a) > len(b):
+        a, b = b, a
+    return sum(x * b.get(p, 0) for p, x in a.items())
+
+
 def raggruppa(voci):
     """Mette insieme gli articoli sulla stessa notizia: più fonti = notizia più importante."""
     gruppi = []
@@ -295,6 +331,34 @@ def raggruppa(voci):
                 break
         else:
             gruppi.append([v])
+
+    # Secondo passaggio: una notizia ripresa ore dopo da altre testate, con titoli diversi,
+    # non deve diventare una seconda segnalazione. Le fonti nuove si aggiungono alla prima.
+    impronte(voci)
+    while True:
+        centri = []
+        for g in gruppi:
+            somma = Counter()
+            for v in g:
+                somma.update(v["impronta"])
+            centri.append(normalizza(somma))
+        testate = [{v["fonte"] for v in g} for g in gruppi]
+        coppie = []
+        for i in range(len(gruppi)):
+            for j in range(i + 1, len(gruppi)):
+                s = somiglianza(centri[i], centri[j])
+                if s >= (SOGLIA_STESSA_FONTE if testate[i] & testate[j] else SOGLIA_STESSA):
+                    coppie.append((s, i, j))
+        if not coppie:
+            break
+        usati, assorbiti = set(), set()
+        for _, i, j in sorted(coppie, reverse=True):   # dalla coppia più simile; ognuno una volta per giro
+            if i in usati or j in usati:
+                continue
+            usati.update((i, j))
+            gruppi[i].extend(gruppi[j])
+            assorbiti.add(j)
+        gruppi = [g for k, g in enumerate(gruppi) if k not in assorbiti]
     return gruppi
 
 
