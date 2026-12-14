@@ -81,7 +81,13 @@
   #home a.tutte { background: transparent; box-shadow: none; }
   body[data-vista="home"] nav, body[data-vista="home"] main { display: none; }
   body:not([data-vista="home"]) #home { display: none; }
-  body[data-vista="sezione"] main { grid-template-columns: minmax(0, 1fr); max-width: 860px; }
+  body[data-vista="sezione"] main { grid-template-columns: minmax(0, 1fr); }
+  /* Su schermo grande la sezione occupa tutta la larghezza, con le notizie su due colonne */
+  @media (min-width: 900px) {
+    body[data-vista="sezione"] section > ol, body[data-vista="sezione"] section > details > ol {
+      display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 48px; align-items: start;
+    }
+  }
   @media (hover: hover) { nav a:hover { background: var(--viola); color: #fff; } }
   nav a small { opacity: 0.6; margin-left: 6px; font-variant-numeric: tabular-nums; }
   main {
