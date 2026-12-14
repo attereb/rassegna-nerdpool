@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797280889,
+ "aggiornato": 1797280998,
  "sezioni": [
   {
    "slug": "film",
@@ -62,16 +62,11 @@
      "img": []
     },
     {
-     "id": "507635c0297ebcb6",
-     "titolo": "The Lord of the Rings Spinoff Introduces Viggo Mortensen's Aragorn Replacement in First Trailer",
-     "link": "https://www.cbr.com/jamie-dornan-aragorn-in-the-lord-of-the-rings-the-hunt-for-gollum-trailer/",
-     "sommario": "Jamie Dornan officially replaces Viggo Mortensen as Aragorn in the trailer for The Lord of the Rings: The Hunt for Gollum.",
+     "id": "e1e8989b4633aa1a",
+     "titolo": "The Lord of the Rings: The Hunt for Gollum Trailer Shows New Aragorn, Gandalf, & Much More",
+     "link": "https://www.comingsoon.net/movies/trailers/2244827-lord-of-the-rings-the-hunt-for-gollum-trailer-new-aragorn-gandalf",
+     "sommario": "The Lord of the Rings: The Hunt for Gollum has unveiled its teaser trailer, offering a fresh glimpse of Middle-earth. The trailer introduces familiar characters and…",
      "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/jamie-dornan-aragorn-in-the-lord-of-the-rings-the-hunt-for-gollum-trailer/",
-       "id": "507635c0297ebcb6"
-      },
       {
        "nome": "ComingSoon",
        "link": "https://www.comingsoon.net/movies/trailers/2244827-lord-of-the-rings-the-hunt-for-gollum-trailer-new-aragorn-gandalf",
@@ -122,11 +117,7 @@
      "testo": true,
      "img": [
       {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/07/viggo-mortensen-re-used-aragorns-sword-from-the-lord-of-the-rings-in-his-new-movie-the-dead-dont-hurt.webp?w=1600&h=900&fit=crop",
-       "fonte": "CBR"
-      },
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/The-Lord-of-the-Rings-The-Hunt-for-Gollum-Trailer-Shows-New-Aragorn-Gandalf-Much-More.jpg?w=1024",
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/The-Lord-of-the-Rings-The-Hunt-for-Gollum-Trailer-Shows-New-Aragorn-Gandalf-Much-More.jpg?resize=1200,630",
        "fonte": "ComingSoon"
       },
       {
@@ -136,6 +127,10 @@
       {
        "url": "https://kotaku.com/app/uploads/2026/12/VS-YouTube-147TheLordoftheRingsTheHuntforGollumOfficialTeaserTrailer-YouTube-046-1280x720.jpg",
        "fonte": "Kotaku"
+      },
+      {
+       "url": "https://images.thedirect.com/media/article_full/hunt-gollum-trailer.jpg",
+       "fonte": "The Direct"
       }
      ]
     },
@@ -306,6 +301,16 @@
        "nome": "TheWrap",
        "link": "https://www.thewrap.com/creative-content/movies/how-to-train-your-dragon-2-may-release-date/",
        "id": "b7fb0d906938213f"
+      },
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/how-to-train-your-dragon-2-release-date-change/",
+       "id": "fbd1e587197a5988"
+      },
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/how-to-train-your-dragon-2-release-date-2027-early/",
+       "id": "5aea67c591f42988"
       }
      ],
      "data": 1797279099,
@@ -314,6 +319,14 @@
       {
        "url": "https://variety.com/wp-content/uploads/2025/12/MCDHOTO_DW025.jpg?w=1000&h=563&crop=1",
        "fonte": "Variety"
+      },
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/06/hiccup-touching-toothless-on-the-nose-in-how-to-train-your-dragon.jpg",
+       "fonte": "CBR"
+      },
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/toothless-staring-to-the-side-in-how-to-train-your-dragon-2.jpg",
+       "fonte": "ScreenRant"
       }
      ]
     },
@@ -520,6 +533,27 @@
    ],
    "resto": [
     {
+     "id": "3265501443083cf6",
+     "titolo": "Pirates of the Caribbean Director Reviving Beloved Val Kilmer Movie for Paramount",
+     "link": "https://www.comingsoon.net/movies/news/2244905-pirates-of-the-caribbean-director-reviving-val-kilmer-movie-paramount",
+     "sommario": "Gore Verbinski‘s new Paramount project will revisit Val Kilmer‘s beloved 1997 action-thriller. The project will offer a new take on Simon Templar’s story from Leslie…",
+     "fonti": [
+      {
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/movies/news/2244905-pirates-of-the-caribbean-director-reviving-val-kilmer-movie-paramount",
+       "id": "3265501443083cf6"
+      }
+     ],
+     "data": 1797280933,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Pirates-of-the-Caribbean.jpg?w=1024",
+       "fonte": "ComingSoon"
+      }
+     ]
+    },
+    {
      "id": "0fb0a495258e4344",
      "titolo": "The 8 Most Exciting Thriller Movies of All Time, Ranked",
      "link": "https://collider.com/thriller-movies-most-exciting-all-time-ranked/",
@@ -646,27 +680,6 @@
      "arg": 1,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "5aea67c591f42988",
-     "titolo": "How To Train Your Dragon 2 Is Releasing Early",
-     "link": "https://screenrant.com/how-to-train-your-dragon-2-release-date-2027-early/",
-     "sommario": "The live-action version of How To Train Your Dragon 2 was previously scheduled for June 2027, but now it will hit the big screen earlier.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/how-to-train-your-dragon-2-release-date-2027-early/",
-       "id": "5aea67c591f42988"
-      }
-     ],
-     "data": 1797279891,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/toothless-staring-to-the-side-in-how-to-train-your-dragon-2.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
     },
     {
      "id": "fe11331995fa8b3e",
@@ -2543,11 +2556,6 @@
        "id": "22163eab6e994bdc"
       },
       {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/tv/news/2244756-daredevil-born-again-season-3-charlie-cox-first-look",
-       "id": "197f7da01ce2e397"
-      },
-      {
        "nome": "SuperHeroHype",
        "link": "https://www.superherohype.com/tv/715727-daredevil-born-again-season-3-charlie-cox-first-look",
        "id": "4097c00956df7ee6"
@@ -2570,12 +2578,12 @@
        "fonte": "ComicBook"
       },
       {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/5_fa0fc8.jpg?w=1024",
-       "fonte": "ComingSoon"
-      },
-      {
        "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/5_d6e4bc.jpg?w=1024",
        "fonte": "SuperHeroHype"
+      },
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/ahLKG2zfrraWbQ2aMSkyuE-1920-80.jpg",
+       "fonte": "GamesRadar"
       }
      ]
     }
@@ -2697,27 +2705,6 @@
      ]
     },
     {
-     "id": "634d2513848991d5",
-     "titolo": "JonBenét Ramsey Family Says They Weren’t Contacted About Netflix Series",
-     "link": "https://www.hollywoodreporter.com/tv/tv-news/the-murder-of-jonbenet-ramsey-family-not-contacted-netflix-1236775981/",
-     "sommario": "'The Murder of JonBenét Ramsey’ stars Melissa McCarthy and Clive Owen as John and Patsy, respectively, the parents of JonBenét, whose 1996 murder remains unsolved.",
-     "fonti": [
-      {
-       "nome": "Hollywood Reporter",
-       "link": "https://www.hollywoodreporter.com/tv/tv-news/the-murder-of-jonbenet-ramsey-family-not-contacted-netflix-1236775981/",
-       "id": "634d2513848991d5"
-      }
-     ],
-     "data": 1797272455,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/JBR_106_db_1212_0192r-e1795535445590.jpg?w=1440&h=810&crop=1",
-       "fonte": "Hollywood Reporter"
-      }
-     ]
-    },
-    {
      "id": "b1c1a9cd6799ee59",
      "titolo": "HBO’s Harry Potter Star Reveals the Advice He Got From His Movie Predecessor, Daniel Radcliffe",
      "link": "https://comicbook.com/tv-shows/news/hbos-harry-potter-star-reveals-the-advice-he-got-from-his-movie-predecessor-daniel-radcliffe/",
@@ -2736,6 +2723,31 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/07/Harry-Potter-in-The-Deathly-Hallows.jpg?resize=2000,1125",
        "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "73550d829520f04c",
+     "titolo": "Tim Allen Wants This Legendary Marvel Actor To Guest Star On Shifting Gears",
+     "link": "https://www.tvline.com/2342397/tim-allen-wants-marvel-guest-star-shifting-gears-robert-downey-jr/",
+     "sommario": "Shifting Gears may already feature a minor Marvel actor, but star Tim Allen wants an even bigger star from the superhero franchise to appear on the show.",
+     "fonti": [
+      {
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2342397/tim-allen-wants-marvel-guest-star-shifting-gears-robert-downey-jr/",
+       "id": "73550d829520f04c"
+      }
+     ],
+     "data": 1797264720,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.tvline.com/img/gallery/tim-allen-wants-this-legendary-marvel-actor-to-guest-star-on-shifting-gears/l-intro-1796924944.jpg",
+       "fonte": "TVLine"
+      },
+      {
+       "url": "https://www.tvline.com/img/gallery/tim-allen-wants-this-legendary-marvel-actor-to-guest-star-on-shifting-gears/intro-1796924944.jpg",
+       "fonte": "TVLine"
       }
      ]
     },
@@ -3314,27 +3326,6 @@
      ]
     },
     {
-     "id": "73550d829520f04c",
-     "titolo": "Tim Allen Wants This Legendary Marvel Actor To Guest Star On Shifting Gears",
-     "link": "https://www.tvline.com/2342397/tim-allen-wants-marvel-guest-star-shifting-gears-robert-downey-jr/",
-     "sommario": "Shifting Gears may already feature a minor Marvel actor, but star Tim Allen wants an even bigger star from the superhero franchise to appear on the show.",
-     "fonti": [
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2342397/tim-allen-wants-marvel-guest-star-shifting-gears-robert-downey-jr/",
-       "id": "73550d829520f04c"
-      }
-     ],
-     "data": 1797264720,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.tvline.com/img/gallery/tim-allen-wants-this-legendary-marvel-actor-to-guest-star-on-shifting-gears/intro-1796924944.jpg",
-       "fonte": "TVLine"
-      }
-     ]
-    },
-    {
      "id": "3677decb8f821919",
      "titolo": "Why Donnie Wahlberg's Natural Boston Accent Gives Him Trouble While Filming Boston Blue",
      "link": "https://www.tvline.com/2342239/donnie-wahlberg-accent-trouble-filiming-boston-blue/",
@@ -3771,7 +3762,7 @@
      "quante": 3
     }
    ],
-   "totale": 60
+   "totale": 59
   },
   {
    "slug": "fumetti",
@@ -8527,6 +8518,27 @@
    "nome": "Tecnologia",
    "top": [
     {
+     "id": "92497078219f03f4",
+     "titolo": "New study reveals how active Apple Watch users really are",
+     "link": "https://9to5mac.com/2026/12/14/new-study-reveals-how-active-apple-watch-users-really-are/",
+     "sommario": "Apple today announced an upcoming Fitness+ program for GLP-1 users, in a press release that also included a few interesting findings about Apple Watch users’ exercise…",
+     "fonti": [
+      {
+       "nome": "9to5Mac",
+       "link": "https://9to5mac.com/2026/12/14/new-study-reveals-how-active-apple-watch-users-really-are/",
+       "id": "92497078219f03f4"
+      }
+     ],
+     "data": 1797280889,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2023/08/iphone-fitness-app-ios-17.jpg?quality=82&strip=all&resize=1200,628",
+       "fonte": "9to5Mac"
+      }
+     ]
+    },
+    {
      "id": "1a697b95a160de81",
      "titolo": "OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT",
      "link": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/",
@@ -8580,27 +8592,6 @@
       {
        "url": "https://www.engadget.com/img/gallery/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/intro-1797273979.jpg",
        "fonte": "Engadget"
-      }
-     ]
-    },
-    {
-     "id": "e3b652c4d580c6db",
-     "titolo": "Apple announces new Fitness+ program for GLP-1 users and more",
-     "link": "https://9to5mac.com/2026/12/14/apple-announces-new-fitness-program-for-glp-1-users-and-more/",
-     "sommario": "iOS 27.3 launched today, and it includes a new Gym Strength program for Apple Fitness+. Apple has also announced more Fitness+ programs debuting in the new year,…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/14/apple-announces-new-fitness-program-for-glp-1-users-and-more/",
-       "id": "e3b652c4d580c6db"
-      }
-     ],
-     "data": 1797274131,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-fitness-plus-glp-1.jpg?quality=82&strip=all&resize=1200,628",
-       "fonte": "9to5Mac"
       }
      ]
     },
@@ -8786,6 +8777,27 @@
      ]
     },
     {
+     "id": "e3b652c4d580c6db",
+     "titolo": "Apple announces new Fitness+ program for GLP-1 users and more",
+     "link": "https://9to5mac.com/2026/12/14/apple-announces-new-fitness-program-for-glp-1-users-and-more/",
+     "sommario": "iOS 27.3 launched today, and it includes a new Gym Strength program for Apple Fitness+. Apple has also announced more Fitness+ programs debuting in the new year,…",
+     "fonti": [
+      {
+       "nome": "9to5Mac",
+       "link": "https://9to5mac.com/2026/12/14/apple-announces-new-fitness-program-for-glp-1-users-and-more/",
+       "id": "e3b652c4d580c6db"
+      }
+     ],
+     "data": 1797274131,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-fitness-plus-glp-1.jpg?quality=82&strip=all&resize=1200,628",
+       "fonte": "9to5Mac"
+      }
+     ]
+    },
+    {
      "id": "6766033d8d609575",
      "titolo": "Apple’s iOS 27.3 update expands Siri AI",
      "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
@@ -8846,27 +8858,6 @@
      "img": [
       {
        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/iphone-duo-siri-ai-orb.jpg?quality=82&strip=all&resize=1200,628",
-       "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
-     "id": "2c1866e95b57a44d",
-     "titolo": "Apple releases macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4",
-     "link": "https://9to5mac.com/2026/12/14/apple-releases-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4/",
-     "sommario": "In addition to macOS 27.3 Golden Gate , Apple is also rolling out system updates to older macOS versions. Here are the details. more…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/14/apple-releases-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4/",
-       "id": "2c1866e95b57a44d"
-      }
-     ],
-     "data": 1797271992,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2025/07/macOS-Tahoe.jpg?quality=82&strip=all&resize=1200,628",
        "fonte": "9to5Mac"
       }
      ]
@@ -9308,6 +9299,27 @@
      "img": [
       {
        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/Sound-Glow-HomePod-mini-Orange.jpg?quality=82&strip=all&w=1600",
+       "fonte": "9to5Mac"
+      }
+     ]
+    },
+    {
+     "id": "2c1866e95b57a44d",
+     "titolo": "Apple releases macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4",
+     "link": "https://9to5mac.com/2026/12/14/apple-releases-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4/",
+     "sommario": "In addition to macOS 27.3 Golden Gate , Apple is also rolling out system updates to older macOS versions. Here are the details. more…",
+     "fonti": [
+      {
+       "nome": "9to5Mac",
+       "link": "https://9to5mac.com/2026/12/14/apple-releases-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4/",
+       "id": "2c1866e95b57a44d"
+      }
+     ],
+     "data": 1797271992,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2025/07/macOS-Tahoe.jpg?quality=82&strip=all&w=1600",
        "fonte": "9to5Mac"
       }
      ]
@@ -10659,7 +10671,7 @@
      "quante": 3
     }
    ],
-   "totale": 97
+   "totale": 98
   },
   {
    "slug": "giochi-da-tavolo",
@@ -11343,7 +11355,7 @@
   },
   {
    "nome": "9to5Mac",
-   "voci": 36,
+   "voci": 37,
    "errore": null
   },
   {
