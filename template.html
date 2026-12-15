@@ -84,7 +84,8 @@
   body[data-vista="sezione"] main { grid-template-columns: minmax(0, 1fr); }
   /* Su schermo grande la sezione occupa tutta la larghezza, con le notizie su due colonne */
   @media (min-width: 900px) {
-    body[data-vista="sezione"] section > ol, body[data-vista="sezione"] section > details > ol {
+    body[data-vista="sezione"] section > ol, body[data-vista="sezione"] section > details > ol,
+    body[data-vista="sezione"] .prenotate > ol {
       display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 48px; align-items: start;
     }
   }
@@ -123,6 +124,11 @@
   details { border-top: 1px solid var(--line); margin-top: 2px; }
   details.argomento { border-top: 0; margin-top: 8px; }
   details.argomento summary { padding: 6px 0; }
+  /* Notizie prenotate: restano in cima alla sezione finché non sono fatte o lasciate */
+  .prenotate { margin: 8px -8px 4px; padding: 2px 8px 4px; border: 1px solid var(--line); border-radius: 14px; background: var(--tiepido-bg); }
+  .prenotate h3 { margin: 10px 0 0; color: var(--tiepido); font: 700 0.72rem/1 var(--sans); letter-spacing: 0.1em; text-transform: uppercase; }
+  .prenotate li:last-child { border-bottom: 0; }
+  li.spostata { display: none; }
   ol.sotto { margin: 4px 0 0; padding-left: 12px; border-left: 2px solid var(--line); }
   summary { cursor: pointer; padding: 14px 0 6px; color: var(--accent); font-size: 0.9rem; font-weight: 700; }
   .vuoto { color: var(--muted); padding: 12px 0; font-size: 0.9rem; }
@@ -280,6 +286,7 @@ const MEMORIA = "np-rassegna";
 let io = null;      // { nome, chiave, sblocco }
 let segni = {};     // id articolo -> { nome, stato: "presa" | "fatta", t }
 const righe = [];   // { n, li, azioni } per ridisegnare i segni
+const zone = [];    // per ogni sezione: { blocco, lista, notizie } delle prenotate tenute in cima
 
 const el = (tag, attr = {}, ...figli) => {
   const e = document.createElement(tag);
@@ -385,9 +392,12 @@ function disegna() {
       }
       return righe;
     };
+    const fissate = el("ol"), blocco = el("div", { class: "prenotate" }, el("h3", {}, "Prenotate"), fissate);
+    blocco.hidden = true;
+    zone.push({ blocco, lista: fissate, notizie: [...s.top, ...s.altre, ...resto], chiave: "" });
     const lista = el("ol");
     riempi(lista, s.top);
-    sez.append(lista);
+    sez.append(blocco, lista);
     for (const [notizie, etichetta] of [[s.altre, "Altre # notizie"], [resto, "Tutte le altre # notizie della sezione"]]) {
       const altre = el("ol"), righe = riempi(altre, notizie);
       if (righe === 1) sez.append(el("details", {}, el("summary", {}, "Un'altra notizia"), altre));
@@ -426,8 +436,29 @@ function segnoDi(n) {
   return scelto;
 }
 
+// Una notizia prenotata resta in cima alla sua sezione anche se ne arrivano di più recenti:
+// chi l'ha presa può scriverla ore dopo senza doverla ricercare in fondo all'elenco.
+function fissaPrenotate() {
+  for (const z of zone) {
+    const prese = z.notizie.filter(n => { const s = segnoDi(n); return s && s.stato === "presa"; });
+    const chiave = prese.map(n => n.link).join("|");
+    if (chiave === z.chiave) continue;
+    z.chiave = chiave;
+    for (let i = righe.length - 1; i >= 0; i--) if (righe[i].zona === z) righe.splice(i, 1);
+    const prima = righe.length;
+    z.lista.replaceChildren(...prese.map(n => voce(n, "★")));
+    for (let i = prima; i < righe.length; i++) righe[i].zona = z;
+    z.blocco.hidden = !prese.length;
+    // nell'elenco normale non si ripete, a meno che sotto abbia altre notizie sullo stesso argomento
+    for (const r of righe)
+      if (!r.zona && z.notizie.includes(r.n))
+        r.li.classList.toggle("spostata", prese.includes(r.n) && !r.li.querySelector("details.argomento"));
+  }
+}
+
 function ridisegnaSegni() {
   if (!DB_URL || !io) return;
+  fissaPrenotate();
   for (const { n, li, azioni } of righe) {
     const s = segnoDi(n), mio = s && s.nome === io.nome;
     li.classList.toggle("fatta", !!s && s.stato === "fatta");
