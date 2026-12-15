@@ -281,7 +281,7 @@ const ACCESSO = { sale: "nerdpool-rassegna-v1", verifica: "5677284eba4a90a3e77f1
 // Chiave privata dei testi, cifrata con la password di redazione.
 const CHIAVI = /*CHIAVI*/null;
 const DB_URL = "https://rassegna-nerdpool-default-rtdb.europe-west1.firebasedatabase.app";
-const SCADENZA_PRESA = 6 * 3600;   // una notizia presa e non chiusa torna libera dopo 6 ore
+const SCADENZA_PRESA = 12 * 3600;   // una notizia presa e non chiusa torna libera dopo 12 ore
 const MEMORIA = "np-rassegna";
 let io = null;      // { nome, chiave, sblocco }
 let segni = {};     // id articolo -> { nome, stato: "presa" | "fatta", t }
