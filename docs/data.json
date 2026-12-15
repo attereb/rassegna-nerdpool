@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797318078,
+ "aggiornato": 1797318429,
  "sezioni": [
   {
    "slug": "film",
@@ -511,15 +511,15 @@
    ],
    "resto": [
     {
-     "id": "20255ec0c85fc869",
+     "id": "c0737fc179352d1c",
      "titolo": "‘Avengers: Doomsday’ First Reactions Praise Downey Jr. as New Marvel Movie Takes ‘Big Swings’",
-     "link": "https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-first-reactions/",
+     "link": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-first-reactions/",
      "sommario": "\"The most important factor, Doom, was an absolute home run,\" one viewer writes The post ‘Avengers: Doomsday’ First Reactions Praise Downey Jr. as New Marvel Movie Takes…",
      "fonti": [
       {
        "nome": "TheWrap",
-       "link": "https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-first-reactions/",
-       "id": "20255ec0c85fc869"
+       "link": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-first-reactions/",
+       "id": "c0737fc179352d1c"
       }
      ],
      "data": 1797315714,
@@ -4512,6 +4512,28 @@
      ]
     },
     {
+     "id": "9402433413a8f2a9",
+     "titolo": "KOTOR Remake’s Cast Knows the Stakes Are High: ‘The Pressure Is Huge’",
+     "link": "https://www.polygon.com/kotor-remake-ben-starr-jennifer-hale-alix-wilton-regan-interview/",
+     "sommario": "The cast of Star Wars: Knights of the Old Republic Remake explains what the emotionally charged project means to them.",
+     "fonti": [
+      {
+       "nome": "Polygon",
+       "link": "https://www.polygon.com/kotor-remake-ben-starr-jennifer-hale-alix-wilton-regan-interview/",
+       "id": "9402433413a8f2a9"
+      }
+     ],
+     "data": 1797287793,
+     "arg": 1,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/kotor-remake-bastila-shan.jpg?w=1600&h=900&fit=crop",
+       "fonte": "Polygon"
+      }
+     ]
+    },
+    {
      "id": "8e0668564d44d1a7",
      "titolo": "Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI",
      "link": "https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
@@ -4714,45 +4736,6 @@
       {
        "url": "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg",
        "fonte": "PC Gamer"
-      }
-     ]
-    },
-    {
-     "id": "ff08fb439bf1355d",
-     "titolo": "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement",
-     "link": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/",
-     "sommario": "Microsoft says it has fixed an issue that \"incorrectly suspended\" many players.",
-     "fonti": [
-      {
-       "nome": "Ars Technica",
-       "link": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/",
-       "id": "ff08fb439bf1355d"
-      },
-      {
-       "nome": "GamesRadar",
-       "link": "https://www.gamesradar.com/games/grand-theft-auto/microsoft-weighs-in-after-unavoidable-gta-6-achievement-leaves-suspended-xbox-users-cursing-its-ai-moderation-tools/",
-       "id": "d10be5e252e57984"
-      },
-      {
-       "nome": "VGC",
-       "link": "https://www.videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title/",
-       "id": "e2fa127044bcce4e"
-      }
-     ],
-     "data": 1797242534,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gta6-1152x648.jpg",
-       "fonte": "Ars Technica"
-      },
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/STwJ4Uwt5q6Ra52GeeQJ7T-1920-80.jpg",
-       "fonte": "GamesRadar"
-      },
-      {
-       "url": "https://www.videogameschronicle.com/files/2026/11/GTA-6-Xbox.jpg",
-       "fonte": "VGC"
       }
      ]
     },
@@ -5433,28 +5416,6 @@
       {
        "url": "https://www.engadget.com/img/gallery/4-reasons-why-an-hdmi-cable-might-not-always-be-your-best-option/intro-1796759974.jpg",
        "fonte": "Engadget"
-      }
-     ]
-    },
-    {
-     "id": "9402433413a8f2a9",
-     "titolo": "KOTOR Remake’s Cast Knows the Stakes Are High: ‘The Pressure Is Huge’",
-     "link": "https://www.polygon.com/kotor-remake-ben-starr-jennifer-hale-alix-wilton-regan-interview/",
-     "sommario": "The cast of Star Wars: Knights of the Old Republic Remake explains what the emotionally charged project means to them.",
-     "fonti": [
-      {
-       "nome": "Polygon",
-       "link": "https://www.polygon.com/kotor-remake-ben-starr-jennifer-hale-alix-wilton-regan-interview/",
-       "id": "9402433413a8f2a9"
-      }
-     ],
-     "data": 1797287793,
-     "arg": 1,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/kotor-remake-bastila-shan.jpg",
-       "fonte": "Polygon"
       }
      ]
     },
@@ -7268,6 +7229,27 @@
      ]
     },
     {
+     "id": "d10be5e252e57984",
+     "titolo": "Microsoft responds after GTA 6 achievement leaves suspended Xbox users cursing AI moderation tools",
+     "link": "https://www.gamesradar.com/games/grand-theft-auto/microsoft-weighs-in-after-unavoidable-gta-6-achievement-leaves-suspended-xbox-users-cursing-its-ai-moderation-tools/",
+     "sommario": "\"We've since issued a fix\"",
+     "fonti": [
+      {
+       "nome": "GamesRadar",
+       "link": "https://www.gamesradar.com/games/grand-theft-auto/microsoft-weighs-in-after-unavoidable-gta-6-achievement-leaves-suspended-xbox-users-cursing-its-ai-moderation-tools/",
+       "id": "d10be5e252e57984"
+      }
+     ],
+     "data": 1797248318,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/STwJ4Uwt5q6Ra52GeeQJ7T-1920-80.jpg",
+       "fonte": "GamesRadar"
+      }
+     ]
+    },
+    {
      "id": "bd38da8fdc0fa4f0",
      "titolo": "No, you won't get to play as Geralt in The Witcher 4, because CD Projekt Red \"wanted his comeback to be just right\"",
      "link": "https://www.gamesradar.com/games/the-witcher/no-the-witcher-4-doesnt-let-you-play-as-geralt-because-cd-projekt-red-wanted-his-comeback-to-be-just-right/",
@@ -7359,6 +7341,27 @@
       {
        "url": "https://cdn.mos.cms.futurecdn.net/xrVMEtGwumcKAkMr4fBegL-1920-80.jpg",
        "fonte": "GamesRadar"
+      }
+     ]
+    },
+    {
+     "id": "e2fa127044bcce4e",
+     "titolo": "Xbox says players are being ‘incorrectly suspended’ after earning GTA 6 achievement with swearing in its title",
+     "link": "https://www.videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title/",
+     "sommario": "The achievement has been appearing in players' feeds and getting reported, Xbox says",
+     "fonti": [
+      {
+       "nome": "VGC",
+       "link": "https://www.videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title/",
+       "id": "e2fa127044bcce4e"
+      }
+     ],
+     "data": 1797242534,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.videogameschronicle.com/files/2026/11/GTA-6-Xbox.jpg",
+       "fonte": "VGC"
       }
      ]
     },
@@ -7678,7 +7681,7 @@
      "quante": 3
     }
    ],
-   "totale": 152
+   "totale": 153
   },
   {
    "slug": "anime-manga",
@@ -8563,32 +8566,44 @@
    "nome": "Tecnologia",
    "top": [
     {
-     "id": "8d4d8bdde77b495c",
-     "titolo": "Report: Apple’s enforcement of EU sanctions hits developers who left Russia years ago [U]",
-     "link": "https://9to5mac.com/2026/12/14/report-apples-enforcement-of-eu-sanctions-hits-developers-who-left-russia-years-ago/",
-     "sommario": "Update, 11:18 p.m. ET: Apple has provided additional context on the account suspensions. See the company’s response at the end of the article. Ars Technica reports that…",
+     "id": "9875093c79b4c64f",
+     "titolo": "Apple TV announces new psychological thriller starring and directed by Idris Elba",
+     "link": "https://9to5mac.com/2026/12/14/apple-tv-announces-new-psychological-thriller-starring-and-directed-by-idris-elba/",
+     "sommario": "Apple Original Films today announced “Bola,” a new psychological thriller that will be hitting theaters ahead of its global streaming debut in February. Here are the…",
      "fonti": [
       {
        "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/14/report-apples-enforcement-of-eu-sanctions-hits-developers-who-left-russia-years-ago/",
-       "id": "8d4d8bdde77b495c"
-      },
-      {
-       "nome": "Ars Technica",
-       "link": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
-       "id": "f1ebaea2518b2541"
+       "link": "https://9to5mac.com/2026/12/14/apple-tv-announces-new-psychological-thriller-starring-and-directed-by-idris-elba/",
+       "id": "9875093c79b4c64f"
       }
      ],
-     "data": 1797283101,
+     "data": 1797288597,
      "testo": true,
      "img": [
       {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2025/12/Apple-reportedly-broke-the-law-by-ignoring-US-sanctions-on-apps.png?w=1600",
+       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/bola.jpg?quality=82&strip=all&resize=1200,628",
        "fonte": "9to5Mac"
-      },
+      }
+     ]
+    },
+    {
+     "id": "92497078219f03f4",
+     "titolo": "New study reveals how active Apple Watch users really are",
+     "link": "https://9to5mac.com/2026/12/14/new-study-reveals-how-active-apple-watch-users-really-are/",
+     "sommario": "Apple today announced an upcoming Fitness+ program for GLP-1 users, in a press release that also included a few interesting findings about Apple Watch users’ exercise…",
+     "fonti": [
       {
-       "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307094758-1024x648.jpg",
-       "fonte": "Ars Technica"
+       "nome": "9to5Mac",
+       "link": "https://9to5mac.com/2026/12/14/new-study-reveals-how-active-apple-watch-users-really-are/",
+       "id": "92497078219f03f4"
+      }
+     ],
+     "data": 1797280889,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2023/08/iphone-fitness-app-ios-17.jpg?quality=82&strip=all&resize=1200,628",
+       "fonte": "9to5Mac"
       }
      ]
     },
@@ -8662,40 +8677,6 @@
      ]
     },
     {
-     "id": "876b19efa15c0cb6",
-     "titolo": "‘Gemini agent’ in the Gemini app is a new continuous chat that proactively messages you",
-     "link": "https://9to5google.com/2026/12/14/gemini-app-agent/",
-     "sommario": "Following last week’s enterprise announcement , Google today introduced its agent for personal use. The Gemini app is adding a new “Gemini agent” that serves as a…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5google.com/2026/12/14/gemini-app-agent/",
-       "id": "876b19efa15c0cb6"
-      },
-      {
-       "nome": "Ars Technica",
-       "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-       "id": "1bea0156f7642239"
-      }
-     ],
-     "data": 1797267604,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-agent-cover-1.jpg?quality=82&strip=all&resize=1200,628",
-       "fonte": "9to5Mac"
-      },
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Gemini-agent-cover-1.jpg?quality=82&strip=all&w=1600",
-       "fonte": "9to5Mac"
-      },
-      {
-       "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1-1152x648.jpg",
-       "fonte": "Ars Technica"
-      }
-     ]
-    },
-    {
      "id": "ae77276cff230bae",
      "titolo": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
      "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
@@ -8727,6 +8708,27 @@
     }
    ],
    "altre": [
+    {
+     "id": "8d4d8bdde77b495c",
+     "titolo": "Report: Apple’s enforcement of EU sanctions hits developers who left Russia years ago [U]",
+     "link": "https://9to5mac.com/2026/12/14/report-apples-enforcement-of-eu-sanctions-hits-developers-who-left-russia-years-ago/",
+     "sommario": "Update, 11:18 p.m. ET: Apple has provided additional context on the account suspensions. See the company’s response at the end of the article. Ars Technica reports that…",
+     "fonti": [
+      {
+       "nome": "9to5Mac",
+       "link": "https://9to5mac.com/2026/12/14/report-apples-enforcement-of-eu-sanctions-hits-developers-who-left-russia-years-ago/",
+       "id": "8d4d8bdde77b495c"
+      }
+     ],
+     "data": 1797303679,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2025/12/Apple-reportedly-broke-the-law-by-ignoring-US-sanctions-on-apps.png?w=1600",
+       "fonte": "9to5Mac"
+      }
+     ]
+    },
     {
      "id": "e87798dc61decd43",
      "titolo": "There are now more than half a million iPhone Duo-ready apps",
@@ -8795,27 +8797,6 @@
      ]
     },
     {
-     "id": "9875093c79b4c64f",
-     "titolo": "Apple TV announces new psychological thriller starring and directed by Idris Elba",
-     "link": "https://9to5mac.com/2026/12/14/apple-tv-announces-new-psychological-thriller-starring-and-directed-by-idris-elba/",
-     "sommario": "Apple Original Films today announced “Bola,” a new psychological thriller that will be hitting theaters ahead of its global streaming debut in February. Here are the…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/14/apple-tv-announces-new-psychological-thriller-starring-and-directed-by-idris-elba/",
-       "id": "9875093c79b4c64f"
-      }
-     ],
-     "data": 1797288597,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/bola.jpg?quality=82&strip=all&resize=1200,628",
-       "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
      "id": "398871a704c498fb",
      "titolo": "In SCOTUS reply, Apple argues Epic injunction never barred its 27% commission",
      "link": "https://9to5mac.com/2026/12/14/in-scotus-reply-apple-argues-epic-injunction-never-barred-its-27-commission/",
@@ -8859,22 +8840,23 @@
      ]
     },
     {
-     "id": "92497078219f03f4",
-     "titolo": "New study reveals how active Apple Watch users really are",
-     "link": "https://9to5mac.com/2026/12/14/new-study-reveals-how-active-apple-watch-users-really-are/",
-     "sommario": "Apple today announced an upcoming Fitness+ program for GLP-1 users, in a press release that also included a few interesting findings about Apple Watch users’ exercise…",
+     "id": "b952158169aeb665",
+     "titolo": "iOS 27.3 has fixes for 100+ security issues on iPhone, details here",
+     "link": "https://9to5mac.com/2026/12/14/ios-27-3-has-fixes-for-100-security-issues-on-iphone-details-here/",
+     "sommario": "Apple released iOS 27.3 today with many new features for iPhone , but also a huge list of security fixes. Here’s what’s fixed in iOS 27.3. more…",
      "fonti": [
       {
        "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/14/new-study-reveals-how-active-apple-watch-users-really-are/",
-       "id": "92497078219f03f4"
+       "link": "https://9to5mac.com/2026/12/14/ios-27-3-has-fixes-for-100-security-issues-on-iphone-details-here/",
+       "id": "b952158169aeb665"
       }
      ],
-     "data": 1797280889,
+     "data": 1797278430,
+     "arg": 3,
      "testo": true,
      "img": [
       {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2023/08/iphone-fitness-app-ios-17.jpg?quality=82&strip=all&resize=1200,628",
+       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/ios-27-3-security-lock.jpg?quality=82&strip=all&resize=1200,628",
        "fonte": "9to5Mac"
       }
      ]
@@ -9126,48 +9108,6 @@
      ]
     },
     {
-     "id": "23e05a0a597a8d15",
-     "titolo": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-     "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-     "sommario": "The NemesIIS fallout is still very much in play.",
-     "fonti": [
-      {
-       "nome": "Ars Technica",
-       "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-       "id": "23e05a0a597a8d15"
-      }
-     ],
-     "data": 1797284286,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.arstechnica.net/wp-content/uploads/2023/09/code-vulnerability-security-1000x648.jpg",
-       "fonte": "Ars Technica"
-      }
-     ]
-    },
-    {
-     "id": "9e8863d4cbefc281",
-     "titolo": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
-     "link": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
-     "sommario": "\"The booster is meant to land with tiny residuals.\"",
-     "fonti": [
-      {
-       "nome": "Ars Technica",
-       "link": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
-       "id": "9e8863d4cbefc281"
-      }
-     ],
-     "data": 1797283682,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305018954-1024x648.jpg",
-       "fonte": "Ars Technica"
-      }
-     ]
-    },
-    {
      "id": "06e3f3b909d8ef61",
      "titolo": "Claude can build widgets for iOS and Android devices",
      "link": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
@@ -9206,27 +9146,6 @@
       {
        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/xcode.webp?w=1600",
        "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
-     "id": "78da9df4826709d9",
-     "titolo": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
-     "link": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
-     "sommario": "The 1970s action series was a global sensation, rocketing the actor to mega-stardom.",
-     "fonti": [
-      {
-       "nome": "Ars Technica",
-       "link": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
-       "id": "78da9df4826709d9"
-      }
-     ],
-     "data": 1797282025,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/majors9-1152x648-1797279441.jpg",
-       "fonte": "Ars Technica"
       }
      ]
     },
@@ -9294,27 +9213,6 @@
      ]
     },
     {
-     "id": "91ce356abc309e52",
-     "titolo": "The looming shortage of astronaut transportation is no longer theoretical",
-     "link": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
-     "sommario": "Only Vast Space has secured transportation for its mission to the ISS.",
-     "fonti": [
-      {
-       "nome": "Ars Technica",
-       "link": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
-       "id": "91ce356abc309e52"
-      }
-     ],
-     "data": 1797279161,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.arstechnica.net/wp-content/uploads/2024/10/53806265176_6bf540a994_k-1152x648.jpg",
-       "fonte": "Ars Technica"
-      }
-     ]
-    },
-    {
      "id": "f43fa42f9ec9dcfe",
      "titolo": "WhatsApp is getting a useful new calendar integration on iOS",
      "link": "https://9to5mac.com/2026/12/14/whatsapp-is-getting-a-useful-new-calendar-integration-on-ios/",
@@ -9331,28 +9229,6 @@
      "img": [
       {
        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/whatsapp-ios27.jpg?quality=82&strip=all&w=1600",
-       "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
-     "id": "b952158169aeb665",
-     "titolo": "iOS 27.3 has fixes for 100+ security issues on iPhone, details here",
-     "link": "https://9to5mac.com/2026/12/14/ios-27-3-has-fixes-for-100-security-issues-on-iphone-details-here/",
-     "sommario": "Apple released iOS 27.3 today with many new features for iPhone , but also a huge list of security fixes. Here’s what’s fixed in iOS 27.3. more…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/14/ios-27-3-has-fixes-for-100-security-issues-on-iphone-details-here/",
-       "id": "b952158169aeb665"
-      }
-     ],
-     "data": 1797278430,
-     "arg": 3,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/ios-27-3-security-lock.jpg?quality=82&strip=all&w=1600",
        "fonte": "9to5Mac"
       }
      ]
@@ -9396,48 +9272,6 @@
       {
        "url": "https://images.thedirect.com/media/article_full/feige-gunn.jpg",
        "fonte": "The Direct"
-      }
-     ]
-    },
-    {
-     "id": "70f4c0f51c62425c",
-     "titolo": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
-     "link": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
-     "sommario": "Tooling and permissions issues led to a delay in automated recovery.",
-     "fonti": [
-      {
-       "nome": "Ars Technica",
-       "link": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
-       "id": "70f4c0f51c62425c"
-      }
-     ],
-     "data": 1797277647,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Microsoft_Azure_Storage_Racks.png",
-       "fonte": "Ars Technica"
-      }
-     ]
-    },
-    {
-     "id": "9eb59f4e64f85e3c",
-     "titolo": "Are those mods California-compliant? Ars visits SEMA's emissions lab.",
-     "link": "https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab/",
-     "sommario": "It even tests modded EVs to ensure their range isn't too diminished.",
-     "fonti": [
-      {
-       "nome": "Ars Technica",
-       "link": "https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab/",
-       "id": "9eb59f4e64f85e3c"
-      }
-     ],
-     "data": 1797277327,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/SEMAGarageEmissionsLab2-1152x648.jpg",
-       "fonte": "Ars Technica"
       }
      ]
     },
@@ -9883,27 +9717,6 @@
      ]
     },
     {
-     "id": "9a2ed3fc66e00617",
-     "titolo": "The Nissan Sentra review: Someone remembered how to make a good car",
-     "link": "https://arstechnica.com/cars/2026/12/thought-regular-cars-were-extinct-the-nissan-sentra-says-otherwise/",
-     "sommario": "The sub-$30,000 sedan still exists, and this one is actually rather decent.",
-     "fonti": [
-      {
-       "nome": "Ars Technica",
-       "link": "https://arstechnica.com/cars/2026/12/thought-regular-cars-were-extinct-the-nissan-sentra-says-otherwise/",
-       "id": "9a2ed3fc66e00617"
-      }
-     ],
-     "data": 1797268858,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nissan-Sentra-SL-1-of-8-1152x648.jpg",
-       "fonte": "Ars Technica"
-      }
-     ]
-    },
-    {
      "id": "a804412fea49be56",
      "titolo": "How long can you expect your Apple iPad to last?",
      "link": "https://www.engadget.com/2338837/how-long-expect-apple-ipad-last/",
@@ -9925,23 +9738,23 @@
      ]
     },
     {
-     "id": "b3f576e87d6ee3e8",
-     "titolo": "Monkeys solve the \"knapsack problem\" using approaches like algorithms",
-     "link": "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/",
-     "sommario": "Evidence suggests they identify an upper bounds on the best possible result.",
+     "id": "876b19efa15c0cb6",
+     "titolo": "‘Gemini agent’ in the Gemini app is a new continuous chat that proactively messages you",
+     "link": "https://9to5google.com/2026/12/14/gemini-app-agent/",
+     "sommario": "Following last week’s enterprise announcement , Google today introduced its agent for personal use. The Gemini app is adding a new “Gemini agent” that serves as a…",
      "fonti": [
       {
-       "nome": "Ars Technica",
-       "link": "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/",
-       "id": "b3f576e87d6ee3e8"
+       "nome": "9to5Mac",
+       "link": "https://9to5google.com/2026/12/14/gemini-app-agent/",
+       "id": "876b19efa15c0cb6"
       }
      ],
-     "data": 1797268212,
+     "data": 1797267704,
      "testo": false,
      "img": [
       {
-       "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2288667988-1152x648.jpg",
-       "fonte": "Ars Technica"
+       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Gemini-agent-cover-1.jpg?quality=82&strip=all&w=1600",
+       "fonte": "9to5Mac"
       }
      ]
     },
@@ -10073,27 +9886,6 @@
      ]
     },
     {
-     "id": "915bbf318b1cf463",
-     "titolo": "\"Zombie Planets\" appear to harbor life, but that may be an illusion",
-     "link": "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
-     "sommario": "New study casts doubt on how we read atmospheric gases to find extraterrestrial life.",
-     "fonti": [
-      {
-       "nome": "Ars Technica",
-       "link": "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
-       "id": "915bbf318b1cf463"
-      }
-     ],
-     "data": 1797262709,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/trappist-1152x648.webp",
-       "fonte": "Ars Technica"
-      }
-     ]
-    },
-    {
      "id": "9d600de4df5be282",
      "titolo": "TSMC targets 830x AI memory bandwidth leap by 2029 with 3D-stacked SRAM",
      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2",
@@ -10132,27 +9924,6 @@
       {
        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Clunky-Apple-Watch-blood-oxygen-workaround-will-remain-after-Supreme-Court-decision.jpg?quality=82&strip=all&w=1600",
        "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
-     "id": "d024a481af4ecb32",
-     "titolo": "The Soviet space program was born there—now it's part of NASA's new Moon program",
-     "link": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/",
-     "sommario": "\"We look forward to working with NASA.\"",
-     "fonti": [
-      {
-       "nome": "Ars Technica",
-       "link": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/",
-       "id": "d024a481af4ecb32"
-      }
-     ],
-     "data": 1797260343,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.arstechnica.net/wp-content/uploads/2025/01/GettyImages-967063580-1152x648.jpg",
-       "fonte": "Ars Technica"
       }
      ]
     },
@@ -10368,27 +10139,6 @@
      ]
     },
     {
-     "id": "c1ef8c1715ffda79",
-     "titolo": "AI vultures devour remains of bankrupt companies and feast on employee data",
-     "link": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
-     "sommario": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
-     "fonti": [
-      {
-       "nome": "Ars Technica",
-       "link": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
-       "id": "c1ef8c1715ffda79"
-      }
-     ],
-     "data": 1797249659,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/personal-data-vulture-1152x648.jpg",
-       "fonte": "Ars Technica"
-      }
-     ]
-    },
-    {
      "id": "e29886137a46bd6a",
      "titolo": "Corsair accidentally sends customer $658 worth of RAM instead of $50 light enhancement kit",
      "link": "https://www.tomshardware.com/pc-components/ddr5/corsair-accidentally-sends-customer-usd658-worth-of-ram-instead-of-usd50-light-enhancement-kit-pc-builder-bought-dummy-rgb-lighting-to-spice-up-rig-hits-the-jackpot",
@@ -10598,7 +10348,7 @@
      "quante": 3
     }
    ],
-   "totale": 92
+   "totale": 81
   },
   {
    "slug": "giochi-da-tavolo",
@@ -11199,8 +10949,8 @@
   },
   {
    "nome": "Ars Technica",
-   "voci": 14,
-   "errore": null
+   "voci": 0,
+   "errore": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "nome": "Tom's Hardware",
