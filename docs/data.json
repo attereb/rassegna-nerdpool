@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797580890,
+ "aggiornato": 1797584482,
  "sezioni": [
   {
    "slug": "film",
@@ -249,6 +249,27 @@
    ],
    "altre": [
     {
+     "id": "30668f9c56507ef6",
+     "titolo": "No ‘Dunesday,’ No Problem: 2027 Box Office Forecast to Hit $35B",
+     "link": "https://www.hollywoodreporter.com/movies/movie-news/2027-box-office-forecast-to-hit-35-billion-1236779967/",
+     "sommario": "Gower Street Analytics predicts the second-biggest year for the global box office since the pandemic with 'Frozen 3' and a 'Lord of the Rings'-'Avengers' holiday…",
+     "fonti": [
+      {
+       "nome": "Hollywood Reporter",
+       "link": "https://www.hollywoodreporter.com/movies/movie-news/2027-box-office-forecast-to-hit-35-billion-1236779967/",
+       "id": "30668f9c56507ef6"
+      }
+     ],
+     "data": 1797584400,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Avengers-Secret-WarsThe-Lord-of-the-Rings-The-Hunt-for-GollumFrozen-3-Split-Publicity-H-2026.jpg?w=1296&h=730&crop=1",
+       "fonte": "Hollywood Reporter"
+      }
+     ]
+    },
+    {
      "id": "d7b5b99e6edcc1e7",
      "titolo": "Letitia Wright Confirms the One Huge Complaint Fans Have With Avengers: Doomsday",
      "link": "https://www.comingsoon.net/movies/news/2248415-avengers-doomsday-fight-scenes-cut-letitia-wright",
@@ -372,37 +393,6 @@
      ]
     },
     {
-     "id": "10d70cfa8aaa5a02",
-     "titolo": "Avengers: Doomsday Fans Are Loving Thor’s Big Surprise in New MCU Movie",
-     "link": "https://www.comingsoon.net/movies/news/2248339-thor-avengers-doomsday-role-mcu-fans-excited",
-     "sommario": "Thor has received a major power upgrade in Avengers: Doomsday, giving the God of Thunder a new advantage as he faces Doctor Doom. The upgrade has excited Marvel fans,…",
-     "fonti": [
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/movies/news/2248339-thor-avengers-doomsday-role-mcu-fans-excited",
-       "id": "10d70cfa8aaa5a02"
-      },
-      {
-       "nome": "SuperHeroHype",
-       "link": "https://www.superherohype.com/movies/718195-thor-avengers-doomsday-role-mcu-fans-excited",
-       "id": "3d4948d563b74a89"
-      }
-     ],
-     "data": 1797549889,
-     "arg": 0,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/12_9ec69a.jpg?resize=1200,630",
-       "fonte": "ComingSoon"
-      },
-      {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/12_a317c7.jpg?w=1024",
-       "fonte": "SuperHeroHype"
-      }
-     ]
-    },
-    {
      "id": "a81a8c730b39f485",
      "titolo": "Avengers: Doomsday Officially Confirms What Happened To Tom Holland's Spider-Man",
      "link": "https://www.slashfilm.com/2347774/avengers-doomsday-what-happened-tom-holland-spider-man/",
@@ -447,37 +437,6 @@
      ]
     },
     {
-     "id": "30722dfc1e54a885",
-     "titolo": "Avengers: Doomsday Finally Answers the Big Question About Tobey Maguire",
-     "link": "https://www.superherohype.com/movies/717995-tobey-maguire-avengers-doomsday-cameo",
-     "sommario": "Fans have spent months speculating about whether Tobey Maguire would reprise his role as Spider-Man in Avengers: Doomsday",
-     "fonti": [
-      {
-       "nome": "SuperHeroHype",
-       "link": "https://www.superherohype.com/movies/717995-tobey-maguire-avengers-doomsday-cameo",
-       "id": "30722dfc1e54a885"
-      },
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/movies/news/2248189-tobey-maguire-avengers-doomsday-cameo",
-       "id": "5e6100f8aa87cd0c"
-      }
-     ],
-     "data": 1797547117,
-     "arg": 0,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Tobey-Maguire-.jpg?resize=1200,630",
-       "fonte": "SuperHeroHype"
-      },
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Tobey-Maguire-.jpg?w=1024",
-       "fonte": "ComingSoon"
-      }
-     ]
-    },
-    {
      "id": "1071b7143423ecb8",
      "titolo": "Greyhound 2: Tom Hanks on why he returned for the WWII sequel",
      "link": "https://www.joblo.com/greyhound-2-tom-hanks/",
@@ -500,6 +459,46 @@
       {
        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/gh.jpg?w=1024",
        "fonte": "ComingSoon"
+      }
+     ]
+    },
+    {
+     "id": "52aec6a3c3a18d34",
+     "titolo": "Does Avengers: Doomsday Mention Kang? Fate of Jonathan Majors’ MCU Character Revealed",
+     "link": "https://comicbook.com/movies/feature/does-avengers-doomsday-mention-kang-fate-of-jonathan-majors-mcu-character-revealed/",
+     "sommario": "Avengers: Doomsday may be the result of a massive pivot away from Jonathan Majors as the Marvel villain Kang the Conqueror, but that doesn’t mean it completely ignores…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/movies/feature/does-avengers-doomsday-mention-kang-fate-of-jonathan-majors-mcu-character-revealed/",
+       "id": "52aec6a3c3a18d34"
+      },
+      {
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/movies/news/2248459-avengers-doomsday-kang-jonathan-majors-what-happened",
+       "id": "67722c1683e3ddb0"
+      },
+      {
+       "nome": "SuperHeroHype",
+       "link": "https://www.superherohype.com/news/718311-avengers-doomsday-kang-jonathan-majors-what-happened",
+       "id": "35769deaa42ceed8"
+      }
+     ],
+     "data": 1797542820,
+     "arg": 0,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/09/Jonathan-Majors-Loki-He-Who-Remains-Kang-Multiverse.jpg?resize=2000,1125",
+       "fonte": "ComicBook"
+      },
+      {
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/majors.webp?w=1024",
+       "fonte": "ComingSoon"
+      },
+      {
+       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/majors.webp?w=1024",
+       "fonte": "SuperHeroHype"
       }
      ]
     },
@@ -590,6 +589,90 @@
     }
    ],
    "resto": [
+    {
+     "id": "783df4b9a7b4fc0e",
+     "titolo": "Global Box Office to Slip to $34.9 Billion in 2027 as China Rebounds, Gower Street Predicts",
+     "link": "https://variety.com/2026/film/box-office/global-box-office-slip-34-billion-2027-gower-street-1236978109/",
+     "sommario": "Worldwide box office will reach $34.9 billion in 2027, according to an early estimate from Gower Street Analytics. That’s a dip of under 2% from the firm’s current…",
+     "fonti": [
+      {
+       "nome": "Variety",
+       "link": "https://variety.com/2026/film/box-office/global-box-office-slip-34-billion-2027-gower-street-1236978109/",
+       "id": "783df4b9a7b4fc0e"
+      }
+     ],
+     "data": 1797584400,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://variety.com/wp-content/uploads/2026/12/Wandering-Earth-3-poster.jpg",
+       "fonte": "Variety"
+      }
+     ]
+    },
+    {
+     "id": "4aca57c4a09ad493",
+     "titolo": "David Harbour’s Very R-Rated Christmas Sequel Officially Removed From 1,360 Theaters",
+     "link": "https://collider.com/david-harbour-violent-night-2-removed-from-1360-theaters-box-office/",
+     "sommario": "Violent Night 2, starring David Harbour as a deadly Santa Claus, is losing 1,360 theaters just ahead of Christmas.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/david-harbour-violent-night-2-removed-from-1360-theaters-box-office/",
+       "id": "4aca57c4a09ad493"
+      }
+     ],
+     "data": 1797583415,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/violent-night-david-harbour-archery.jpeg",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
+     "id": "4139957f64217c85",
+     "titolo": "Is Doom a Tony Stark Variant in Doomsday? MCU’s Biggest Question Gets Stranger",
+     "link": "https://comicbook.com/movies/feature/is-doom-a-tony-stark-variant-in-doomsday-mcus-biggest-question-gets-stranger/",
+     "sommario": "Is Robert Downey Jr.’s Victor von Doom a variant of Tony Stark in Avengers: Doomsday, or do they just kind of look the same? It’s been the backbone of countless theories…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/movies/feature/is-doom-a-tony-stark-variant-in-doomsday-mcus-biggest-question-gets-stranger/",
+       "id": "4139957f64217c85"
+      }
+     ],
+     "data": 1797582660,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/tony-stark-iron-man-2.jpg?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "17cff16dc48d9525",
+     "titolo": "Ben Stiller and Robert De Niro’s Star-Studded Reunion Loses Nearly 1,000 Theaters",
+     "link": "https://collider.com/ben-stiller-focker-in-law-removed-from-1000-theaters-box-office/",
+     "sommario": "Ariana Grande joins the Fockers for more family mayhem in Focker In-Law, which is being removed from nearly 1,000 theaters before its digital debut.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/ben-stiller-focker-in-law-removed-from-1000-theaters-box-office/",
+       "id": "17cff16dc48d9525"
+      }
+     ],
+     "data": 1797581135,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/focker-in-law-ben-stiller-ariana-grande-2.jpg",
+       "fonte": "Collider"
+      }
+     ]
+    },
     {
      "id": "ebe9ebe6da42b5ad",
      "titolo": "‘The Hunger Games’ Prequel Is Officially Removed From 1,000+ Theaters",
@@ -784,48 +867,6 @@
      "img": [
       {
        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/bourne-identity.jpg",
-       "fonte": "Collider"
-      }
-     ]
-    },
-    {
-     "id": "557a2d9eee6d841b",
-     "titolo": "The Brilliant and All-But-Forgotten Sci-Fi Movie That Nailed The “Last Person Alive” Trope 40 Years Ago",
-     "link": "https://collider.com/quiet-earth-last-person-alive-movie/",
-     "sommario": "New Zealand apocalypse movie The Quiet Earth is an often overlooked addition to the subgenre that has a quiet poignance to its premise.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/quiet-earth-last-person-alive-movie/",
-       "id": "557a2d9eee6d841b"
-      }
-     ],
-     "data": 1797569847,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/05/the-quiet-earth-bruno-lawrence.jpg",
-       "fonte": "Collider"
-      }
-     ]
-    },
-    {
-     "id": "71d25a1cdc0204d3",
-     "titolo": "Jean-Claude Van Damme’s Forgotten Martial Arts Movie Surges on Streaming 38 Years Later",
-     "link": "https://collider.com/bloodsport-jean-claude-van-damme-martial-arts-cult-classic-tubi/",
-     "sommario": "Bloodsport helped make Jean-Claude Van Damme an action star. It also stirred up controversy and inspired a hit video game.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/bloodsport-jean-claude-van-damme-martial-arts-cult-classic-tubi/",
-       "id": "71d25a1cdc0204d3"
-      }
-     ],
-     "data": 1797569292,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/jean-claude-van-damme.jpg",
        "fonte": "Collider"
       }
      ]
@@ -1054,6 +1095,50 @@
      ]
     },
     {
+     "id": "30722dfc1e54a885",
+     "titolo": "Avengers: Doomsday Finally Answers the Big Question About Tobey Maguire",
+     "link": "https://www.superherohype.com/movies/717995-tobey-maguire-avengers-doomsday-cameo",
+     "sommario": "Fans have spent months speculating about whether Tobey Maguire would reprise his role as Spider-Man in Avengers: Doomsday",
+     "fonti": [
+      {
+       "nome": "SuperHeroHype",
+       "link": "https://www.superherohype.com/movies/717995-tobey-maguire-avengers-doomsday-cameo",
+       "id": "30722dfc1e54a885"
+      }
+     ],
+     "data": 1797550200,
+     "arg": 0,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Tobey-Maguire-.jpg?w=1024",
+       "fonte": "SuperHeroHype"
+      }
+     ]
+    },
+    {
+     "id": "3d4948d563b74a89",
+     "titolo": "Avengers: Doomsday Fans Are Loving Thor’s Big Surprise in New MCU Movie",
+     "link": "https://www.superherohype.com/movies/718195-thor-avengers-doomsday-role-mcu-fans-excited",
+     "sommario": "Thor has received a major power upgrade in Avengers: Doomsday, giving the God of Thunder a new advantage as he faces Doctor Doom. The upgrade has excited Marvel fans,…",
+     "fonti": [
+      {
+       "nome": "SuperHeroHype",
+       "link": "https://www.superherohype.com/movies/718195-thor-avengers-doomsday-role-mcu-fans-excited",
+       "id": "3d4948d563b74a89"
+      }
+     ],
+     "data": 1797549889,
+     "arg": 0,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/12_a317c7.jpg?w=1024",
+       "fonte": "SuperHeroHype"
+      }
+     ]
+    },
+    {
      "id": "9ba4c80335566429",
      "titolo": "Here’s How ‘Avengers: Doomsday’ Pays Tribute to Patrick Stewart",
      "link": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-patrick-stewart-tribute/",
@@ -1277,28 +1362,6 @@
       {
        "url": "https://www.joblo.com/wp-content/uploads/2026/12/escape-from-tokyo.jpg",
        "fonte": "JoBlo"
-      }
-     ]
-    },
-    {
-     "id": "52aec6a3c3a18d34",
-     "titolo": "Does Avengers: Doomsday Mention Kang? Fate of Jonathan Majors’ MCU Character Revealed",
-     "link": "https://comicbook.com/movies/feature/does-avengers-doomsday-mention-kang-fate-of-jonathan-majors-mcu-character-revealed/",
-     "sommario": "Avengers: Doomsday may be the result of a massive pivot away from Jonathan Majors as the Marvel villain Kang the Conqueror, but that doesn’t mean it completely ignores…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/movies/feature/does-avengers-doomsday-mention-kang-fate-of-jonathan-majors-mcu-character-revealed/",
-       "id": "52aec6a3c3a18d34"
-      }
-     ],
-     "data": 1797542820,
-     "arg": 0,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/09/Jonathan-Majors-Loki-He-Who-Remains-Kang-Multiverse.jpg?w=1056",
-       "fonte": "ComicBook"
       }
      ]
     },
@@ -1893,6 +1956,27 @@
      ]
     },
     {
+     "id": "6e285840249ebbfc",
+     "titolo": "Makoto Shinkai's Next Movie \"Window between us\" Reveals Teaser Visual, Cast",
+     "link": "https://crunchyroll.com/news/latest/2026/12/17/makoto-shinkai-movie-window-between-us-teaser-visual-cast",
+     "sommario": "Shinkai's next movie will open in Japan in 2027",
+     "fonti": [
+      {
+       "nome": "Crunchyroll News",
+       "link": "https://crunchyroll.com/news/latest/2026/12/17/makoto-shinkai-movie-window-between-us-teaser-visual-cast",
+       "id": "6e285840249ebbfc"
+      }
+     ],
+     "data": 1797483780,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://a.storyblok.com/f/178900/1200x630/023e1fe09a/window-between-us.png",
+       "fonte": "Crunchyroll News"
+      }
+     ]
+    },
+    {
      "id": "3b7daa8e2d948e93",
      "titolo": "Clark Gable returns in AI form to star in a new microdrama over 65 years after his death",
      "link": "https://www.joblo.com/clark-gable-ai/",
@@ -1905,6 +1989,22 @@
       }
      ],
      "data": 1797464385,
+     "testo": false,
+     "img": []
+    },
+    {
+     "id": "66dfb1d212f5c3fd",
+     "titolo": "Adam Scott joins Star Wars: Starfighter as Ratchet the droid",
+     "link": "https://www.joblo.com/adam-scott-star-wars-starfighter/",
+     "sommario": "Longtime Star Wars fan Adam Scott is joining the sci-fi franchise as the actor is set to voice Ratchet the droid in Star Wars: Starfighter. The post Adam Scott joins…",
+     "fonti": [
+      {
+       "nome": "JoBlo",
+       "link": "https://www.joblo.com/adam-scott-star-wars-starfighter/",
+       "id": "66dfb1d212f5c3fd"
+      }
+     ],
+     "data": 1797458068,
      "testo": false,
      "img": []
     },
@@ -1923,64 +2023,6 @@
      "data": 1797456186,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "66dfb1d212f5c3fd",
-     "titolo": "Adam Scott joins Star Wars: Starfighter as Ratchet the droid",
-     "link": "https://www.joblo.com/adam-scott-star-wars-starfighter/",
-     "sommario": "Longtime Star Wars fan Adam Scott is joining the sci-fi franchise as the actor is set to voice Ratchet the droid in Star Wars: Starfighter. The post Adam Scott joins…",
-     "fonti": [
-      {
-       "nome": "JoBlo",
-       "link": "https://www.joblo.com/adam-scott-star-wars-starfighter/",
-       "id": "66dfb1d212f5c3fd"
-      },
-      {
-       "nome": "Star Wars News Net",
-       "link": "https://www.starwarsnewsnet.com/2026/12/star-wars-starfighter-casts-adam-scott-as-rt-ch8-ratchet-droid-sidekick.html",
-       "id": "3031b4e624d7f27e"
-      }
-     ],
-     "data": 1797454314,
-     "testo": false,
-     "img": []
-    },
-    {
-     "id": "203a7a582ffa63e1",
-     "titolo": "1931 horror classics Dracula and Frankenstein enter the public domain in 2027",
-     "link": "https://www.joblo.com/dracula-frankenstein-public-domain/",
-     "sommario": "The 1931 films Dracula and Frankenstein enter the U.S. public domain on January 1, 2027, alongside City Lights, M, The Public Enemy, and more The post 1931 horror…",
-     "fonti": [
-      {
-       "nome": "JoBlo",
-       "link": "https://www.joblo.com/dracula-frankenstein-public-domain/",
-       "id": "203a7a582ffa63e1"
-      }
-     ],
-     "data": 1797453663,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.joblo.com/wp-content/uploads/2022/01/marys-monster-frankenstein-featured.jpg",
-       "fonte": "JoBlo"
-      }
-     ]
-    },
-    {
-     "id": "62a74d82d0fdc712",
-     "titolo": "Sebastian Stan to Play Ukrainian President Volodymyr Zelenskyy in New Biopic From Supergirl Director Craig Gillespie",
-     "link": "https://www.joblo.com/volodymyr-zelenskyy-biopic-sebastian-stan/",
-     "sommario": "The Apprentice star Sebastian Stan teams up with director Craig Gillespie once again to portray Volodymyr Zelenskyy in an upcoming biopic. The post Sebastian Stan to…",
-     "fonti": [
-      {
-       "nome": "JoBlo",
-       "link": "https://www.joblo.com/volodymyr-zelenskyy-biopic-sebastian-stan/",
-       "id": "62a74d82d0fdc712"
-      }
-     ],
-     "data": 1797451861,
-     "testo": false,
-     "img": []
     }
    ],
    "argomenti": [
@@ -1993,7 +2035,7 @@
      "quante": 3
     }
    ],
-   "totale": 83
+   "totale": 85
   },
   {
    "slug": "serie-tv",
@@ -2026,6 +2068,32 @@
      ]
     },
     {
+     "id": "0ea026e21cba28e1",
+     "titolo": "Justin Timberlake Doubles Down on His Britney Spears Abortion Defense",
+     "link": "https://www.comingsoon.net/tv/news/2248431-justin-timberlake-britney-spears-abortion-defense-baby-claims",
+     "sommario": "Justin Timberlake has once again addressed Britney Spears’ account of their decision to end her pregnancy during their relationship. Timberlake has disputed her…",
+     "fonti": [
+      {
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/tv/news/2248431-justin-timberlake-britney-spears-abortion-defense-baby-claims",
+       "id": "0ea026e21cba28e1"
+      },
+      {
+       "nome": "Hollywood Reporter",
+       "link": "https://www.hollywoodreporter.com/music/film-tv-music-news/justin-timberlake-responds-britney-spears-abortion-1236775969/",
+       "id": "0e44fce19406bc68"
+      }
+     ],
+     "data": 1797559200,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/11/Justin-Timberlake-documentary.jpg?resize=1200,630",
+       "fonte": "ComingSoon"
+      }
+     ]
+    },
+    {
      "id": "0e15df2a3f9905bd",
      "titolo": "Peacock orders Eddie Murphy’s The Chairman to series as Guy Ritchie joins the project",
      "link": "https://www.joblo.com/the-chairman-eddie-murphy-series-ordered/",
@@ -2045,36 +2113,6 @@
      "data": 1797548225,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "e39606af683d2fb8",
-     "titolo": "Michael Durrell, Who Played Donna's Father On Beverly Hills, 90210, Dead At 87",
-     "link": "https://www.tvline.com/2349802/michael-durrell-dead-beverly-hills-90210-matlock-v-obituary/",
-     "sommario": "Michael Durrell, a prolific TV actor who played Donna Martin's father John on Beverly Hills, 90210, has died at the age of 87.",
-     "fonti": [
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2349802/michael-durrell-dead-beverly-hills-90210-matlock-v-obituary/",
-       "id": "e39606af683d2fb8"
-      },
-      {
-       "nome": "JoBlo",
-       "link": "https://www.joblo.com/michael-durrell-dies-at-87/",
-       "id": "1460e7ddb1276ab7"
-      }
-     ],
-     "data": 1797537524,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.tvline.com/img/gallery/michael-durrell-who-played-donnas-father-on-90210-dead-at-87/l-intro-1797537501.jpg",
-       "fonte": "TVLine"
-      },
-      {
-       "url": "https://www.tvline.com/img/gallery/michael-durrell-who-played-donnas-father-on-90210-dead-at-87/intro-1797537501.jpg",
-       "fonte": "TVLine"
-      }
-     ]
     },
     {
      "id": "0485996ad977b6fe",
@@ -2351,37 +2389,58 @@
      ]
     },
     {
-     "id": "780358ac6860b50b",
-     "titolo": "MONOGATARI Series OFF & MONSTER Season Wazamonogatari Karen Ogre Anime Releases New Trailer",
-     "link": "https://crunchyroll.com/news/latest/2026/12/17/monogatari-series-off-monster-season-wazamonogatari-karen-ogre-anime-opening-theme-song-trailer",
-     "sommario": "The episode's opening theme song is previewed",
+     "id": "e39606af683d2fb8",
+     "titolo": "Michael Durrell, Who Played Donna's Father On Beverly Hills, 90210, Dead At 87",
+     "link": "https://www.tvline.com/2349802/michael-durrell-dead-beverly-hills-90210-matlock-v-obituary/",
+     "sommario": "Michael Durrell, a prolific TV actor who played Donna Martin's father John on Beverly Hills, 90210, has died at the age of 87.",
      "fonti": [
       {
-       "nome": "Crunchyroll News",
-       "link": "https://crunchyroll.com/news/latest/2026/12/17/monogatari-series-off-monster-season-wazamonogatari-karen-ogre-anime-opening-theme-song-trailer",
-       "id": "780358ac6860b50b"
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2349802/michael-durrell-dead-beverly-hills-90210-matlock-v-obituary/",
+       "id": "e39606af683d2fb8"
       },
       {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-17/monogatari-off-and-monster-season-anime-new-episode-previewed-in-video/.244920",
-       "id": "118803344874732a"
+       "nome": "JoBlo",
+       "link": "https://www.joblo.com/michael-durrell-dies-at-87/",
+       "id": "1460e7ddb1276ab7"
       }
      ],
-     "data": 1797498371,
-     "testo": false,
+     "data": 1797537524,
+     "testo": true,
      "img": [
       {
-       "url": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
-       "fonte": "Crunchyroll News"
+       "url": "https://www.tvline.com/img/gallery/michael-durrell-who-played-donnas-father-on-90210-dead-at-87/l-intro-1797537501.jpg",
+       "fonte": "TVLine"
       },
       {
-       "url": "https://a.storyblok.com/f/178900/1460x821/1ff8190664/monogatari-series-off-and-monster-season-wazamonogatari-karen-ogre.jpg",
-       "fonte": "Crunchyroll News"
+       "url": "https://www.tvline.com/img/gallery/michael-durrell-who-played-donnas-father-on-90210-dead-at-87/intro-1797537501.jpg",
+       "fonte": "TVLine"
       }
      ]
     }
    ],
    "resto": [
+    {
+     "id": "89d87c9ba02ce654",
+     "titolo": "Patrick Stewart’s Unexpected 2027 Return to ‘Ted’ Is Even More Special Than Fans Realize",
+     "link": "https://collider.com/patrick-stewart-ted-the-animated-series-2027-narration-explained/",
+     "sommario": "Ted: The Animated Series creators Brad Walsh and Paul Corrigan also discuss the fate of the live-action 'Ted' series and Season 2.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/patrick-stewart-ted-the-animated-series-2027-narration-explained/",
+       "id": "89d87c9ba02ce654"
+      }
+     ],
+     "data": 1797583812,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/ted-the-animated-series-patrick-stewart.jpg",
+       "fonte": "Collider"
+      }
+     ]
+    },
     {
      "id": "0143556a829b4521",
      "titolo": "Stargate Co-Creator’s 36-Part Space Sci-Fi Epic Is A Masterclass In Edge-Of-Your-Seat Suspense",
@@ -2400,6 +2459,27 @@
       {
        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-ark-tiana-upcheva.jpg",
        "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "e4fa53be9644015e",
+     "titolo": "What To Watch Friday: Tulsa King Finale And Spin-Off, New Yellowjackets, And More",
+     "link": "https://www.tvline.com/2349837/what-to-watch-december-18-2026-tv-shows-movies-streaming/",
+     "sommario": "On TV this Friday: Tulsa King wraps Season 4, the Yellowjackets return to school, and Fire Country and Sheriff Country go on break.",
+     "fonti": [
+      {
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2349837/what-to-watch-december-18-2026-tv-shows-movies-streaming/",
+       "id": "e4fa53be9644015e"
+      }
+     ],
+     "data": 1797580800,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.tvline.com/img/gallery/w2w-fri-dec-18/intro-1797539065.jpg",
+       "fonte": "TVLine"
       }
      ]
     },
@@ -2651,27 +2731,6 @@
      ]
     },
     {
-     "id": "d093156151c307ea",
-     "titolo": "12 Years Later, Anne Hathaway’s Apple TV Sci-Fi Masterclass Is Officially a Streaming Hit",
-     "link": "https://collider.com/anne-hathaway-interstellar-apple-tv-streaming-december-2026/",
-     "sommario": "To cap off a year of success for Anne Hathaway, her 2014 Christopher Nolan sci-fi drama Interstellar is now an Apple TV top 10 hit.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/anne-hathaway-interstellar-apple-tv-streaming-december-2026/",
-       "id": "d093156151c307ea"
-      }
-     ],
-     "data": 1797569292,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/the-end-of-oak-street.jpg",
-       "fonte": "Collider"
-      }
-     ]
-    },
-    {
      "id": "7f916af9ee42ae8c",
      "titolo": "Yellowjackets Late-Night: Your S04E05: \"Feed on the Weak\" Preview",
      "link": "https://bleedingcool.com/tv/yellowjackets-late-night-your-s04e05-feed-on-the-weak-preview/",
@@ -2810,7 +2869,7 @@
     },
     {
      "id": "dec93c7e7245531d",
-     "titolo": "9-1-1: Lone Star's Ronen Rubinstein To Appear On 9-1-1: Nashville As T.K. Strand — First Look",
+     "titolo": "9-1-1: Lone Star's Ronen Rubinstein To Appear On 9-1-1: Nashville As T.K. — First Look",
      "link": "https://www.tvline.com/2350132/911-nashville-ronen-rubinstein-first-look-911-lone-star-tk/",
      "sommario": "It's official: Ronen Rubinstein will appear as 9-1-1: Lone Star's T.K. on an upcoming episode of ABC's 9-1-1: Nashville. Get your first look.",
      "fonti": [
@@ -2824,7 +2883,7 @@
      "testo": false,
      "img": [
       {
-       "url": "https://www.tvline.com/img/gallery/9-1-1-lone-stars-ronen-rubinstein-to-appear-on-9-1-1-nashville-as-t-k-first-look/intro-1797562844.jpg",
+       "url": "https://www.tvline.com/img/gallery/9-1-1-lone-stars-ronen-rubinstein-to-appear-on-9-1-1-nashville-as-t-k-first-look/intro-1797567947.jpg",
        "fonte": "TVLine"
       }
      ]
@@ -2893,22 +2952,6 @@
      ]
     },
     {
-     "id": "0e44fce19406bc68",
-     "titolo": "Justin Timberlake Opens Up About Britney Spears Abortion Memoir Reveal, Says He Planned to Keep Their Secret Forever",
-     "link": "https://www.hollywoodreporter.com/music/film-tv-music-news/justin-timberlake-responds-britney-spears-abortion-1236775969/",
-     "sommario": "\"When it happened, it was extremely scary. We were both really really emotional about it,\" the singer said in the latest episode of his Apple TV docuseries.",
-     "fonti": [
-      {
-       "nome": "Hollywood Reporter",
-       "link": "https://www.hollywoodreporter.com/music/film-tv-music-news/justin-timberlake-responds-britney-spears-abortion-1236775969/",
-       "id": "0e44fce19406bc68"
-      }
-     ],
-     "data": 1797559200,
-     "testo": false,
-     "img": []
-    },
-    {
      "id": "901493189fe31040",
      "titolo": "David Letterman and Julia Roberts Reunite for First Time in Decade — and Dropped Paint Off Rooftop",
      "link": "https://www.hollywoodreporter.com/tv/tv-news/david-letterman-julia-roberts-reunite-netflix-show-painting-1236779112/",
@@ -2942,27 +2985,6 @@
       {
        "url": "https://images.nintendolife.com/4abac94ebffbc/small.jpg",
        "fonte": "Nintendo Life"
-      }
-     ]
-    },
-    {
-     "id": "0a0a74ead508f76a",
-     "titolo": "Matt Damon Jokes He’s a Better Actor Than Ben Affleck Because His ‘The Rip’ Character Scored Higher With Netflix Data Team",
-     "link": "https://variety.com/2026/film/news/matt-damon-better-actor-ben-affleck-1236978598/",
-     "sommario": "Is Matt Damon or Ben Affleck a better actor? According to Damon, the answer is Matt Damon. When David Letterman asked him that question on his Netflix talk show “My Next…",
-     "fonti": [
-      {
-       "nome": "Variety",
-       "link": "https://variety.com/2026/film/news/matt-damon-better-actor-ben-affleck-1236978598/",
-       "id": "0a0a74ead508f76a"
-      }
-     ],
-     "data": 1797556749,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://variety.com/wp-content/uploads/2026/12/Z9R_0661_E6i1t2ow-e1797555531227.jpg",
-       "fonte": "Variety"
       }
      ]
     },
@@ -3102,27 +3124,6 @@
      ]
     },
     {
-     "id": "438c249f6219a4f9",
-     "titolo": "‘The Gilded Age’ Hits Another Series High Viewership Ahead Of Season 4 Finale On HBO",
-     "link": "https://deadline.com/2026/12/the-gilded-age-ratings-viewership-record-episode-407-1237253696/",
-     "sommario": "The Gilded Age is destined to end its hot fourth season with a bang as the finale is all but certain to set another viewership record. The HBO period drama set the stage…",
-     "fonti": [
-      {
-       "nome": "Deadline",
-       "link": "https://deadline.com/2026/12/the-gilded-age-ratings-viewership-record-episode-407-1237253696/",
-       "id": "438c249f6219a4f9"
-      }
-     ],
-     "data": 1797551409,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://deadline.com/wp-content/uploads/2026/12/GildedAge407.jpg",
-       "fonte": "Deadline"
-      }
-     ]
-    },
-    {
      "id": "e43c1bc0e1f5ce33",
      "titolo": "Streaming Ratings: ‘The Hunting Wives’ Gets Back on Top",
      "link": "https://www.hollywoodreporter.com/tv/tv-news/streaming-ratings-nov-30-dec-6-2026-1236779475/",
@@ -3216,22 +3217,6 @@
        "fonte": "TVLine"
       }
      ]
-    },
-    {
-     "id": "808adc37119649f0",
-     "titolo": "‘Survivor’ Season 51 Winner on the Art of Hiding in Plain Sight",
-     "link": "https://www.hollywoodreporter.com/tv/tv-features/survivor-season-51-winner-sharonda-interview-1236779476/",
-     "sommario": "The unanimous champion explains how she earned her tribemates’ trust and used Hidden Figures to illustrate her strategy at Final Tribal Council.",
-     "fonti": [
-      {
-       "nome": "Hollywood Reporter",
-       "link": "https://www.hollywoodreporter.com/tv/tv-features/survivor-season-51-winner-sharonda-interview-1236779476/",
-       "id": "808adc37119649f0"
-      }
-     ],
-     "data": 1797544925,
-     "testo": false,
-     "img": []
     },
     {
      "id": "68ef3e2f9c53a8bc",
@@ -3613,6 +3598,27 @@
      ]
     },
     {
+     "id": "c8d016099cd378ca",
+     "titolo": "Trails beyond the Horizon 2 Plus Sky 3rd, Zero, and Azure Remakes Announced in Massive Moment for JRPG Series",
+     "link": "https://www.pushsquare.com/news/2026/12/trails-beyond-the-horizon-2-plus-sky-3rd-zero-and-azure-remakes-announced-in-massive-moment-for-jrpg-series",
+     "sommario": "Falcom's on fire. Christmas has come early for Trails fans, as Falcom absolutely packed its annual shareholders meeting with big announcements. The developer confirmed…",
+     "fonti": [
+      {
+       "nome": "Push Square",
+       "link": "https://www.pushsquare.com/news/2026/12/trails-beyond-the-horizon-2-plus-sky-3rd-zero-and-azure-remakes-announced-in-massive-moment-for-jrpg-series",
+       "id": "c8d016099cd378ca"
+      }
+     ],
+     "data": 1797508800,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://images.pushsquare.com/e5ef46e918bd5/small.jpg",
+       "fonte": "Push Square"
+      }
+     ]
+    },
+    {
      "id": "bf8eafaf1910df9e",
      "titolo": "Keanu Reeves thinks CD Projekt Red has struck gold again with Cyberpunk: Night City Stories",
      "link": "https://www.gamesradar.com/entertainment/animation-shows/keanu-reeves-has-seen-johnny-silverhands-return-in-cyberpunk-night-city-stories-and-thinks-cd-projekt-red-has-struck-gold-again-i-know-that-they-care/",
@@ -3630,6 +3636,27 @@
       {
        "url": "https://cdn.mos.cms.futurecdn.net/W44EyrZgzMNjCyW5tubgJj-1920-80.jpg",
        "fonte": "GamesRadar"
+      }
+     ]
+    },
+    {
+     "id": "780358ac6860b50b",
+     "titolo": "MONOGATARI Series OFF & MONSTER Season Wazamonogatari Karen Ogre Anime Releases New Trailer",
+     "link": "https://crunchyroll.com/news/latest/2026/12/17/monogatari-series-off-monster-season-wazamonogatari-karen-ogre-anime-opening-theme-song-trailer",
+     "sommario": "The episode's opening theme song is previewed",
+     "fonti": [
+      {
+       "nome": "Crunchyroll News",
+       "link": "https://crunchyroll.com/news/latest/2026/12/17/monogatari-series-off-monster-season-wazamonogatari-karen-ogre-anime-opening-theme-song-trailer",
+       "id": "780358ac6860b50b"
+      }
+     ],
+     "data": 1797502500,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://a.storyblok.com/f/178900/1460x821/1ff8190664/monogatari-series-off-and-monster-season-wazamonogatari-karen-ogre.jpg",
+       "fonte": "Crunchyroll News"
       }
      ]
     },
@@ -3653,37 +3680,15 @@
        "fonte": "TVLine"
       }
      ]
-    },
-    {
-     "id": "49603c98cdedb721",
-     "titolo": "What To Watch Thursday: Ted Animated Series, I Love Lucy Special, And More",
-     "link": "https://www.tvline.com/2343940/what-to-watch-december-17-2026-tv-shows-movies-streaming/",
-     "sommario": "On TV this Thursday: Ted gets an animated sequel, I Love Lucy celebrates 75 years, and Next Level Baker wraps up its holiday run.",
-     "fonti": [
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2343940/what-to-watch-december-17-2026-tv-shows-movies-streaming/",
-       "id": "49603c98cdedb721"
-      }
-     ],
-     "data": 1797494400,
-     "arg": 0,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.tvline.com/img/gallery/what-to-watch-on-tv-and-streaming-thursday-december-17-2026/intro-1797479666.jpg",
-       "fonte": "TVLine"
-      }
-     ]
     }
    ],
    "argomenti": [
     {
      "nome": "Ted Series",
-     "quante": 5
+     "quante": 4
     }
    ],
-   "totale": 79
+   "totale": 77
   },
   {
    "slug": "fumetti",
@@ -4243,7 +4248,7 @@
       }
      ],
      "data": 1797530400,
-     "arg": 2,
+     "arg": 3,
      "testo": false,
      "img": [
       {
@@ -4287,7 +4292,7 @@
       }
      ],
      "data": 1797516000,
-     "arg": 7,
+     "arg": 5,
      "testo": false,
      "img": [
       {
@@ -4524,6 +4529,27 @@
      ]
     },
     {
+     "id": "e2184abcd187b187",
+     "titolo": "PlayStation Boss Shares New PS6 Release Update That May Rule Out a Launch in 2027",
+     "link": "https://comicbook.com/gaming/news/ps6-playstation-6-release-sony-ceo-comments-2027/",
+     "sommario": "PlayStation boss Hiroki Totoki has shared a new statement on the upcoming arrival of the PlayStation 6, and it may have just ruled out the console’s potential arrival in…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/gaming/news/ps6-playstation-6-release-sony-ceo-comments-2027/",
+       "id": "e2184abcd187b187"
+      }
+     ],
+     "data": 1797533124,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/06/PS6-Red.jpg?resize=2000,1125",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
      "id": "82756cd0e75c381b",
      "titolo": "Everholm coming to PS5, Xbox Series, and Switch on January 7, 2027",
      "link": "https://www.gematsu.com/2026/12/everholm-coming-to-ps5-xbox-series-and-switch-on-january-7-2027",
@@ -4550,37 +4576,6 @@
       },
       {
        "url": "https://images.pushsquare.com/6eed1dd821d7f/small.jpg",
-       "fonte": "Push Square"
-      }
-     ]
-    },
-    {
-     "id": "6a0a06e832658771",
-     "titolo": "Trails Beyond the Horizon II Game Debuts in 2027 for PS5, Switch 2, PC",
-     "link": "https://www.animenewsnetwork.com/news/2026-12-17/trails-beyond-the-horizon-ii-game-debuts-in-2027-for-ps5-switch-2-pc/.244918",
-     "sommario": "Trails in the Sky the 3rd , Trails from Zero also get remakes following 1st 2 Trails in the Sky games",
-     "fonti": [
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-17/trails-beyond-the-horizon-ii-game-debuts-in-2027-for-ps5-switch-2-pc/.244918",
-       "id": "6a0a06e832658771"
-      },
-      {
-       "nome": "Push Square",
-       "link": "https://www.pushsquare.com/news/2026/12/trails-beyond-the-horizon-2-plus-sky-3rd-zero-and-azure-remakes-announced-in-massive-moment-for-jrpg-series",
-       "id": "c8d016099cd378ca"
-      }
-     ],
-     "data": 1797497620,
-     "arg": 3,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGC/cms/news.10/244918/logo.png.jpg",
-       "fonte": "Anime News Network"
-      },
-      {
-       "url": "https://images.pushsquare.com/e5ef46e918bd5/small.jpg",
        "fonte": "Push Square"
       }
      ]
@@ -4635,6 +4630,28 @@
       {
        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/06/playstation-plus-logo.jpg",
        "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "461bf28993f8874b",
+     "titolo": "After 15 hours, this cult classic JRPG remake feels like a darker take on Persona I can't put down",
+     "link": "https://www.gamesradar.com/games/jrpg/after-15-hours-this-cult-classic-jrpg-remake-feels-like-a-darker-take-on-persona-i-cant-put-down/",
+     "sommario": "Fate Extra/Record finally remakes my favorite PSP hidden gem",
+     "fonti": [
+      {
+       "nome": "GamesRadar",
+       "link": "https://www.gamesradar.com/games/jrpg/after-15-hours-this-cult-classic-jrpg-remake-feels-like-a-darker-take-on-persona-i-cant-put-down/",
+       "id": "461bf28993f8874b"
+      }
+     ],
+     "data": 1797580800,
+     "arg": 2,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/SCiSPaAL3AauwecKbzPYQ8-1920-80.jpg",
+       "fonte": "GamesRadar"
       }
      ]
     },
@@ -4809,7 +4826,7 @@
       }
      ],
      "data": 1797567311,
-     "arg": 9,
+     "arg": 7,
      "testo": false,
      "img": [
       {
@@ -5100,7 +5117,7 @@
       }
      ],
      "data": 1797551880,
-     "arg": 9,
+     "arg": 7,
      "testo": false,
      "img": [
       {
@@ -5417,7 +5434,7 @@
       }
      ],
      "data": 1797542162,
-     "arg": 7,
+     "arg": 5,
      "testo": false,
      "img": [
       {
@@ -5524,7 +5541,7 @@
       }
      ],
      "data": 1797537600,
-     "arg": 2,
+     "arg": 3,
      "testo": false,
      "img": [
       {
@@ -5625,7 +5642,7 @@
       }
      ],
      "data": 1797534653,
-     "arg": 8,
+     "arg": 6,
      "testo": false,
      "img": [
       {
@@ -5647,7 +5664,6 @@
       }
      ],
      "data": 1797533973,
-     "arg": 6,
      "testo": false,
      "img": [
       {
@@ -5678,27 +5694,6 @@
      ]
     },
     {
-     "id": "e2184abcd187b187",
-     "titolo": "PlayStation Boss Shares New PS6 Release Update That May Rule Out a Launch in 2027",
-     "link": "https://comicbook.com/gaming/news/ps6-playstation-6-release-sony-ceo-comments-2027/",
-     "sommario": "PlayStation boss Hiroki Totoki has shared a new statement on the upcoming arrival of the PlayStation 6, and it may have just ruled out the console’s potential arrival in…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/gaming/news/ps6-playstation-6-release-sony-ceo-comments-2027/",
-       "id": "e2184abcd187b187"
-      }
-     ],
-     "data": 1797533124,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/06/PS6-Red.jpg?w=1056",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
      "id": "19c0415408da0da4",
      "titolo": "In the age of AI, Sony CEO knows \"people are drawn to the stories of the artists themselves\"",
      "link": "https://www.gamesradar.com/games/sony-ceo-knows-its-easy-to-believe-ai-will-disrupt-the-content-industry-but-people-are-drawn-to-the-stories-of-the-artists-themselves/",
@@ -5711,34 +5706,12 @@
       }
      ],
      "data": 1797532909,
-     "arg": 2,
+     "arg": 3,
      "testo": false,
      "img": [
       {
        "url": "https://cdn.mos.cms.futurecdn.net/Ew9bQTUUihnM5rx7nh6UHD-1920-80.jpg",
        "fonte": "GamesRadar"
-      }
-     ]
-    },
-    {
-     "id": "ba3fedda4976dd8d",
-     "titolo": "Should Lucia accept the steroids during 'Making Gainz' in GTA 6?",
-     "link": "https://www.polygon.com/gta-6-making-gainz-steroids-accept-or-refuse/",
-     "sommario": "Here's what will happen if you accept or refuse steroids in GTA 6's 'Making Gainz' mission",
-     "fonti": [
-      {
-       "nome": "Polygon",
-       "link": "https://www.polygon.com/gta-6-making-gainz-steroids-accept-or-refuse/",
-       "id": "ba3fedda4976dd8d"
-      }
-     ],
-     "data": 1797532592,
-     "arg": 6,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-take-steroids-decline-decision-1.jpg",
-       "fonte": "Polygon"
       }
      ]
     },
@@ -5776,33 +5749,12 @@
       }
      ],
      "data": 1797532200,
-     "arg": 2,
+     "arg": 3,
      "testo": false,
      "img": [
       {
        "url": "https://images.pushsquare.com/ca758accf613b/small.jpg",
        "fonte": "Push Square"
-      }
-     ]
-    },
-    {
-     "id": "58c0acaf844b5493",
-     "titolo": "Fortnite Winterfest 2026 – Every Present You Can Claim for Free in Crackshot’s Cabin",
-     "link": "https://comicbook.com/gaming/news/fortnite-winterfest-2026-presents-free/",
-     "sommario": "Fortnite’s annual Winterfest event has returned today to the battle royale game and has brought with it a ton of holiday cheer. To close out each year, Epic pushes live…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/gaming/news/fortnite-winterfest-2026-presents-free/",
-       "id": "58c0acaf844b5493"
-      }
-     ],
-     "data": 1797531623,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Fortnite-Winterfest-2026.jpg?w=1056",
-       "fonte": "ComicBook"
       }
      ]
     },
@@ -5819,7 +5771,6 @@
       }
      ],
      "data": 1797531270,
-     "arg": 5,
      "testo": false,
      "img": [
       {
@@ -5871,7 +5822,6 @@
       }
      ],
      "data": 1797530458,
-     "arg": 3,
      "testo": false,
      "img": [
       {
@@ -5914,7 +5864,7 @@
       }
      ],
      "data": 1797530400,
-     "arg": 5,
+     "arg": 2,
      "testo": false,
      "img": [
       {
@@ -6294,7 +6244,6 @@
       }
      ],
      "data": 1797525741,
-     "arg": 5,
      "testo": false,
      "img": [
       {
@@ -6442,7 +6391,7 @@
       }
      ],
      "data": 1797523237,
-     "arg": 7,
+     "arg": 5,
      "testo": false,
      "img": [
       {
@@ -6527,7 +6476,7 @@
       }
      ],
      "data": 1797521771,
-     "arg": 8,
+     "arg": 6,
      "testo": false,
      "img": [
       {
@@ -6634,6 +6583,7 @@
       }
      ],
      "data": 1797520960,
+     "arg": 2,
      "testo": false,
      "img": [
       {
@@ -6917,6 +6867,7 @@
       }
      ],
      "data": 1797516000,
+     "arg": 2,
      "testo": false,
      "img": [
       {
@@ -7022,7 +6973,6 @@
       }
      ],
      "data": 1797514180,
-     "arg": 6,
      "testo": false,
      "img": [
       {
@@ -7495,7 +7445,6 @@
       }
      ],
      "data": 1797502500,
-     "arg": 3,
      "testo": false,
      "img": [
       {
@@ -7517,7 +7466,7 @@
       }
      ],
      "data": 1797501651,
-     "arg": 9,
+     "arg": 7,
      "testo": false,
      "img": [
       {
@@ -7633,22 +7582,6 @@
      ]
     },
     {
-     "id": "14ae8ea815ae92f9",
-     "titolo": "Gal Guardians: Servants of the Dark Game Gets Switch 2 Version in 2027",
-     "link": "https://www.animenewsnetwork.com/news/2026-12-16/gal-guardians-servants-of-the-dark-game-gets-switch-2-version-in-2027/.244823",
-     "sommario": "New edition adds local, online co-op for 1 copy",
-     "fonti": [
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-16/gal-guardians-servants-of-the-dark-game-gets-switch-2-version-in-2027/.244823",
-       "id": "14ae8ea815ae92f9"
-      }
-     ],
-     "data": 1797469200,
-     "testo": false,
-     "img": []
-    },
-    {
      "id": "331dc2c360351650",
      "titolo": "Witcher 4 dev on Lady Gaga: \"She is Aurelia, she is, on all the layers, amazing\"",
      "link": "https://www.gamesradar.com/games/the-witcher/quote-of-the-day-from-witcher-4-dev-on-lady-gaga-she-is-aurelia-she-is-on-all-the-layers-amazing/",
@@ -7666,27 +7599,6 @@
      "img": [
       {
        "url": "https://cdn.mos.cms.futurecdn.net/LrR4yUNpygotVwyvxwoVoS-1920-80.jpg",
-       "fonte": "GamesRadar"
-      }
-     ]
-    },
-    {
-     "id": "9b4c6e84ae24f8ac",
-     "titolo": "Blood of Dawnwalker director says it's crucial \"to not go too much into the darkness\"",
-     "link": "https://www.gamesradar.com/games/rpg/blood-of-dawnwalker-director-says-the-key-to-making-vampire-games-that-dont-suck-is-to-not-go-too-much-into-the-darkness-many-players-are-afraid-of-the-horrors/",
-     "sommario": "\"To find the balance between it [is] the key to success here\"",
-     "fonti": [
-      {
-       "nome": "GamesRadar",
-       "link": "https://www.gamesradar.com/games/rpg/blood-of-dawnwalker-director-says-the-key-to-making-vampire-games-that-dont-suck-is-to-not-go-too-much-into-the-darkness-many-players-are-afraid-of-the-horrors/",
-       "id": "9b4c6e84ae24f8ac"
-      }
-     ],
-     "data": 1797466307,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/H247pQoc3FW6iDNZASGXKR-1920-80.jpg",
        "fonte": "GamesRadar"
       }
      ]
@@ -7731,7 +7643,7 @@
       }
      ],
      "data": 1797455107,
-     "arg": 8,
+     "arg": 6,
      "testo": false,
      "img": [
       {
@@ -7740,27 +7652,6 @@
       },
       {
        "url": "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg",
-       "fonte": "PC Gamer"
-      }
-     ]
-    },
-    {
-     "id": "88a7312cd15e74b0",
-     "titolo": "Marathon is getting a free 'Starter Edition' in early 2027",
-     "link": "https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/",
-     "sommario": "The Marathon Starter Edition is slated to go live in March alongside the big Evolved update.",
-     "fonti": [
-      {
-       "nome": "PC Gamer",
-       "link": "https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/",
-       "id": "88a7312cd15e74b0"
-      }
-     ],
-     "data": 1797452745,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/kkNtsnEsZiTdgmuFTn4pJ6-1920-80.jpg",
        "fonte": "PC Gamer"
       }
      ]
@@ -7776,23 +7667,15 @@
      "quante": 4
     },
     {
+     "nome": "feels like",
+     "quante": 4
+    },
+    {
      "nome": "Sony CEO",
      "quante": 4
     },
     {
-     "nome": "Trails Remakes",
-     "quante": 3
-    },
-    {
      "nome": "Red Witcher",
-     "quante": 3
-    },
-    {
-     "nome": "like way",
-     "quante": 3
-    },
-    {
-     "nome": "GTA Lucia",
      "quante": 3
     },
     {
@@ -7808,164 +7691,12 @@
      "quante": 3
     }
    ],
-   "totale": 164
+   "totale": 159
   },
   {
    "slug": "anime-manga",
    "nome": "Anime e Manga",
    "top": [
-    {
-     "id": "ce44147b65ab4301",
-     "titolo": "BanG Dream! MyGO!!!!! // Ave Mujica Anime Reveals Main Trailer",
-     "link": "https://crunchyroll.com/news/latest/2026/12/17/bang-dream-mygo-ave-mujica-anime-main-trailer",
-     "sommario": "Sequel series begins broadcasting on January 8",
-     "fonti": [
-      {
-       "nome": "Crunchyroll News",
-       "link": "https://crunchyroll.com/news/latest/2026/12/17/bang-dream-mygo-ave-mujica-anime-main-trailer",
-       "id": "ce44147b65ab4301"
-      },
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-17/bang-dream-its-mygo-ave-mujica-anime-reveals-main-trailer/.244924",
-       "id": "c699a6a4ef67d6cd"
-      }
-     ],
-     "data": 1797507652,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
-       "fonte": "Crunchyroll News"
-      },
-      {
-       "url": "https://a.storyblok.com/f/178900/960x599/ca267e3823/bang_dream_my_go_ave_mujica_banner.jpg",
-       "fonte": "Crunchyroll News"
-      }
-     ]
-    },
-    {
-     "id": "317a16ca5786c93e",
-     "titolo": "Cherry and Virgin Anime Film Release Date Set in New Trailer and Visual",
-     "link": "https://crunchyroll.com/news/latest/2026/12/17/cherry-and-virgin-anime-film-release-date-trailer-visual",
-     "sommario": "The film premiered at this year's Fantasia International Film Festival",
-     "fonti": [
-      {
-       "nome": "Crunchyroll News",
-       "link": "https://crunchyroll.com/news/latest/2026/12/17/cherry-and-virgin-anime-film-release-date-trailer-visual",
-       "id": "317a16ca5786c93e"
-      },
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-17/cherry-and-virgin-anime-film-reveals-march-19-opening-in-trailer/.244921",
-       "id": "a8384d5ad3a49f35"
-      }
-     ],
-     "data": 1797501945,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
-       "fonte": "Crunchyroll News"
-      },
-      {
-       "url": "https://a.storyblok.com/f/178900/1920x1080/bc875d0acd/cherry-and-virgin-hero.png",
-       "fonte": "Crunchyroll News"
-      }
-     ]
-    },
-    {
-     "id": "1d3fb31bdbb72d6b",
-     "titolo": "Star Tripper Anime Adaptation Announced for 2027",
-     "link": "https://crunchyroll.com/news/latest/2026/12/17/star-tripper-anime-adaptation-announced-for-2027-teaser-trailer-visual-cast",
-     "sommario": "The series follows a traveler with the Planetarium Ghost Travel company",
-     "fonti": [
-      {
-       "nome": "Crunchyroll News",
-       "link": "https://crunchyroll.com/news/latest/2026/12/17/star-tripper-anime-adaptation-announced-for-2027-teaser-trailer-visual-cast",
-       "id": "1d3fb31bdbb72d6b"
-      },
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-17/sakana-sakatsuki-star-tripper-manga-gets-tv-anime-in-2027/.244922",
-       "id": "c114e34d445654cc"
-      }
-     ],
-     "data": 1797499800,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
-       "fonte": "Crunchyroll News"
-      },
-      {
-       "url": "https://a.storyblok.com/f/178900/1460x821/17b4b568bf/star-tripper.jpg",
-       "fonte": "Crunchyroll News"
-      }
-     ]
-    },
-    {
-     "id": "6725408370ae49b0",
-     "titolo": "The Fable Season 2 Anime Trailer Previews OKAMOTO’s Ending Song",
-     "link": "https://crunchyroll.com/news/latest/2026/12/17/the-fable-season-2-anime-trailer-okamotos-ending-song",
-     "sommario": "Episodes will close out to the tune of “DIAMOND”",
-     "fonti": [
-      {
-       "nome": "Crunchyroll News",
-       "link": "https://crunchyroll.com/news/latest/2026/12/17/the-fable-season-2-anime-trailer-okamotos-ending-song",
-       "id": "6725408370ae49b0"
-      },
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-17/giant-ojosama-anime-reveals-cast-member-ending-theme-song/.244926",
-       "id": "9eb39844c8fcd08b"
-      }
-     ],
-     "data": 1797498000,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
-       "fonte": "Crunchyroll News"
-      },
-      {
-       "url": "https://a.storyblok.com/f/178900/960x540/bb627fd2df/fable-s2-pv2.jpeg",
-       "fonte": "Crunchyroll News"
-      }
-     ]
-    },
-    {
-     "id": "b60c14f3f62114ac",
-     "titolo": "The Wrong Way to Use Healing Magic Season 2 Anime Unveils Teaser Trailer, Visual, July 2027 Premiere",
-     "link": "https://www.animenewsnetwork.com/news/2026-12-17/the-wrong-way-to-use-healing-magic-season-2-anime-unveils-teaser-trailer-visual-july-2027-premiere/.244870",
-     "sommario": "Kikuko Inoue replaces late Atsuko Tanaka as Rose",
-     "fonti": [
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-17/the-wrong-way-to-use-healing-magic-season-2-anime-unveils-teaser-trailer-visual-july-2027-premiere/.244870",
-       "id": "b60c14f3f62114ac"
-      },
-      {
-       "nome": "Crunchyroll News",
-       "link": "https://crunchyroll.com/news/latest/2026/12/17/omae-tanuki-ni-narane-ka-anime-july-2027-premiere-visual-main-cast",
-       "id": "662572d442621d71"
-      }
-     ],
-     "data": 1797476400,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.animenewsnetwork.com/thumbnails/crop600x315gL9/cms/news.10/244870/first-visual.jpg",
-       "fonte": "Anime News Network"
-      },
-      {
-       "url": "https://a.storyblok.com/f/178900/960x540/776f8ffcc1/would-you-like-to-be-a-tanuki-header.jpg",
-       "fonte": "Crunchyroll News"
-      }
-     ]
-    }
-   ],
-   "altre": [
     {
      "id": "e82244dfd68dd554",
      "titolo": "Anime Was Worth $5 Billion to Netflix in 2025, Matching More Than a Third of Its Revenue Growth",
@@ -7984,31 +7715,6 @@
       {
        "url": "https://variety.com/wp-content/uploads/2026/12/Sakamoto-Days1.jpg?w=1000&h=563&crop=1",
        "fonte": "Variety"
-      }
-     ]
-    },
-    {
-     "id": "b410ebb8c05ade91",
-     "titolo": "THE BEAT GARDEN Releases The Ramparts of Ice Season 2 Opening Song Anime Version Music Video",
-     "link": "https://crunchyroll.com/news/latest/2026/12/18/the-ramparts-of-ice-season-2-opening-song-anime-version-music-video-the-beat-garden",
-     "sommario": "The CD single \"Escort\" ranked No. 3 on the daily chart",
-     "fonti": [
-      {
-       "nome": "Crunchyroll News",
-       "link": "https://crunchyroll.com/news/latest/2026/12/18/the-ramparts-of-ice-season-2-opening-song-anime-version-music-video-the-beat-garden",
-       "id": "b410ebb8c05ade91"
-      }
-     ],
-     "data": 1797558000,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
-       "fonte": "Crunchyroll News"
-      },
-      {
-       "url": "https://a.storyblok.com/f/178900/960x540/f81db1b68a/the-beat-garden-escort-anime-mv.png",
-       "fonte": "Crunchyroll News"
       }
      ]
     },
@@ -8099,6 +7805,104 @@
        "fonte": "ComicBook"
       }
      ]
+    }
+   ],
+   "altre": [
+    {
+     "id": "b410ebb8c05ade91",
+     "titolo": "THE BEAT GARDEN Releases The Ramparts of Ice Season 2 Opening Song Anime Version Music Video",
+     "link": "https://crunchyroll.com/news/latest/2026/12/18/the-ramparts-of-ice-season-2-opening-song-anime-version-music-video-the-beat-garden",
+     "sommario": "The CD single \"Escort\" ranked No. 3 on the daily chart",
+     "fonti": [
+      {
+       "nome": "Crunchyroll News",
+       "link": "https://crunchyroll.com/news/latest/2026/12/18/the-ramparts-of-ice-season-2-opening-song-anime-version-music-video-the-beat-garden",
+       "id": "b410ebb8c05ade91"
+      }
+     ],
+     "data": 1797558000,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
+       "fonte": "Crunchyroll News"
+      },
+      {
+       "url": "https://a.storyblok.com/f/178900/960x540/f81db1b68a/the-beat-garden-escort-anime-mv.png",
+       "fonte": "Crunchyroll News"
+      }
+     ]
+    },
+    {
+     "id": "46d542ce059f299c",
+     "titolo": "Crunchyroll’s Most Viral Anime of 2027 Drops Musical New Promo Ahead of Debut",
+     "link": "https://comicbook.com/anime/news/crunchyrolls-most-viral-anime-of-2027-drops-musical-new-promo-ahead-of-debut/",
+     "sommario": "Image Courtesy of CloverWorks One of the most anticipated anime of 2027 shares a new video ahead of its premiere. Now that 2026 is all set to wrap up, fans are waiting…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/anime/news/crunchyrolls-most-viral-anime-of-2027-drops-musical-new-promo-ahead-of-debut/",
+       "id": "46d542ce059f299c"
+      }
+     ],
+     "data": 1797547440,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/The-Guy-She-Was-Interested-in-Wasnt-a-Guy-At-All.jpg?resize=2000,1125",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "6725408370ae49b0",
+     "titolo": "The Fable Season 2 Anime Trailer Previews OKAMOTO’s Ending Song",
+     "link": "https://crunchyroll.com/news/latest/2026/12/17/the-fable-season-2-anime-trailer-okamotos-ending-song",
+     "sommario": "Episodes will close out to the tune of “DIAMOND”",
+     "fonti": [
+      {
+       "nome": "Crunchyroll News",
+       "link": "https://crunchyroll.com/news/latest/2026/12/17/the-fable-season-2-anime-trailer-okamotos-ending-song",
+       "id": "6725408370ae49b0"
+      }
+     ],
+     "data": 1797527040,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
+       "fonte": "Crunchyroll News"
+      },
+      {
+       "url": "https://a.storyblok.com/f/178900/960x540/bb627fd2df/fable-s2-pv2.jpeg",
+       "fonte": "Crunchyroll News"
+      }
+     ]
+    },
+    {
+     "id": "317a16ca5786c93e",
+     "titolo": "Cherry and Virgin Anime Film Release Date Set in New Trailer and Visual",
+     "link": "https://crunchyroll.com/news/latest/2026/12/17/cherry-and-virgin-anime-film-release-date-trailer-visual",
+     "sommario": "The film premiered at this year's Fantasia International Film Festival",
+     "fonti": [
+      {
+       "nome": "Crunchyroll News",
+       "link": "https://crunchyroll.com/news/latest/2026/12/17/cherry-and-virgin-anime-film-release-date-trailer-visual",
+       "id": "317a16ca5786c93e"
+      }
+     ],
+     "data": 1797526260,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
+       "fonte": "Crunchyroll News"
+      },
+      {
+       "url": "https://a.storyblok.com/f/178900/1920x1080/bc875d0acd/cherry-and-virgin-hero.png",
+       "fonte": "Crunchyroll News"
+      }
+     ]
     },
     {
      "id": "fd42885cf050aa23",
@@ -8151,52 +7955,101 @@
      ]
     },
     {
-     "id": "a88c87b9cab1d60e",
-     "titolo": "The Apothecary Diaries Anime Film Opens at #2, Godzilla Minus Zero Stays at #3",
-     "link": "https://www.animenewsnetwork.com/news/2026-12-17/the-apothecary-diaries-anime-film-opens-at-no.2-godzilla-minus-zero-stays-at-no.3/.244810",
-     "sommario": "Chiikawa anime film stays at #4, The Witch on the Holy Night at #6, live-action My Sister's Boyfriend film drops to #8",
+     "id": "3423c129cb10b9f9",
+     "titolo": "Seven Seas’ 12 Days of Licenses – Day 7",
+     "link": "https://www.comicsbeat.com/seven-seas-12-days-of-licenses-day-7/",
+     "sommario": "On the 7th day of its 12 Days of Licenses, Seven Seas reveals a brand new light novel The Last Magic about friendship and believing yourself!",
      "fonti": [
       {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-17/the-apothecary-diaries-anime-film-opens-at-no.2-godzilla-minus-zero-stays-at-no.3/.244810",
-       "id": "a88c87b9cab1d60e"
+       "nome": "Comics Beat",
+       "link": "https://www.comicsbeat.com/seven-seas-12-days-of-licenses-day-7/",
+       "id": "3423c129cb10b9f9"
       }
      ],
-     "data": 1797494338,
+     "data": 1797516934,
      "testo": true,
      "img": [
       {
-       "url": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKA/cms/news.9/239226/the-apothecary-diaries-movie.jpg",
-       "fonte": "Anime News Network"
+       "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/light-novel-The-Last-Magic-by-Daken-1.jpg",
+       "fonte": "Comics Beat"
+      },
+      {
+       "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/light-novel-The-Last-Magic-by-Daken-1-1000x563.jpg",
+       "fonte": "Comics Beat"
       }
      ]
     },
     {
-     "id": "60da312aeb6a8e48",
-     "titolo": "Makoto Shinkai Reveals New Film 'Window between us' for 2027 Opening",
-     "link": "https://www.animenewsnetwork.com/news/2026-12-17/makoto-shinkai-reveals-new-film-window-between-us-for-2027-opening/.244913",
-     "sommario": "Kurumi Inagaki stars in film as protagonist Inaho",
+     "id": "ce44147b65ab4301",
+     "titolo": "BanG Dream! MyGO!!!!! // Ave Mujica Anime Reveals Main Trailer",
+     "link": "https://crunchyroll.com/news/latest/2026/12/17/bang-dream-mygo-ave-mujica-anime-main-trailer",
+     "sommario": "Sequel series begins broadcasting on January 8",
      "fonti": [
       {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-17/makoto-shinkai-reveals-new-film-window-between-us-for-2027-opening/.244913",
-       "id": "60da312aeb6a8e48"
-      },
-      {
        "nome": "Crunchyroll News",
-       "link": "https://crunchyroll.com/news/latest/2026/12/17/makoto-shinkai-movie-window-between-us-teaser-visual-cast",
-       "id": "6e285840249ebbfc"
+       "link": "https://crunchyroll.com/news/latest/2026/12/17/bang-dream-mygo-ave-mujica-anime-main-trailer",
+       "id": "ce44147b65ab4301"
       }
      ],
-     "data": 1797483780,
-     "testo": true,
+     "data": 1797516300,
+     "testo": false,
      "img": [
       {
-       "url": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIU/cms/news.10/244913/mado.jpg",
-       "fonte": "Anime News Network"
+       "url": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
+       "fonte": "Crunchyroll News"
       },
       {
-       "url": "https://a.storyblok.com/f/178900/1200x630/023e1fe09a/window-between-us.png",
+       "url": "https://a.storyblok.com/f/178900/960x599/ca267e3823/bang_dream_my_go_ave_mujica_banner.jpg",
+       "fonte": "Crunchyroll News"
+      }
+     ]
+    },
+    {
+     "id": "1d3fb31bdbb72d6b",
+     "titolo": "Star Tripper Anime Adaptation Announced for 2027",
+     "link": "https://crunchyroll.com/news/latest/2026/12/17/star-tripper-anime-adaptation-announced-for-2027-teaser-trailer-visual-cast",
+     "sommario": "The series follows a traveler with the Planetarium Ghost Travel company",
+     "fonti": [
+      {
+       "nome": "Crunchyroll News",
+       "link": "https://crunchyroll.com/news/latest/2026/12/17/star-tripper-anime-adaptation-announced-for-2027-teaser-trailer-visual-cast",
+       "id": "1d3fb31bdbb72d6b"
+      }
+     ],
+     "data": 1797499800,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
+       "fonte": "Crunchyroll News"
+      },
+      {
+       "url": "https://a.storyblok.com/f/178900/1460x821/17b4b568bf/star-tripper.jpg",
+       "fonte": "Crunchyroll News"
+      }
+     ]
+    },
+    {
+     "id": "662572d442621d71",
+     "titolo": "Omae, Tanuki ni Narane ka? Anime Unveils July 2027 Premiere, Visual, Main Cast",
+     "link": "https://crunchyroll.com/news/latest/2026/12/17/omae-tanuki-ni-narane-ka-anime-july-2027-premiere-visual-main-cast",
+     "sommario": "Shogo Yano and Sayumi Suzushiro play the main characters",
+     "fonti": [
+      {
+       "nome": "Crunchyroll News",
+       "link": "https://crunchyroll.com/news/latest/2026/12/17/omae-tanuki-ni-narane-ka-anime-july-2027-premiere-visual-main-cast",
+       "id": "662572d442621d71"
+      }
+     ],
+     "data": 1797481560,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
+       "fonte": "Crunchyroll News"
+      },
+      {
+       "url": "https://a.storyblok.com/f/178900/960x540/776f8ffcc1/would-you-like-to-be-a-tanuki-header.jpg",
        "fonte": "Crunchyroll News"
       }
      ]
@@ -8242,27 +8095,6 @@
       {
        "url": "https://assets-prd.ignimgs.com/2026/12/17/sololeveling-1797547014512.jpg",
        "fonte": "IGN"
-      }
-     ]
-    },
-    {
-     "id": "46d542ce059f299c",
-     "titolo": "Crunchyroll’s Most Viral Anime of 2027 Drops Musical New Promo Ahead of Debut",
-     "link": "https://comicbook.com/anime/news/crunchyrolls-most-viral-anime-of-2027-drops-musical-new-promo-ahead-of-debut/",
-     "sommario": "Image Courtesy of CloverWorks One of the most anticipated anime of 2027 shares a new video ahead of its premiere. Now that 2026 is all set to wrap up, fans are waiting…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/anime/news/crunchyrolls-most-viral-anime-of-2027-drops-musical-new-promo-ahead-of-debut/",
-       "id": "46d542ce059f299c"
-      }
-     ],
-     "data": 1797547440,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/The-Guy-She-Was-Interested-in-Wasnt-a-Guy-At-All.jpg?w=1056",
-       "fonte": "ComicBook"
       }
      ]
     },
@@ -8351,57 +8183,25 @@
      ]
     },
     {
-     "id": "3423c129cb10b9f9",
-     "titolo": "Seven Seas’ 12 Days of Licenses – Day 7",
-     "link": "https://www.comicsbeat.com/seven-seas-12-days-of-licenses-day-7/",
-     "sommario": "On the 7th day of its 12 Days of Licenses, Seven Seas reveals a brand new light novel The Last Magic about friendship and believing yourself!",
+     "id": "ef39660802e88902",
+     "titolo": "The Wrong Way to Use Healing Magic Season 2 Anime Premieres in July 2027",
+     "link": "https://crunchyroll.com/news/latest/2026/12/17/the-wrong-way-to-use-healing-magic-season-2-anime-july-2027-release-date-teaser-trailer-visual",
+     "sommario": "A teaser trailer and visual were also unveiled today",
      "fonti": [
       {
-       "nome": "Comics Beat",
-       "link": "https://www.comicsbeat.com/seven-seas-12-days-of-licenses-day-7/",
-       "id": "3423c129cb10b9f9"
+       "nome": "Crunchyroll News",
+       "link": "https://crunchyroll.com/news/latest/2026/12/17/the-wrong-way-to-use-healing-magic-season-2-anime-july-2027-release-date-teaser-trailer-visual",
+       "id": "ef39660802e88902"
       }
      ],
-     "data": 1797516934,
+     "data": 1797505380,
      "testo": false,
      "img": [
       {
-       "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/light-novel-The-Last-Magic-by-Daken-1-1000x563.jpg",
-       "fonte": "Comics Beat"
+       "url": "https://a.storyblok.com/f/178900/960x540/ef5cfe4bba/the-wrong-way-to-use-healing-magic-season-2.jpg",
+       "fonte": "Crunchyroll News"
       }
      ]
-    },
-    {
-     "id": "65a0f7283961864b",
-     "titolo": "Sing \"Yesterday\" for Me's Kei Toume Launches New Aranagi-sama Manga",
-     "link": "https://www.animenewsnetwork.com/news/2026-12-16/sing-yesterday-for-me-kei-toume-launches-new-aranagi-sama-manga/.244910",
-     "sommario": "Manga is serialization of earlier 1-shot published in 2016",
-     "fonti": [
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-16/sing-yesterday-for-me-kei-toume-launches-new-aranagi-sama-manga/.244910",
-       "id": "65a0f7283961864b"
-      }
-     ],
-     "data": 1797478890,
-     "testo": false,
-     "img": []
-    },
-    {
-     "id": "8fc05fcd53c1b4b0",
-     "titolo": "Real Account's Okushō Launches Duel Masters Loop Manga",
-     "link": "https://www.animenewsnetwork.com/news/2026-12-16/real-account-okusho-launches-duel-masters-loop-manga/.244907",
-     "sommario": "Story of boy who travels in time from 2027 to Duel Master's launch in 2002",
-     "fonti": [
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-16/real-account-okusho-launches-duel-masters-loop-manga/.244907",
-       "id": "8fc05fcd53c1b4b0"
-      }
-     ],
-     "data": 1797478644,
-     "testo": false,
-     "img": []
     },
     {
      "id": "74d764838395579b",
@@ -8465,74 +8265,10 @@
        "fonte": "Crunchyroll News"
       }
      ]
-    },
-    {
-     "id": "c08595db731b5551",
-     "titolo": "Mari Okazaki's Suppli Manga Gets Crossover Sequel 1-Shot with Uber Eats",
-     "link": "https://www.animenewsnetwork.com/news/2026-12-16/mari-okazaki-suppli-manga-gets-crossover-sequel-1-shot-with-uber-eats/.244785",
-     "sommario": "Manga set after events of original story",
-     "fonti": [
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-16/mari-okazaki-suppli-manga-gets-crossover-sequel-1-shot-with-uber-eats/.244785",
-       "id": "c08595db731b5551"
-      }
-     ],
-     "data": 1797465600,
-     "testo": false,
-     "img": []
-    },
-    {
-     "id": "12d0894433057335",
-     "titolo": "Taiyo Matsumoto Launches New Mukashi no Hanashi Manga",
-     "link": "https://www.animenewsnetwork.com/news/2026-12-16/taiyo-matsumoto-launches-new-mukashi-no-hanashi-manga/.244872",
-     "sommario": "Mukashi no Hanashi Series: Ai no Eigatachi launched on December 11",
-     "fonti": [
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-16/taiyo-matsumoto-launches-new-mukashi-no-hanashi-manga/.244872",
-       "id": "12d0894433057335"
-      }
-     ],
-     "data": 1797462000,
-     "testo": false,
-     "img": []
-    },
-    {
-     "id": "a78583dbcfdbd7dd",
-     "titolo": "Shield Hero Creator Yusagi Aneko Launches New Manga",
-     "link": "https://www.animenewsnetwork.com/news/2026-12-16/shield-hero-creator-yusagi-aneko-launches-new-manga/.244849",
-     "sommario": "Artists Ena Shirakaba, Butakara work on Gacha kara Hajimeru Gendai Dungeon manga",
-     "fonti": [
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-16/shield-hero-creator-yusagi-aneko-launches-new-manga/.244849",
-       "id": "a78583dbcfdbd7dd"
-      }
-     ],
-     "data": 1797458400,
-     "testo": false,
-     "img": []
-    },
-    {
-     "id": "e9a6b3255a937b4d",
-     "titolo": "Chama Launches New Manga Based on Shinkoshoto's Light Novels",
-     "link": "https://www.animenewsnetwork.com/news/2026-12-16/chama-launches-new-manga-based-on-shinkoshoto-light-novels/.244871",
-     "sommario": "Manga adaptation of Tsuihōsareta Saikyō Kenja wa Jibun ga Saikyō da to Kizukanai launched on Tuesday",
-     "fonti": [
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-16/chama-launches-new-manga-based-on-shinkoshoto-light-novels/.244871",
-       "id": "e9a6b3255a937b4d"
-      }
-     ],
-     "data": 1797454800,
-     "testo": false,
-     "img": []
     }
    ],
    "argomenti": [],
-   "totale": 32
+   "totale": 25
   },
   {
    "slug": "tecnologia",
@@ -10679,111 +10415,6 @@
        "fonte": "9to5Mac"
       }
      ]
-    },
-    {
-     "id": "2568850e5c019ce4",
-     "titolo": "iOS 27.3 has three new features I’ve used almost every day",
-     "link": "https://9to5mac.com/2026/12/16/ios-27-3-adds-three-new-features-ive-used-almost-every-day/",
-     "sommario": "iOS 27.3 launched this week, and it includes three new features I’ve used almost every day since installing the beta. more…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/16/ios-27-3-adds-three-new-features-ive-used-almost-every-day/",
-       "id": "2568850e5c019ce4"
-      }
-     ],
-     "data": 1797454050,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/ios-27-2-apple-music-app-icon-new.jpg?quality=82&strip=all&w=1600",
-       "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
-     "id": "66624a0f17a7e121",
-     "titolo": "Epic says court-ordered sampling revealed Apple withheld key financial documents",
-     "link": "https://9to5mac.com/2026/12/16/epic-says-court-ordered-sampling-revealed-apple-withheld-key-financial-documents/",
-     "sommario": "Following a court order that required Apple to turn over a sample of documents it had deemed irrelevant to the case, Epic Games says its review uncovered hundreds of…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/16/epic-says-court-ordered-sampling-revealed-apple-withheld-key-financial-documents/",
-       "id": "66624a0f17a7e121"
-      }
-     ],
-     "data": 1797453680,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2025/05/epic-games-app-store.jpg?quality=82&strip=all&w=1600",
-       "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
-     "id": "5a8ca46085ab64b6",
-     "titolo": "Plexamp brings a great Apple Music feature to CarPlay in its biggest update in years",
-     "link": "https://9to5mac.com/2026/12/16/plexamp-carplay-music-pins-iphone-update/",
-     "sommario": "Plexamp is out with what it calls its biggest update in years, and there’s a lot that’s new for iPhone and iPad users. That includes a feature Apple Music introduced…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/16/plexamp-carplay-music-pins-iphone-update/",
-       "id": "5a8ca46085ab64b6"
-      }
-     ],
-     "data": 1797453600,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/plexamp-carplay-gradient.jpg?quality=82&strip=all&w=1600",
-       "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
-     "id": "e1fe88902579477b",
-     "titolo": "Intel's upcoming Nova Lake Core Ultra 7 4850K beats last-gen flagship 270K Plus by 10% in leaked multi-core test",
-     "link": "https://www.tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles",
-     "sommario": "Leaked multi-core benchmarks show Intel’s Core Ultra 7 4850K beating the Core Ultra 7 270K Plus by 10%, while an early Core Ultra 5 4650KF sample lags behind.",
-     "fonti": [
-      {
-       "nome": "Tom's Hardware",
-       "link": "https://www.tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles",
-       "id": "e1fe88902579477b"
-      }
-     ],
-     "data": 1797453000,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/fLcbyJUi95Kkdh9FnGGEEH-1920-80.jpg",
-       "fonte": "Tom's Hardware"
-      }
-     ]
-    },
-    {
-     "id": "e6d0257cf0158a39",
-     "titolo": "X Money expands to free accounts in the US with Apple Pay support",
-     "link": "https://9to5mac.com/2026/12/16/x-money-all-us-users-apple-pay/",
-     "sommario": "X announced today that X Money is now available to all US users. That includes folks who don’t pay for X. more…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/16/x-money-all-us-users-apple-pay/",
-       "id": "e6d0257cf0158a39"
-      }
-     ],
-     "data": 1797452374,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/xmoney.webp?w=1600",
-       "fonte": "9to5Mac"
-      }
-     ]
     }
    ],
    "argomenti": [
@@ -10808,7 +10439,7 @@
      "quante": 3
     }
    ],
-   "totale": 104
+   "totale": 99
   },
   {
    "slug": "giochi-da-tavolo",
@@ -11305,7 +10936,7 @@
   },
   {
    "nome": "JoBlo",
-   "voci": 26,
+   "voci": 24,
    "errore": null
   },
   {
@@ -11315,7 +10946,7 @@
   },
   {
    "nome": "Star Wars News Net",
-   "voci": 1,
+   "voci": 0,
    "errore": null
   },
   {
@@ -11365,7 +10996,7 @@
   },
   {
    "nome": "PC Gamer",
-   "voci": 24,
+   "voci": 23,
    "errore": null
   },
   {
@@ -11385,8 +11016,8 @@
   },
   {
    "nome": "Anime News Network",
-   "voci": 19,
-   "errore": null
+   "voci": 0,
+   "errore": "HTTPError: HTTP Error 500: Internal Server Error"
   },
   {
    "nome": "Crunchyroll News",
@@ -11410,12 +11041,12 @@
   },
   {
    "nome": "Tom's Hardware",
-   "voci": 26,
+   "voci": 25,
    "errore": null
   },
   {
    "nome": "9to5Mac",
-   "voci": 40,
+   "voci": 36,
    "errore": null
   },
   {
