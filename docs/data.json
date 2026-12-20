@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797753678,
+ "aggiornato": 1797757276,
  "sezioni": [
   {
    "slug": "film",
@@ -26,6 +26,37 @@
      "arg": 1,
      "testo": false,
      "img": []
+    },
+    {
+     "id": "b61d56775d6907e3",
+     "titolo": "How Dune: Part Three Offers A Taste Of Denis Villeneuve's James Bond Movie",
+     "link": "https://www.slashfilm.com/2350336/dune-part-three-taste-denis-villeneuve-james-bond-movie/",
+     "sommario": "You can see how Denis Villeneuve may approach his James Bond movie based on Dune: Part Three, particularly in terms of the film's tone and action.",
+     "fonti": [
+      {
+       "nome": "SlashFilm",
+       "link": "https://www.slashfilm.com/2350336/dune-part-three-taste-denis-villeneuve-james-bond-movie/",
+       "id": "b61d56775d6907e3"
+      },
+      {
+       "nome": "JoBlo",
+       "link": "https://www.joblo.com/denis-villeneuve-favourite-james-bond-movies/",
+       "id": "1cbbc77b6ad07027"
+      }
+     ],
+     "data": 1797634584,
+     "arg": 1,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.slashfilm.com/img/gallery/how-dune-part-three-offers-a-taste-of-denis-villeneuves-james-bond-movie/l-intro-1797602909.jpg",
+       "fonte": "SlashFilm"
+      },
+      {
+       "url": "https://www.slashfilm.com/img/gallery/how-dune-part-three-offers-a-taste-of-denis-villeneuves-james-bond-movie/intro-1797602909.jpg",
+       "fonte": "SlashFilm"
+      }
+     ]
     },
     {
      "id": "ba4665973dc20492",
@@ -148,37 +179,6 @@
       {
        "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Avengers_-Doomsday-Fans-Think-Sequel-Is-Adapting-This-Comic-Storyline-Instead-of-Secret-Wars.jpg?w=1024",
        "fonte": "SuperHeroHype"
-      }
-     ]
-    },
-    {
-     "id": "b61d56775d6907e3",
-     "titolo": "How Dune: Part Three Offers A Taste Of Denis Villeneuve's James Bond Movie",
-     "link": "https://www.slashfilm.com/2350336/dune-part-three-taste-denis-villeneuve-james-bond-movie/",
-     "sommario": "You can see how Denis Villeneuve may approach his James Bond movie based on Dune: Part Three, particularly in terms of the film's tone and action.",
-     "fonti": [
-      {
-       "nome": "SlashFilm",
-       "link": "https://www.slashfilm.com/2350336/dune-part-three-taste-denis-villeneuve-james-bond-movie/",
-       "id": "b61d56775d6907e3"
-      },
-      {
-       "nome": "JoBlo",
-       "link": "https://www.joblo.com/denis-villeneuve-favourite-james-bond-movies/",
-       "id": "1cbbc77b6ad07027"
-      }
-     ],
-     "data": 1797624900,
-     "arg": 1,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.slashfilm.com/img/gallery/how-dune-part-three-offers-a-taste-of-denis-villeneuves-james-bond-movie/l-intro-1797602909.jpg",
-       "fonte": "SlashFilm"
-      },
-      {
-       "url": "https://www.slashfilm.com/img/gallery/how-dune-part-three-offers-a-taste-of-denis-villeneuves-james-bond-movie/intro-1797602909.jpg",
-       "fonte": "SlashFilm"
       }
      ]
     }
@@ -670,27 +670,6 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/RoboCop-and-Terminator.jpg?w=1056",
        "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "75840aa8147a62ad",
-     "titolo": "Anya Taylor-Joy’s ‘Queen’s Gambit’ Follow-Up Is Leaving the Netflix Spotlight",
-     "link": "https://collider.com/anya-taylor-joy-sacrifice-netflix-streaming-disappointment-december-2026/",
-     "sommario": "Anya Taylor-Joy's official return to Netflix after The Queen's Gambit is riding off onto the sunset on Netflix. Find out more details here.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/anya-taylor-joy-sacrifice-netflix-streaming-disappointment-december-2026/",
-       "id": "75840aa8147a62ad"
-      }
-     ],
-     "data": 1797732012,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/anya-taylor-joy.jpg",
-       "fonte": "Collider"
       }
      ]
     },
@@ -2040,7 +2019,7 @@
      "quante": 4
     }
    ],
-   "totale": 88
+   "totale": 87
   },
   {
    "slug": "serie-tv",
@@ -2205,6 +2184,27 @@
     }
    ],
    "altre": [
+    {
+     "id": "92a096bbadc4f641",
+     "titolo": "Netflix’s 6-Part True-Crime Series Is a Global Streaming Sensation",
+     "link": "https://collider.com/the-murder-of-jonbenet-ramsey-streaming-hit-netflix-december-2026/",
+     "sommario": "The Murder of JonBenét Ramsey is Netflix's latest smash-hit true-crime series. Read on for more.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/the-murder-of-jonbenet-ramsey-streaming-hit-netflix-december-2026/",
+       "id": "92a096bbadc4f641"
+      }
+     ],
+     "data": 1797757212,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/murder-of-jonbenet-ramsey-shea-whigham.jpg?w=1600&h=900&fit=crop",
+       "fonte": "Collider"
+      }
+     ]
+    },
     {
      "id": "293312c5a9b85b1e",
      "titolo": "‘Lost’ Meets Taylor Sheridan’s ‘1923’ in HBO's Twisted 2-Season Fantasy Series",
@@ -2382,27 +2382,6 @@
      ]
     },
     {
-     "id": "abd1954c254b180b",
-     "titolo": "Dave Filoni’s Darth Vader Series Is Finally Returning With New Episodes 3+ Years Later",
-     "link": "https://www.comingsoon.net/tv/news/2247748-ahsoka-season-2-disney-release-date-darth-vader",
-     "sommario": "Ahsoka Season 2 will arrive on Disney+ next month, over three years after the finale of Season 1. Disney announced the second season of the Star Wars series in January…",
-     "fonti": [
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/tv/news/2247748-ahsoka-season-2-disney-release-date-darth-vader",
-       "id": "abd1954c254b180b"
-      }
-     ],
-     "data": 1797697800,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Darth-Vader-Ahsoka-Season-2.jpg?resize=1200,630",
-       "fonte": "ComingSoon"
-      }
-     ]
-    },
-    {
      "id": "9a27e4b4b964b23a",
      "titolo": "Fallout Season 3 Confirms 1 Major Change To Lucy's Dad Hank MacLean",
      "link": "https://thedirect.com/article/fallout-season-3-lucy-dad-hank-maclean",
@@ -2426,6 +2405,27 @@
    ],
    "resto": [
     {
+     "id": "b99f7f7f9cdd1ae9",
+     "titolo": "This Matt Dinniman-Praised LitRPG Series Is 13 Books Deep, & The Perfect Read Before Dungeon Crawler Carl Book 9",
+     "link": "https://screenrant.com/he-who-fights-with-monsters-litrpg-series-matt-dinniman-recommended/",
+     "sommario": "The wait for DCC book 9 is agony, but this iconic LitRPG series is approved by Dinniman & has 13 books to keep you occupied until the next DCC drops.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/he-who-fights-with-monsters-litrpg-series-matt-dinniman-recommended/",
+       "id": "b99f7f7f9cdd1ae9"
+      }
+     ],
+     "data": 1797757217,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/dungeon-crawler-carl-monthly-comic-issue-1-comic-cover.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
      "id": "0f0a8fed2bd9850c",
      "titolo": "Prime Video's 24-Episode High Fantasy Series Is The Best For Magic Systems & Worldbuilding",
      "link": "https://screenrant.com/the-wheel-of-time-tv-series-best-for-magic-systems-worldbuilding/",
@@ -2443,6 +2443,27 @@
       {
        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/natasha-o-keefe-s-solene-in-the-wheel-of-time-season-2.jpg",
        "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "00b823f95dd6220b",
+     "titolo": "What To Watch Sunday: The Gilded Age And The Institute Finales, New Hallmark Movie, And More",
+     "link": "https://www.tvline.com/2350663/what-to-watch-december-20-2026-tv-shows-movies-streaming/",
+     "sommario": "On TV this Sunday: The ﻿Gilded Age and The Institute wrap, ﻿Jonathan Bennett stars in a new Hallmark movie, and ﻿Fat Tony goes legit on The Simpsons.",
+     "fonti": [
+      {
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2350663/what-to-watch-december-20-2026-tv-shows-movies-streaming/",
+       "id": "00b823f95dd6220b"
+      }
+     ],
+     "data": 1797753600,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.tvline.com/img/gallery/w2w-sun-dec-20/intro-1797615184.jpg",
+       "fonte": "TVLine"
       }
      ]
     },
@@ -2484,28 +2505,6 @@
      "img": [
       {
        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/matt-bomer-in-season-1-of-doom-patrol.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
-     "id": "bc550cde6e21f27c",
-     "titolo": "Netflix’s Best New 6-Part Gangster Thriller Of 2026 Is The Perfect One-Night Weekend Binge",
-     "link": "https://screenrant.com/legends-netflix-best-2026-gangster-thriller-series-perfect-weekend-binge/",
-     "sommario": "Netflix’s Legends is the best new gangster thriller of 2026, with six episodes based on a remarkable true story that make for a perfect weekend binge.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/legends-netflix-best-2026-gangster-thriller-series-perfect-weekend-binge/",
-       "id": "bc550cde6e21f27c"
-      }
-     ],
-     "data": 1797746417,
-     "arg": 0,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/tom-burke-as-guy-in-legends-1.jpg",
        "fonte": "ScreenRant"
       }
      ]
@@ -2581,7 +2580,6 @@
       }
      ],
      "data": 1797739391,
-     "arg": 0,
      "testo": false,
      "img": [
       {
@@ -2782,7 +2780,6 @@
       }
      ],
      "data": 1797732072,
-     "arg": 0,
      "testo": false,
      "img": [
       {
@@ -3291,23 +3288,23 @@
      ]
     },
     {
-     "id": "aea09b2c61f7f7a8",
-     "titolo": "Tom Cruise Was The Original Star Of Captain Planet's Immensely Popular Cartoon Show",
-     "link": "https://www.tvline.com/2346775/tom-cruise-original-star-captain-planet-cartoon-show/",
-     "sommario": "Captain Planet and the Planeteers ran from 1990 to 1996, featuring an environmental superhero who was originally going to be voiced by Tom Cruise.",
+     "id": "abd1954c254b180b",
+     "titolo": "Dave Filoni’s Darth Vader Series Is Finally Returning With New Episodes 3+ Years Later",
+     "link": "https://www.comingsoon.net/tv/news/2247748-ahsoka-season-2-disney-release-date-darth-vader",
+     "sommario": "Ahsoka Season 2 will arrive on Disney+ next month, over three years after the finale of Season 1. Disney announced the second season of the Star Wars series in January…",
      "fonti": [
       {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2346775/tom-cruise-original-star-captain-planet-cartoon-show/",
-       "id": "aea09b2c61f7f7a8"
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/tv/news/2247748-ahsoka-season-2-disney-release-date-darth-vader",
+       "id": "abd1954c254b180b"
       }
      ],
-     "data": 1797703920,
+     "data": 1797697800,
      "testo": false,
      "img": [
       {
-       "url": "https://www.tvline.com/img/gallery/tom-cruise-was-the-original-star-of-captain-planets-immensely-popular-cartoon-show/intro-1797351851.jpg",
-       "fonte": "TVLine"
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Darth-Vader-Ahsoka-Season-2.jpg?w=1024",
+       "fonte": "ComingSoon"
       }
      ]
     },
@@ -3415,35 +3412,9 @@
        "fonte": "IGN"
       }
      ]
-    },
-    {
-     "id": "b1f8cb6dbbf7a987",
-     "titolo": "House Of The Dragon Season 4 Director Refuses To Allow The Final Episodes Of HBO's Game Of Thrones Spin-off To Coast: 'We Really Do Want To Exceed All Expectations On Every Level'",
-     "link": "https://thedirect.com/article/house-of-the-dragon-season-4-hbo-game-of-thrones-spin-off-finale-episodes-coast",
-     "sommario": "HBO's House of the Dragon is looking to outdo Season 3 with its next installment.",
-     "fonti": [
-      {
-       "nome": "The Direct",
-       "link": "https://thedirect.com/article/house-of-the-dragon-season-4-hbo-game-of-thrones-spin-off-finale-episodes-coast",
-       "id": "b1f8cb6dbbf7a987"
-      }
-     ],
-     "data": 1797625129,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://images.thedirect.com/media/article_full/house-of-the-dragon-season-4.jpg",
-       "fonte": "The Direct"
-      }
-     ]
     }
    ],
-   "argomenti": [
-    {
-     "nome": "Thriller Perfect",
-     "quante": 3
-    }
-   ],
+   "argomenti": [],
    "totale": 64
   },
   {
@@ -3557,6 +3528,27 @@
     }
    ],
    "altre": [
+    {
+     "id": "ae1514fd2a06d784",
+     "titolo": "God Emperor Doom Explained & How He’s Different From the Comics",
+     "link": "https://comicbook.com/movies/feature/god-emperor-doom-explained-how-hes-different-from-the-comics/",
+     "sommario": "Image Courtesy of Marvel Comics Avengers: Doomsday wasn’t always the plan, but it honestly came together rather quickly, starting with the July 2024 announcement that…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/movies/feature/god-emperor-doom-explained-how-hes-different-from-the-comics/",
+       "id": "ae1514fd2a06d784"
+      }
+     ],
+     "data": 1797755700,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Doctor-Doom-recounts-his-biggest-failure-in-Secret-Wars.jpg?resize=2000,1537",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
     {
      "id": "ce7237f81a313974",
      "titolo": "5 DC Villain Kids that Still Make No Sense, Including the Daughter of Hal Jordan’s Greatest Foe",
@@ -3686,7 +3678,7 @@
    ],
    "resto": [],
    "argomenti": [],
-   "totale": 11
+   "totale": 12
   },
   {
    "slug": "videogiochi",
@@ -3896,6 +3888,27 @@
    ],
    "altre": [
     {
+     "id": "a79169e4e8f3efb4",
+     "titolo": "Clair Obscur Fans Mark Calendars For Surprise Announcement On July 28, 2028",
+     "link": "https://screenrant.com/clair-obscur-surprise-july-28-2028/",
+     "sommario": "A new post from Clair Obscur: Expedition 33 studio Sandfall Interactive suggests that a major announcement is in store on July 28, 2028.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/clair-obscur-surprise-july-28-2028/",
+       "id": "a79169e4e8f3efb4"
+      }
+     ],
+     "data": 1797757217,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/04/gustave-surrounded-by-piles-of-dessicated-corpses-in-clair-obscur.jpg?w=1600&h=900&fit=crop",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
      "id": "96f67c72efc67c2b",
      "titolo": "GTA 6 Gives GTA 4 A New Ending 18 Years Later",
      "link": "https://screenrant.com/gta-6-niko-bellic-cameo-gta-4-ending/",
@@ -3913,6 +3926,31 @@
       {
        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/gta-6-niko-bellic-return-chapter-4.jpg?w=1600&h=900&fit=crop",
        "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "0422d8993cdd8065",
+     "titolo": "Gallery: Here's Another Look At The Duskbloods Limited Edition Switch 2",
+     "link": "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2",
+     "sommario": "Releasing next March. Last week, Nintendo and FromSoftware unveiled a \"limited edition\" Switch 2 console, which will release alongside The Duskbloods on 18th March 2027…",
+     "fonti": [
+      {
+       "nome": "Nintendo Life",
+       "link": "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2",
+       "id": "0422d8993cdd8065"
+      }
+     ],
+     "data": 1797753600,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://images.nintendolife.com/3be3cf9267279/1280x720.jpg",
+       "fonte": "Nintendo Life"
+      },
+      {
+       "url": "https://images.nintendolife.com/3be3cf9267279/small.jpg",
+       "fonte": "Nintendo Life"
       }
      ]
     },
@@ -3960,48 +3998,6 @@
       {
        "url": "https://images.nintendolife.com/4732d7102754c/small.jpg",
        "fonte": "Nintendo Life"
-      }
-     ]
-    },
-    {
-     "id": "89244124b812ca4d",
-     "titolo": "PlayStation Plus Extra & Premium Members Get Bonus Free Game On December 22",
-     "link": "https://screenrant.com/playstation-plus-free-game-lego-party-december-22/",
-     "sommario": "PS Plus subscribers are getting several great new games this December, including one fun bonus title that should make the holiday season more fun.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/playstation-plus-free-game-lego-party-december-22/",
-       "id": "89244124b812ca4d"
-      }
-     ],
-     "data": 1797746417,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/playstation-plus-august-2026-essential-games.jpg?w=1600&h=900&fit=crop",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
-     "id": "7e1dc12500506a94",
-     "titolo": "Pokémon Shows Off Wild Gengar Redesign For New 30th Anniversary Crocs Collection",
-     "link": "https://screenrant.com/pokemon-crocs-collection-new-gengar-design-30th-anniversary/",
-     "sommario": "Gengar has become one of the most iconic designs in all of Pokémon, so it's a great choice to show off in a new way through a 30th collection.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/pokemon-crocs-collection-new-gengar-design-30th-anniversary/",
-       "id": "7e1dc12500506a94"
-      }
-     ],
-     "data": 1797742878,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/crocs-poke-ball-size-full.jpg?w=1600&h=900&fit=crop",
-       "fonte": "ScreenRant"
       }
      ]
     },
@@ -5591,106 +5587,6 @@
      "data": 1797627859,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "0be3519ae00ad63e",
-     "titolo": "Fields of Mistria is still the best farming simulator since Stardew Valley",
-     "link": "https://www.gamesradar.com/games/simulation/fields-of-mistria-is-still-the-best-farming-simulator-since-stardew-valley/",
-     "sommario": "Year in Review 2026 | Released into early access two years ago, Fields of Mistria had its 1.0 launch earlier this year",
-     "fonti": [
-      {
-       "nome": "GamesRadar",
-       "link": "https://www.gamesradar.com/games/simulation/fields-of-mistria-is-still-the-best-farming-simulator-since-stardew-valley/",
-       "id": "0be3519ae00ad63e"
-      }
-     ],
-     "data": 1797627600,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/aCvPmeGAeuchjBNYC8S5Gi-1920-80.jpg",
-       "fonte": "GamesRadar"
-      }
-     ]
-    },
-    {
-     "id": "15dfbc0bfa2f5b16",
-     "titolo": "Stage Tour Gets Wave Two Shipping Estimates After Delays",
-     "link": "https://insider-gaming.com/stage-tour-gets-wave-two-shipping-estimates-after-delays/",
-     "sommario": "Stage Tour is still working on getting the pre-orders out for delivery after launch on December 10. RedOctane Games shares wave two updates. The post Stage Tour Gets…",
-     "fonti": [
-      {
-       "nome": "Insider Gaming",
-       "link": "https://insider-gaming.com/stage-tour-gets-wave-two-shipping-estimates-after-delays/",
-       "id": "15dfbc0bfa2f5b16"
-      }
-     ],
-     "data": 1797627361,
-     "testo": false,
-     "img": []
-    },
-    {
-     "id": "7c44fc1afde52b90",
-     "titolo": "Nintendo patent filing details AI trick for shrinking game files without losing quality",
-     "link": "https://www.tomshardware.com/video-games/nintendo/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality-tech-aims-to-skirt-cartridge-storage-and-cut-loading-times",
-     "sommario": "Nintendo patent application US 2026/0406103 describes an AI-powered lossless compression method that can be applied to shrink future game downloads.",
-     "fonti": [
-      {
-       "nome": "Tom's Hardware",
-       "link": "https://www.tomshardware.com/video-games/nintendo/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality-tech-aims-to-skirt-cartridge-storage-and-cut-loading-times",
-       "id": "7c44fc1afde52b90"
-      }
-     ],
-     "data": 1797625800,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/WpJiVrASCxzrxsTRCizY6E-1920-80.jpg",
-       "fonte": "Tom's Hardware"
-      }
-     ]
-    },
-    {
-     "id": "635f7081d308741d",
-     "titolo": "Ace Combat 8: Wings of Theve launches a free demo on Steam",
-     "link": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
-     "sommario": "Fly before you buy.",
-     "fonti": [
-      {
-       "nome": "PC Gamer",
-       "link": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
-       "id": "635f7081d308741d"
-      }
-     ],
-     "data": 1797624261,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/N4RPKr65rsM6JWb6J692Ed-1920-80.png",
-       "fonte": "PC Gamer"
-      }
-     ]
-    },
-    {
-     "id": "baa9e581a9b393d2",
-     "titolo": "Capcom doesn't want you to wait so long for the next Onimusha: \"Hopefully it won't take another 20 years\"",
-     "link": "https://www.gamesradar.com/games/action/capcom-doesnt-want-you-to-wait-so-long-for-the-next-onimusha-hopefully-it-wont-take-another-20-years/",
-     "sommario": "\"Having Onimusha on the forefront regularly would be really, really great for the series\"",
-     "fonti": [
-      {
-       "nome": "GamesRadar",
-       "link": "https://www.gamesradar.com/games/action/capcom-doesnt-want-you-to-wait-so-long-for-the-next-onimusha-hopefully-it-wont-take-another-20-years/",
-       "id": "baa9e581a9b393d2"
-      }
-     ],
-     "data": 1797624119,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/w5pgQTBQE4F4CrSPzqk8pV-1920-80.jpg",
-       "fonte": "GamesRadar"
-      }
-     ]
     }
    ],
    "argomenti": [
@@ -5703,7 +5599,7 @@
      "quante": 3
     }
    ],
-   "totale": 92
+   "totale": 87
   },
   {
    "slug": "anime-manga",
@@ -5784,11 +5680,6 @@
        "nome": "Polygon",
        "link": "https://www.polygon.com/my-hero-academia-new-movie-original-story/",
        "id": "e31661a6cfc0ff01"
-      },
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/anime/news/my-hero-academia-to-return-in-new-movie-with-missing-story-from-original-creator/",
-       "id": "897d0cf14ed1b6c6"
       }
      ],
      "data": 1797667260,
@@ -5805,10 +5696,6 @@
       {
        "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/11939803/My_Hero_Academia_Season_3.jpg",
        "fonte": "Polygon"
-      },
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/09/My-Hero-Academia-Final-Episode-Deku.png?w=1056",
-       "fonte": "ComicBook"
       }
      ]
     },
@@ -5843,15 +5730,15 @@
      ]
     },
     {
-     "id": "4d4edd3277c2ed29",
-     "titolo": "WITCH WATCH Season 2 Anime Announces October 2027 Premiere in Teaser Trailer",
-     "link": "https://crunchyroll.com/news/latest/2026/12/20/witch-watch-season-2-anime-october-2027-premiere-teaser-trailer",
-     "sommario": "All of the main voice cast will return for the second season",
+     "id": "21717b76c37d7ac6",
+     "titolo": "Dark Gathering Season 2 Kyoto Operation Bellflower Regicide Arc Anime Announces July 2027 Premiere in Teaser Trailer",
+     "link": "https://crunchyroll.com/news/latest/2026/12/20/dark-gathering-season-2-kyoto-operation-bellflower-regicide-arc-anime-july-2027-premiere-teaser-trailer",
+     "sommario": "Akira Ishida is cast as the Man at the Shrine",
      "fonti": [
       {
        "nome": "Crunchyroll News",
-       "link": "https://crunchyroll.com/news/latest/2026/12/20/witch-watch-season-2-anime-october-2027-premiere-teaser-trailer",
-       "id": "4d4edd3277c2ed29"
+       "link": "https://crunchyroll.com/news/latest/2026/12/20/dark-gathering-season-2-kyoto-operation-bellflower-regicide-arc-anime-july-2027-premiere-teaser-trailer",
+       "id": "21717b76c37d7ac6"
       },
       {
        "nome": "ComicBook",
@@ -5867,7 +5754,7 @@
        "fonte": "Crunchyroll News"
       },
       {
-       "url": "https://a.storyblok.com/f/178900/960x540/9e987386c3/witch-watch-season-2-teaser-trailer.png",
+       "url": "https://a.storyblok.com/f/178900/960x540/7e6d1775bb/dark-gathering-season-2-teaser-trailer.png",
        "fonte": "Crunchyroll News"
       },
       {
@@ -6570,27 +6457,6 @@
        "fonte": "Gematsu"
       }
      ]
-    },
-    {
-     "id": "e96facffa59cc95a",
-     "titolo": "Exclusive Interview: SungWon Cho, Jay Choi turn jokes into dreams with CHAIREM MANGA",
-     "link": "https://www.comicsbeat.com/sungwon-cho-turns-joke-to-dream-chairem-manga/",
-     "sommario": "Imagine if your furniture were not only sentient, but tugged your poor heart in all kinds of directions because you might return those feelings? That was a running gag…",
-     "fonti": [
-      {
-       "nome": "Comics Beat",
-       "link": "https://www.comicsbeat.com/sungwon-cho-turns-joke-to-dream-chairem-manga/",
-       "id": "e96facffa59cc95a"
-      }
-     ],
-     "data": 1797625811,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/KCB-Int-696x371-1.png",
-       "fonte": "Comics Beat"
-      }
-     ]
     }
    ],
    "argomenti": [
@@ -6599,7 +6465,7 @@
      "quante": 3
     }
    ],
-   "totale": 38
+   "totale": 37
   },
   {
    "slug": "tecnologia",
@@ -7906,136 +7772,10 @@
        "fonte": "Ars Technica"
       }
      ]
-    },
-    {
-     "id": "166268ced393be4b",
-     "titolo": "Micron hits an eye-watering 86.7% gross margin after a 621% jump driven by increased memory pricing",
-     "link": "https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028",
-     "sommario": "Micron has announced its financial results, seeing revenue jump by 366 percent, but it doesn't sound like it's good news for AI buyers.",
-     "fonti": [
-      {
-       "nome": "Tom's Hardware",
-       "link": "https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028",
-       "id": "166268ced393be4b"
-      }
-     ],
-     "data": 1797627600,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/r4EqVPQPb5RUnrXurEfjbM-1920-80.jpg",
-       "fonte": "Tom's Hardware"
-      }
-     ]
-    },
-    {
-     "id": "89e6da27de6d7eae",
-     "titolo": "State Department takes systems offline amid cybersecurity investigation",
-     "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-     "sommario": "The shutdown comes amid active exploitation of a critical Windows flaw.",
-     "fonti": [
-      {
-       "nome": "Ars Technica",
-       "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-       "id": "89e6da27de6d7eae"
-      }
-     ],
-     "data": 1797626939,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-1152x648.jpg",
-       "fonte": "Ars Technica"
-      }
-     ]
-    },
-    {
-     "id": "20a939b78214ea5d",
-     "titolo": "iOS 27.3’s redesigned Apple Health app requires newer iPhone model",
-     "link": "https://9to5mac.com/2026/12/18/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model/",
-     "sommario": "iOS 27.3 launched this week with an all-new Apple Health experience , but it’s only available on AI-compatible iPhone models. Here’s why. more…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/18/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model/",
-       "id": "20a939b78214ea5d"
-      }
-     ],
-     "data": 1797626553,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/apple-health-app-ios-27-3-heart.jpg?quality=82&strip=all&w=1600",
-       "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
-     "id": "4ca2db9ebd1bfcb2",
-     "titolo": "Apple now owes just $2 rather than $110.7 million in patent dispute",
-     "link": "https://9to5mac.com/2026/12/18/apple-now-owes-just-2-rather-than-110-7-million-in-patent-dispute/",
-     "sommario": "More than a year after a jury found that Apple owed a Spanish company $110.7 million in patent infringement damages, a federal judge has effectively wiped out the…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/18/apple-now-owes-just-2-rather-than-110-7-million-in-patent-dispute/",
-       "id": "4ca2db9ebd1bfcb2"
-      }
-     ],
-     "data": 1797625850,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/Apple-generates-2.4-million-per-employee-but-is-only-third-in-the-ranking.jpg?quality=82&strip=all&w=1600",
-       "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
-     "id": "e62ceb4dfc9ddfa9",
-     "titolo": "Nvidia's board tells Congress it spoke with Trump admin a day after Jensen Huang resigned",
-     "link": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement",
-     "sommario": "Nvidia board members started talking to the Trump administration the day after Jensen Huang resigned as CEO and had no obvious replacement in mind.",
-     "fonti": [
-      {
-       "nome": "Tom's Hardware",
-       "link": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement",
-       "id": "e62ceb4dfc9ddfa9"
-      }
-     ],
-     "data": 1797624122,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/vdXJTrKjdyB8ZSWQCwqEaV-1920-80.jpg",
-       "fonte": "Tom's Hardware"
-      }
-     ]
-    },
-    {
-     "id": "79824bef8ce44143",
-     "titolo": "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool",
-     "link": "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps",
-     "sommario": "Original BioShock co-creator and Judas director Ken Levine has chimed in on the AI debate, explaining that the tech can be useful for bypassing the \"incredibly tedious\"…",
-     "fonti": [
-      {
-       "nome": "Eurogamer",
-       "link": "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps",
-       "id": "79824bef8ce44143"
-      }
-     ],
-     "data": 1797624080,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://assetsio.gnwcdn.com/JUDAS---Geoff-Plays-Ken-Levine's-New-Game-in-Boston-0-6-screenshot.png?width=690&quality=85&format=jpg&auto=webp",
-       "fonte": "Eurogamer"
-      }
-     ]
     }
    ],
    "argomenti": [],
-   "totale": 66
+   "totale": 60
   },
   {
    "slug": "giochi-da-tavolo",
@@ -8163,36 +7903,10 @@
      ]
     }
    ],
-   "altre": [
-    {
-     "id": "f384124acfadc28d",
-     "titolo": "40K’s Imperium Maledictum RPG Expands With New Sisters Of Silence Book",
-     "link": "https://www.belloflostsouls.net/2026/12/40ks-imperium-maledictum-rpg-expands-with-new-sisters-of-silence-book.html",
-     "sommario": "Imperium Maledictum has a big new heresy-hunting expansion coming next year in Daughters of the Abyss a Sisters of Silence supplement. Good news for fans of the grim…",
-     "fonti": [
-      {
-       "nome": "Bell of Lost Souls",
-       "link": "https://www.belloflostsouls.net/2026/12/40ks-imperium-maledictum-rpg-expands-with-new-sisters-of-silence-book.html",
-       "id": "f384124acfadc28d"
-      }
-     ],
-     "data": 1797627600,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.belloflostsouls.net/wp-content/uploads/2026/12/Daughters-of-abyss-40k-im-e1797622371404.jpg",
-       "fonte": "Bell of Lost Souls"
-      },
-      {
-       "url": "https://www.belloflostsouls.net/wp-content/uploads/2026/12/Daughters-of-abyss-40k-im-e1797622371404-300x150.jpg",
-       "fonte": "Bell of Lost Souls"
-      }
-     ]
-    }
-   ],
+   "altre": [],
    "resto": [],
    "argomenti": [],
-   "totale": 6
+   "totale": 5
   }
  ],
  "fonti": [
@@ -8213,7 +7927,7 @@
   },
   {
    "nome": "The Direct",
-   "voci": 18,
+   "voci": 16,
    "errore": null
   },
   {
@@ -8263,7 +7977,7 @@
   },
   {
    "nome": "JoBlo",
-   "voci": 12,
+   "voci": 11,
    "errore": null
   },
   {
@@ -8283,7 +7997,7 @@
   },
   {
    "nome": "Comics Beat",
-   "voci": 4,
+   "voci": 3,
    "errore": null
   },
   {
@@ -8293,7 +8007,7 @@
   },
   {
    "nome": "GamesRadar",
-   "voci": 17,
+   "voci": 15,
    "errore": null
   },
   {
@@ -8308,12 +8022,12 @@
   },
   {
    "nome": "Eurogamer",
-   "voci": 7,
+   "voci": 6,
    "errore": null
   },
   {
    "nome": "Insider Gaming",
-   "voci": 9,
+   "voci": 8,
    "errore": null
   },
   {
@@ -8323,12 +8037,12 @@
   },
   {
    "nome": "PC Gamer",
-   "voci": 17,
+   "voci": 16,
    "errore": null
   },
   {
    "nome": "Nintendo Life",
-   "voci": 8,
+   "voci": 9,
    "errore": null
   },
   {
@@ -8348,7 +8062,7 @@
   },
   {
    "nome": "Crunchyroll News",
-   "voci": 30,
+   "voci": 31,
    "errore": null
   },
   {
@@ -8363,17 +8077,17 @@
   },
   {
    "nome": "Ars Technica",
-   "voci": 7,
+   "voci": 6,
    "errore": null
   },
   {
    "nome": "Tom's Hardware",
-   "voci": 20,
+   "voci": 17,
    "errore": null
   },
   {
    "nome": "9to5Mac",
-   "voci": 15,
+   "voci": 13,
    "errore": null
   },
   {
@@ -8383,7 +8097,7 @@
   },
   {
    "nome": "Bell of Lost Souls",
-   "voci": 7,
+   "voci": 6,
    "errore": null
   },
   {
