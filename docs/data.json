@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797836482,
+ "aggiornato": 1797840082,
  "sezioni": [
   {
    "slug": "film",
@@ -97,11 +97,6 @@
        "id": "5d58c180637baf97"
       },
       {
-       "nome": "Collider",
-       "link": "https://collider.com/lance-henriksen-dead-at-86/",
-       "id": "f7e9913cc77301df"
-      },
-      {
        "nome": "TheWrap",
        "link": "https://www.thewrap.com/culture-lifestyle/culture/lance-henriksen-dead-aliens-millennium-actor/",
        "id": "8263b2c2809b2e91"
@@ -122,19 +117,20 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Lance-Henriksen-in-Aliens.jpg?w=1056",
        "fonte": "ComicBook"
-      },
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/aliens-lance-henriksen.jpg",
-       "fonte": "Collider"
       }
      ]
     },
     {
-     "id": "e84e72a4f8cb2182",
-     "titolo": "Avengers: Doomsday Loses To Dune: Part Three in a Huge Battle After Box Office Win",
-     "link": "https://www.comingsoon.net/movies/news/2249112-avengers-doomsday-dune-part-3-cinemascore-comparison",
-     "sommario": "Avengers: Doomsday won at the box office, but audience ratings tell a different story. Moviegoers who saw it on opening night graded it a B, while Dune: Part Three got…",
+     "id": "c7737bc02511dae6",
+     "titolo": "China Box Office: ‘Avengers: Doomsday’ Storms to $119 Million Debut as ‘Dune: Part Three’ Faces Release Uncertainty",
+     "link": "https://variety.com/2026/film/box-office/china-box-office-avengers-doomsday-1236981162/",
+     "sommario": "Disney’s Marvel tentpole “Avengers: Doomsday” stormed to the top of the mainland China box office during the Dec. 18–20 weekend, grossing RMB442.8 million ($66.1…",
      "fonti": [
+      {
+       "nome": "Variety",
+       "link": "https://variety.com/2026/film/box-office/china-box-office-avengers-doomsday-1236981162/",
+       "id": "c7737bc02511dae6"
+      },
       {
        "nome": "ComingSoon",
        "link": "https://www.comingsoon.net/movies/news/2249112-avengers-doomsday-dune-part-3-cinemascore-comparison",
@@ -191,7 +187,11 @@
      "testo": true,
      "img": [
       {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/edited-image-2026-12-21T104108.772.webp?resize=1200,630",
+       "url": "https://variety.com/wp-content/uploads/2026/12/Marvel-Avengers-Doomsday.png?w=1000&h=563&crop=1",
+       "fonte": "Variety"
+      },
+      {
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/edited-image-2026-12-21T104108.772.webp?w=1024",
        "fonte": "ComingSoon"
       },
       {
@@ -201,10 +201,6 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Avengers-Doomsday-Reviews-Reactions-Official.jpg?w=1056",
        "fonte": "ComicBook"
-      },
-      {
-       "url": "https://deadline.com/wp-content/uploads/2026/12/MCDAVDO_WD004.jpg",
-       "fonte": "Deadline"
       }
      ]
     },
@@ -1402,64 +1398,6 @@
      "data": 1797712200,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "9498e9f191645e3b",
-     "titolo": "Feature: Going Platinum: God of War Ragnarok, a Tremendous Sequel and a Pleasure to Plat",
-     "link": "https://www.pushsquare.com/features/going-platinum-god-of-war-ragnarok-a-tremendous-sequel-and-a-pleasure-to-plat",
-     "sommario": "Thor winner. Platinum Trophy #41: God of War Ragnarok Date Earned: 21st November 2022 Read the full article on pushsquare.com",
-     "fonti": [
-      {
-       "nome": "Push Square",
-       "link": "https://www.pushsquare.com/features/going-platinum-god-of-war-ragnarok-a-tremendous-sequel-and-a-pleasure-to-plat",
-       "id": "9498e9f191645e3b"
-      }
-     ],
-     "data": 1797710400,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://images.pushsquare.com/a7c0c9111738a/small.jpg",
-       "fonte": "Push Square"
-      }
-     ]
-    },
-    {
-     "id": "5e7cb73015687cf4",
-     "titolo": "Star Wars Celebrates Its 4 Main Black Characters — Including High Republic Jedi Master Keeve Trennis",
-     "link": "https://thedirect.com/article/star-wars-black-characters-high-republic-jedi-master-keeve-trenn",
-     "sommario": "In celebration of Black History Month, Star Wars has highlighted its four biggest black characters.",
-     "fonti": [
-      {
-       "nome": "The Direct",
-       "link": "https://thedirect.com/article/star-wars-black-characters-high-republic-jedi-master-keeve-trenn",
-       "id": "5e7cb73015687cf4"
-      }
-     ],
-     "data": 1797708302,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://images.thedirect.com/media/article_full/star-wars-black-characters.jpg",
-       "fonte": "The Direct"
-      }
-     ]
-    },
-    {
-     "id": "cd2066c37ba52735",
-     "titolo": "Dune: Part Three China Premiere Canceled Amid Backlash Over Costume Designer’s Dalai Lama Remarks",
-     "link": "https://www.joblo.com/dune-part-three-china-premiere/",
-     "sommario": "Ahead of its Avengers: Doomsday showdown, Dune: Part Three's China premiere is canceled amid backlash over comments costuming. The post Dune: Part Three China Premiere…",
-     "fonti": [
-      {
-       "nome": "JoBlo",
-       "link": "https://www.joblo.com/dune-part-three-china-premiere/",
-       "id": "cd2066c37ba52735"
-      }
-     ],
-     "data": 1797707923,
-     "testo": false,
-     "img": []
     }
    ],
    "argomenti": [
@@ -1472,7 +1410,7 @@
      "quante": 3
     }
    ],
-   "totale": 63
+   "totale": 60
   },
   {
    "slug": "serie-tv",
@@ -1746,27 +1684,6 @@
      ]
     },
     {
-     "id": "a3a6db088c237f9e",
-     "titolo": "15-Episode Netflix Action Series Makes Cobra Kai Look Tame",
-     "link": "https://screenrant.com/bloodhounds-netflix-action-series-tv-ma-cobra-kai-tame/",
-     "sommario": "If you loved Cobra Kai's martial arts but couldn't stand its soap opera dramatics or '80s sports movie atmosphere, this series is the antidote.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/bloodhounds-netflix-action-series-tv-ma-cobra-kai-tame/",
-       "id": "a3a6db088c237f9e"
-      }
-     ],
-     "data": 1797827418,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/04/jung-ji-hoon-as-im-baek-jeong-in-bloodhounds-2.jpg?w=1600&h=900&fit=crop",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
      "id": "ba92998144a48059",
      "titolo": "Netflix’s 8-Part Philip K. Dick Adaptation Will Show Silo & Fallout How Dystopian Drama Is Done",
      "link": "https://www.cbr.com/netflix-philip-k-dick-the-future-is-ours-sci-fi-adaptation/",
@@ -1854,6 +1771,32 @@
      ]
     },
     {
+     "id": "bb3f78828e7c6ba3",
+     "titolo": "‘The Gilded Age’ Bosses Explain Season 4’s Happy Ending, That Firing and Why One of Them Is Stepping Back",
+     "link": "https://www.thewrap.com/creative-content/tv-shows/the-gilded-age-season-4-episode-8-ending-explained-showrunners-interview/",
+     "sommario": "Julian Fellowes and Sonja Warfield also tell TheWrap about exploring an interracial relationship and why the show is about much more than money The post ‘The Gilded Age’…",
+     "fonti": [
+      {
+       "nome": "TheWrap",
+       "link": "https://www.thewrap.com/creative-content/tv-shows/the-gilded-age-season-4-episode-8-ending-explained-showrunners-interview/",
+       "id": "bb3f78828e7c6ba3"
+      }
+     ],
+     "data": 1797822000,
+     "arg": 0,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.thewrap.com/wp-content/uploads/2026/12/the-gilded-age-harry-richardson-hbo.jpg",
+       "fonte": "TheWrap"
+      },
+      {
+       "url": "https://www.thewrap.com/wp-content/uploads/2026/12/the-gilded-age-louisa-jacobson-hbo.jpg?width=1024&height=576&fit=bounds",
+       "fonte": "TheWrap"
+      }
+     ]
+    },
+    {
      "id": "625c7b8b98abbb99",
      "titolo": "Rings of Power cast reflect on light, darkness and journeys",
      "link": "https://www.theonering.net/torwp/2026/12/20/122794-rings-of-power-cast-reflect-on-light-darkness-and-journeys/",
@@ -1876,6 +1819,69 @@
     }
    ],
    "resto": [
+    {
+     "id": "7d8abf82dac4ea31",
+     "titolo": "‘Mayfair Witches’ Season 3 Is Officially ’Charmed’s Best Replacement | Review",
+     "link": "https://collider.com/mayfair-witches-season-3-salem-coven-review/",
+     "sommario": "Mayfair Witches finally embraces the best version of itself in Season 3 while setting up a complicated future for its lead.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/mayfair-witches-season-3-salem-coven-review/",
+       "id": "7d8abf82dac4ea31"
+      }
+     ],
+     "data": 1797840012,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/mayfair-witches-season-3-alexandra-daddario.jpg",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
+     "id": "eba61ca17cfc324e",
+     "titolo": "Morning Joe Host Willie Geist Makes His Feelings Clear About Leaving After 20 Years",
+     "link": "https://www.comingsoon.net/tv/news/2249159-morning-joe-host-willie-geist-leaving-after-20-years-why",
+     "sommario": "Willie Geist has bid adieu to MS Now’s Morning Joe. In his final broadcast, he expressed gratitude for his journey as his colleagues Joe Scarborough and Mika Brzezinski…",
+     "fonti": [
+      {
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/tv/news/2249159-morning-joe-host-willie-geist-leaving-after-20-years-why",
+       "id": "eba61ca17cfc324e"
+      }
+     ],
+     "data": 1797840011,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Untitled-design-2026-12-21T132852.737.jpg?w=1024",
+       "fonte": "ComingSoon"
+      }
+     ]
+    },
+    {
+     "id": "4aa8003858c4a205",
+     "titolo": "What To Watch Monday: St. Denis Medical Christmas Episode, Holiday Baking Championship Finale, And More",
+     "link": "https://www.tvline.com/2348865/what-to-watch-december-21-2026-tv-shows-movies-streaming/",
+     "sommario": "On TV this Monday: St. Denis Medical celebrates Christmas, Holiday Baking Championship crowns a winner, and Mayfair Witches returns early on AMC+.",
+     "fonti": [
+      {
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2348865/what-to-watch-december-21-2026-tv-shows-movies-streaming/",
+       "id": "4aa8003858c4a205"
+      }
+     ],
+     "data": 1797840000,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.tvline.com/img/gallery/what-to-watch-on-tv-and-streaming-monday-december-21-2026/intro-1797626948.jpg",
+       "fonte": "TVLine"
+      }
+     ]
+    },
     {
      "id": "64fe078206f82668",
      "titolo": "Mayfair Witches: Salem Coven S03E01: \"Witch City\" Late-Night Preview",
@@ -2022,28 +2028,6 @@
       {
        "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/opera-snapshot_2026-12-20_014015_www-imdb-com.png",
        "fonte": "Polygon"
-      }
-     ]
-    },
-    {
-     "id": "bb3f78828e7c6ba3",
-     "titolo": "‘The Gilded Age’ Bosses Explain Season 4’s Happy Ending, That Firing and Why One of Them Is Stepping Back",
-     "link": "https://www.thewrap.com/creative-content/tv-shows/the-gilded-age-season-4-episode-8-ending-explained-showrunners-interview/",
-     "sommario": "Julian Fellowes and Sonja Warfield also tell TheWrap about exploring an interracial relationship and why the show is about much more than money The post ‘The Gilded Age’…",
-     "fonti": [
-      {
-       "nome": "TheWrap",
-       "link": "https://www.thewrap.com/creative-content/tv-shows/the-gilded-age-season-4-episode-8-ending-explained-showrunners-interview/",
-       "id": "bb3f78828e7c6ba3"
-      }
-     ],
-     "data": 1797822000,
-     "arg": 0,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.thewrap.com/wp-content/uploads/2026/12/the-gilded-age-louisa-jacobson-hbo.jpg?width=1024&height=576&fit=bounds",
-       "fonte": "TheWrap"
       }
      ]
     },
@@ -2743,27 +2727,6 @@
      ]
     },
     {
-     "id": "f0cb7ba5c0e92a86",
-     "titolo": "Why Tim Allen Believes Grief Is Important To Shifting Gears",
-     "link": "https://www.tvline.com/2347075/tim-allen-believes-grief-important-shifting-gears/",
-     "sommario": "Drawing on his own experience of loss, Tim Allen specifically requested that grief serve as a core component of his latest sitcom, Shifting Gears.",
-     "fonti": [
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2347075/tim-allen-believes-grief-important-shifting-gears/",
-       "id": "f0cb7ba5c0e92a86"
-      }
-     ],
-     "data": 1797793920,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.tvline.com/img/gallery/why-tim-allen-believes-grief-is-important-to-shifting-gears/intro-1797432555.jpg",
-       "fonte": "TVLine"
-      }
-     ]
-    },
-    {
      "id": "cec302b2c91a9bf6",
      "titolo": "Legendary Horror Author Robert Bloch Wrote Three Classic Star Trek Episodes",
      "link": "https://www.slashfilm.com/2349314/robert-bloch-legendary-horror-writer-star-trek-episodes/",
@@ -3000,27 +2963,6 @@
       {
        "url": "https://assets-prd.ignimgs.com/2026/12/19/lost-order-story-screen-2-1797710610678.png",
        "fonte": "IGN"
-      }
-     ]
-    },
-    {
-     "id": "45e4dffdf7d54176",
-     "titolo": "Disney+'s Cancelled Reboot Of Iconic '90s Sci-Fi Series Could've Been One Of Its Best Shows",
-     "link": "https://thedirect.com/article/disney-plus-cancelled-reboot-sci-fi-series-shows",
-     "sommario": "Disney+ lost a major opportunity to spearhead one of its best shows by cancelling a major reboot of a beloved franchise.",
-     "fonti": [
-      {
-       "nome": "The Direct",
-       "link": "https://thedirect.com/article/disney-plus-cancelled-reboot-sci-fi-series-shows",
-       "id": "45e4dffdf7d54176"
-      }
-     ],
-     "data": 1797709275,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://images.thedirect.com/media/article_full/disney-plus-reboot.jpg",
-       "fonte": "The Direct"
       }
      ]
     }
@@ -3490,6 +3432,27 @@
    ],
    "altre": [
     {
+     "id": "3c53f5eb35061271",
+     "titolo": "PlayStation Plus Adds Free 10/10 Super Mario Replacement To Game Catalog",
+     "link": "https://screenrant.com/ps-plus-free-super-mario-10-10-replacement/",
+     "sommario": "PS Plus subscribers can grab a critically acclaimed 10/10 platformer that's PlayStation's addictive answer to Super Mario.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/ps-plus-free-super-mario-10-10-replacement/",
+       "id": "3c53f5eb35061271"
+      }
+     ],
+     "data": 1797840017,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/06/playstation-plus-logo.jpg?w=1600&h=900&fit=crop",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
      "id": "6a85f0c056ff7f62",
      "titolo": "New Lord Of The Rings Game Will Adapt The Entirety Of Return Of The King “Chapter By Chapter”",
      "link": "https://screenrant.com/lord-of-the-rings-new-game-adaptation-return-of-the-king/",
@@ -3650,27 +3613,6 @@
      ]
     },
     {
-     "id": "e9629efe14cc161e",
-     "titolo": "Lady Gaga Says Witcher 4 Motion Capture Felt ‘So Freeing’",
-     "link": "https://insider-gaming.com/lady-gaga-discusses-the-witcher-4-role/",
-     "sommario": "Lady Gaga recently stated that motion capture in The Witcher 4 was freeing without makeup or fashion, aiming to respect and honor Witcher fans. The post Lady Gaga Says…",
-     "fonti": [
-      {
-       "nome": "Insider Gaming",
-       "link": "https://insider-gaming.com/lady-gaga-discusses-the-witcher-4-role/",
-       "id": "e9629efe14cc161e"
-      }
-     ],
-     "data": 1797802218,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://insider-gaming.com/wp-content/uploads/2026/12/Lady-Gaga-Revealed-to-Be-in-The-Witcher-4-1.png",
-       "fonte": "Insider Gaming"
-      }
-     ]
-    },
-    {
      "id": "4ee19e9d9d463c17",
      "titolo": "Xbox Game Pass Officially Gets the Most Terrifying Dating Sim Ever Made",
      "link": "https://www.polygon.com/xbox-game-pass-doki-doki-literature-club/",
@@ -3718,6 +3660,27 @@
     }
    ],
    "resto": [
+    {
+     "id": "7c14626725dcb322",
+     "titolo": "Steam Drops 3 Free Downloads To Celebrate 2026 Winter Sale",
+     "link": "https://screenrant.com/steam-3-free-downloads-winter-sale-2026/",
+     "sommario": "Steam users looking to make the most out of the 2026 Winter Sale can grab these three free downloads right now.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/steam-3-free-downloads-winter-sale-2026/",
+       "id": "7c14626725dcb322"
+      }
+     ],
+     "data": 1797838218,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/steam-logo-yellow-background.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
     {
      "id": "163c17dde5727a91",
      "titolo": "Don't Bring Games for the Holidays",
@@ -3785,7 +3748,7 @@
      "id": "e463c7d726fbaf26",
      "titolo": "Capcom Discounts Monster Hunter Stories 3 To Celebrate Spin-Off Series Surpassing Five Million Sales",
      "link": "https://www.nintendolife.com/news/2026/12/capcom-discounts-monster-hunter-stories-3-to-celebrate-spin-off-series-surpassing-five-million-sales",
-     "sommario": "\"Thank you for playing!\". The mainline Monster Hunter series has become an absolute powerhouse for Capcom, and while its turn-based spin-off series Monster Hunter…",
+     "sommario": "\"Thank you for playing!\". The mainline Monster Hunter series has become an absolute powerhouse for Capcom, and while its turn-based RPG spin-off series Monster Hunter…",
      "fonti": [
       {
        "nome": "Nintendo Life",
@@ -3975,6 +3938,22 @@
        "fonte": "Kotaku"
       }
      ]
+    },
+    {
+     "id": "e9629efe14cc161e",
+     "titolo": "Lady Gaga Says Witcher 4 Motion Capture Felt ‘So Freeing’",
+     "link": "https://insider-gaming.com/lady-gaga-discusses-the-witcher-4-role/",
+     "sommario": "Lady Gaga recently stated that motion capture in The Witcher 4 was freeing without makeup or fashion, aiming to respect and honor Witcher fans. The post Lady Gaga Says…",
+     "fonti": [
+      {
+       "nome": "Insider Gaming",
+       "link": "https://insider-gaming.com/lady-gaga-discusses-the-witcher-4-role/",
+       "id": "e9629efe14cc161e"
+      }
+     ],
+     "data": 1797802218,
+     "testo": false,
+     "img": []
     },
     {
      "id": "fb91cfb68c75e8ec",
@@ -5112,27 +5091,6 @@
        "fonte": "PC Gamer"
       }
      ]
-    },
-    {
-     "id": "45fb77fe4b148e8b",
-     "titolo": "Long-Rumored, Extra-Violent Assembly Cut Of Gremlins Leaks Online",
-     "link": "https://kotaku.com/long-rumored-extra-violent-assembly-cut-of-gremlins-leaks-online-2001011117",
-     "sommario": "Originally drafted as an R-rated horror comedy, the uncovered footage is a much more gruesome version of Joe Dante’s yuletide calamity",
-     "fonti": [
-      {
-       "nome": "Kotaku",
-       "link": "https://kotaku.com/long-rumored-extra-violent-assembly-cut-of-gremlins-leaks-online-2001011117",
-       "id": "45fb77fe4b148e8b"
-      }
-     ],
-     "data": 1797708968,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://kotaku.com/app/uploads/2025/11/gremlins_1984_photo_1920x1080-8-1280x720.jpg",
-       "fonte": "Kotaku"
-      }
-     ]
     }
    ],
    "argomenti": [
@@ -5141,7 +5099,7 @@
      "quante": 4
     }
    ],
-   "totale": 85
+   "totale": 86
   },
   {
    "slug": "anime-manga",
@@ -5534,27 +5492,6 @@
      ]
     },
     {
-     "id": "54c08b003863b82c",
-     "titolo": "10 Beloved Anime Heroes Who Are Actually Huge Jerks",
-     "link": "https://screenrant.com/beloved-anime-heroes-huge-jerks/",
-     "sommario": "Explore 10 beloved anime heroes whose arrogance, recklessness, and selfish choices make them difficult to like.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/beloved-anime-heroes-huge-jerks/",
-       "id": "54c08b003863b82c"
-      }
-     ],
-     "data": 1797827418,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/06/dragon-ball-goku-shocked.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
      "id": "3a5f5ac828f5e5b6",
      "titolo": "One Piece Creator Finally Answers the Shanks and Mihawk Question Every Fan Has",
      "link": "https://comicbook.com/anime/news/one-piece-creator-finally-answers-the-shanks-and-mihawk-question-every-fan-has/",
@@ -5745,7 +5682,7 @@
     }
    ],
    "argomenti": [],
-   "totale": 26
+   "totale": 25
   },
   {
    "slug": "tecnologia",
@@ -6976,6 +6913,7 @@
       }
      ],
      "data": 1797832887,
+     "arg": 0,
      "testo": true,
      "img": [
       {
@@ -7001,6 +6939,7 @@
       }
      ],
      "data": 1797796976,
+     "arg": 0,
      "testo": true,
      "img": [
       {
@@ -7087,6 +7026,32 @@
    ],
    "altre": [
     {
+     "id": "3a07bfa3364d87a7",
+     "titolo": "Warhammer 40K: Affordable Xmas Gift Combos for Your Chaos Legions",
+     "link": "https://www.belloflostsouls.net/2026/12/warhammer-40k-affordable-xmas-gift-combos-for-your-chaos-legions.html",
+     "sommario": "Goatboy here and it is Xmas week right now. Here’s a set of great gift combos for your favorite 40K Chaos Legion player that wont break the bank! We have a few final…",
+     "fonti": [
+      {
+       "nome": "Bell of Lost Souls",
+       "link": "https://www.belloflostsouls.net/2026/12/warhammer-40k-affordable-xmas-gift-combos-for-your-chaos-legions.html",
+       "id": "3a07bfa3364d87a7"
+      }
+     ],
+     "data": 1797840019,
+     "arg": 0,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.belloflostsouls.net/wp-content/uploads/2023/12/Chaos-Legions-Header-1400x700-1.jpg",
+       "fonte": "Bell of Lost Souls"
+      },
+      {
+       "url": "https://www.belloflostsouls.net/wp-content/uploads/2023/12/Chaos-Legions-Header-1400x700-1-300x150.jpg",
+       "fonte": "Bell of Lost Souls"
+      }
+     ]
+    },
+    {
      "id": "e7568a5f9b80f9d6",
      "titolo": "Survive Waves Of Tyranids In Game Workshop’s Classic Doom of the Eldar",
      "link": "https://www.belloflostsouls.net/2026/12/survive-waves-of-bugs-in-game-workshops-classic-doom-of-the-eldar.html",
@@ -7113,8 +7078,13 @@
     }
    ],
    "resto": [],
-   "argomenti": [],
-   "totale": 6
+   "argomenti": [
+    {
+     "nome": "Warhammer 40K",
+     "quante": 3
+    }
+   ],
+   "totale": 7
   }
  ],
  "fonti": [
@@ -7135,7 +7105,7 @@
   },
   {
    "nome": "The Direct",
-   "voci": 17,
+   "voci": 15,
    "errore": null
   },
   {
@@ -7175,7 +7145,7 @@
   },
   {
    "nome": "ComingSoon",
-   "voci": 17,
+   "voci": 19,
    "errore": null
   },
   {
@@ -7185,7 +7155,7 @@
   },
   {
    "nome": "JoBlo",
-   "voci": 10,
+   "voci": 9,
    "errore": null
   },
   {
@@ -7210,7 +7180,7 @@
   },
   {
    "nome": "IGN",
-   "voci": 15,
+   "voci": 14,
    "errore": null
   },
   {
@@ -7255,12 +7225,12 @@
   },
   {
    "nome": "Push Square",
-   "voci": 5,
+   "voci": 4,
    "errore": null
   },
   {
    "nome": "Kotaku",
-   "voci": 10,
+   "voci": 9,
    "errore": null
   },
   {
@@ -7305,7 +7275,7 @@
   },
   {
    "nome": "Bell of Lost Souls",
-   "voci": 4,
+   "voci": 5,
    "errore": null
   },
   {
