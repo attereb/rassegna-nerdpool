@@ -1,5 +1,5 @@
 {
- "aggiornato": 1798095679,
+ "aggiornato": 1798099296,
  "sezioni": [
   {
    "slug": "film",
@@ -15,11 +15,6 @@
        "nome": "JoBlo",
        "link": "https://www.joblo.com/avengers-doomsday-kids-movies/",
        "id": "e4ac59920c2158ec"
-      },
-      {
-       "nome": "SuperHeroHype",
-       "link": "https://www.superherohype.com/movies/720562-kids-movies-avengers-doomsday-directors-mcu-appealing-10-year-olds",
-       "id": "70d0d02e77d17a16"
       },
       {
        "nome": "IGN",
@@ -47,10 +42,6 @@
      "testo": false,
      "img": [
       {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/‘These-Are-Kids-Movies_-Avengers_-Doomsday-Directors-Say-MCU-Is-Mainly-Appealing-to-10-Year-Olds.jpg?w=1024",
-       "fonte": "SuperHeroHype"
-      },
-      {
        "url": "https://assets-prd.ignimgs.com/2026/12/23/gettyimages-1135026467-1798050464864.jpg",
        "fonte": "IGN"
       },
@@ -61,6 +52,10 @@
       {
        "url": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD055.jpg",
        "fonte": "Variety"
+      },
+      {
+       "url": "https://www.slashfilm.com/img/gallery/two-major-marvel-character-deaths-in-avengers-doomsday-explained-by-directors/intro-1798047477.jpg",
+       "fonte": "SlashFilm"
       }
      ]
     },
@@ -645,27 +640,6 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/04/Andrew-Garfield-and-Emma-Stone-in-The-Amazing-Spider-Man.jpg?w=1056",
        "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "1e85b133ca352af3",
-     "titolo": "James Wan's $123M Conjuring Spinoff Sequel Delayed After 8-Year Wait",
-     "link": "https://www.cbr.com/james-wan-revenge-of-la-llorona-conjuring-spinoff-delayed-may-2027/",
-     "sommario": "The highly anticipated horror sequel gets an unfortunate update that will make fans wait even longer to finally see it.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/james-wan-revenge-of-la-llorona-conjuring-spinoff-delayed-may-2027/",
-       "id": "1e85b133ca352af3"
-      }
-     ],
-     "data": 1798083138,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2022/08/The-Curse-of-La-Llorona.jpg",
-       "fonte": "CBR"
       }
      ]
     },
@@ -1452,6 +1426,28 @@
      "arg": 3,
      "testo": false,
      "img": []
+    },
+    {
+     "id": "70d0d02e77d17a16",
+     "titolo": "‘These Are Kids’ Movies’: Avengers: Doomsday Directors Say MCU Is Mainly Appealing to 10-Year-Olds",
+     "link": "https://www.superherohype.com/movies/720562-kids-movies-avengers-doomsday-directors-mcu-appealing-10-year-olds",
+     "sommario": "Avengers: Doomsday directors, the Russo brothers, have discussed who their movies are primarily made for. Their remarks come amid the crossover’s unfavorable reviews. In…",
+     "fonti": [
+      {
+       "nome": "SuperHeroHype",
+       "link": "https://www.superherohype.com/movies/720562-kids-movies-avengers-doomsday-directors-mcu-appealing-10-year-olds",
+       "id": "70d0d02e77d17a16"
+      }
+     ],
+     "data": 1798051715,
+     "arg": 0,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/‘These-Are-Kids-Movies_-Avengers_-Doomsday-Directors-Say-MCU-Is-Mainly-Appealing-to-10-Year-Olds.jpg?w=1024",
+       "fonte": "SuperHeroHype"
+      }
+     ]
     },
     {
      "id": "9e2c674ee16f6554",
@@ -2299,23 +2295,6 @@
      "data": 1797972600,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "6622774cf2f9df56",
-     "titolo": "Chris Hemsworth Calls Playing Thor “the Highlight of My Career” Following the Release of Avengers: Doomsday",
-     "link": "https://www.joblo.com/avengers-doomsday-chris-hemsworth/",
-     "sommario": "Chris Hemsworth addresses his MCU future and ten appearances as Thor in an emotional Instagram video following Avengers: Doomsday. The post Chris Hemsworth Calls Playing…",
-     "fonti": [
-      {
-       "nome": "JoBlo",
-       "link": "https://www.joblo.com/avengers-doomsday-chris-hemsworth/",
-       "id": "6622774cf2f9df56"
-      }
-     ],
-     "data": 1797967200,
-     "arg": 0,
-     "testo": false,
-     "img": []
     }
    ],
    "argomenti": [
@@ -2340,7 +2319,7 @@
      "quante": 3
     }
    ],
-   "totale": 98
+   "totale": 97
   },
   {
    "slug": "serie-tv",
@@ -2358,6 +2337,16 @@
        "id": "075c5e292f39785d"
       },
       {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/emily-in-paris-season-6-review/",
+       "id": "26e22e32c4a6a72c"
+      },
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/emily-in-paris-season-6-review/",
+       "id": "91c526cf78ef1c0d"
+      },
+      {
        "nome": "Variety",
        "link": "https://variety.com/2026/tv/news/emily-in-paris-ashley-park-lily-collins-season-6-1236984156/",
        "id": "b8c8afdd2deda2fa"
@@ -2369,6 +2358,14 @@
       {
        "url": "https://deadline.com/wp-content/uploads/2026/12/EIP_510_Unit_01375R.jpg?w=1024",
        "fonte": "Deadline"
+      },
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/emily-and-gabriel-looking-at-each-other-and-smiling-in-a-casino-in-emily-in-paris-season-6.jpg",
+       "fonte": "ScreenRant"
+      },
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/emily-in-paris.jpg",
+       "fonte": "Collider"
       },
       {
        "url": "https://variety.com/wp-content/uploads/2026/08/EIP_Unit_01072RX-e1792756992715.jpg",
@@ -2508,6 +2505,27 @@
    ],
    "altre": [
     {
+     "id": "958db4fc24d478a6",
+     "titolo": "Jack Ryan Meets The Night Agent In Netflix's 7-Episode Thriller Series",
+     "link": "https://screenrant.com/trinity-netflix-thriller-jack-ryan-night-agent/",
+     "sommario": "A Navy commander averts a nuclear exchange and gets pulled into Washington conspiracies in Netflix's perfect mashup of The Night Agent and Tom Clancy.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/trinity-netflix-thriller-jack-ryan-night-agent/",
+       "id": "958db4fc24d478a6"
+      }
+     ],
+     "data": 1798099218,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/jennifer-morrison-in-the-night-agent.jpg?w=1600&h=900&fit=crop",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
      "id": "28bd7269f6ed0215",
      "titolo": "'Percy Jackson and the Olympians' Star Saara Chaudry Reveals Zoë’s Influence on Thalia's Big Season 3 Finale Choice (Exclusive)",
      "link": "https://thedirect.com/article/percy-jackson-and-the-olympians-star-saara-chaudry-reveals-zoes-influence-on-thalias-big-season-3",
@@ -2618,27 +2636,6 @@
       {
        "url": "https://www.tvline.com/img/gallery/save-the-dates-3-body-problem-season-2-the-legend-of-vox-machinas-final-run-and-more/intro-1798065679.jpg",
        "fonte": "TVLine"
-      }
-     ]
-    },
-    {
-     "id": "adbc51eec9ec8cab",
-     "titolo": "Ahsoka Season 2 Now Includes 9 'Star Wars Rebels' Characters - With Ezra Bridger & Zeb Joining Hera Syndulla & Her Son",
-     "link": "https://thedirect.com/article/ahsoka-season-2-star-wars-rebels-ezra-bridger-zeb-hera-syndulla-characters",
-     "sommario": "Another Star Wars Rebels character is joining Ahsoka Season 2 ahead of its 2027 premiere.",
-     "fonti": [
-      {
-       "nome": "The Direct",
-       "link": "https://thedirect.com/article/ahsoka-season-2-star-wars-rebels-ezra-bridger-zeb-hera-syndulla-characters",
-       "id": "adbc51eec9ec8cab"
-      }
-     ],
-     "data": 1798061981,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://images.thedirect.com/media/article_full/ahsoka-season-2-rebels.jpg",
-       "fonte": "The Direct"
       }
      ]
     },
@@ -2779,23 +2776,22 @@
      ]
     },
     {
-     "id": "35e68ef05d7ab4f5",
-     "titolo": "All 65 Episodes Of Netflix's 10/10 Action Series Are Perfect From Start To Finish",
-     "link": "https://screenrant.com/cobra-kai-netflix-action-series-perfect-episodes/",
-     "sommario": "Bruising fight sequences share the spotlight with character studies of flawed, believable antiheroes in Netflix's six-season martial arts masterpiece.",
+     "id": "c6945b9c51e08076",
+     "titolo": "All 65 Episodes of HBO’s 10/10 Political Masterpiece Are Perfect From Start To Finish",
+     "link": "https://screenrant.com/veep-hbo-every-episode-perfect-start-to-finish/",
+     "sommario": "Political TV dramas are experiencing a renaissance, but this flawless satirical masterpiece was way ahead of the curve, and only gets better with age.",
      "fonti": [
       {
        "nome": "ScreenRant",
-       "link": "https://screenrant.com/cobra-kai-netflix-action-series-perfect-episodes/",
-       "id": "35e68ef05d7ab4f5"
+       "link": "https://screenrant.com/veep-hbo-every-episode-perfect-start-to-finish/",
+       "id": "c6945b9c51e08076"
       }
      ],
      "data": 1798092078,
-     "arg": 2,
      "testo": false,
      "img": [
       {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/barrett-carnahan-and-nick-marini-in-cobra-kai.jpg",
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/gary-cole-as-kent-davison-in-veep.jpg",
        "fonte": "ScreenRant"
       }
      ]
@@ -2839,70 +2835,6 @@
       {
        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/field-of-dreams-kevin-costner.jpg",
        "fonte": "Collider"
-      }
-     ]
-    },
-    {
-     "id": "ae33a1997910ab15",
-     "titolo": "Apple TV's 19-Episode Sci-Fi Series Has One Of Its Best Casts & It's The Perfect Binge",
-     "link": "https://screenrant.com/dark-matter-apple-tv-sci-fi-cast-perfect-binge/",
-     "sommario": "Apple TV is the streaming home of a highly acclaimed 19-episode sci-fi book adaptation that boasts an incredible cast and is also perfectly bingeable.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/dark-matter-apple-tv-sci-fi-cast-perfect-binge/",
-       "id": "ae33a1997910ab15"
-      }
-     ],
-     "data": 1798087518,
-     "arg": 2,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/8cf57a68-a1b5-42aa-8ddf-a29368f8f854.jpeg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
-     "id": "0bc424c26e4ebd39",
-     "titolo": "Jurek’s Fate & Jonah’s Family Twist In Nocturne Season 1 Cliffhanger Ending Clarified By Showrunners",
-     "link": "https://screenrant.com/nocturne-season-1-ending-jurek-fate-jonah-family-twist-joffe-hlavin/",
-     "sommario": "The Nocturne season 1 finale leaves Jurek’s fate uncertain while revealing the truth about Jonah’s family, setting up major questions for season 2.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/nocturne-season-1-ending-jurek-fate-jonah-family-twist-joffe-hlavin/",
-       "id": "0bc424c26e4ebd39"
-      }
-     ],
-     "data": 1798087369,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/stephen-graham-as-jurek-standing-in-the-woods-in-nocturne.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
-     "id": "21ecb1b13801b872",
-     "titolo": "Tom Holland & Amanda Seyfried’s 10-Part Psychological Thriller Deserves Its 92% Audience Score",
-     "link": "https://screenrant.com/the-crowded-room-tom-holland-amanda-seyfried-psychological-thriller-watch/",
-     "sommario": "Tom Holland and Amanda Seyfried lead The Crowded Room, a 10-part Apple TV psychological thriller that deserves its 92% Rotten Tomatoes audience score.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/the-crowded-room-tom-holland-amanda-seyfried-psychological-thriller-watch/",
-       "id": "21ecb1b13801b872"
-      }
-     ],
-     "data": 1798086798,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/amanda-seyfried-in-the-crowded-room.jpg",
-       "fonte": "ScreenRant"
       }
      ]
     },
@@ -2982,7 +2914,6 @@
       }
      ],
      "data": 1798084752,
-     "arg": 2,
      "testo": false,
      "img": [
       {
@@ -3064,27 +2995,6 @@
      "data": 1798074676,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "e84fdae113c372f9",
-     "titolo": "5 Prime Video Action Shows That Are 10/10 Masterpieces",
-     "link": "https://collider.com/prime-video-action-shows-perfect-masterpieces/",
-     "sommario": "From the crime drama Reacher to the military thriller series The Terminal List, these Prime Video action shows are considered true masterpieces.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/prime-video-action-shows-perfect-masterpieces/",
-       "id": "e84fdae113c372f9"
-      }
-     ],
-     "data": 1798074372,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/the-terminal-list-2-chrs-pratt.jpg",
-       "fonte": "Collider"
-      }
-     ]
     },
     {
      "id": "4c880f226d78815e",
@@ -3283,6 +3193,27 @@
       {
        "url": "https://www.tvline.com/img/gallery/5-hbo-tv-shows-that-went-on-for-one-season-too-long/intro-1797514372.jpg",
        "fonte": "TVLine"
+      }
+     ]
+    },
+    {
+     "id": "adbc51eec9ec8cab",
+     "titolo": "Ahsoka Season 2 Now Includes 9 'Star Wars Rebels' Characters - With Ezra Bridger & Zeb Joining Hera Syndulla & Her Son",
+     "link": "https://thedirect.com/article/ahsoka-season-2-star-wars-rebels-ezra-bridger-zeb-hera-syndulla-characters",
+     "sommario": "Another Star Wars Rebels character is joining Ahsoka Season 2 ahead of its 2027 premiere.",
+     "fonti": [
+      {
+       "nome": "The Direct",
+       "link": "https://thedirect.com/article/ahsoka-season-2-star-wars-rebels-ezra-bridger-zeb-hera-syndulla-characters",
+       "id": "adbc51eec9ec8cab"
+      }
+     ],
+     "data": 1798061981,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://images.thedirect.com/media/article_full/ahsoka-season-2-rebels.jpg",
+       "fonte": "The Direct"
       }
      ]
     },
@@ -3862,13 +3793,9 @@
     {
      "nome": "Clint Eastwood",
      "quante": 5
-    },
-    {
-     "nome": "Series Perfect",
-     "quante": 3
     }
    ],
-   "totale": 68
+   "totale": 65
   },
   {
    "slug": "fumetti",
@@ -4220,6 +4147,27 @@
    ],
    "resto": [
     {
+     "id": "31e1ac5d0abf7228",
+     "titolo": "42 Years Ago, Peppermint Patty Was Forced to be a Sheep in the Christmas Play",
+     "link": "https://www.cbr.com/peanuts-peppermint-patty-christmas-play-sheep/",
+     "sommario": "Peppermint Patty was never much for joining in on school plays, but the one time she got into it, she ended up as the sheep, much to her chagrin",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/peanuts-peppermint-patty-christmas-play-sheep/",
+       "id": "31e1ac5d0abf7228"
+      }
+     ],
+     "data": 1798098609,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/peppermint-patty-sheep.jpg",
+       "fonte": "CBR"
+      }
+     ]
+    },
+    {
      "id": "a88338e2d93f569f",
      "titolo": "48 Years Ago, Sally Brown Told the Story of Santa Claus and His 'Rain Gear'",
      "link": "https://www.cbr.com/peanuts-sally-brown-santa-claus-rain-gear/",
@@ -4291,7 +4239,7 @@
      "quante": 3
     }
    ],
-   "totale": 18
+   "totale": 19
   },
   {
    "slug": "videogiochi",
@@ -4570,43 +4518,44 @@
    ],
    "altre": [
     {
-     "id": "66c9876ded27faf9",
-     "titolo": "$80 Million-Backed 9/10 Game Will Be Unplayable Forever On December 31",
-     "link": "https://screenrant.com/80-million-funded-arkheron-shut-down-december-31/",
-     "sommario": "Despite this 9/10 release raising an impressive $80 million in funding, its servers will be shutting down forever on December 31, 2026.",
+     "id": "39d17d2ea5512941",
+     "titolo": "Legend Of Zelda Producer Makes Statement On Majora’s Mask As Fans Wait For Remake",
+     "link": "https://screenrant.com/legend-of-zelda-majoras-mask-eiji-aonuma-comments/",
+     "sommario": "With the Ocarina of Time remake out of the oven, fans are looking forward to Majora's Mask, and legendary Zelda producer has thoughts on the original.",
      "fonti": [
       {
        "nome": "ScreenRant",
-       "link": "https://screenrant.com/80-million-funded-arkheron-shut-down-december-31/",
-       "id": "66c9876ded27faf9"
+       "link": "https://screenrant.com/legend-of-zelda-majoras-mask-eiji-aonuma-comments/",
+       "id": "39d17d2ea5512941"
       }
      ],
-     "data": 1798095618,
+     "data": 1798099218,
+     "arg": 0,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/arkheron-game-1.jpg?w=1600&h=900&fit=crop",
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/thelegendofzeldaocarinaoftime_19-1.jpg?w=1600&h=900&fit=crop",
        "fonte": "ScreenRant"
       }
      ]
     },
     {
-     "id": "0b5f75909ef0c690",
-     "titolo": "December 31 Is Going To Be A Rough Day For PlayStation Gamers",
-     "link": "https://screenrant.com/playstation-store-december-31-removals-delistings/",
-     "sommario": "Eight PlayStation games face delistings or online shutdowns on December 31, including free Dave the Diver DLC.",
+     "id": "1ff9965c62bcddfe",
+     "titolo": "Steam Makes $15 2023 Game Completely Free",
+     "link": "https://screenrant.com/steam-free-bloodbound-vampire-hunters/",
+     "sommario": "Previously priced at $15, a promising vampire game is now free to play on Steam following a major overhaul that introduces two new modes.",
      "fonti": [
       {
        "nome": "ScreenRant",
-       "link": "https://screenrant.com/playstation-store-december-31-removals-delistings/",
-       "id": "0b5f75909ef0c690"
+       "link": "https://screenrant.com/steam-free-bloodbound-vampire-hunters/",
+       "id": "1ff9965c62bcddfe"
       }
      ],
-     "data": 1798093818,
+     "data": 1798097419,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/04/playstation-2-new-free-games-no-ps-plus-needed.jpg?w=1600&h=900&fit=crop",
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/neon-waves-with-steam-icon-jpg.jpg?w=1600&h=900&fit=crop",
        "fonte": "ScreenRant"
       }
      ]
@@ -4731,23 +4680,32 @@
      ]
     },
     {
-     "id": "0a7a260f350f0fbc",
-     "titolo": "AfterZero: The Last Drive ‘Old Grizzly’ gameplay trailer, screenshots",
-     "link": "https://www.gematsu.com/2026/12/afterzero-the-last-drive-old-grizzly-gameplay-trailer-screenshots",
-     "sommario": "3DClouds has released a new gameplay trailer and screenshots for story-driven single-player driving survival adventure …",
+     "id": "bc5e5d97cc690c54",
+     "titolo": "US Federal Trade Commission sues Roblox for putting children at risk of online sexual predation",
+     "link": "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators",
+     "sommario": "The US Federal Trade Commission (FTC), alongside the American states of Utah and Pennsylvania, are suing the Roblox Corporation for putting children at risk of online…",
      "fonti": [
       {
-       "nome": "Gematsu",
-       "link": "https://www.gematsu.com/2026/12/afterzero-the-last-drive-old-grizzly-gameplay-trailer-screenshots",
-       "id": "0a7a260f350f0fbc"
+       "nome": "Eurogamer",
+       "link": "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators",
+       "id": "bc5e5d97cc690c54"
+      },
+      {
+       "nome": "9to5Mac",
+       "link": "https://9to5mac.com/2026/12/23/ftc-sues-roblox-for-devastating-consequences-of-failing-to-protect-children/",
+       "id": "eb0fba317e126875"
       }
      ],
-     "data": 1798030836,
-     "testo": false,
+     "data": 1798028460,
+     "testo": true,
      "img": [
       {
-       "url": "https://www.gematsu.com/wp-content/uploads/2026/12/AfterZero-The-Last-Drive_2026_12-23-26_005.jpg",
-       "fonte": "Gematsu"
+       "url": "https://assetsio.gnwcdn.com/roblox-characters_LHW6U2o.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+       "fonte": "Eurogamer"
+      },
+      {
+       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/FTC-sues-Roblox-for-devastating-consequences-of-failing-to-protect-children.webp?w=1600",
+       "fonte": "9to5Mac"
       }
      ]
     },
@@ -4819,6 +4777,48 @@
    ],
    "resto": [
     {
+     "id": "66c9876ded27faf9",
+     "titolo": "$80 Million-Backed 9/10 Game Will Be Unplayable Forever On December 31",
+     "link": "https://screenrant.com/80-million-funded-arkheron-shut-down-december-31/",
+     "sommario": "Despite this 9/10 release raising an impressive $80 million in funding, its servers will be shutting down forever on December 31, 2026.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/80-million-funded-arkheron-shut-down-december-31/",
+       "id": "66c9876ded27faf9"
+      }
+     ],
+     "data": 1798095618,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/arkheron-game-1.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "0b5f75909ef0c690",
+     "titolo": "December 31 Is Going To Be A Rough Day For PlayStation Gamers",
+     "link": "https://screenrant.com/playstation-store-december-31-removals-delistings/",
+     "sommario": "Eight PlayStation games face delistings or online shutdowns on December 31, including free Dave the Diver DLC.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/playstation-store-december-31-removals-delistings/",
+       "id": "0b5f75909ef0c690"
+      }
+     ],
+     "data": 1798093818,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/04/playstation-2-new-free-games-no-ps-plus-needed.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
      "id": "fac37d23743617bb",
      "titolo": "No Rest For The Wicked Officially Launches Its Open Beta",
      "link": "https://bleedingcool.com/games/no-rest-for-the-wicked-officially-launches-its-open-beta/",
@@ -4833,48 +4833,6 @@
      "data": 1798091469,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "6983f291a33ceb4f",
-     "titolo": "Steam Adds Another 8 Free Games You Can Download Now (December 24)",
-     "link": "https://screenrant.com/steam-8-free-games-december-24-2026/",
-     "sommario": "Discover eight new free Steam games, including shooters, RPGs, horror, fishing, and billiards.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/steam-8-free-games-december-24-2026/",
-       "id": "6983f291a33ceb4f"
-      }
-     ],
-     "data": 1798090217,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/steam-logo-on-horizon-style-background.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
-     "id": "6c786ea297e893e3",
-     "titolo": "Pokémon Gen 4 Starter Redesigns Shown Off In Latest Merch Collection",
-     "link": "https://screenrant.com/pokemon-gen-4-starters-new-designs-dolly-noire-collection/",
-     "sommario": "Pokémon has officially unveiled new designs for its Gen 4 starters of Piplup, Chimchar, and Turtwig as a part of a brand-new Dolly Noire collection.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/pokemon-gen-4-starters-new-designs-dolly-noire-collection/",
-       "id": "6c786ea297e893e3"
-      }
-     ],
-     "data": 1798088418,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/sinnoh.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
     },
     {
      "id": "0878bbc004c16aad",
@@ -6229,6 +6187,45 @@
      ]
     },
     {
+     "id": "da5f64c8c5a1f69d",
+     "titolo": "The Best Horror Games Of 2026",
+     "link": "https://kotaku.com/the-best-horror-games-of-2026-2001011778",
+     "sommario": "From indie Metroidvanias and innovative FMV horror throwbacks to big-budget blockbusters, this year delivered a fantastic variety of unforgettable frights",
+     "fonti": [
+      {
+       "nome": "Kotaku",
+       "link": "https://kotaku.com/the-best-horror-games-of-2026-2001011778",
+       "id": "da5f64c8c5a1f69d"
+      },
+      {
+       "nome": "Nintendo Life",
+       "link": "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-games-of-2026",
+       "id": "830e1282eb36ef57"
+      },
+      {
+       "nome": "The Verge",
+       "link": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
+       "id": "81b36459bac153bc"
+      }
+     ],
+     "data": 1798038942,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://kotaku.com/app/uploads/2026/12/Best-Horror-Games-2026-1280x720.jpg",
+       "fonte": "Kotaku"
+      },
+      {
+       "url": "https://images.nintendolife.com/f2f0b19fed166/small.jpg",
+       "fonte": "Nintendo Life"
+      },
+      {
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/vergepikmin4.png?quality=90&strip=all&crop=0,0,100,100",
+       "fonte": "The Verge"
+      }
+     ]
+    },
+    {
      "id": "a76938aac309e5dd",
      "titolo": "AI Is Ruining Fanfiction And Pangram Is Ruining It Right Back",
      "link": "https://kotaku.com/ai-is-ruining-fanfiction-and-pangram-is-ruining-it-right-back-2001012311",
@@ -6414,6 +6411,27 @@
      ]
     },
     {
+     "id": "0a7a260f350f0fbc",
+     "titolo": "AfterZero: The Last Drive ‘Old Grizzly’ gameplay trailer, screenshots",
+     "link": "https://www.gematsu.com/2026/12/afterzero-the-last-drive-old-grizzly-gameplay-trailer-screenshots",
+     "sommario": "3DClouds has released a new gameplay trailer and screenshots for story-driven single-player driving survival adventure …",
+     "fonti": [
+      {
+       "nome": "Gematsu",
+       "link": "https://www.gematsu.com/2026/12/afterzero-the-last-drive-old-grizzly-gameplay-trailer-screenshots",
+       "id": "0a7a260f350f0fbc"
+      }
+     ],
+     "data": 1798030836,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.gematsu.com/wp-content/uploads/2026/12/AfterZero-The-Last-Drive_2026_12-23-26_005.jpg",
+       "fonte": "Gematsu"
+      }
+     ]
+    },
+    {
      "id": "f79abcfa5fba0cc2",
      "titolo": "Opinion: 20 Years After The Best Christmas Ever, I Need A Different Zelda Remake",
      "link": "https://www.nintendolife.com/features/opinion-20-years-after-the-best-christmas-ever-i-need-a-different-zelda-remake",
@@ -6431,27 +6449,6 @@
       {
        "url": "https://images.nintendolife.com/8d91231799b64/small.jpg",
        "fonte": "Nintendo Life"
-      }
-     ]
-    },
-    {
-     "id": "bc5e5d97cc690c54",
-     "titolo": "US Federal Trade Commission sues Roblox for putting children at risk of online sexual predation",
-     "link": "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators",
-     "sommario": "The US Federal Trade Commission (FTC), alongside the American states of Utah and Pennsylvania, are suing the Roblox Corporation for putting children at risk of online…",
-     "fonti": [
-      {
-       "nome": "Eurogamer",
-       "link": "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators",
-       "id": "bc5e5d97cc690c54"
-      }
-     ],
-     "data": 1798028460,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://assetsio.gnwcdn.com/roblox-characters_LHW6U2o.png?width=690&quality=85&format=jpg&auto=webp",
-       "fonte": "Eurogamer"
       }
      ]
     },
@@ -6475,6 +6472,22 @@
        "fonte": "Wargamer"
       }
      ]
+    },
+    {
+     "id": "88db65efee9f45a6",
+     "titolo": "Insider Gaming’s Best RPG Game of the Year 2026",
+     "link": "https://insider-gaming.com/best-rpg-2026/",
+     "sommario": "2026 had plenty of great RPGs, but only one could be crowned our top title in the genre this year. Here's how our vote went. The post Insider Gaming’s Best RPG Game of…",
+     "fonti": [
+      {
+       "nome": "Insider Gaming",
+       "link": "https://insider-gaming.com/best-rpg-2026/",
+       "id": "88db65efee9f45a6"
+      }
+     ],
+     "data": 1798027200,
+     "testo": false,
+     "img": []
     },
     {
      "id": "c1cd9907cba3c551",
@@ -6684,6 +6697,27 @@
       {
        "url": "https://cdn.mos.cms.futurecdn.net/pE9Z8iwCiorkE6FXZcoaZ4-1920-80.png",
        "fonte": "PC Gamer"
+      }
+     ]
+    },
+    {
+     "id": "829d3f881038a68c",
+     "titolo": "Game of the Year: John's Top 5 PS5 Games of 2026",
+     "link": "https://www.pushsquare.com/features/game-of-the-year-johns-top-5-ps5-games-of-2026",
+     "sommario": "Big guns. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of…",
+     "fonti": [
+      {
+       "nome": "Push Square",
+       "link": "https://www.pushsquare.com/features/game-of-the-year-johns-top-5-ps5-games-of-2026",
+       "id": "829d3f881038a68c"
+      }
+     ],
+     "data": 1798023600,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://images.pushsquare.com/2004d12af7b32/small.jpg",
+       "fonte": "Push Square"
       }
      ]
     },
@@ -7144,135 +7178,6 @@
        "fonte": "GamesRadar"
       }
      ]
-    },
-    {
-     "id": "829d3f881038a68c",
-     "titolo": "Game of the Year: John's Top 5 PS5 Games of 2026",
-     "link": "https://www.pushsquare.com/features/game-of-the-year-johns-top-5-ps5-games-of-2026",
-     "sommario": "Big guns. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of…",
-     "fonti": [
-      {
-       "nome": "Push Square",
-       "link": "https://www.pushsquare.com/features/game-of-the-year-johns-top-5-ps5-games-of-2026",
-       "id": "829d3f881038a68c"
-      },
-      {
-       "nome": "Insider Gaming",
-       "link": "https://insider-gaming.com/best-rpg-2026/",
-       "id": "88db65efee9f45a6"
-      }
-     ],
-     "data": 1797969600,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://images.pushsquare.com/2004d12af7b32/small.jpg",
-       "fonte": "Push Square"
-      }
-     ]
-    },
-    {
-     "id": "a84d5a73edbbb0c5",
-     "titolo": "FTC sues Roblox over 'empty promises' about child safety",
-     "link": "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/",
-     "sommario": "The latest headache for Roblox and CEO David Baszucki alleges that despite its promises, the platform \"made deliberate design choices that prioritized user interaction…",
-     "fonti": [
-      {
-       "nome": "PC Gamer",
-       "link": "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/",
-       "id": "a84d5a73edbbb0c5"
-      }
-     ],
-     "data": 1797969464,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/zEt8hrHZZeKXztDZgUWsbE-1920-80.png",
-       "fonte": "PC Gamer"
-      }
-     ]
-    },
-    {
-     "id": "544771a39b17af05",
-     "titolo": "Live-action Legend of Zelda gets first trailer",
-     "link": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
-     "sommario": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
-     "fonti": [
-      {
-       "nome": "Ars Technica",
-       "link": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
-       "id": "544771a39b17af05"
-      }
-     ],
-     "data": 1797967818,
-     "arg": 0,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/zeldaTOP-1152x648-1797955688.jpg",
-       "fonte": "Ars Technica"
-      }
-     ]
-    },
-    {
-     "id": "da5f64c8c5a1f69d",
-     "titolo": "The Best Horror Games Of 2026",
-     "link": "https://kotaku.com/the-best-horror-games-of-2026-2001011778",
-     "sommario": "From indie Metroidvanias and innovative FMV horror throwbacks to big-budget blockbusters, this year delivered a fantastic variety of unforgettable frights",
-     "fonti": [
-      {
-       "nome": "Kotaku",
-       "link": "https://kotaku.com/the-best-horror-games-of-2026-2001011778",
-       "id": "da5f64c8c5a1f69d"
-      },
-      {
-       "nome": "Nintendo Life",
-       "link": "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-games-of-2026",
-       "id": "830e1282eb36ef57"
-      },
-      {
-       "nome": "The Verge",
-       "link": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
-       "id": "81b36459bac153bc"
-      }
-     ],
-     "data": 1797967800,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://kotaku.com/app/uploads/2026/12/Best-Horror-Games-2026-1280x720.jpg",
-       "fonte": "Kotaku"
-      },
-      {
-       "url": "https://images.nintendolife.com/f2f0b19fed166/small.jpg",
-       "fonte": "Nintendo Life"
-      },
-      {
-       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/vergepikmin4.png?quality=90&strip=all&crop=0,0,100,100",
-       "fonte": "The Verge"
-      }
-     ]
-    },
-    {
-     "id": "789083706ea59373",
-     "titolo": "Red Dead Redemption 3 has \"probably\" been in the works \"for a while,\" says ex-GTA 5 dev",
-     "link": "https://www.gamesradar.com/games/red-dead/red-dead-redemption-3-has-probably-been-in-the-works-for-a-while-says-ex-gta-5-dev-who-thinks-rockstar-will-have-to-use-ai-to-fast-track-it/",
-     "sommario": "\"If anybody's going to do it right, it's studios like Rockstar\"",
-     "fonti": [
-      {
-       "nome": "GamesRadar",
-       "link": "https://www.gamesradar.com/games/red-dead/red-dead-redemption-3-has-probably-been-in-the-works-for-a-while-says-ex-gta-5-dev-who-thinks-rockstar-will-have-to-use-ai-to-fast-track-it/",
-       "id": "789083706ea59373"
-      }
-     ],
-     "data": 1797967212,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/BaNNcPeige7cis7S9EyHVU-1920-80.jpg",
-       "fonte": "GamesRadar"
-      }
-     ]
     }
    ],
    "argomenti": [
@@ -7289,7 +7194,7 @@
      "quante": 3
     }
    ],
-   "totale": 134
+   "totale": 132
   },
   {
    "slug": "anime-manga",
@@ -8379,22 +8284,6 @@
      "data": 1797975000,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "6e746f83dc3961bc",
-     "titolo": "Mari Okazaki Launches New Kowloon Walled City Spinoff Manga",
-     "link": "https://www.animenewsnetwork.com/news/2026-12-22/mari-okazaki-launches-new-kowloon-walled-city-spinoff-manga/.245137",
-     "sommario": "Kowloon Jyōsai: Tatsuki Dai Ittō debuts on December 23",
-     "fonti": [
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-22/mari-okazaki-launches-new-kowloon-walled-city-spinoff-manga/.245137",
-       "id": "6e746f83dc3961bc"
-      }
-     ],
-     "data": 1797969600,
-     "testo": false,
-     "img": []
     }
    ],
    "argomenti": [
@@ -8403,7 +8292,7 @@
      "quante": 3
     }
    ],
-   "totale": 53
+   "totale": 52
   },
   {
    "slug": "tecnologia",
@@ -9742,27 +9631,6 @@
      ]
     },
     {
-     "id": "eb0fba317e126875",
-     "titolo": "FTC sues Roblox for ‘devastating consequences’ of failing to protect children",
-     "link": "https://9to5mac.com/2026/12/23/ftc-sues-roblox-for-devastating-consequences-of-failing-to-protect-children/",
-     "sommario": "The Federal Trade Commission (FTC) is suing both Roblox and its CEO, alleging failure to implement child protection promises, with children as young as five placed at…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/23/ftc-sues-roblox-for-devastating-consequences-of-failing-to-protect-children/",
-       "id": "eb0fba317e126875"
-      }
-     ],
-     "data": 1798028596,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/FTC-sues-Roblox-for-devastating-consequences-of-failing-to-protect-children.webp?w=1600",
-       "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
      "id": "8dda392ff7c5563b",
      "titolo": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
      "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
@@ -10371,69 +10239,6 @@
        "fonte": "9to5Mac"
       }
      ]
-    },
-    {
-     "id": "3e99e24bf075fc8f",
-     "titolo": "LM Studio brings its agentic AI app Bionic to the iPhone and iPad",
-     "link": "https://9to5mac.com/2026/12/22/lm-studio-brings-its-agentic-ai-app-bionic-to-the-iphone-and-ipad/",
-     "sommario": "LM Studio is launching an iPhone and iPad version of Bionic, its agentic AI app that lets users leverage AI models for coding, research, and working with documents and…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/22/lm-studio-brings-its-agentic-ai-app-bionic-to-the-iphone-and-ipad/",
-       "id": "3e99e24bf075fc8f"
-      }
-     ],
-     "data": 1797969335,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/bionic.jpg?quality=82&strip=all&w=1600",
-       "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
-     "id": "fa75b63c93680a7a",
-     "titolo": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
-     "link": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
-     "sommario": "Accused ShinyHunters hackers face decades in prison if convicted.",
-     "fonti": [
-      {
-       "nome": "Ars Technica",
-       "link": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
-       "id": "fa75b63c93680a7a"
-      }
-     ],
-     "data": 1797969305,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1608428927-1152x648.jpg",
-       "fonte": "Ars Technica"
-      }
-     ]
-    },
-    {
-     "id": "a9f7c86abb51626e",
-     "titolo": "iOS 27.3 makes Apple Photos more transparent about AI, here’s what’s new",
-     "link": "https://9to5mac.com/2026/12/22/ios-27-3-makes-apple-photos-more-transparent-about-ai-heres-whats-new/",
-     "sommario": "Apple’s Photos app recently started using SynthID watermarks for AI-edited content, but now with iOS 27.3 there’s another key change for greater AI transparency. more…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/22/ios-27-3-makes-apple-photos-more-transparent-about-ai-heres-whats-new/",
-       "id": "a9f7c86abb51626e"
-      }
-     ],
-     "data": 1797966911,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/photos-macos-27-golden-gate.webp?w=1600",
-       "fonte": "9to5Mac"
-      }
-     ]
     }
    ],
    "argomenti": [
@@ -10442,7 +10247,7 @@
      "quante": 3
     }
    ],
-   "totale": 95
+   "totale": 91
   },
   {
    "slug": "giochi-da-tavolo",
@@ -10989,7 +10794,7 @@
   },
   {
    "nome": "JoBlo",
-   "voci": 27,
+   "voci": 26,
    "errore": null
   },
   {
@@ -11019,7 +10824,7 @@
   },
   {
    "nome": "GamesRadar",
-   "voci": 37,
+   "voci": 36,
    "errore": null
   },
   {
@@ -11049,17 +10854,17 @@
   },
   {
    "nome": "PC Gamer",
-   "voci": 19,
+   "voci": 18,
    "errore": null
   },
   {
    "nome": "Nintendo Life",
-   "voci": 17,
+   "voci": 16,
    "errore": null
   },
   {
    "nome": "Push Square",
-   "voci": 13,
+   "voci": 12,
    "errore": null
   },
   {
@@ -11069,7 +10874,7 @@
   },
   {
    "nome": "Anime News Network",
-   "voci": 40,
+   "voci": 39,
    "errore": null
   },
   {
@@ -11089,7 +10894,7 @@
   },
   {
    "nome": "Ars Technica",
-   "voci": 19,
+   "voci": 17,
    "errore": null
   },
   {
@@ -11099,7 +10904,7 @@
   },
   {
    "nome": "9to5Mac",
-   "voci": 33,
+   "voci": 31,
    "errore": null
   },
   {
