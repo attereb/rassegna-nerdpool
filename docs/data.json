@@ -1,5 +1,5 @@
 {
- "aggiornato": 1798102881,
+ "aggiornato": 1798106480,
  "sezioni": [
   {
    "slug": "film",
@@ -15,6 +15,11 @@
        "nome": "JoBlo",
        "link": "https://www.joblo.com/avengers-doomsday-kids-movies/",
        "id": "e4ac59920c2158ec"
+      },
+      {
+       "nome": "SuperHeroHype",
+       "link": "https://www.superherohype.com/movies/720562-kids-movies-avengers-doomsday-directors-mcu-appealing-10-year-olds",
+       "id": "70d0d02e77d17a16"
       },
       {
        "nome": "IGN",
@@ -42,6 +47,10 @@
      "testo": false,
      "img": [
       {
+       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/‘These-Are-Kids-Movies_-Avengers_-Doomsday-Directors-Say-MCU-Is-Mainly-Appealing-to-10-Year-Olds.jpg?w=1024",
+       "fonte": "SuperHeroHype"
+      },
+      {
        "url": "https://assets-prd.ignimgs.com/2026/12/23/gettyimages-1135026467-1798050464864.jpg",
        "fonte": "IGN"
       },
@@ -52,10 +61,6 @@
       {
        "url": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD055.jpg",
        "fonte": "Variety"
-      },
-      {
-       "url": "https://www.slashfilm.com/img/gallery/two-major-marvel-character-deaths-in-avengers-doomsday-explained-by-directors/intro-1798047477.jpg",
-       "fonte": "SlashFilm"
       }
      ]
     },
@@ -263,6 +268,28 @@
    ],
    "altre": [
     {
+     "id": "68ee6d0020fc8f83",
+     "titolo": "‘Avengers: Doomsday’ and ‘Dune: Part Three’ Push India’s Record Box Office Year Even Higher as Multiplex Execs Bet on Hollywood Growth: ‘The Fandom for Franchises Has Gone to Another Level’",
+     "link": "https://variety.com/2026/film/box-office/avengers-doomsday-india-record-box-office-year-higher-1236984187/",
+     "sommario": "India’s biggest box office year on record has been built on fuller cinemas as well as costlier tickets, according to executives at multiplex chains PVR Inox and…",
+     "fonti": [
+      {
+       "nome": "Variety",
+       "link": "https://variety.com/2026/film/box-office/avengers-doomsday-india-record-box-office-year-higher-1236984187/",
+       "id": "68ee6d0020fc8f83"
+      }
+     ],
+     "data": 1798106193,
+     "arg": 0,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD020_308844-e1797975136834.jpg?w=1000&h=563&crop=1",
+       "fonte": "Variety"
+      }
+     ]
+    },
+    {
      "id": "a27ef5dd52ab2a6d",
      "titolo": "Robert Carradine’s Family Reaches Major Legal Breakthrough in Wrongful Death Lawsuit",
      "link": "https://www.comingsoon.net/movies/news/2251979-robert-carradine-family-legal-breakthrough-wrongful-death-lawsuit",
@@ -436,28 +463,6 @@
      ]
     },
     {
-     "id": "d87a8c8b8f987f5a",
-     "titolo": "Lack of Female X-Men in Avengers: Doomsday Gets Official Response From Directors",
-     "link": "https://comicbook.com/movies/news/lack-of-female-x-men-in-avengers-doomsday-gets-official-response-from-directors/",
-     "sommario": "Image Courtesy of Fox The Russo brothers explained that they left out key female X-Men members from Avengers: Doomsday because they chose characters based on what they…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/movies/news/lack-of-female-x-men-in-avengers-doomsday-gets-official-response-from-directors/",
-       "id": "d87a8c8b8f987f5a"
-      }
-     ],
-     "data": 1798048458,
-     "arg": 0,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/01/Storm-from-X-Men.jpg?resize=2000,1125",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
      "id": "6ec4869114ac496f",
      "titolo": "Avengers: Doomsday’s Simu Liu Delivers a Hilarious Message to Channing Tatum’s Gambit",
      "link": "https://www.superherohype.com/movies/720685-avengers-doomsday-simu-liu-message-channing-tatum-gambit",
@@ -573,6 +578,49 @@
     }
    ],
    "resto": [
+    {
+     "id": "dd57ccdea4c0d93c",
+     "titolo": "Clint Eastwood’s First Ever Movie Is a Universal Monster Classic",
+     "link": "https://comicbook.com/movies/feature/clint-eastwoods-first-ever-movie-is-a-universal-monster-classic/",
+     "sommario": "Image Courtesy of Warner Bros. Hollywood legend Clint Eastwood died on December 22, prompting tributes from former castmates and collaborators in addition to the movie…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/movies/feature/clint-eastwoods-first-ever-movie-is-a-universal-monster-classic/",
+       "id": "dd57ccdea4c0d93c"
+      }
+     ],
+     "data": 1798106340,
+     "arg": 1,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Clint-Eastwood-in-Dirty-Harry.jpg?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "1f6e67feb7b9c882",
+     "titolo": "HBO Max Picks Up David Gleeson’s ‘Once Upon A Time In A Cinema’ For UK & Ireland",
+     "link": "https://deadline.com/2026/12/hbo-max-david-gleeson-once-upon-a-time-in-a-cinema-uk-ire-1237258060/",
+     "sommario": "EXCLUSIVE: HBO Max has acquired UK and Irish rights to David Gleeson’s Once Upon a Time in a Cinema. The film will begin streaming on the platform on January 1. The…",
+     "fonti": [
+      {
+       "nome": "Deadline",
+       "link": "https://deadline.com/2026/12/hbo-max-david-gleeson-once-upon-a-time-in-a-cinema-uk-ire-1237258060/",
+       "id": "1f6e67feb7b9c882"
+      }
+     ],
+     "data": 1798104762,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://deadline.com/wp-content/uploads/2026/12/image0-4.jpeg",
+       "fonte": "Deadline"
+      }
+     ]
+    },
     {
      "id": "4e1768a30cf87642",
      "titolo": "The Shocking Ending of Avengers: Doomsday Would Be Better If Marvel Changed Just 1 Thing",
@@ -1277,11 +1325,6 @@
        "nome": "ComicBook",
        "link": "https://comicbook.com/movies/news/marvel-reveals-why-some-avengers-doomsday-stars-never-got-a-full-script-for-the-movie/",
        "id": "968e8befea8f9365"
-      },
-      {
-       "nome": "Polygon",
-       "link": "https://www.polygon.com/avengers-doomsday-offscreen-moments/",
-       "id": "501e097f64e37644"
       }
      ],
      "data": 1798055999,
@@ -1291,10 +1334,6 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Shuri-in-Avengers-Doomsday.jpg?w=1056",
        "fonte": "ComicBook"
-      },
-      {
-       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-23-at-8-54-54-am.jpg",
-       "fonte": "Polygon"
       }
      ]
     },
@@ -1402,28 +1441,6 @@
      "img": []
     },
     {
-     "id": "70d0d02e77d17a16",
-     "titolo": "‘These Are Kids’ Movies’: Avengers: Doomsday Directors Say MCU Is Mainly Appealing to 10-Year-Olds",
-     "link": "https://www.superherohype.com/movies/720562-kids-movies-avengers-doomsday-directors-mcu-appealing-10-year-olds",
-     "sommario": "Avengers: Doomsday directors, the Russo brothers, have discussed who their movies are primarily made for. Their remarks come amid the crossover’s unfavorable reviews. In…",
-     "fonti": [
-      {
-       "nome": "SuperHeroHype",
-       "link": "https://www.superherohype.com/movies/720562-kids-movies-avengers-doomsday-directors-mcu-appealing-10-year-olds",
-       "id": "70d0d02e77d17a16"
-      }
-     ],
-     "data": 1798051715,
-     "arg": 0,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/‘These-Are-Kids-Movies_-Avengers_-Doomsday-Directors-Say-MCU-Is-Mainly-Appealing-to-10-Year-Olds.jpg?w=1024",
-       "fonte": "SuperHeroHype"
-      }
-     ]
-    },
-    {
      "id": "9e2c674ee16f6554",
      "titolo": "Avengers: Doomsday Director Says Relax, The Movie Is Meant For 10-Year-Olds, Pisses Everyone Off Even More",
      "link": "https://kotaku.com/avengers-doomsday-director-says-relax-the-movie-is-meant-for-10-year-olds-pisses-everyone-off-even-more-2001012991",
@@ -1505,6 +1522,28 @@
      "img": [
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/mongoose.jpg?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "d87a8c8b8f987f5a",
+     "titolo": "Lack of Female X-Men in Avengers: Doomsday Gets Official Response From Directors",
+     "link": "https://comicbook.com/movies/news/lack-of-female-x-men-in-avengers-doomsday-gets-official-response-from-directors/",
+     "sommario": "Image Courtesy of Fox The Russo brothers explained that they left out key female X-Men members from Avengers: Doomsday because they chose characters based on what they…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/movies/news/lack-of-female-x-men-in-avengers-doomsday-gets-official-response-from-directors/",
+       "id": "d87a8c8b8f987f5a"
+      }
+     ],
+     "data": 1798048458,
+     "arg": 0,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/01/Storm-from-X-Men.jpg?w=1056",
        "fonte": "ComicBook"
       }
      ]
@@ -2215,38 +2254,16 @@
      "data": 1797978313,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "031ce2762c7b9293",
-     "titolo": "Avengers: Doomsday Gives Doctor Doom The Backstory Of A Different Marvel Villain",
-     "link": "https://www.slashfilm.com/2352379/avengers-doomsday-doctor-doom-backstory-marvel-kang/",
-     "sommario": "Avengers: Doomsday gives the villainous Doctor Doom a backstory that's strikingly similar to Kang's backstory in a Marvel animated series.",
-     "fonti": [
-      {
-       "nome": "SlashFilm",
-       "link": "https://www.slashfilm.com/2352379/avengers-doomsday-doctor-doom-backstory-marvel-kang/",
-       "id": "031ce2762c7b9293"
-      }
-     ],
-     "data": 1797976800,
-     "arg": 0,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.slashfilm.com/img/gallery/avengers-doomsday-gives-doctor-doom-the-backstory-of-a-different-marvel-villain/intro-1797867146.jpg",
-       "fonte": "SlashFilm"
-      }
-     ]
     }
    ],
    "argomenti": [
     {
      "nome": "Avengers Doomsday",
-     "quante": 26
+     "quante": 25
     },
     {
      "nome": "Clint Eastwood",
-     "quante": 10
+     "quante": 11
     },
     {
      "nome": "Secret Wars",
@@ -2261,7 +2278,7 @@
      "quante": 3
     }
    ],
-   "totale": 94
+   "totale": 95
   },
   {
    "slug": "serie-tv",
@@ -2361,6 +2378,11 @@
        "id": "4d878fd4a6ef305f"
       },
       {
+       "nome": "Polygon",
+       "link": "https://www.polygon.com/the-legend-of-vox-machina-final-season-5-release-date/",
+       "id": "75d46f1f9c17f2e6"
+      },
+      {
        "nome": "ComingSoon",
        "link": "https://www.comingsoon.net/tv/trailers/2251937-new-sekiro-anime-trailer-resurrection-brutal-sword-fights",
        "id": "8f7b790cbad56046"
@@ -2372,6 +2394,10 @@
       {
        "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/9_06a32d.jpg?resize=1200,630",
        "fonte": "SuperHeroHype"
+      },
+      {
+       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/vxma_s5_fg_503_00152306_still020.jpg",
+       "fonte": "Polygon"
       },
       {
        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Sekiro-Trailer-Sets-Streaming-Release-Date-for-Beloved-Video-Games-TV-Show-Adaptation.jpg?w=1024",
@@ -2456,6 +2482,28 @@
    ],
    "altre": [
     {
+     "id": "31e8c0a5e8ff8f1e",
+     "titolo": "'Harry Potter's New Snape Reveals Why He's Ignoring His Character's Future",
+     "link": "https://collider.com/hbo-harry-potter-paapa-essiedu-severus-snape-alan-rickman/",
+     "sommario": "HBO’s Harry Potter star Paapa Essiedu exclusively discusses playing Severus Snape and how his approach differs from Alan Rickman’s.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/hbo-harry-potter-paapa-essiedu-severus-snape-alan-rickman/",
+       "id": "31e8c0a5e8ff8f1e"
+      }
+     ],
+     "data": 1798106412,
+     "arg": 0,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/hp-3-exclusive.jpg?w=1600&h=900&fit=crop",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
      "id": "0930c66a1223ff1d",
      "titolo": "Beyond the Gates’ December 24 & 25 Schedule Reveals if New Episodes Are Coming",
      "link": "https://www.comingsoon.net/guides/news/2251206-beyond-the-gates-new-episodes-december-24-25-christmas",
@@ -2536,28 +2584,6 @@
       {
        "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/09/dark-ulrich-nielson.jpg?w=1600&h=900&fit=crop",
        "fonte": "CBR"
-      }
-     ]
-    },
-    {
-     "id": "6427f9b3933934ad",
-     "titolo": "Clint Eastwood's 128-Minute Action Thriller Officially Returns to Streaming",
-     "link": "https://collider.com/clint-eastwood-in-the-line-of-fire-streaming-free-tubi-january-2027/",
-     "sommario": "Clint Eastwood's blockbuster 1993 thriller In the Line of Fire, which costars John Malkovich, finally returns to streaming on Tubi on January 1, 2027.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/clint-eastwood-in-the-line-of-fire-streaming-free-tubi-january-2027/",
-       "id": "6427f9b3933934ad"
-      }
-     ],
-     "data": 1798084992,
-     "arg": 1,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/us-secret-service-agent-frank-horrigan-clint-eastwood-runs-beside-presidents-car-in-the-line-of-fire.jpg?w=1600&h=900&fit=crop",
-       "fonte": "Collider"
       }
      ]
     },
@@ -2700,6 +2726,69 @@
     }
    ],
    "resto": [
+    {
+     "id": "35385bce6c431821",
+     "titolo": "Keanu Reeves’ Action Masterpiece Is About to Disappear From Free Streaming",
+     "link": "https://www.polygon.com/john-wick-leaving-tubi-december-2026/",
+     "sommario": "Watch John Wick free on Tubi before Keanu Reeves’ stylish revenge thriller leaves the service at the end of December.",
+     "fonti": [
+      {
+       "nome": "Polygon",
+       "link": "https://www.polygon.com/john-wick-leaving-tubi-december-2026/",
+       "id": "35385bce6c431821"
+      }
+     ],
+     "data": 1798105833,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/14-545.jpg",
+       "fonte": "Polygon"
+      }
+     ]
+    },
+    {
+     "id": "b2b26c4c02e21e57",
+     "titolo": "Quote Of The Day By Halle Berry: 'My Mother, She Must Have Spent The Entire Year Saving Up For Christmas, Because...'",
+     "link": "https://www.tvline.com/2343858/quote-of-the-day-halle-berry-feeling-rich-on-christmas/",
+     "sommario": "Actor Halle Berry reflects on her childhood Christmas experiences, especially how her mother made the holiday magical for her and her siblings.",
+     "fonti": [
+      {
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2343858/quote-of-the-day-halle-berry-feeling-rich-on-christmas/",
+       "id": "b2b26c4c02e21e57"
+      }
+     ],
+     "data": 1798104300,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.tvline.com/img/gallery/quote-of-the-day-by-halle-berry-my-mother-she-must-have-spent-the-entire-year-saving-up-for-christmas-because/intro-1797017021.jpg",
+       "fonte": "TVLine"
+      }
+     ]
+    },
+    {
+     "id": "3d4b81e118178951",
+     "titolo": "5 Classic TV Shows That Were So Unique They Could Never Be Made the Same Way Today",
+     "link": "https://comicbook.com/tv-shows/list/5-classic-tv-shows-that-were-so-unique-they-could-never-be-made-the-same-way-today/",
+     "sommario": "If you watched TV in the 1990s, you knew that there were sometimes shows on that you wouldn’t quite expect. The networks were prepared to allow shows to be made that…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/tv-shows/list/5-classic-tv-shows-that-were-so-unique-they-could-never-be-made-the-same-way-today/",
+       "id": "3d4b81e118178951"
+      }
+     ],
+     "data": 1798103640,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/american-gothic.jpg?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
     {
      "id": "99d4ac7f58508e3f",
      "titolo": "What To Watch Thursday: Emily In Paris Says Goodbye, Christmas Eve Mass On NBC, And More",
@@ -2881,6 +2970,28 @@
       {
        "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/2-broke-girls.jpg",
        "fonte": "CBR"
+      }
+     ]
+    },
+    {
+     "id": "6427f9b3933934ad",
+     "titolo": "Clint Eastwood's 128-Minute Action Thriller Officially Returns to Streaming",
+     "link": "https://collider.com/clint-eastwood-in-the-line-of-fire-streaming-free-tubi-january-2027/",
+     "sommario": "Clint Eastwood's blockbuster 1993 thriller In the Line of Fire, which costars John Malkovich, finally returns to streaming on Tubi on January 1, 2027.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/clint-eastwood-in-the-line-of-fire-streaming-free-tubi-january-2027/",
+       "id": "6427f9b3933934ad"
+      }
+     ],
+     "data": 1798084992,
+     "arg": 1,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/us-secret-service-agent-frank-horrigan-clint-eastwood-runs-beside-presidents-car-in-the-line-of-fire.jpg",
+       "fonte": "Collider"
       }
      ]
     },
@@ -3703,45 +3814,50 @@
        "fonte": "The Direct"
       }
      ]
-    },
-    {
-     "id": "db298cfb8dae04b0",
-     "titolo": "Mike Colter's CBS Drama, Cupertino, Is A Hit On A Major Streamer",
-     "link": "https://www.tvline.com/2354799/mike-colter-cbs-drama-cupertino-hit-hbo-max/",
-     "sommario": "It didn't take long for Cupertino to find an audience on another streaming service. Mike Colter's CBS drama is already in the streamer's Top 10.",
-     "fonti": [
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2354799/mike-colter-cbs-drama-cupertino-hit-hbo-max/",
-       "id": "db298cfb8dae04b0"
-      }
-     ],
-     "data": 1797977001,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.tvline.com/img/gallery/mike-colters-cbs-drama-cupertino-is-a-hit-on-a-major-streamer/intro-1797976696.jpg",
-       "fonte": "TVLine"
-      }
-     ]
     }
    ],
    "argomenti": [
     {
      "nome": "Harry Potter",
-     "quante": 5
+     "quante": 6
     },
     {
      "nome": "Clint Eastwood",
      "quante": 5
     }
    ],
-   "totale": 65
+   "totale": 68
   },
   {
    "slug": "fumetti",
    "nome": "Fumetti",
    "top": [
+    {
+     "id": "089c4c226c185839",
+     "titolo": "Tom King’s Run on Wonder Woman Is Finally Over, But it Ended Exactly Like His Batman Comic Did",
+     "link": "https://comicbook.com/comics/feature/tom-kings-run-on-wonder-woman-is-finally-over-but-it-ended-exactly-like-his-batman-comic-did/",
+     "sommario": "Image Courtesy of DC Comics To say that Tom King’s run on Wonder Woman (2023) has been controversial would be underselling it. Much like his run on Batman (2016), praise…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/comics/feature/tom-kings-run-on-wonder-woman-is-finally-over-but-it-ended-exactly-like-his-batman-comic-did/",
+       "id": "089c4c226c185839"
+      },
+      {
+       "nome": "Bleeding Cool",
+       "link": "https://bleedingcool.com/comics/today-tom-kings-run-on-wonder-woman-ends-or-does-it-spoilers/",
+       "id": "d6fc61878a109c8d"
+      }
+     ],
+     "data": 1798059447,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Wonder-Woman-Tom-King-Run-Final-Issue.jpg?resize=2000,1127",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
     {
      "id": "42836766e4c8969f",
      "titolo": "Marvel’s Punisher Returns Today With a White Costume After Missing Avengers: Doomsday",
@@ -3810,58 +3926,53 @@
      ]
     },
     {
-     "id": "089c4c226c185839",
-     "titolo": "Tom King’s Run on Wonder Woman Is Finally Over, But it Ended Exactly Like His Batman Comic Did",
-     "link": "https://comicbook.com/comics/feature/tom-kings-run-on-wonder-woman-is-finally-over-but-it-ended-exactly-like-his-batman-comic-did/",
-     "sommario": "Image Courtesy of DC Comics To say that Tom King’s run on Wonder Woman (2023) has been controversial would be underselling it. Much like his run on Batman (2016), praise…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/comics/feature/tom-kings-run-on-wonder-woman-is-finally-over-but-it-ended-exactly-like-his-batman-comic-did/",
-       "id": "089c4c226c185839"
-      },
-      {
-       "nome": "Bleeding Cool",
-       "link": "https://bleedingcool.com/comics/today-tom-kings-run-on-wonder-woman-ends-or-does-it-spoilers/",
-       "id": "d6fc61878a109c8d"
-      }
-     ],
-     "data": 1798045080,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Wonder-Woman-Tom-King-Run-Final-Issue.jpg?resize=2000,1127",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "e7b10eb6877ba6e0",
-     "titolo": "Chef José Andrés teams up with Marvel’s merry mutants in MEALS TO ASTONISH: X-MEN",
-     "link": "https://www.comicsbeat.com/chef-jose-andres-meals-to-astonish-x-men/",
-     "sommario": "Third installment of Marvel's culinary focused comic series arrives this March.",
+     "id": "c9a83a6fc6aa3cea",
+     "titolo": "Faking Into Comics 101 – Part 5: Nobody Knows Who You Are",
+     "link": "https://www.comicsbeat.com/faking-into-comics-101-part-5-nobody-knows-who-you-are/",
+     "sommario": "It’s grey and it’s wet and it’s cold. It’s England. In November of 2026, I found myself yet again in the affluent, little town of Harrogate to be a guest at the now…",
      "fonti": [
       {
        "nome": "Comics Beat",
-       "link": "https://www.comicsbeat.com/chef-jose-andres-meals-to-astonish-x-men/",
-       "id": "e7b10eb6877ba6e0"
+       "link": "https://www.comicsbeat.com/faking-into-comics-101-part-5-nobody-knows-who-you-are/",
+       "id": "c9a83a6fc6aa3cea"
       }
      ],
-     "data": 1797975021,
+     "data": 1798040738,
      "testo": true,
      "img": [
       {
-       "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/Meals-to-Astonish-XMen-feature.jpg",
+       "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/the-question-lg.jpg",
        "fonte": "Comics Beat"
       },
       {
-       "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/Meals-to-Astonish-XMen-feature-1000x554.jpg",
+       "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/the-question-lg-1000x510.jpg",
        "fonte": "Comics Beat"
       }
      ]
     }
    ],
    "altre": [
+    {
+     "id": "31e1ac5d0abf7228",
+     "titolo": "42 Years Ago, Peppermint Patty Was Forced to be a Sheep in the Christmas Play",
+     "link": "https://www.cbr.com/peanuts-peppermint-patty-christmas-play-sheep/",
+     "sommario": "Peppermint Patty was never much for joining in on school plays, but the one time she got into it, she ended up as the sheep, much to her chagrin",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/peanuts-peppermint-patty-christmas-play-sheep/",
+       "id": "31e1ac5d0abf7228"
+      }
+     ],
+     "data": 1798098609,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/peppermint-patty-sheep.jpg?w=1600&h=900&fit=crop",
+       "fonte": "CBR"
+      }
+     ]
+    },
     {
      "id": "1f58957ba624fd46",
      "titolo": "Forget Voldemort, This Is the Best Dark Lord in All Fantasy",
@@ -3906,6 +4017,28 @@
      ]
     },
     {
+     "id": "a88338e2d93f569f",
+     "titolo": "48 Years Ago, Sally Brown Told the Story of Santa Claus and His 'Rain Gear'",
+     "link": "https://www.cbr.com/peanuts-sally-brown-santa-claus-rain-gear/",
+     "sommario": "Sally Brown is a walking ball of chaos, and she likes to just plow right through mistakes, like her story of Santa Claus and his \"Rain Gear\"",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/peanuts-sally-brown-santa-claus-rain-gear/",
+       "id": "a88338e2d93f569f"
+      }
+     ],
+     "data": 1798086510,
+     "arg": 0,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/raingear.jpg?w=1600&h=900&fit=crop",
+       "fonte": "CBR"
+      }
+     ]
+    },
+    {
      "id": "003ac6761971c9a0",
      "titolo": "5 ’20s Marvel Villains Who Are the Next Generation of Evil Including the Most Dangerous Mutant Ever",
      "link": "https://comicbook.com/comics/list/5-20s-marvel-villains-who-are-the-next-generation-of-evil-including-the-most-dangerous-mutant-ever/",
@@ -3923,27 +4056,6 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/X-Men-Red-Vol-2-3.jpg?resize=2000,1125",
        "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "c16552ec6f891c04",
-     "titolo": "Every Comic Book Storyline the MCU Has Wasted",
-     "link": "https://collider.com/mcu-comic-book-storylines-wasted/",
-     "sommario": "The MCU has done a very poor job adapting some of the most iconic storylines from Marvel Comics, including \"Time Runs Out\" and \"Demon in a Bottle.\"",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/mcu-comic-book-storylines-wasted/",
-       "id": "c16552ec6f891c04"
-      }
-     ],
-     "data": 1798077792,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-doctor-doom-1.jpg?w=1600&h=900&fit=crop",
-       "fonte": "Collider"
       }
      ]
     },
@@ -4033,31 +4145,6 @@
      ]
     },
     {
-     "id": "c9a83a6fc6aa3cea",
-     "titolo": "Faking Into Comics 101 – Part 5: Nobody Knows Who You Are",
-     "link": "https://www.comicsbeat.com/faking-into-comics-101-part-5-nobody-knows-who-you-are/",
-     "sommario": "It’s grey and it’s wet and it’s cold. It’s England. In November of 2026, I found myself yet again in the affluent, little town of Harrogate to be a guest at the now…",
-     "fonti": [
-      {
-       "nome": "Comics Beat",
-       "link": "https://www.comicsbeat.com/faking-into-comics-101-part-5-nobody-knows-who-you-are/",
-       "id": "c9a83a6fc6aa3cea"
-      }
-     ],
-     "data": 1798040738,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/the-question-lg.jpg",
-       "fonte": "Comics Beat"
-      },
-      {
-       "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/the-question-lg-1000x510.jpg",
-       "fonte": "Comics Beat"
-      }
-     ]
-    },
-    {
      "id": "fad866ab4073fd87",
      "titolo": "Kakao to spin off its webtoon business and sell it to Piccoma",
      "link": "https://www.comicsbeat.com/kakao-to-spin-off-its-webtoon-business-and-sell-it-to-piccoma/",
@@ -4084,49 +4171,6 @@
     }
    ],
    "resto": [
-    {
-     "id": "31e1ac5d0abf7228",
-     "titolo": "42 Years Ago, Peppermint Patty Was Forced to be a Sheep in the Christmas Play",
-     "link": "https://www.cbr.com/peanuts-peppermint-patty-christmas-play-sheep/",
-     "sommario": "Peppermint Patty was never much for joining in on school plays, but the one time she got into it, she ended up as the sheep, much to her chagrin",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/peanuts-peppermint-patty-christmas-play-sheep/",
-       "id": "31e1ac5d0abf7228"
-      }
-     ],
-     "data": 1798098609,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/peppermint-patty-sheep.jpg",
-       "fonte": "CBR"
-      }
-     ]
-    },
-    {
-     "id": "a88338e2d93f569f",
-     "titolo": "48 Years Ago, Sally Brown Told the Story of Santa Claus and His 'Rain Gear'",
-     "link": "https://www.cbr.com/peanuts-sally-brown-santa-claus-rain-gear/",
-     "sommario": "Sally Brown is a walking ball of chaos, and she likes to just plow right through mistakes, like her story of Santa Claus and his \"Rain Gear\"",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/peanuts-sally-brown-santa-claus-rain-gear/",
-       "id": "a88338e2d93f569f"
-      }
-     ],
-     "data": 1798086510,
-     "arg": 0,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/raingear.jpg",
-       "fonte": "CBR"
-      }
-     ]
-    },
     {
      "id": "78f41d5031e01441",
      "titolo": "Review: THE AMAZING DIGITAL CIRCUS: SIDESHOW is fine…if you don’t think about it",
@@ -4155,7 +4199,7 @@
      "quante": 3
     }
    ],
-   "totale": 18
+   "totale": 16
   },
   {
    "slug": "videogiochi",
@@ -4176,11 +4220,6 @@
        "nome": "Kotaku",
        "link": "https://kotaku.com/lucia-actor-manni-perez-kicks-ass-while-bringing-her-gta-6-character-to-life-in-new-travis-scott-video-2001013035",
        "id": "20078b99e2b4bd41"
-      },
-      {
-       "nome": "Polygon",
-       "link": "https://www.polygon.com/gta-6-travis-scott-burn-this-shit-down-full-music-video-mv-manni-perez-lucia/",
-       "id": "3e4e67e2babe057c"
       },
       {
        "nome": "IGN",
@@ -4209,8 +4248,8 @@
        "fonte": "Kotaku"
       },
       {
-       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/manni.JPG",
-       "fonte": "Polygon"
+       "url": "https://assets-prd.ignimgs.com/2026/12/23/image-20-1798057110054.png",
+       "fonte": "IGN"
       }
      ]
     },
@@ -4434,45 +4473,69 @@
    ],
    "altre": [
     {
-     "id": "39d17d2ea5512941",
-     "titolo": "Legend Of Zelda Producer Makes Statement On Majora’s Mask As Fans Wait For Remake",
-     "link": "https://screenrant.com/legend-of-zelda-majoras-mask-eiji-aonuma-comments/",
-     "sommario": "With the Ocarina of Time remake out of the oven, fans are looking forward to Majora's Mask, and legendary Zelda producer has thoughts on the original.",
+     "id": "72a924601fd70aaf",
+     "titolo": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
+     "link": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
+     "sommario": "Pearl Abyss's CEO Heo Jin-young has announced its next project will be another MMO set in the Desert franchise. This comes after the smash success of single-player…",
      "fonti": [
       {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/legend-of-zelda-majoras-mask-eiji-aonuma-comments/",
-       "id": "39d17d2ea5512941"
+       "nome": "Eurogamer",
+       "link": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
+       "id": "72a924601fd70aaf"
       }
      ],
-     "data": 1798099218,
-     "arg": 0,
+     "data": 1798106450,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/thelegendofzeldaocarinaoftime_19-1.jpg?w=1600&h=900&fit=crop",
-       "fonte": "ScreenRant"
+       "url": "https://assetsio.gnwcdn.com/crimson-desert-screen-crop-1.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+       "fonte": "Eurogamer"
       }
      ]
     },
     {
-     "id": "1ff9965c62bcddfe",
-     "titolo": "Steam Makes $15 2023 Game Completely Free",
-     "link": "https://screenrant.com/steam-free-bloodbound-vampire-hunters/",
-     "sommario": "Previously priced at $15, a promising vampire game is now free to play on Steam following a major overhaul that introduces two new modes.",
+     "id": "ddf542b3cbac7601",
+     "titolo": "With a single line of dialogue, Fire Emblem Fortune's Weave has changed the way I play games for good",
+     "link": "https://www.eurogamer.net/fire-emblem-fortunes-weave-best-of-2026",
+     "sommario": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months.…",
      "fonti": [
       {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/steam-free-bloodbound-vampire-hunters/",
-       "id": "1ff9965c62bcddfe"
+       "nome": "Eurogamer",
+       "link": "https://www.eurogamer.net/fire-emblem-fortunes-weave-best-of-2026",
+       "id": "ddf542b3cbac7601"
       }
      ],
-     "data": 1798097419,
+     "data": 1798106400,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/neon-waves-with-steam-icon-jpg.jpg?w=1600&h=900&fit=crop",
-       "fonte": "ScreenRant"
+       "url": "https://assetsio.gnwcdn.com/best-of-2026-header-fire-emblem.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+       "fonte": "Eurogamer"
+      }
+     ]
+    },
+    {
+     "id": "a8cf724b7e4404d4",
+     "titolo": "Nintendo To Acquire New Subsidiary To Strengthen Its Game Development",
+     "link": "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development",
+     "sommario": "PUXtreme. Nintendo has announced its intention to acquire additional shares of PUX Corporation from Morpho Inc. to officially make it a subsidiary. Not heard of PUX…",
+     "fonti": [
+      {
+       "nome": "Nintendo Life",
+       "link": "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development",
+       "id": "a8cf724b7e4404d4"
+      }
+     ],
+     "data": 1798104600,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://images.nintendolife.com/51f4be17670ff/1280x720.jpg",
+       "fonte": "Nintendo Life"
+      },
+      {
+       "url": "https://images.nintendolife.com/51f4be17670ff/small.jpg",
+       "fonte": "Nintendo Life"
       }
      ]
     },
@@ -4494,27 +4557,6 @@
       {
        "url": "https://www.gematsu.com/wp-content/uploads/2026/12/P4R-PV_12-23-26.jpg",
        "fonte": "Gematsu"
-      }
-     ]
-    },
-    {
-     "id": "01d9ea40e7a2076b",
-     "titolo": "The Lord of the Rings Officially Heads to Fortnite in New Year's Event",
-     "link": "https://www.polygon.com/fortnite-lord-of-the-rings-lotr-release-date-leak/",
-     "sommario": "Leakers have dug into Fortnite game files and uncovered that the Lord of the Rings collab will begin with the New Year’s countdown.",
-     "fonti": [
-      {
-       "nome": "Polygon",
-       "link": "https://www.polygon.com/fortnite-lord-of-the-rings-lotr-release-date-leak/",
-       "id": "01d9ea40e7a2076b"
-      }
-     ],
-     "data": 1798058352,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22149022/two_towers_4k_eye_of_sauron.jpg?w=1600&h=900&fit=crop",
-       "fonte": "Polygon"
       }
      ]
     },
@@ -4693,6 +4735,48 @@
    ],
    "resto": [
     {
+     "id": "d1fbfa02491d0ab1",
+     "titolo": "Final Fantasy Meets Dungeons & Dragons In New RPG You Can Play Free Now",
+     "link": "https://screenrant.com/final-fantasy-meets-dungeons-dragons-free-steam-demo/",
+     "sommario": "If you’re looking for a new RPG that’s heavily inspired by Dungeons and Dragons and perhaps even Final Fantasy, look no further and test this game.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/final-fantasy-meets-dungeons-dragons-free-steam-demo/",
+       "id": "d1fbfa02491d0ab1"
+      }
+     ],
+     "data": 1798106478,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/revenge-of-the-firstborn-dragonborn-lava-flames.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "8b569886b8e6f839",
+     "titolo": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle",
+     "link": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
+     "sommario": "Some Fortnite players have started receiving refunds as a result of a legal settlement between Epic Games and the US Federal Trade Commission (FTC) over a dispute about…",
+     "fonti": [
+      {
+       "nome": "Eurogamer",
+       "link": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
+       "id": "8b569886b8e6f839"
+      }
+     ],
+     "data": 1798106140,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=690&quality=85&format=jpg&auto=webp",
+       "fonte": "Eurogamer"
+      }
+     ]
+    },
+    {
      "id": "a41084b05a6e29ac",
      "titolo": "Steam Drops Free High Fantasy RPG Perfect For Baldur's Gate Fans",
      "link": "https://screenrant.com/steam-free-fantasy-rpg-pickle-biscuit-like-baldurs-gate/",
@@ -4751,8 +4835,51 @@
      "img": []
     },
     {
+     "id": "39d17d2ea5512941",
+     "titolo": "Legend Of Zelda Producer Makes Statement On Majora’s Mask As Fans Wait For Remake",
+     "link": "https://screenrant.com/legend-of-zelda-majoras-mask-eiji-aonuma-comments/",
+     "sommario": "With the Ocarina of Time remake out of the oven, fans are looking forward to Majora's Mask, and legendary Zelda producer has thoughts on the original.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/legend-of-zelda-majoras-mask-eiji-aonuma-comments/",
+       "id": "39d17d2ea5512941"
+      }
+     ],
+     "data": 1798099218,
+     "arg": 0,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/thelegendofzeldaocarinaoftime_19-1.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "1ff9965c62bcddfe",
+     "titolo": "Steam Makes $15 2023 Game Completely Free",
+     "link": "https://screenrant.com/steam-free-bloodbound-vampire-hunters/",
+     "sommario": "Previously priced at $15, a promising vampire game is now free to play on Steam following a major overhaul that introduces two new modes.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/steam-free-bloodbound-vampire-hunters/",
+       "id": "1ff9965c62bcddfe"
+      }
+     ],
+     "data": 1798097419,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/neon-waves-with-steam-icon-jpg.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
      "id": "66c9876ded27faf9",
-     "titolo": "$80 Million-Backed 9/10 Game Will Be Unplayable Forever On December 31",
+     "titolo": "$80 Million-Backed 8/10 Game Will Be Unplayable Forever On December 31",
      "link": "https://screenrant.com/80-million-funded-arkheron-shut-down-december-31/",
      "sommario": "Despite this 9/10 release raising an impressive $80 million in funding, its servers will be shutting down forever on December 31, 2026.",
      "fonti": [
@@ -5977,27 +6104,6 @@
      ]
     },
     {
-     "id": "80d2bd411f270e11",
-     "titolo": "7 Games That Are Perfect to Revisit Every Christmas",
-     "link": "https://comicbook.com/gaming/list/7-games-that-are-perfect-to-revisit-every-christmas/",
-     "sommario": "It’s beginning to look a lot like Christmas, and everything around us is themed for the season. Stores, neighborhoods, and even the videos on your social media…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/gaming/list/7-games-that-are-perfect-to-revisit-every-christmas/",
-       "id": "80d2bd411f270e11"
-      }
-     ],
-     "data": 1798042800,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Miles-Morales-Steam-Page-Image-of-Miles-Swinging-Web-by-Christmas-Lights.jpg?w=1056",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
      "id": "4e9abce1305c19de",
      "titolo": "Game of the Year: #9 - Pragmata Proves Capcom's Winning Streak Doesn't Just Come from the Classics",
      "link": "https://www.pushsquare.com/features/game-of-the-year-9-pragmata-proves-capcoms-winning-streak-doesnt-just-come-from-the-classics",
@@ -6119,20 +6225,20 @@
      ]
     },
     {
-     "id": "da5f64c8c5a1f69d",
-     "titolo": "The Best Horror Games Of 2026",
-     "link": "https://kotaku.com/the-best-horror-games-of-2026-2001011778",
-     "sommario": "From indie Metroidvanias and innovative FMV horror throwbacks to big-budget blockbusters, this year delivered a fantastic variety of unforgettable frights",
+     "id": "2342921e9654f8ce",
+     "titolo": "Guide: Got Yourself A New Nintendo Switch 2? Here's What To Do First",
+     "link": "https://www.nintendolife.com/guides/got-yourself-a-new-nintendo-switch-2-heres-what-to-do-first",
+     "sommario": "Ahh, new hardware smell. If you've recently come into possession of a new Nintendo Switch 2, first of all, congratulations! You're in for a treat, since the Switch 2 not…",
      "fonti": [
+      {
+       "nome": "Nintendo Life",
+       "link": "https://www.nintendolife.com/guides/got-yourself-a-new-nintendo-switch-2-heres-what-to-do-first",
+       "id": "2342921e9654f8ce"
+      },
       {
        "nome": "Kotaku",
        "link": "https://kotaku.com/the-best-horror-games-of-2026-2001011778",
        "id": "da5f64c8c5a1f69d"
-      },
-      {
-       "nome": "Nintendo Life",
-       "link": "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-games-of-2026",
-       "id": "830e1282eb36ef57"
       },
       {
        "nome": "The Verge",
@@ -6144,12 +6250,12 @@
      "testo": false,
      "img": [
       {
-       "url": "https://kotaku.com/app/uploads/2026/12/Best-Horror-Games-2026-1280x720.jpg",
-       "fonte": "Kotaku"
+       "url": "https://images.nintendolife.com/3feb7026ee08e/small.jpg",
+       "fonte": "Nintendo Life"
       },
       {
-       "url": "https://images.nintendolife.com/f2f0b19fed166/small.jpg",
-       "fonte": "Nintendo Life"
+       "url": "https://kotaku.com/app/uploads/2026/12/Best-Horror-Games-2026-1280x720.jpg",
+       "fonte": "Kotaku"
       },
       {
        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/vergepikmin4.png?quality=90&strip=all&crop=0,0,100,100",
@@ -7052,27 +7158,6 @@
        "fonte": "GamesRadar"
       }
      ]
-    },
-    {
-     "id": "54b8ae734516a64b",
-     "titolo": "Lost Ark players, it's time to get ready for the big handover in January",
-     "link": "https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/",
-     "sommario": "The MMO is changing hands in just a few weeks, and new publisher Smilegate wants everyone to know what to expect.",
-     "fonti": [
-      {
-       "nome": "PC Gamer",
-       "link": "https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/",
-       "id": "54b8ae734516a64b"
-      }
-     ],
-     "data": 1797973820,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg",
-       "fonte": "PC Gamer"
-      }
-     ]
     }
    ],
    "argomenti": [
@@ -7089,7 +7174,7 @@
      "quante": 3
     }
    ],
-   "totale": 131
+   "totale": 133
   },
   {
    "slug": "anime-manga",
@@ -7250,6 +7335,31 @@
    ],
    "altre": [
     {
+     "id": "a56606c1658cf77a",
+     "titolo": "The Demons Are Planning Something Good Anime Reveals April 2027 Broadcast in Teaser Trailer",
+     "link": "https://crunchyroll.com/news/latest/2026/12/24/the-demons-are-planning-something-good-anime-april-2027-broadcast-teaser-trailer",
+     "sommario": "Three cast additions were also confirmed",
+     "fonti": [
+      {
+       "nome": "Crunchyroll News",
+       "link": "https://crunchyroll.com/news/latest/2026/12/24/the-demons-are-planning-something-good-anime-april-2027-broadcast-teaser-trailer",
+       "id": "a56606c1658cf77a"
+      }
+     ],
+     "data": 1798104180,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
+       "fonte": "Crunchyroll News"
+      },
+      {
+       "url": "https://a.storyblok.com/f/178900/1460x821/9366acc1f3/the-demons-are-planning-something-good.jpg",
+       "fonte": "Crunchyroll News"
+      }
+     ]
+    },
+    {
      "id": "d72bf715088670be",
      "titolo": "Ryō Koshino Launches New Hazukashii Byōki de wa Arimasen Manga",
      "link": "https://www.animenewsnetwork.com/news/2026-12-24/ryo-koshino-launches-new-hazukashii-byoki-de-wa-arimasen-manga/.245113",
@@ -7309,27 +7419,6 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/New-Kochikame.jpg?resize=2000,1125",
        "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "9cae297112450de9",
-     "titolo": "Shiki Yamori, Nana Sorano Launch New Messhing App Manga",
-     "link": "https://www.animenewsnetwork.com/news/2026-12-23/shiki-yamori-nana-sorano-launch-new-messhing-app-manga/.245140",
-     "sommario": "Rom-com manga about foodie on matchmaking app debuts on December 28",
-     "fonti": [
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-23/shiki-yamori-nana-sorano-launch-new-messhing-app-manga/.245140",
-       "id": "9cae297112450de9"
-      }
-     ],
-     "data": 1798077600,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIE/cms/news.10/245140/hzq09r7biaejbjx.png.jpg",
-       "fonte": "Anime News Network"
       }
      ]
     },
@@ -7665,6 +7754,22 @@
        "fonte": "Crunchyroll News"
       }
      ]
+    },
+    {
+     "id": "9cae297112450de9",
+     "titolo": "Shiki Yamori, Nana Sorano Launch New Messhing App Manga",
+     "link": "https://www.animenewsnetwork.com/news/2026-12-23/shiki-yamori-nana-sorano-launch-new-messhing-app-manga/.245140",
+     "sommario": "Rom-com manga about foodie on matchmaking app debuts on December 28",
+     "fonti": [
+      {
+       "nome": "Anime News Network",
+       "link": "https://www.animenewsnetwork.com/news/2026-12-23/shiki-yamori-nana-sorano-launch-new-messhing-app-manga/.245140",
+       "id": "9cae297112450de9"
+      }
+     ],
+     "data": 1798077600,
+     "testo": false,
+     "img": []
     },
     {
      "id": "4cd81654766fcf1b",
@@ -8163,22 +8268,6 @@
      "data": 1797980400,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "d1a481982422ccdf",
-     "titolo": "Inio Asano, Yoshikazu Yasuhiko Launch New Manga on March 23",
-     "link": "https://www.animenewsnetwork.com/news/2026-12-22/inio-asano-yoshikazu-yasuhiko-launch-new-manga-on-march-23/.245109",
-     "sommario": "Both manga write new manga for Kodansha, PARCO's new joint magazine On the Corner",
-     "fonti": [
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-22/inio-asano-yoshikazu-yasuhiko-launch-new-manga-on-march-23/.245109",
-       "id": "d1a481982422ccdf"
-      }
-     ],
-     "data": 1797975000,
-     "testo": false,
-     "img": []
     }
    ],
    "argomenti": [
@@ -8290,7 +8379,6 @@
       }
      ],
      "data": 1798041543,
-     "arg": 1,
      "testo": true,
      "img": [
       {
@@ -8431,7 +8519,6 @@
       }
      ],
      "data": 1798040308,
-     "arg": 1,
      "testo": true,
      "img": [
       {
@@ -8538,6 +8625,27 @@
     }
    ],
    "resto": [
+    {
+     "id": "8921d9d00217f933",
+     "titolo": "Tesla makes its first Cybercab delivery to an external customer",
+     "link": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/",
+     "sommario": "Tesla delivered its first Cybercab for personal use, a bit more than a month after it started taking orders.",
+     "fonti": [
+      {
+       "nome": "Engadget",
+       "link": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/",
+       "id": "8921d9d00217f933"
+      }
+     ],
+     "data": 1798104586,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.engadget.com/img/gallery/tesla-makes-its-first-cybercab-delivery-to-an-external-customer/intro-1798104342.jpg",
+       "fonte": "Engadget"
+      }
+     ]
+    },
     {
      "id": "0a1eeef546119b6d",
      "titolo": "'Twas The Night Before Tom's Christmas 2026",
@@ -9905,130 +10013,41 @@
        "fonte": "9to5Mac"
       }
      ]
-    },
-    {
-     "id": "cf31f69f0be863bc",
-     "titolo": "Apple expands Enhanced Safety Alerts to Canada with iOS 27.3",
-     "link": "https://9to5mac.com/2026/12/22/ios-27-3-enhanced-safety-alerts-canada/",
-     "sommario": "Apple has expanded Enhanced Safety Alerts to iPhone users in Canada with iOS 27.3 . The feature lets Apple warn you about emergencies like earthquakes and floods over…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/22/ios-27-3-enhanced-safety-alerts-canada/",
-       "id": "cf31f69f0be863bc"
-      }
-     ],
-     "data": 1797976835,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-enhanced-safety-alerts-canada.jpg?quality=82&strip=all&w=1600",
-       "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
-     "id": "8b98f466d44bde9c",
-     "titolo": "iPhone Duo keeps getting better with these Apple Arcade game updates",
-     "link": "https://9to5mac.com/2026/12/22/iphone-duo-apple-arcade-game-updates/",
-     "sommario": "Two more Apple Arcade games now take advantage of both displays on iPhone Duo. We’ve found 45 games with Duo support so far, and Apple’s App Store data points to 31…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/22/iphone-duo-apple-arcade-game-updates/",
-       "id": "8b98f466d44bde9c"
-      }
-     ],
-     "data": 1797976110,
-     "arg": 1,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/iphone-duo-landscape-edited.jpeg?quality=82&strip=all&w=1600",
-       "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
-     "id": "132c70e8bb7e569b",
-     "titolo": "iOS 27.3.1 fixes iPhone flaw linked to ‘extremely sophisticated attack’",
-     "link": "https://9to5mac.com/2026/12/22/ios-27-3-1-iphone-backup-flaw/",
-     "sommario": "Apple says an iPhone backup flaw may have been used in an “extremely sophisticated attack” against specific individuals. The fix arrived yesterday with iOS 27.3.1 and…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/22/ios-27-3-1-iphone-backup-flaw/",
-       "id": "132c70e8bb7e569b"
-      }
-     ],
-     "data": 1797975807,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/iphone-17-pro-pro-max-orange-blue.jpg?quality=82&strip=all&w=1600",
-       "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
-     "id": "c80eb7e1daba6807",
-     "titolo": "Apple News+ subscribers just got a new perk with macOS 27.3",
-     "link": "https://9to5mac.com/2026/12/22/apple-news-subscribers-just-got-a-new-perk-with-macos-27-3/",
-     "sommario": "With macOS 27.3 released last week, Apple News+ subscribers in select regions can finally enjoy a feature that has been available on the iPhone for years. Here’s what’s…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/22/apple-news-subscribers-just-got-a-new-perk-with-macos-27-3/",
-       "id": "c80eb7e1daba6807"
-      }
-     ],
-     "data": 1797975567,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/apple-news-app-icon.jpg?quality=82&strip=all&w=1600",
-       "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
-     "id": "4d9e3a84c48aedc6",
-     "titolo": "Siri AI on HomePod comes with a catch for some smart home accessories",
-     "link": "https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories/",
-     "sommario": "Apple says turning on Siri AI in the Home app could leave some third-party smart home accessories without Siri. The warning comes a week after HomePod software 27.3…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories/",
-       "id": "4d9e3a84c48aedc6"
-      }
-     ],
-     "data": 1797974495,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/homepod-mini-2-pink-siri.jpg?quality=82&strip=all&w=1600",
-       "fonte": "9to5Mac"
-      }
-     ]
     }
    ],
    "argomenti": [
     {
      "nome": "Ukraine Starlink",
      "quante": 3
-    },
-    {
-     "nome": "iPhone Duo",
-     "quante": 3
     }
    ],
-   "totale": 85
+   "totale": 81
   },
   {
    "slug": "giochi-da-tavolo",
    "nome": "Giochi da Tavolo",
    "top": [
+    {
+     "id": "81407d14dee27989",
+     "titolo": "Dungeons and Dragons is the McDonald's of tabletop roleplaying games",
+     "link": "https://www.wargamer.com/dnd/mcdonalds",
+     "sommario": "There’s nothing wrong with junk food, but you deserve to sample the finest delicacies that tabletop RPGs can offer.",
+     "fonti": [
+      {
+       "nome": "Wargamer",
+       "link": "https://www.wargamer.com/dnd/mcdonalds",
+       "id": "81407d14dee27989"
+      }
+     ],
+     "data": 1798104612,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/dnd-mcdonalds.jpg",
+       "fonte": "Wargamer"
+      }
+     ]
+    },
     {
      "id": "d231043cb6af9753",
      "titolo": "Oldhammer 40K – Treasures From My Pile of Shame",
@@ -10106,27 +10125,6 @@
      ]
     },
     {
-     "id": "4777b0f9af632e0c",
-     "titolo": "Sirius Dice Debuts Magic: The Gathering Dice For Nauctis Expansion",
-     "link": "https://bleedingcool.com/games/sirius-dice-debuts-magic-the-gathering-dice-for-nauctis-expansion/",
-     "sommario": "The Magic: The Gathering - MTG Nauctis: The Sunken Realm expansion is getting its own set of dice with special packs from Sirius Dice",
-     "fonti": [
-      {
-       "nome": "Bleeding Cool",
-       "link": "https://bleedingcool.com/games/sirius-dice-debuts-magic-the-gathering-dice-for-nauctis-expansion/",
-       "id": "4777b0f9af632e0c"
-      }
-     ],
-     "data": 1798067530,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://bleedingcool.com/wp-content/uploads/2026/12/MTG-Nauctis-Treasure-Packs-Product-Shot-2-1-2000x1125.jpg",
-       "fonte": "Bleeding Cool"
-      }
-     ]
-    },
-    {
      "id": "f8c1ef8ce2940739",
      "titolo": "D&D announces dramatic nerf for busted new spell, two weeks after releasing it",
      "link": "https://www.wargamer.com/dnd/chilling-fog-nerf",
@@ -10149,6 +10147,27 @@
     }
    ],
    "altre": [
+    {
+     "id": "4777b0f9af632e0c",
+     "titolo": "Sirius Dice Debuts Magic: The Gathering Dice For Nauctis Expansion",
+     "link": "https://bleedingcool.com/games/sirius-dice-debuts-magic-the-gathering-dice-for-nauctis-expansion/",
+     "sommario": "The Magic: The Gathering - MTG Nauctis: The Sunken Realm expansion is getting its own set of dice with special packs from Sirius Dice",
+     "fonti": [
+      {
+       "nome": "Bleeding Cool",
+       "link": "https://bleedingcool.com/games/sirius-dice-debuts-magic-the-gathering-dice-for-nauctis-expansion/",
+       "id": "4777b0f9af632e0c"
+      }
+     ],
+     "data": 1798067530,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://bleedingcool.com/wp-content/uploads/2026/12/MTG-Nauctis-Treasure-Packs-Product-Shot-2-1-2000x1125.jpg",
+       "fonte": "Bleeding Cool"
+      }
+     ]
+    },
     {
      "id": "256f8ea319e1ccfe",
      "titolo": "Flames of War creator Battlefront announces a new American Civil War wargame",
@@ -10361,52 +10380,9 @@
        "fonte": "Wargamer"
       }
      ]
-    },
-    {
-     "id": "70e36121a1fa22ed",
-     "titolo": "The stars are right for Warhammer 40k to fall to the Dark Mechanicum",
-     "link": "https://www.wargamer.com/warhammer-40k/dark-mechanicum-wishlist",
-     "sommario": "The traitorous cousins of the Adeptus Mechanicus are a dark presence in the Horus Heresy and the background of 40k, but we want minis, dangit!",
-     "fonti": [
-      {
-       "nome": "Wargamer",
-       "link": "https://www.wargamer.com/warhammer-40k/dark-mechanicum-wishlist",
-       "id": "70e36121a1fa22ed"
-      }
-     ],
-     "data": 1798027177,
-     "arg": 0,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/warhammer-40k-dark-mechanicum.jpg",
-       "fonte": "Wargamer"
-      }
-     ]
     }
    ],
    "resto": [
-    {
-     "id": "0bc9f22f35d3715a",
-     "titolo": "Dungeons & Dragons' Best Subclass Of 2026 Just Got Even Better",
-     "link": "https://screenrant.com/dungeons-dragons-best-subclass-2026-sorrow-knight-buff/",
-     "sommario": "One of the best Dungeons and Dragons subclasses released in 2026 has officially been enhanced with a new buff issued by Wizards of the Coast.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/dungeons-dragons-best-subclass-2026-sorrow-knight-buff/",
-       "id": "0bc9f22f35d3715a"
-      }
-     ],
-     "data": 1798092078,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/dungeons-and-dragons-ramya-vasavadan-darklord-ravenloft-the-horrors-within-camille-alquier.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
     {
      "id": "bea93e2f944593fe",
      "titolo": "Trench Crusade: Leper Pilgrims Review – Bring The Sacred Affliction To The Enemies Of Faith",
@@ -10466,6 +10442,28 @@
      "img": [
       {
        "url": "https://www.wargamer.com/wp-content/sites/wargamer/2024/10/dnd-races.jpg",
+       "fonte": "Wargamer"
+      }
+     ]
+    },
+    {
+     "id": "70e36121a1fa22ed",
+     "titolo": "The stars are right for Warhammer 40k to fall to the Dark Mechanicum",
+     "link": "https://www.wargamer.com/warhammer-40k/dark-mechanicum-wishlist",
+     "sommario": "The traitorous cousins of the Adeptus Mechanicus are a dark presence in the Horus Heresy and the background of 40k, but we want minis, dangit!",
+     "fonti": [
+      {
+       "nome": "Wargamer",
+       "link": "https://www.wargamer.com/warhammer-40k/dark-mechanicum-wishlist",
+       "id": "70e36121a1fa22ed"
+      }
+     ],
+     "data": 1798027177,
+     "arg": 0,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/warhammer-40k-dark-mechanicum.jpg",
        "fonte": "Wargamer"
       }
      ]
@@ -10590,7 +10588,7 @@
   },
   {
    "nome": "Comics Beat",
-   "voci": 7,
+   "voci": 6,
    "errore": null
   },
   {
@@ -10615,7 +10613,7 @@
   },
   {
    "nome": "Eurogamer",
-   "voci": 9,
+   "voci": 12,
    "errore": null
   },
   {
@@ -10630,12 +10628,12 @@
   },
   {
    "nome": "PC Gamer",
-   "voci": 18,
+   "voci": 17,
    "errore": null
   },
   {
    "nome": "Nintendo Life",
-   "voci": 16,
+   "voci": 18,
    "errore": null
   },
   {
@@ -10650,12 +10648,12 @@
   },
   {
    "nome": "Anime News Network",
-   "voci": 38,
+   "voci": 37,
    "errore": null
   },
   {
    "nome": "Crunchyroll News",
-   "voci": 22,
+   "voci": 23,
    "errore": null
   },
   {
@@ -10665,7 +10663,7 @@
   },
   {
    "nome": "Engadget",
-   "voci": 17,
+   "voci": 18,
    "errore": null
   },
   {
@@ -10680,12 +10678,12 @@
   },
   {
    "nome": "9to5Mac",
-   "voci": 27,
+   "voci": 22,
    "errore": null
   },
   {
    "nome": "Wargamer",
-   "voci": 8,
+   "voci": 9,
    "errore": null
   },
   {
