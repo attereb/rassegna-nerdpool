@@ -1,5 +1,5 @@
 {
- "aggiornato": 1798138882,
+ "aggiornato": 1798141319,
  "sezioni": [
   {
    "slug": "film",
@@ -41,37 +41,6 @@
       },
       {
        "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/secret-wars-4.jpg?w=1024",
-       "fonte": "SuperHeroHype"
-      }
-     ]
-    },
-    {
-     "id": "8e97faf1a4a42280",
-     "titolo": "Andrew Garfield Thinks No One Can Replace Tom Holland as Spider-Man After Brand New Day",
-     "link": "https://comicbook.com/movies/news/andrew-garfield-thinks-no-one-can-replace-tom-holland-as-spider-man-after-brand-new-day/",
-     "sommario": "Image Courtesy of Sony & Marvel Spider-Man actors Tom Holland, Andrew Garfield and Tobey Maguire set a new standard for actors supporting actors, when they starred…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/movies/news/andrew-garfield-thinks-no-one-can-replace-tom-holland-as-spider-man-after-brand-new-day/",
-       "id": "8e97faf1a4a42280"
-      },
-      {
-       "nome": "SuperHeroHype",
-       "link": "https://www.superherohype.com/movies/720687-avengers-doomsday-andrew-garfield-spider-man-absence",
-       "id": "8273ce4ce3a900bd"
-      }
-     ],
-     "data": 1798058077,
-     "arg": 0,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/05/Tom-Holland-Tobey-Maguire-and-Andrew-Garfield-as-Spider-Man.jpg?w=1920",
-       "fonte": "ComicBook"
-      },
-      {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/10_906c18.jpg?w=1024",
        "fonte": "SuperHeroHype"
       }
      ]
@@ -190,6 +159,55 @@
      ]
     },
     {
+     "id": "9226eaba61a635c2",
+     "titolo": "Avengers: Secret Wars Director Clarifies How Doomsday's Post-Credits Scene Sets Up Battleworld",
+     "link": "https://screenrant.com/avengers-doomsday-post-credits-scene-red-hulk-secret-wars-russo-brothers/",
+     "sommario": "Avengers: Doomsday directors Joe and Anthony Russo have unpacked how the ending of the latest Marvel Cinematic Universe film teases Secret Wars.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/avengers-doomsday-post-credits-scene-red-hulk-secret-wars-russo-brothers/",
+       "id": "9226eaba61a635c2"
+      },
+      {
+       "nome": "GamesRadar",
+       "link": "https://www.gamesradar.com/entertainment/marvel-movies/confusing-us-all-joe-russo-says-victor-von-doom-ascended-to-god-emperor-doom-status-before-the-events-of-avengers-doomsday/",
+       "id": "6056a2f9e9a63a41"
+      },
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/avengers-doomsdays-end-credit-scene-secret-wars-planet-hulk/",
+       "id": "4d513fbe00054b15"
+      },
+      {
+       "nome": "SlashFilm",
+       "link": "https://www.slashfilm.com/2355813/avengers-doomsday-red-hulk-post-credits-scene-explained-directors/",
+       "id": "1c44faee65153d93"
+      }
+     ],
+     "data": 1798037423,
+     "arg": 0,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/doctor-doom-looking-stunned-in-avengers-doomsday.jpg?w=1600&h=900&fit=crop",
+       "fonte": "ScreenRant"
+      },
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/C9wvjJD3zi5cNhigC2xu8L-1920-80.jpg",
+       "fonte": "GamesRadar"
+      },
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/doctor-doom-reaching-out-in-avengers-doomsday.jpg",
+       "fonte": "CBR"
+      },
+      {
+       "url": "https://www.slashfilm.com/img/gallery/avengers-doomsdays-red-hulk-post-credits-scene-explained-by-directors/intro-1798056486.jpg",
+       "fonte": "SlashFilm"
+      }
+     ]
+    },
+    {
      "id": "cd4d7ac9276d50b1",
      "titolo": "First trailer for Obsession director Curry Barker's new horror comedy is big on scares, light on laughs",
      "link": "https://www.gamesradar.com/entertainment/horror-movies/anything-but-ghosts-trailer/",
@@ -226,6 +244,27 @@
     }
    ],
    "altre": [
+    {
+     "id": "a0380d7a44d0bbd3",
+     "titolo": "X-Men: Adam Driver Reveals The Combination That Got Him To Sign On",
+     "link": "https://bleedingcool.com/movies/x-men-adam-driver-reveals-the-combination-that-got-him-to-sign-on/",
+     "sommario": "Adam Driver can't say much about X-Men, but he has discussed the combination of events that led him to accept the role.",
+     "fonti": [
+      {
+       "nome": "Bleeding Cool",
+       "link": "https://bleedingcool.com/movies/x-men-adam-driver-reveals-the-combination-that-got-him-to-sign-on/",
+       "id": "a0380d7a44d0bbd3"
+      }
+     ],
+     "data": 1798139770,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://bleedingcool.com/wp-content/uploads/2026/11/shutterstock-2375039303-2000x1125.jpg",
+       "fonte": "Bleeding Cool"
+      }
+     ]
+    },
     {
      "id": "d83d31bd529ff665",
      "titolo": "Christmas Box Office Predictions: Avengers: Doomsday to dominate the holiday weekend with $120 million",
@@ -265,27 +304,6 @@
      ]
     },
     {
-     "id": "1ba110ec613aaf6c",
-     "titolo": "The Legend of Zelda Trailer Doesn’t Answer the Movie’s Biggest Question, And It’s Game-Accurate",
-     "link": "https://comicbook.com/movies/news/the-legend-of-zelda-trailer-doesnt-answer-the-movies-biggest-question-and-its-game-accurate/",
-     "sommario": "The Legend of Zelda trailer officially dropped this week and quickly dodged its biggest question about Link. The first look at the Nintendo adaptation confirmed many of…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/movies/news/the-legend-of-zelda-trailer-doesnt-answer-the-movies-biggest-question-and-its-game-accurate/",
-       "id": "1ba110ec613aaf6c"
-      }
-     ],
-     "data": 1798131408,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/legend-of-Zelda-movie-2.jpg?resize=2000,1125",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
      "id": "43ecdc6b6d388869",
      "titolo": "OpenAI Investor Amazon Ditched Sam Altman Biopic Artificial After CEO Watched It, Report Claims",
      "link": "https://www.ign.com/articles/artificial-dropped-by-amazon-ceo-andy-jassy",
@@ -308,27 +326,6 @@
       {
        "url": "https://assets-prd.ignimgs.com/2026/11/18/artificialtrailer-ign-blogroll-1795022827232.jpg?width=1280&format=jpg&auto=webp&quality=80",
        "fonte": "IGN"
-      }
-     ]
-    },
-    {
-     "id": "21efe41663f339e4",
-     "titolo": "Star Wars Officially Changes The Rise of Skywalker's Signature Colors 7 Years Later",
-     "link": "https://thedirect.com/article/star-wars-the-rise-of-skywalker-colors-sequel-trilogy",
-     "sommario": "The famous color schemes associated with the last two entries of the Star Wars sequel trilogy are being replaced.",
-     "fonti": [
-      {
-       "nome": "The Direct",
-       "link": "https://thedirect.com/article/star-wars-the-rise-of-skywalker-colors-sequel-trilogy",
-       "id": "21efe41663f339e4"
-      }
-     ],
-     "data": 1798109197,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://images.thedirect.com/media/article_full/star-wars-rise-of-skywalker-color.jpg",
-       "fonte": "The Direct"
       }
      ]
     },
@@ -360,6 +357,37 @@
       {
        "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/10/Tobey-Maguire.jpg?w=1024",
        "fonte": "SuperHeroHype"
+      }
+     ]
+    },
+    {
+     "id": "ba03c58ae5186f72",
+     "titolo": "Is Die Hard a Christmas Movie? Streaming News",
+     "link": "https://www.polygon.com/bruce-willis-action-film-die-hard-leaving-hulu/",
+     "sommario": "He's definitely not ordering a pizza",
+     "fonti": [
+      {
+       "nome": "Polygon",
+       "link": "https://www.polygon.com/bruce-willis-action-film-die-hard-leaving-hulu/",
+       "id": "ba03c58ae5186f72"
+      },
+      {
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/movies/news/2251925-samuel-l-jackson-long-kiss-goodnight-die-hard-christmas-movie",
+       "id": "12918aa94bbdc04b"
+      }
+     ],
+     "data": 1798065685,
+     "arg": 5,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/5921723/die-hard.0.jpg?w=1600&h=900&fit=crop",
+       "fonte": "Polygon"
+      },
+      {
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Deepesh-personal-1200-_-675-2026-12-24T040900.055.png?w=1024",
+       "fonte": "ComingSoon"
       }
      ]
     },
@@ -426,6 +454,37 @@
      ]
     },
     {
+     "id": "8e97faf1a4a42280",
+     "titolo": "Andrew Garfield Thinks No One Can Replace Tom Holland as Spider-Man After Brand New Day",
+     "link": "https://comicbook.com/movies/news/andrew-garfield-thinks-no-one-can-replace-tom-holland-as-spider-man-after-brand-new-day/",
+     "sommario": "Image Courtesy of Sony & Marvel Spider-Man actors Tom Holland, Andrew Garfield and Tobey Maguire set a new standard for actors supporting actors, when they starred…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/movies/news/andrew-garfield-thinks-no-one-can-replace-tom-holland-as-spider-man-after-brand-new-day/",
+       "id": "8e97faf1a4a42280"
+      },
+      {
+       "nome": "SuperHeroHype",
+       "link": "https://www.superherohype.com/movies/720687-avengers-doomsday-andrew-garfield-spider-man-absence",
+       "id": "8273ce4ce3a900bd"
+      }
+     ],
+     "data": 1798058077,
+     "arg": 0,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/05/Tom-Holland-Tobey-Maguire-and-Andrew-Garfield-as-Spider-Man.jpg?w=1920",
+       "fonte": "ComicBook"
+      },
+      {
+       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/10_906c18.jpg?w=1024",
+       "fonte": "SuperHeroHype"
+      }
+     ]
+    },
+    {
      "id": "6ec4869114ac496f",
      "titolo": "Avengers: Doomsday’s Simu Liu Delivers a Hilarious Message to Channing Tatum’s Gambit",
      "link": "https://www.superherohype.com/movies/720685-avengers-doomsday-simu-liu-message-channing-tatum-gambit",
@@ -453,46 +512,6 @@
       {
        "url": "https://cdn.mos.cms.futurecdn.net/qs7t3zgQEWiWTg7GsNY43K-1920-80.jpg",
        "fonte": "GamesRadar"
-      }
-     ]
-    },
-    {
-     "id": "6056a2f9e9a63a41",
-     "titolo": "Confusing us all, Joe Russo says Doom ascended to God Emperor Doom status before Avengers: Doomsday",
-     "link": "https://www.gamesradar.com/entertainment/marvel-movies/confusing-us-all-joe-russo-says-victor-von-doom-ascended-to-god-emperor-doom-status-before-the-events-of-avengers-doomsday/",
-     "sommario": "All hail Doom",
-     "fonti": [
-      {
-       "nome": "GamesRadar",
-       "link": "https://www.gamesradar.com/entertainment/marvel-movies/confusing-us-all-joe-russo-says-victor-von-doom-ascended-to-god-emperor-doom-status-before-the-events-of-avengers-doomsday/",
-       "id": "6056a2f9e9a63a41"
-      },
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/avengers-doomsdays-end-credit-scene-secret-wars-planet-hulk/",
-       "id": "4d513fbe00054b15"
-      },
-      {
-       "nome": "SlashFilm",
-       "link": "https://www.slashfilm.com/2355813/avengers-doomsday-red-hulk-post-credits-scene-explained-directors/",
-       "id": "1c44faee65153d93"
-      }
-     ],
-     "data": 1798037423,
-     "arg": 0,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/C9wvjJD3zi5cNhigC2xu8L-1920-80.jpg",
-       "fonte": "GamesRadar"
-      },
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/doctor-doom-reaching-out-in-avengers-doomsday.jpg",
-       "fonte": "CBR"
-      },
-      {
-       "url": "https://www.slashfilm.com/img/gallery/avengers-doomsdays-red-hulk-post-credits-scene-explained-by-directors/intro-1798056486.jpg",
-       "fonte": "SlashFilm"
       }
      ]
     }
@@ -538,27 +557,6 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/11/The-cast-of-Avengers-Doomsday.jpg?w=1056",
        "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "da5efc669c401fdb",
-     "titolo": "9 Most Disturbing Horror Movie Scenes Of 2026 Ranked, Including Obsession and Primate Moments",
-     "link": "https://screenrant.com/most-disturbing-horror-movie-scenes-2026-ranked/",
-     "sommario": "The most disturbing horror movie scenes spans big theatrical releases such as Obsession, as well as numerous indie horror films.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/most-disturbing-horror-movie-scenes-2026-ranked/",
-       "id": "da5efc669c401fdb"
-      }
-     ],
-     "data": 1798137978,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/05/inde-navarrette-as-nikki-smiling-while-covered-in-blood-in-obsession-2026.jpg",
-       "fonte": "ScreenRant"
       }
      ]
     },
@@ -748,6 +746,27 @@
       {
        "url": "https://www.thewrap.com/wp-content/uploads/2026/12/MCU-Illuminati.jpg?width=1024&height=576&fit=bounds",
        "fonte": "TheWrap"
+      }
+     ]
+    },
+    {
+     "id": "1ba110ec613aaf6c",
+     "titolo": "The Legend of Zelda Trailer Doesn’t Answer the Movie’s Biggest Question, And It’s Game-Accurate",
+     "link": "https://comicbook.com/movies/news/the-legend-of-zelda-trailer-doesnt-answer-the-movies-biggest-question-and-its-game-accurate/",
+     "sommario": "The Legend of Zelda trailer officially dropped this week and quickly dodged its biggest question about Link. The first look at the Nintendo adaptation confirmed many of…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/movies/news/the-legend-of-zelda-trailer-doesnt-answer-the-movies-biggest-question-and-its-game-accurate/",
+       "id": "1ba110ec613aaf6c"
+      }
+     ],
+     "data": 1798131408,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/legend-of-Zelda-movie-2.jpg?w=1056",
+       "fonte": "ComicBook"
       }
      ]
     },
@@ -1028,6 +1047,36 @@
      ]
     },
     {
+     "id": "35db3a22d4b40c06",
+     "titolo": "3 Best Movies To Watch On Disney+ This Christmas Weekend (December 25-27)",
+     "link": "https://screenrant.com/best-disney-plus-movies-watch-weekend-december-26/",
+     "sommario": "The best movies to watch on Disney+ this weekend are a massive Christmas classic, Dwayne Johnson's hit adventure, and a Robert Eggers horror.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/best-disney-plus-movies-watch-weekend-december-26/",
+       "id": "35db3a22d4b40c06"
+      },
+      {
+       "nome": "GamesRadar",
+       "link": "https://www.gamesradar.com/entertainment/streaming-services/best-new-shows-movies-streaming-netflix-hbo-max-december-18-21/",
+       "id": "4e3bee3c057a862f"
+      }
+     ],
+     "data": 1798113870,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/11/dwayne-johnson-as-bravestone-smoldering-in-jumanji-the-next-level.jpg",
+       "fonte": "ScreenRant"
+      },
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/H2G9rW33VpryzWCXfV3U6P-1920-80.jpg",
+       "fonte": "GamesRadar"
+      }
+     ]
+    },
+    {
      "id": "d3aa28a7ddcd2c76",
      "titolo": "5 Movies That Walked So The Matrix Could Run (And Change Sci-Fi Forever)",
      "link": "https://comicbook.com/movies/list/5-movies-that-walked-so-the-matrix-could-run-and-change-sci-fi-forever/",
@@ -1045,6 +1094,27 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/johnny-mnemonic.jpg?w=1056",
        "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "21efe41663f339e4",
+     "titolo": "Star Wars Officially Changes The Rise of Skywalker's Signature Colors 7 Years Later",
+     "link": "https://thedirect.com/article/star-wars-the-rise-of-skywalker-colors-sequel-trilogy",
+     "sommario": "The famous color schemes associated with the last two entries of the Star Wars sequel trilogy are being replaced.",
+     "fonti": [
+      {
+       "nome": "The Direct",
+       "link": "https://thedirect.com/article/star-wars-the-rise-of-skywalker-colors-sequel-trilogy",
+       "id": "21efe41663f339e4"
+      }
+     ],
+     "data": 1798109197,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://images.thedirect.com/media/article_full/star-wars-rise-of-skywalker-color.jpg",
+       "fonte": "The Direct"
       }
      ]
     },
@@ -1408,28 +1478,6 @@
      ]
     },
     {
-     "id": "12918aa94bbdc04b",
-     "titolo": "Samuel L. Jackson Claims His 30-Year-Old Christmas Action Movie Is More ‘Bad A–’ Than Die Hard",
-     "link": "https://www.comingsoon.net/movies/news/2251925-samuel-l-jackson-long-kiss-goodnight-die-hard-christmas-movie",
-     "sommario": "Samuel L. Jackson has weighed in on the debate over the best Christmas action movie. The actor believes his 1990s thriller deserves the top spot, even when compared to…",
-     "fonti": [
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/movies/news/2251925-samuel-l-jackson-long-kiss-goodnight-die-hard-christmas-movie",
-       "id": "12918aa94bbdc04b"
-      }
-     ],
-     "data": 1798065685,
-     "arg": 5,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Deepesh-personal-1200-_-675-2026-12-24T040900.055.png?w=1024",
-       "fonte": "ComingSoon"
-      }
-     ]
-    },
-    {
      "id": "e12751b4d22b3e22",
      "titolo": "Jenna Ortega’s Nasty & M. Night Shyamalan’s Next Movie After Remain Set Release Dates",
      "link": "https://www.comingsoon.net/movies/news/2251908-jenna-ortega-nasty-m-night-shyamalan-next-movie-release-dates",
@@ -1461,11 +1509,6 @@
        "nome": "ComingSoon",
        "link": "https://www.comingsoon.net/movies/news/2251830-leonardo-dicaprio-clint-eastwood-heartfelt-tribute",
        "id": "7917d399906130f6"
-      },
-      {
-       "nome": "Hollywood Reporter",
-       "link": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-dead-tributes-hollywood-reactions-1236782675/",
-       "id": "ea83c63630fc0261"
       }
      ],
      "data": 1798061863,
@@ -2238,7 +2281,7 @@
      "quante": 3
     }
    ],
-   "totale": 95
+   "totale": 96
   },
   {
    "slug": "serie-tv",
@@ -2256,6 +2299,11 @@
        "id": "79e45237bdd3ddac"
       },
       {
+       "nome": "9to5Mac",
+       "link": "https://9to5mac.com/2026/12/24/apple-tv-reportedly-cancels-multiple-shows-including-dark-matter-and-loot/",
+       "id": "33b50ce139a99ccb"
+      },
+      {
        "nome": "Bleeding Cool",
        "link": "https://bleedingcool.com/tv/apple-tvs-dark-matter-sugar-star-city-reportedly-not-returning/",
        "id": "f49a64fb80a73737"
@@ -2271,6 +2319,10 @@
       {
        "url": "https://www.tvline.com/img/gallery/star-city-renewed-or-canceled/intro-1792695685.jpg",
        "fonte": "TVLine"
+      },
+      {
+       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2025/10/apple-tv-02.jpg?quality=82&strip=all&w=1600",
+       "fonte": "9to5Mac"
       }
      ]
     },
@@ -2333,7 +2385,7 @@
       }
      ],
      "data": 1798082535,
-     "arg": 3,
+     "arg": 2,
      "testo": true,
      "img": [
       {
@@ -2441,6 +2493,48 @@
    ],
    "altre": [
     {
+     "id": "fae280abcce832fa",
+     "titolo": "Netflix’s Denzel Washington Remake Officially Cancelled",
+     "link": "https://collider.com/netflix-man-on-fire-season-2-cancelled/",
+     "sommario": "Netflix has opted not to renew Wonder Man star Yahya Abdul-Mateen II’s Man on Fire remake for a second season. Read on for more.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/netflix-man-on-fire-season-2-cancelled/",
+       "id": "fae280abcce832fa"
+      }
+     ],
+     "data": 1798140968,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/02/new-netflix-logo-symbol.jpg?w=1600&h=900&fit=crop",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
+     "id": "8623918e4b413d5c",
+     "titolo": "U2 Releasing New Version of ‘Bono & The Edge: A Sort of Christmas Homecoming, With David Letterman’ on Christmas Eve",
+     "link": "https://www.hollywoodreporter.com/music/music-news/u2-bono-the-edge-christmas-homecoming-david-letterman-new-1236783699/",
+     "sommario": "\"A winter's night in a Dublin pub. Music and friends, songs and stories. A very special moment in time,\" the band posted on X.",
+     "fonti": [
+      {
+       "nome": "Hollywood Reporter",
+       "link": "https://www.hollywoodreporter.com/music/music-news/u2-bono-the-edge-christmas-homecoming-david-letterman-new-1236783699/",
+       "id": "8623918e4b413d5c"
+      }
+     ],
+     "data": 1798139762,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.hollywoodreporter.com/wp-content/uploads/2025/08/GettyImages-873374126-1.jpg?w=1296&h=730&crop=1",
+       "fonte": "Hollywood Reporter"
+      }
+     ]
+    },
+    {
      "id": "ef21e5b14b2ba898",
      "titolo": "What's Coming To HBO Max In January 2027: Full List Of TV Shows & Movies",
      "link": "https://screenrant.com/movies-shows-coming-to-hbo-max-january-2027/",
@@ -2474,7 +2568,7 @@
       }
      ],
      "data": 1798138800,
-     "arg": 3,
+     "arg": 2,
      "testo": true,
      "img": [
       {
@@ -2509,48 +2603,6 @@
       {
        "url": "https://www.tvline.com/img/gallery/netflix-officially-cancels-xo-kitty-after-3-seasons-which-other-series-isnt-returning/intro-1798136156.jpg",
        "fonte": "TVLine"
-      }
-     ]
-    },
-    {
-     "id": "dd21d046e965f9da",
-     "titolo": "Disney’s Next Big Fantasy Series Could Be the Epic ‘The Lord of the Rings’ Fans Need",
-     "link": "https://collider.com/disney-eragon-next-lord-of-the-rings-series/",
-     "sommario": "Disney's new Eragon adaptation will feel more like Lord of the Rings than many other fantasy series today. Its earnestness and YA label are strengths.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/disney-eragon-next-lord-of-the-rings-series/",
-       "id": "dd21d046e965f9da"
-      }
-     ],
-     "data": 1798135392,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/04/the-lord-of-the-rings-the-fellowship-of-the-ring.jpg?w=1600&h=900&fit=crop",
-       "fonte": "Collider"
-      }
-     ]
-    },
-    {
-     "id": "7c0f890c728c8104",
-     "titolo": "Kerry Washington's 8-Part Psychological Thriller Is a Streaming Hit Ahead of Season 2",
-     "link": "https://www.cbr.com/imperfect-women-psychological-thriller-apple-tv-success-december-2026/",
-     "sommario": "Kerry Washington's psychological thriller book adaptation, Imperfect Women, is one of the most-watched shows on streaming.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/imperfect-women-psychological-thriller-apple-tv-success-december-2026/",
-       "id": "7c0f890c728c8104"
-      }
-     ],
-     "data": 1798135212,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/04/kerry-washington-as-eleanor-in-imperfect-women.jpg?w=1600&h=900&fit=crop",
-       "fonte": "CBR"
       }
      ]
     },
@@ -2684,6 +2736,127 @@
    ],
    "resto": [
     {
+     "id": "13114c8af5e0ba32",
+     "titolo": "Wytches Season 1 \"Basically Done\", Jock Co-Directing & More: Snyder",
+     "link": "https://bleedingcool.com/tv/wytches-season-1-basically-done-jock-co-directing-more-snyder/",
+     "sommario": "Scott Snyder updated the status of Prime Video's Wytches, noting that Season 1 is \"basically done\" and that co-creator Jock is co-directing.",
+     "fonti": [
+      {
+       "nome": "Bleeding Cool",
+       "link": "https://bleedingcool.com/tv/wytches-season-1-basically-done-jock-co-directing-more-snyder/",
+       "id": "13114c8af5e0ba32"
+      }
+     ],
+     "data": 1798141028,
+     "testo": false,
+     "img": []
+    },
+    {
+     "id": "6110ed2bc782ac97",
+     "titolo": "10 Most Watched TV Streaming Debuts Of All Time",
+     "link": "https://screenrant.com/most-watched-streaming-tv-show-first-season-premieres-ever/",
+     "sommario": "Some TV shows can brag about breaking records on streaming with their first seasons, as they were viewed by millions over a short period of time.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/most-watched-streaming-tv-show-first-season-premieres-ever/",
+       "id": "6110ed2bc782ac97"
+      }
+     ],
+     "data": 1798140619,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/robby-arriving-in-the-pitt-season-1.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "f988f08cd3702b12",
+     "titolo": "Gabriel Iglesias on His 10th Comedy Special, Staying Out of Politics and His Joke About Being in the Epstein Files",
+     "link": "https://variety.com/2026/tv/news/gabriel-iglesias-netflix-special-epstein-files-joke-1236984346/",
+     "sommario": "Gabriel Iglesias wished his fans a merry Christmas with a new Netflix special. His 10th stand-up hour, “Lone Star Fluffy,” brings the animated, affable comedian to San…",
+     "fonti": [
+      {
+       "nome": "Variety",
+       "link": "https://variety.com/2026/tv/news/gabriel-iglesias-netflix-special-epstein-files-joke-1236984346/",
+       "id": "f988f08cd3702b12"
+      }
+     ],
+     "data": 1798140600,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://variety.com/wp-content/uploads/2026/12/GISS_2026_Unit_00635R_C-e1798136020245.jpg",
+       "fonte": "Variety"
+      }
+     ]
+    },
+    {
+     "id": "57cc79fdd28ceb5c",
+     "titolo": "Award-Winning Psychological Thriller Series Unveils Final Season After 10-Year Wait",
+     "link": "https://screenrant.com/doctor-foster-season-3-trailer-bbc-release-date/",
+     "sommario": "Nearly a decade after its second season, the BBC's acclaimed drama Doctor Foster unveils its season 3 trailer and official premiere date.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/doctor-foster-season-3-trailer-bbc-release-date/",
+       "id": "57cc79fdd28ceb5c"
+      }
+     ],
+     "data": 1798139727,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/bbc-scene-1920x1080.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "53eb4da7db2a3eff",
+     "titolo": "7 HBO Shows Where Every Episode Is a 10/10",
+     "link": "https://collider.com/hbo-shows-every-episode-perfect/",
+     "sommario": "From the crime drama masterpiece The Sopranos to the WWII miniseries Band of Brothers, every episode of these HBO shows is genuinely perfect.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/hbo-shows-every-episode-perfect/",
+       "id": "53eb4da7db2a3eff"
+      }
+     ],
+     "data": 1798139352,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/11/edie-falco-and-james-gandolfini-in-the-sopranos.jpg",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
+     "id": "b4b8f8305ac7cf95",
+     "titolo": "Dave Filoni Is Officially Fixing Rosario Dawson's Ahsoka",
+     "link": "https://thedirect.com/article/dave-filoni-ahsoka-rosario-dawson",
+     "sommario": "Ahsoka star Rosario Dawson confirms that Dave Filoni has addressed major criticisms from Season 1.",
+     "fonti": [
+      {
+       "nome": "The Direct",
+       "link": "https://thedirect.com/article/dave-filoni-ahsoka-rosario-dawson",
+       "id": "b4b8f8305ac7cf95"
+      }
+     ],
+     "data": 1798138916,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://images.thedirect.com/media/article_full/ahsoka-season-2-tano.jpg",
+       "fonte": "The Direct"
+      }
+     ]
+    },
+    {
      "id": "f92d8035d1c8b73c",
      "titolo": "Move Over ‘MobLand,’ an 8-Part British Crime Series Is Officially Being Resurrected on Digital",
      "link": "https://collider.com/mcmafia-james-norton-mobland-replacement-streaming-success/",
@@ -2726,22 +2899,22 @@
      ]
     },
     {
-     "id": "0bd021a5a494a231",
-     "titolo": "The Best New Sci-Fi Show on Apple TV Got Cancelled After a Major Cliffhanger",
-     "link": "https://comicbook.com/tv-shows/news/the-best-new-sci-fi-show-on-apple-tv-got-cancelled-after-a-major-cliffhanger/",
-     "sommario": "Apple TV’s best new sci-fi show of 2026 was quietly cancelled this summer, meaning that the cliffhanger found at the end of Star City will go unanswered. One of the most…",
+     "id": "579f483a346906f9",
+     "titolo": "Apple TV’s Sci-Fi Masterpiece Cancelled Despite Season 2 Cliffhanger",
+     "link": "https://comicbook.com/tv-shows/news/apple-tvs-sci-fi-masterpiece-cancelled-despite-season-2-cliffhanger/",
+     "sommario": "Apple TV Apple TV is ending the year by taking the hatchet to some of its content, including a cult-hit sci-fi series that just left fans dangling on a major…",
      "fonti": [
       {
        "nome": "ComicBook",
-       "link": "https://comicbook.com/tv-shows/news/the-best-new-sci-fi-show-on-apple-tv-got-cancelled-after-a-major-cliffhanger/",
-       "id": "0bd021a5a494a231"
+       "link": "https://comicbook.com/tv-shows/news/apple-tvs-sci-fi-masterpiece-cancelled-despite-season-2-cliffhanger/",
+       "id": "579f483a346906f9"
       }
      ],
      "data": 1798138582,
      "testo": false,
      "img": [
       {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/05/star-city-apple-tv-1.jpg?w=1056",
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Apple-TV-Dark-Matter-Canceled-Renewed-Season-2-Cliffhanger.jpg?w=1056",
        "fonte": "ComicBook"
       }
      ]
@@ -2831,27 +3004,6 @@
      ]
     },
     {
-     "id": "09d16f4dfdb4a676",
-     "titolo": "Multiple Young Sheldon Cast Returns Confirmed In Exciting TBBT Spinoff Update",
-     "link": "https://screenrant.com/georgie-and-mandys-first-marriage-season-3-young-sheldon-reunion/",
-     "sommario": "A hit spinoff of The Big Bang Theory will feature the return of several familiar faces that have helped to reshape the long-running franchise.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/georgie-and-mandys-first-marriage-season-3-young-sheldon-reunion/",
-       "id": "09d16f4dfdb4a676"
-      }
-     ],
-     "data": 1798137790,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/01/the-young-sheldon-cast.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
      "id": "32958de53e05a20e",
      "titolo": "Will Trent and Betty Hit The Road in Season 5 Key Art; S05E01 Preview",
      "link": "https://bleedingcool.com/tv/will-trent-and-betty-hit-the-road-in-season-5-key-art-s05e01-preview/",
@@ -2866,27 +3018,6 @@
      "data": 1798137427,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "ba8a0cc17874513d",
-     "titolo": "Hulu's 8-Part Detective Thriller Is So Good, It Was Renewed For Season 2 Before The Finale",
-     "link": "https://screenrant.com/furious-hulu-tv-series-renewed-season-2-fast/",
-     "sommario": "Hulu has long been known for great detective thrillers, but the streamer's best show of 2026 was renewed before its season finale even aired.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/furious-hulu-tv-series-renewed-season-2-fast/",
-       "id": "ba8a0cc17874513d"
-      }
-     ],
-     "data": 1798137018,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/tcdfuri_hy069.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
     },
     {
      "id": "277f4627338e3002",
@@ -2945,6 +3076,27 @@
      "data": 1798135396,
      "testo": false,
      "img": []
+    },
+    {
+     "id": "dd21d046e965f9da",
+     "titolo": "Disney’s Next Big Fantasy Series Could Be the Epic ‘The Lord of the Rings’ Fans Need",
+     "link": "https://collider.com/disney-eragon-next-lord-of-the-rings-series/",
+     "sommario": "Disney's new Eragon adaptation will feel more like Lord of the Rings than many other fantasy series today. Its earnestness and YA label are strengths.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/disney-eragon-next-lord-of-the-rings-series/",
+       "id": "dd21d046e965f9da"
+      }
+     ],
+     "data": 1798135392,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/04/the-lord-of-the-rings-the-fellowship-of-the-ring.jpg",
+       "fonte": "Collider"
+      }
+     ]
     },
     {
      "id": "a81e4787a74c9f68",
@@ -3051,48 +3203,6 @@
      ]
     },
     {
-     "id": "41c2581e1a8de384",
-     "titolo": "Taylor Sheridan Blames ‘Sons of Anarchy’ for Creating ‘Yellowstone’",
-     "link": "https://collider.com/taylor-sheridan-sons-of-anarchy-quitting-yellowstone-creation/",
-     "sommario": "Taylor Sheridan has revealed how a disagreement over his salary on Sons of Anarchy ultimately set him on the path to creating Yellowstone.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/taylor-sheridan-sons-of-anarchy-quitting-yellowstone-creation/",
-       "id": "41c2581e1a8de384"
-      }
-     ],
-     "data": 1798131612,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/taylor-sheridan-sons-of-anarchy.jpg",
-       "fonte": "Collider"
-      }
-     ]
-    },
-    {
-     "id": "f8cc6e538d0ee8db",
-     "titolo": "I'm Not Ready To Say Goodbye to 'The Other Bennet Sister' After Christmas | Review",
-     "link": "https://collider.com/the-other-bennet-sister-christmas-special-review/",
-     "sommario": "The Other Bennet Sister brings Mary and Tom back for a charming Christmas special, but there's just one glaring problem with these three episodes.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/the-other-bennet-sister-christmas-special-review/",
-       "id": "f8cc6e538d0ee8db"
-      }
-     ],
-     "data": 1798131612,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/other-bennet-sister-ella-bruccoleri-donal-finn.jpg",
-       "fonte": "Collider"
-      }
-     ]
-    },
-    {
      "id": "a7733b4ada86615e",
      "titolo": "TV’s Yule Log Turns 60 This Christmas",
      "link": "https://www.hollywoodreporter.com/tv/tv-news/tv-yule-log-60-christmas-1236783665/",
@@ -3161,23 +3271,6 @@
        "fonte": "ComicBook"
       }
      ]
-    },
-    {
-     "id": "01768731e358da35",
-     "titolo": "Heated Rivalry Showrunner on Season 2 Sex, Shane & Ilya's Relationship",
-     "link": "https://bleedingcool.com/tv/heated-rivalry-showrunner-on-season-2-sex-shane-ilyas-relationship/",
-     "sommario": "Heated Rivalry Showrunner Jacob Tierney on Shane and Ilya's relationship evolving during Season 2 and how there's \"still a lot of sex.\"",
-     "fonti": [
-      {
-       "nome": "Bleeding Cool",
-       "link": "https://bleedingcool.com/tv/heated-rivalry-showrunner-on-season-2-sex-shane-ilyas-relationship/",
-       "id": "01768731e358da35"
-      }
-     ],
-     "data": 1798126629,
-     "arg": 2,
-     "testo": false,
-     "img": []
     },
     {
      "id": "f201979096fff6a0",
@@ -3338,27 +3431,6 @@
      ]
     },
     {
-     "id": "96dcd023a8665849",
-     "titolo": "Where to Watch the Charlie Brown Christmas Special on Streaming",
-     "link": "https://www.polygon.com/charlie-brown-christmas-special-streaming-where-to-watch/",
-     "sommario": "A Charlie Brown Christmas and the new 12 Days of Snoopy specials are officially streaming on Apple TV.",
-     "fonti": [
-      {
-       "nome": "Polygon",
-       "link": "https://www.polygon.com/charlie-brown-christmas-special-streaming-where-to-watch/",
-       "id": "96dcd023a8665849"
-      }
-     ],
-     "data": 1798115418,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-23-at-12-39-34-pm.jpeg",
-       "fonte": "Polygon"
-      }
-     ]
-    },
-    {
      "id": "43a10498d4fd8b03",
      "titolo": "Clint Eastwood Guest-Starred As Himself On A Classic '60s Sitcom",
      "link": "https://www.tvline.com/2356188/clint-eastwood-guest-star-himself-60s-sitcom-mister-ed/",
@@ -3398,27 +3470,6 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/supernatural-christmas.jpg?w=1056",
        "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "4e3bee3c057a862f",
-     "titolo": "The 4 best new shows and movies streaming this weekend on Netflix and HBO Max (December 25-27)",
-     "link": "https://www.gamesradar.com/entertainment/streaming-services/best-new-shows-movies-streaming-netflix-hbo-max-december-18-21/",
-     "sommario": "Your Christmas streaming watchlist is here",
-     "fonti": [
-      {
-       "nome": "GamesRadar",
-       "link": "https://www.gamesradar.com/entertainment/streaming-services/best-new-shows-movies-streaming-netflix-hbo-max-december-18-21/",
-       "id": "4e3bee3c057a862f"
-      }
-     ],
-     "data": 1798113870,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/H2G9rW33VpryzWCXfV3U6P-1920-80.jpg",
-       "fonte": "GamesRadar"
       }
      ]
     },
@@ -3537,7 +3588,7 @@
       }
      ],
      "data": 1798099200,
-     "arg": 3,
+     "arg": 2,
      "testo": false,
      "img": [
       {
@@ -3580,7 +3631,6 @@
       }
      ],
      "data": 1798087992,
-     "arg": 2,
      "testo": false,
      "img": []
     },
@@ -3831,7 +3881,6 @@
       }
      ],
      "data": 1798054200,
-     "arg": 2,
      "testo": false,
      "img": []
     },
@@ -3973,10 +4022,6 @@
      "quante": 4
     },
     {
-     "nome": "Heated Rivalry",
-     "quante": 3
-    },
-    {
      "nome": "Emily Paris",
      "quante": 3
     }
@@ -3987,6 +4032,48 @@
    "slug": "fumetti",
    "nome": "Fumetti",
    "top": [
+    {
+     "id": "f114bd7cec1007df",
+     "titolo": "Marvel March 2027 Solicitations",
+     "link": "https://www.comicsbeat.com/marvel-march-2027-solicitations/",
+     "sommario": "Full solicitations information and cover images for Marvel titles scheduled to arrive in stores in March 2027 and beyond.",
+     "fonti": [
+      {
+       "nome": "Comics Beat",
+       "link": "https://www.comicsbeat.com/marvel-march-2027-solicitations/",
+       "id": "f114bd7cec1007df"
+      }
+     ],
+     "data": 1798140648,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/MarvelMarchSolicits2027-1000x542.png",
+       "fonte": "Comics Beat"
+      }
+     ]
+    },
+    {
+     "id": "84fd0898bb81334c",
+     "titolo": "CoverWatch: Inhyuk Lee Covers Marvel In 20 StreetVerse Winter Variants",
+     "link": "https://bleedingcool.com/comics/coverwatch-inhyuk-lee-covers-marvel-in-20-streetverse-winter-variants/",
+     "sommario": "CoverWatch: Inhyuk Lee covers Marvel in twenty Street-Verse Winter Variants in February 2027",
+     "fonti": [
+      {
+       "nome": "Bleeding Cool",
+       "link": "https://bleedingcool.com/comics/coverwatch-inhyuk-lee-covers-marvel-in-20-streetverse-winter-variants/",
+       "id": "84fd0898bb81334c"
+      }
+     ],
+     "data": 1798140431,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://bleedingcool.com/wp-content/uploads/2026/12/template-scott-1-2000x1125.jpg",
+       "fonte": "Bleeding Cool"
+      }
+     ]
+    },
     {
      "id": "cb7f1ec3fb49fe0f",
      "titolo": "DC Confirms Permanent New Status Quo For Wonder Woman As A Mother",
@@ -4030,27 +4117,6 @@
      ]
     },
     {
-     "id": "5bff22880f2d6c2e",
-     "titolo": "Punisher’s New Marvel Comics Crossover With A $939 Million Mega Franchise Is Brilliant",
-     "link": "https://screenrant.com/punisher-predator-marvel-crossover/",
-     "sommario": "The Punisher is one of Marvel Comics’ best fighters, but what happens when he goes up against someone he can’t plan for? It may not end well.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/punisher-predator-marvel-crossover/",
-       "id": "5bff22880f2d6c2e"
-      }
-     ],
-     "data": 1798137018,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/frank-castle-has-blood-on-his-clothes-in-the-punisher-world-to-come-comic-cover.jpg?w=1600&h=900&fit=crop",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
      "id": "d09cfb5de981effd",
      "titolo": "‘Star Wars’ March 2027 Comics Preview: Doctor Doom Takes on Vader, Ezra Attempts the Impossible, and More",
      "link": "https://www.starwarsnewsnet.com/2026/12/star-wars-march-2027-comics-preview-doctor-doom-takes-on-vader-ezra-attempts-the-impossible-and-more.html",
@@ -4068,31 +4134,6 @@
       {
        "url": "https://www.starwarsnewsnet.com/wp-content/uploads/2026/12/March-2027.jpg",
        "fonte": "Star Wars News Net"
-      }
-     ]
-    },
-    {
-     "id": "213efc45859b5664",
-     "titolo": "The Beat Digest 12/24/26: Godzilla to head down under",
-     "link": "https://www.comicsbeat.com/digest-122426/",
-     "sommario": "On today's Digest, IDW announces Godzilla vs. America follow-up Godzilla vs. the World, Nemesis the Warlock returns, Rich Douek and Matthew Erman reveal unpublished…",
-     "fonti": [
-      {
-       "nome": "Comics Beat",
-       "link": "https://www.comicsbeat.com/digest-122426/",
-       "id": "213efc45859b5664"
-      }
-     ],
-     "data": 1798120818,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/Godzilla-vs-the-World-Australia-featured.jpg",
-       "fonte": "Comics Beat"
-      },
-      {
-       "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/Godzilla-vs-the-World-Australia-featured-1000x583.jpg",
-       "fonte": "Comics Beat"
       }
      ]
     }
@@ -4145,6 +4186,31 @@
      ]
     },
     {
+     "id": "213efc45859b5664",
+     "titolo": "The Beat Digest 12/24/26: Godzilla to head down under",
+     "link": "https://www.comicsbeat.com/digest-122426/",
+     "sommario": "On today's Digest, IDW announces Godzilla vs. America follow-up Godzilla vs. the World, Nemesis the Warlock returns, Rich Douek and Matthew Erman reveal unpublished…",
+     "fonti": [
+      {
+       "nome": "Comics Beat",
+       "link": "https://www.comicsbeat.com/digest-122426/",
+       "id": "213efc45859b5664"
+      }
+     ],
+     "data": 1798120818,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/Godzilla-vs-the-World-Australia-featured.jpg",
+       "fonte": "Comics Beat"
+      },
+      {
+       "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/Godzilla-vs-the-World-Australia-featured-1000x583.jpg",
+       "fonte": "Comics Beat"
+      }
+     ]
+    },
+    {
      "id": "80b94ebe0a13d257",
      "titolo": "TMNT: The First Ronin’s Soo Lee Teases Art In New Turtles Series [EXCLUSIVE]",
      "link": "https://comicbook.com/comics/news/tmnt-the-first-ronins-soo-lee-teases-art-in-new-turtles-series-exclusive/",
@@ -4182,27 +4248,6 @@
      "img": [
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/X-Men-Red-Vol-2-3.jpg?resize=2000,1125",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "bbf9521cd6d3f1ef",
-     "titolo": "5 Alternate Versions of DC Villains Who Are Superheroes",
-     "link": "https://comicbook.com/comics/list/5-alternate-versions-of-dc-villains-who-are-superheroes/",
-     "sommario": "Image Courtesy of DC Comics Throughout the DC Multiverse, one of the most common tropes is presenting universes where iconic heroes go down darker paths. Notable…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/comics/list/5-alternate-versions-of-dc-villains-who-are-superheroes/",
-       "id": "bbf9521cd6d3f1ef"
-      }
-     ],
-     "data": 1798077420,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/DCeased-Unkillables-DC-Comics.png?resize=2000,1124",
        "fonte": "ComicBook"
       }
      ]
@@ -4348,6 +4393,27 @@
      ]
     },
     {
+     "id": "bbf9521cd6d3f1ef",
+     "titolo": "5 Alternate Versions of DC Villains Who Are Superheroes",
+     "link": "https://comicbook.com/comics/list/5-alternate-versions-of-dc-villains-who-are-superheroes/",
+     "sommario": "Image Courtesy of DC Comics Throughout the DC Multiverse, one of the most common tropes is presenting universes where iconic heroes go down darker paths. Notable…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/comics/list/5-alternate-versions-of-dc-villains-who-are-superheroes/",
+       "id": "bbf9521cd6d3f1ef"
+      }
+     ],
+     "data": 1798077420,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/DCeased-Unkillables-DC-Comics.png?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
      "id": "fb960d1cbf6fff7a",
      "titolo": "5 Marvel Comics to Read After the Avengers and X-Men’s Battle in Doomsday",
      "link": "https://comicbook.com/comics/list/5-marvel-comics-to-read-after-the-avengers-and-x-mens-battle-in-doomsday/",
@@ -4412,7 +4478,7 @@
     }
    ],
    "argomenti": [],
-   "totale": 19
+   "totale": 20
   },
   {
    "slug": "videogiochi",
@@ -4644,6 +4710,31 @@
    ],
    "altre": [
     {
+     "id": "ec8a72b680fef88d",
+     "titolo": "Fortnite players get another $48 million in refunds from the US government",
+     "link": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
+     "sommario": "The payout is the latest round of refunds to emerge from Epic's settlement with the FTC over COPPA violations and \"dark patterns.\"",
+     "fonti": [
+      {
+       "nome": "PC Gamer",
+       "link": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
+       "id": "ec8a72b680fef88d"
+      }
+     ],
+     "data": 1798140784,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/wovx5y8i2dkyKRYRYwnggZ-1920-80.jpg",
+       "fonte": "PC Gamer"
+      },
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg",
+       "fonte": "PC Gamer"
+      }
+     ]
+    },
+    {
      "id": "642f314d1c967688",
      "titolo": "PlayStation & Xbox RPG Will Officially Shut Down January 31",
      "link": "https://www.cbr.com/playstation-xbox-rpg-officially-shut-down-january-31/",
@@ -4661,27 +4752,6 @@
       {
        "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/08/playstation-5-pro.jpeg?w=1600&h=900&fit=crop",
        "fonte": "CBR"
-      }
-     ]
-    },
-    {
-     "id": "d11686dd22bb1cb9",
-     "titolo": "PS1 Game From 1995 Gets Surprise PS5 and Switch 2 Release After 31 Years",
-     "link": "https://comicbook.com/gaming/news/ps1-playstation-1-exclusive-game-1995-raiden/",
-     "sommario": "A PS1 exclusive game from 1995 just got a surprise release after 31 years via the Nintendo Switch 2 and PS5. The new stealth release comes from Japanese developer…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/gaming/news/ps1-playstation-1-exclusive-game-1995-raiden/",
-       "id": "d11686dd22bb1cb9"
-      }
-     ],
-     "data": 1798138172,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2025/05/p-s-1_6b4c92.png?resize=2000,1125",
-       "fonte": "ComicBook"
       }
      ]
     },
@@ -4919,6 +4989,69 @@
    ],
    "resto": [
     {
+     "id": "6f3314c0790abf78",
+     "titolo": "What time are the Infinite Hours in Fortnite Infinite Season 1?",
+     "link": "https://www.polygon.com/fortnite-infinite-season-1-hours-start-time/",
+     "sommario": "Infinite Hours grant you higher odds at finding certain sprites in Fortnite Infinite Season 1. Here's what time they start in your time zone.",
+     "fonti": [
+      {
+       "nome": "Polygon",
+       "link": "https://www.polygon.com/fortnite-infinite-season-1-hours-start-time/",
+       "id": "6f3314c0790abf78"
+      }
+     ],
+     "data": 1798140313,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/infinite-hours_fn.jpg",
+       "fonte": "Polygon"
+      }
+     ]
+    },
+    {
+     "id": "6139ac1682067737",
+     "titolo": "Everything We Loved In 2026 (That Wasn’t A Video Game)",
+     "link": "https://kotaku.com/everything-we-loved-in-2026-that-wasnt-video-games-2001013011",
+     "sommario": "Film, music, TV, literature, and kitchen gadgets! We didn't just spend all year playing games, you know",
+     "fonti": [
+      {
+       "nome": "Kotaku",
+       "link": "https://kotaku.com/everything-we-loved-in-2026-that-wasnt-video-games-2001013011",
+       "id": "6139ac1682067737"
+      }
+     ],
+     "data": 1798138808,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://kotaku.com/app/uploads/2026/12/Best-non-game-stuff-FINAL-2026-1280x720.jpg",
+       "fonte": "Kotaku"
+      }
+     ]
+    },
+    {
+     "id": "1208b58faaa32e2f",
+     "titolo": "Of all the GTA 6 details, throwing dog poop at NPCs is one Rockstar boss Rob Nelson's favorites",
+     "link": "https://www.gamesradar.com/games/grand-theft-auto/despite-all-of-gta-6s-details-throwing-dog-poop-at-npcs-is-one-rockstar-boss-rob-nelsons-favorites/",
+     "sommario": "\"You can do this thing with dog s***\"",
+     "fonti": [
+      {
+       "nome": "GamesRadar",
+       "link": "https://www.gamesradar.com/games/grand-theft-auto/despite-all-of-gta-6s-details-throwing-dog-poop-at-npcs-is-one-rockstar-boss-rob-nelsons-favorites/",
+       "id": "1208b58faaa32e2f"
+      }
+     ],
+     "data": 1798138800,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/2DieKQqcS5yobuLfWXm93e-1920-80.jpg",
+       "fonte": "GamesRadar"
+      }
+     ]
+    },
+    {
      "id": "d9bf22c92ed78bcb",
      "titolo": "10 Commander Decks to Expect in Magic: The Gathering Star Wars",
      "link": "https://comicbook.com/gaming/list/mtg-magic-the-gathering-star-wars-commander-decks-wishlist/",
@@ -4935,6 +5068,27 @@
      "img": [
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/05/Darth-Vader-with-red-lightsaber-in-Maul-Shadow-Lord-finale.jpg?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "d11686dd22bb1cb9",
+     "titolo": "PS1 Game From 1995 Gets Surprise PS5 and Switch 2 Release After 31 Years",
+     "link": "https://comicbook.com/gaming/news/ps1-playstation-1-exclusive-game-1995-raiden/",
+     "sommario": "A PS1 exclusive game from 1995 just got a surprise release after 31 years via the Nintendo Switch 2 and PS5. The new stealth release comes from Japanese developer…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/gaming/news/ps1-playstation-1-exclusive-game-1995-raiden/",
+       "id": "d11686dd22bb1cb9"
+      }
+     ],
+     "data": 1798138172,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2025/05/p-s-1_6b4c92.png?w=1056",
        "fonte": "ComicBook"
       }
      ]
@@ -5335,22 +5489,6 @@
      ]
     },
     {
-     "id": "c1a4a2ee26aad149",
-     "titolo": "Golden Age-Influenced RPG Infinite Alliance Delayed Until 2027",
-     "link": "https://bleedingcool.com/games/golden-age-influenced-rpg-infinite-alliance-delayed-until-2027/",
-     "sommario": "Infinite Alliance will be delayed a bit longer as the devs revealed the golden age-influenced RPG title has been pushed back to 2027",
-     "fonti": [
-      {
-       "nome": "Bleeding Cool",
-       "link": "https://bleedingcool.com/games/golden-age-influenced-rpg-infinite-alliance-delayed-until-2027/",
-       "id": "c1a4a2ee26aad149"
-      }
-     ],
-     "data": 1798127230,
-     "testo": false,
-     "img": []
-    },
-    {
      "id": "71e0f21112e9c1aa",
      "titolo": "Do This One Important Thing Before Gifting A Video Game Console On Christmas",
      "link": "https://kotaku.com/do-this-one-important-thing-before-gifting-a-video-game-console-on-christmas-2001013036",
@@ -5412,22 +5550,6 @@
        "fonte": "ComicBook"
       }
      ]
-    },
-    {
-     "id": "54727d341b2f5668",
-     "titolo": "Gunny Ascend Confirms February 11 For The Official Launch Date",
-     "link": "https://bleedingcool.com/games/gunny-ascend-confirms-february-11-for-the-official-launch-date/",
-     "sommario": "Gunny Ascend has added two new characters to the roster of video game characters while confirming the February 11 launch date",
-     "fonti": [
-      {
-       "nome": "Bleeding Cool",
-       "link": "https://bleedingcool.com/games/gunny-ascend-confirms-february-11-for-the-official-launch-date/",
-       "id": "54727d341b2f5668"
-      }
-     ],
-     "data": 1798125128,
-     "testo": false,
-     "img": []
     },
     {
      "id": "10fc1c8cdc2d3edc",
@@ -7450,27 +7572,6 @@
      ]
     },
     {
-     "id": "80a3d81dd592b68e",
-     "titolo": "Japan’s IGDA Begins An Investigation Into The Debanking Of Indie Developers",
-     "link": "https://kotaku.com/japan-igda-investigation-indie-developers-face-debanking-financial-institutions-2001012424",
-     "sommario": "Developers and even entire storefronts selling adult games face sanctions from Visa and MasterCard",
-     "fonti": [
-      {
-       "nome": "Kotaku",
-       "link": "https://kotaku.com/japan-igda-investigation-indie-developers-face-debanking-financial-institutions-2001012424",
-       "id": "80a3d81dd592b68e"
-      }
-     ],
-     "data": 1798023641,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://kotaku.com/app/uploads/2026/12/visamastercard-1280x720.jpg",
-       "fonte": "Kotaku"
-      }
-     ]
-    },
-    {
      "id": "8a46288a17a420c3",
      "titolo": "HARUKA: Beyond the Stars delayed to 2027, crowdfunding campaign announced",
      "link": "https://www.gematsu.com/2026/12/haruka-beyond-the-stars-delayed-to-2027-crowdfunding-campaign-announced",
@@ -7671,7 +7772,7 @@
      "quante": 3
     }
    ],
-   "totale": 148
+   "totale": 149
   },
   {
    "slug": "anime-manga",
@@ -8091,6 +8192,27 @@
     }
    ],
    "resto": [
+    {
+     "id": "05f97271f320ae2b",
+     "titolo": "10 Long-Running Anime Series With Virtually No Filler",
+     "link": "https://www.cbr.com/long-running-anime-no-filler/",
+     "sommario": "Anime series like Gintama and Hunter x Hunter might be long, but they still keep filler to a minimum.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/long-running-anime-no-filler/",
+       "id": "05f97271f320ae2b"
+      }
+     ],
+     "data": 1798139711,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/06/jojo-s-bizarre-adventure-steel-ball-run-teaser-release-window-and-latest-news.jpg",
+       "fonte": "CBR"
+      }
+     ]
+    },
     {
      "id": "0b9bb51fbf412745",
      "titolo": "The Crunchyroll Year End Sale Gives You Ad-Free Access to Hundreds of Animes Starting at $4/Month",
@@ -8681,7 +8803,7 @@
      "quante": 3
     }
    ],
-   "totale": 47
+   "totale": 48
   },
   {
    "slug": "tecnologia",
@@ -11290,7 +11412,7 @@
   },
   {
    "nome": "The Direct",
-   "voci": 15,
+   "voci": 17,
    "errore": null
   },
   {
@@ -11360,7 +11482,7 @@
   },
   {
    "nome": "Comics Beat",
-   "voci": 8,
+   "voci": 9,
    "errore": null
   },
   {
@@ -11370,7 +11492,7 @@
   },
   {
    "nome": "GamesRadar",
-   "voci": 48,
+   "voci": 49,
    "errore": null
   },
   {
@@ -11400,7 +11522,7 @@
   },
   {
    "nome": "PC Gamer",
-   "voci": 21,
+   "voci": 22,
    "errore": null
   },
   {
@@ -11450,7 +11572,7 @@
   },
   {
    "nome": "9to5Mac",
-   "voci": 21,
+   "voci": 22,
    "errore": null
   },
   {
