@@ -1,10 +1,31 @@
 {
- "aggiornato": 1798289519,
+ "aggiornato": 1798290075,
  "sezioni": [
   {
    "slug": "film",
    "nome": "Film",
    "top": [
+    {
+     "id": "ab2d6bcf8386b85b",
+     "titolo": "Dune Takes Over HBO Max as Anya Taylor-Joy’s Sequel Dominates Theaters",
+     "link": "https://collider.com/dune-franchise-streaming-success-hbo-max-december-2026/",
+     "sommario": "Dune: Part Three is in theaters as Parts 1 and 2 top HBO Max’s global charts.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/dune-franchise-streaming-success-hbo-max-december-2026/",
+       "id": "ab2d6bcf8386b85b"
+      }
+     ],
+     "data": 1798290012,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/timothee-chalamet-in-dune-part-two-2.jpg?w=1600&h=900&fit=crop",
+       "fonte": "Collider"
+      }
+     ]
+    },
     {
      "id": "a10f97664a7c10f3",
      "titolo": "'The Batman Part 2' Confirms Its 8th Returning Character — Joining Barry Keoghan's Joker & Colin Farrell's Penguin As An Expected Antagonist",
@@ -74,42 +95,6 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Ted-Grossman-in-Jaws.jpg?w=1056",
        "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "e29cc92f7b8e70b6",
-     "titolo": "Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews",
-     "link": "https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/",
-     "sommario": "“Avengers: Doomsday” dominated at the box office on Christmas Eve, with Disney’s Marvel sequel unwrapping $24.2 million on Thursday from 4,020 North American theaters.…",
-     "fonti": [
-      {
-       "nome": "Variety",
-       "link": "https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/",
-       "id": "e29cc92f7b8e70b6"
-      },
-      {
-       "nome": "Hollywood Reporter",
-       "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-christmas-jumanji-werwulf-1236783945/",
-       "id": "14be12c9d67d3b47"
-      },
-      {
-       "nome": "Deadline",
-       "link": "https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127/",
-       "id": "0314890816104c4b"
-      }
-     ],
-     "data": 1798216680,
-     "arg": 0,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD020_308844-e1797975136834.jpg?w=1000&h=563&crop=1",
-       "fonte": "Variety"
-      },
-      {
-       "url": "https://deadline.com/wp-content/uploads/2026/12/Spider-man-and-Doomsday.jpg",
-       "fonte": "Deadline"
       }
      ]
     },
@@ -254,27 +239,6 @@
      ]
     },
     {
-     "id": "0819de7b26432b44",
-     "titolo": "Keanu Reeves Sets Official Return to John Wick Franchise for New Movie",
-     "link": "https://www.polygon.com/john-wick-animated-movie-keanu-reeves/",
-     "sommario": "Keanu Reeves will officially star in an animated John Wick prequel movie from creator Chad Stahelski. John Wick 5 is also in development.",
-     "fonti": [
-      {
-       "nome": "Polygon",
-       "link": "https://www.polygon.com/john-wick-animated-movie-keanu-reeves/",
-       "id": "0819de7b26432b44"
-      }
-     ],
-     "data": 1798241417,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/16282061/fin04_jw3_1sht_johnwick_vf.jpg?w=1600&h=900&fit=crop",
-       "fonte": "Polygon"
-      }
-     ]
-    },
-    {
      "id": "38ecce39224fa0be",
      "titolo": "Avengers: Doomsday Directors Say RDJ’s Doctor Doom Required an Iron Man Return",
      "link": "https://thedirect.com/article/avengers-doomsday-rdj-doctor-doom-iron-man-return",
@@ -365,9 +329,87 @@
        "fonte": "ComicBook"
       }
      ]
+    },
+    {
+     "id": "e29cc92f7b8e70b6",
+     "titolo": "Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews",
+     "link": "https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/",
+     "sommario": "“Avengers: Doomsday” dominated at the box office on Christmas Eve, with Disney’s Marvel sequel unwrapping $24.2 million on Thursday from 4,020 North American theaters.…",
+     "fonti": [
+      {
+       "nome": "Variety",
+       "link": "https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/",
+       "id": "e29cc92f7b8e70b6"
+      },
+      {
+       "nome": "Hollywood Reporter",
+       "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-christmas-jumanji-werwulf-1236783945/",
+       "id": "14be12c9d67d3b47"
+      },
+      {
+       "nome": "Deadline",
+       "link": "https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127/",
+       "id": "0314890816104c4b"
+      }
+     ],
+     "data": 1798216680,
+     "arg": 0,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD020_308844-e1797975136834.jpg?w=1000&h=563&crop=1",
+       "fonte": "Variety"
+      },
+      {
+       "url": "https://deadline.com/wp-content/uploads/2026/12/Spider-man-and-Doomsday.jpg",
+       "fonte": "Deadline"
+      }
+     ]
     }
    ],
    "resto": [
+    {
+     "id": "6f51e16cb384ce49",
+     "titolo": "Keanu Reeves' Forgotten Supernatural Fantasy on HBO Max Is a Masterpiece 21 Years Later",
+     "link": "https://www.cbr.com/keanu-reeves-constantine-supernatural-fantasy-reappraisal/",
+     "sommario": "Keanu Reeves' Constantine mixes supernatural horror, religious mythology and unforgettable performances from Tilda Swinton and Peter Stormare.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/keanu-reeves-constantine-supernatural-fantasy-reappraisal/",
+       "id": "6f51e16cb384ce49"
+      }
+     ],
+     "data": 1798290012,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/10/untitled-design-25.jpg",
+       "fonte": "CBR"
+      }
+     ]
+    },
+    {
+     "id": "6f8990fd64b1e5e1",
+     "titolo": "One Of 2026's Most Overlooked Sci-Fi Movies Is Developing A Cult Following",
+     "link": "https://www.slashfilm.com/2352346/chronovisor-2026-sci-fi-movie-cult-following/",
+     "sommario": "This 2026 sci-fi film is probably not on the radar of the general movie going public at large, but it's already developing a cult following.",
+     "fonti": [
+      {
+       "nome": "SlashFilm",
+       "link": "https://www.slashfilm.com/2352346/chronovisor-2026-sci-fi-movie-cult-following/",
+       "id": "6f8990fd64b1e5e1"
+      }
+     ],
+     "data": 1798289100,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.slashfilm.com/img/gallery/one-of-2026s-most-overlooked-sci-fi-movies-is-developing-a-cult-following/intro-1797866043.jpg",
+       "fonte": "SlashFilm"
+      }
+     ]
+    },
     {
      "id": "1464399682a6bc9e",
      "titolo": "2027 Movies That Could Break Box Office Records, Including Avengers: Secret Wars",
@@ -429,27 +471,6 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/04/Captain-America-and-Black-Widow-The-Winter-Soldier.jpg?w=1056",
        "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "70ad85ad5ff00c9f",
-     "titolo": "10 Thrillers From the 2010s That Still Hold Up Today",
-     "link": "https://collider.com/thrillers-2010s-still-hold-up-today/",
-     "sommario": "From Wind River to Jack Reacher, the 2010s were filled with thrillers that still hold up today.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/thrillers-2010s-still-hold-up-today/",
-       "id": "70ad85ad5ff00c9f"
-      }
-     ],
-     "data": 1798283112,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2022/12/nocturnal-animals.jpg",
-       "fonte": "Collider"
       }
      ]
     },
@@ -1103,7 +1124,7 @@
      "quante": 3
     }
    ],
-   "totale": 49
+   "totale": 50
   },
   {
    "slug": "serie-tv",
@@ -1189,6 +1210,11 @@
        "id": "c698e8ba4d4d8fbc"
       },
       {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/tv-shows/feature/hbos-harry-potter-give-dumbledore-a-surprising-new-scene-not-in-the-books-or-movies/",
+       "id": "961d8596ee1ad538"
+      },
+      {
        "nome": "Variety",
        "link": "https://variety.com/2026/tv/news/j-k-rowling-harry-potter-series-this-time-we-did-it-right-1236984474/",
        "id": "cf0d4ded631cbb52"
@@ -1199,14 +1225,24 @@
        "id": "fcaf6fdc8012bd85"
       },
       {
-       "nome": "GamesRadar",
-       "link": "https://www.gamesradar.com/entertainment/fantasy-shows/hbos-harry-potter-series-starts-with-the-death-of-spoiler-because-that-is-the-most-crucial-moment-for-both-harry-and-for-voldemort-says-writer/",
-       "id": "1905e94f151daf5a"
+       "nome": "TheWrap",
+       "link": "https://www.thewrap.com/creative-content/tv-shows/biggest-book-changes-hbo-harry-potter-episodes-1-2/",
+       "id": "c1c57f9a7850f79c"
+      },
+      {
+       "nome": "IGN",
+       "link": "https://www.ign.com/articles/harry-potter-hbo-premiere-adds-a-non-canon-scene-director-explains-why",
+       "id": "81b07ff39fce6fc7"
       },
       {
        "nome": "Hollywood Reporter",
        "link": "https://www.hollywoodreporter.com/tv/tv-reviews/harry-potter-review-hbo-series-jk-rowling-1236783996/",
        "id": "55217011182b3829"
+      },
+      {
+       "nome": "GamesRadar",
+       "link": "https://www.gamesradar.com/entertainment/fantasy-shows/48-differences-we-spotted-between-harry-potter-episodes-1-and-2-show-and-the-movie/",
+       "id": "641fe4cc2598c6aa"
       }
      ],
      "data": 1798189200,
@@ -1222,50 +1258,30 @@
        "fonte": "TVLine"
       },
       {
-       "url": "https://variety.com/wp-content/uploads/2026/12/The-World-Premiere-of-Fantastic-Beasts-The-Secrets-of-Dumbledore-1000.jpg",
-       "fonte": "Variety"
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/John-Lithgow-as-Dumbledore-in-Harry-Potter.jpg?w=1056",
+       "fonte": "ComicBook"
       },
       {
-       "url": "https://www.slashfilm.com/img/gallery/who-plays-hagrid-in-hbos-harry-potter-tv-series/intro-1798054834.jpg",
-       "fonte": "SlashFilm"
+       "url": "https://variety.com/wp-content/uploads/2026/12/The-World-Premiere-of-Fantastic-Beasts-The-Secrets-of-Dumbledore-1000.jpg",
+       "fonte": "Variety"
       }
      ]
     },
     {
-     "id": "961d8596ee1ad538",
-     "titolo": "HBO’s Harry Potter Give Dumbledore a Surprising New Scene Not in the Books or Movies",
-     "link": "https://comicbook.com/tv-shows/feature/hbos-harry-potter-give-dumbledore-a-surprising-new-scene-not-in-the-books-or-movies/",
-     "sommario": "Image Courtesy of HBO The Harry Potter movies had Dumbledore as mostly a fatherly figure, looking after Harry Potter and the other Hogwarts students in the first couple…",
+     "id": "e5e63e7c6ebea894",
+     "titolo": "HBO's Harry Potter Series Makes One Major Change To Voldemort's First Appearance",
+     "link": "https://www.slashfilm.com/2345890/harry-potter-hbo-series-voldemort-first-appearance-explained/",
+     "sommario": "HBO's new Harry Potter series introduces Voldemort in a new way, but will we end up seeing the actor behind the evil wizard by the first season's end?",
      "fonti": [
       {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/tv-shows/feature/hbos-harry-potter-give-dumbledore-a-surprising-new-scene-not-in-the-books-or-movies/",
-       "id": "961d8596ee1ad538"
-      },
-      {
        "nome": "SlashFilm",
-       "link": "https://www.slashfilm.com/2354176/harry-potter-hbo-premiere-heartbreaking-scene-not-books/",
-       "id": "cc944b814a07e731"
-      },
-      {
-       "nome": "Deadline",
-       "link": "https://deadline.com/2026/12/harry-potter-reviews-hbo-j-k-rowling-1237257396/",
-       "id": "b8de217bee3ba391"
-      },
-      {
-       "nome": "TheWrap",
-       "link": "https://www.thewrap.com/creative-content/tv-shows/biggest-book-changes-hbo-harry-potter-episodes-1-2/",
-       "id": "c1c57f9a7850f79c"
-      },
-      {
-       "nome": "IGN",
-       "link": "https://www.ign.com/articles/harry-potter-hbo-premiere-adds-a-non-canon-scene-director-explains-why",
-       "id": "81b07ff39fce6fc7"
+       "link": "https://www.slashfilm.com/2345890/harry-potter-hbo-series-voldemort-first-appearance-explained/",
+       "id": "e5e63e7c6ebea894"
       },
       {
        "nome": "GamesRadar",
-       "link": "https://www.gamesradar.com/entertainment/fantasy-shows/48-differences-we-spotted-between-harry-potter-episodes-1-and-2-show-and-the-movie/",
-       "id": "641fe4cc2598c6aa"
+       "link": "https://www.gamesradar.com/entertainment/fantasy-shows/hbos-harry-potter-series-starts-with-the-death-of-spoiler-because-that-is-the-most-crucial-moment-for-both-harry-and-for-voldemort-says-writer/",
+       "id": "1905e94f151daf5a"
       }
      ],
      "data": 1798189200,
@@ -1273,20 +1289,16 @@
      "testo": true,
      "img": [
       {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/John-Lithgow-as-Dumbledore-in-Harry-Potter.jpg?resize=2000,1125",
-       "fonte": "ComicBook"
-      },
-      {
-       "url": "https://www.slashfilm.com/img/gallery/hbos-harry-potter-premiere-includes-a-heartbreaking-scene-that-wasnt-in-the-books/intro-1798204152.jpg",
+       "url": "https://www.slashfilm.com/img/gallery/hbos-harry-potter-series-makes-one-major-change-to-voldemorts-first-appearance/l-intro-1797880580.jpg",
        "fonte": "SlashFilm"
       },
       {
-       "url": "https://deadline.com/wp-content/uploads/2026/09/dominic-mclaughlin.jpg",
-       "fonte": "Deadline"
+       "url": "https://www.slashfilm.com/img/gallery/hbos-harry-potter-series-makes-one-major-change-to-voldemorts-first-appearance/intro-1797880580.jpg",
+       "fonte": "SlashFilm"
       },
       {
-       "url": "https://www.thewrap.com/wp-content/uploads/2026/12/arabella-stanton-dominic-mclaughlin-alastair-stout.jpg?width=1024&height=577&fit=bounds",
-       "fonte": "TheWrap"
+       "url": "https://cdn.mos.cms.futurecdn.net/F8Fp5ya6S3KbbnZubqsLta-1920-80.jpg",
+       "fonte": "GamesRadar"
       }
      ]
     }
@@ -1509,6 +1521,27 @@
    ],
    "resto": [
     {
+     "id": "d9715ace879f1bac",
+     "titolo": "6 Shows Like Tulsa King, but Better",
+     "link": "https://collider.com/shows-like-tulsa-king-but-better/",
+     "sommario": "From Boardwalk Empire to Landman, these shows are perfect replacements for Tulsa King.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/shows-like-tulsa-king-but-better/",
+       "id": "d9715ace879f1bac"
+      }
+     ],
+     "data": 1798289832,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/tulsa-king-sylvester-stallone.jpg",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
      "id": "4133a45f9c5b469e",
      "titolo": "Stephen King's Stunning Sci-Fi Series Is the Perfect Binge Before It's Cut From Netflix",
      "link": "https://collider.com/11-22-63-stephen-king-sci-fi-leaving-netflix-january-2027/",
@@ -1521,7 +1554,6 @@
       }
      ],
      "data": 1798289232,
-     "arg": 1,
      "testo": false,
      "img": [
       {
@@ -1685,33 +1717,11 @@
       }
      ],
      "data": 1798283520,
-     "arg": 1,
      "testo": false,
      "img": [
       {
        "url": "https://www.tvline.com/img/gallery/josh-hutchersons-irreverent-sci-fi-series-is-a-perfect-binge-for-dungeon-crawler-carl-fans/intro-1797875860.jpg",
        "fonte": "TVLine"
-      }
-     ]
-    },
-    {
-     "id": "38452a83b1b7579b",
-     "titolo": "6 Best Apple TV Shows With Less Than 20 Episodes, Ranked",
-     "link": "https://collider.com/best-apple-tv-shows-shorter-than-20-episodes-ranked/",
-     "sommario": "These Apple TV shows deliver exceptional storytelling in fewer than 20 episodes, from the courtroom drama Presumed Innocent to the quirky Murderbot.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/best-apple-tv-shows-shorter-than-20-episodes-ranked/",
-       "id": "38452a83b1b7579b"
-      }
-     ],
-     "data": 1798282932,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/alexander-skarsgard-in-murderbot.jpg",
-       "fonte": "Collider"
       }
      ]
     },
@@ -1817,28 +1827,6 @@
       {
        "url": "https://www.tvline.com/img/gallery/w2w-saturday-december-26-2026/intro-1797959837.jpg",
        "fonte": "TVLine"
-      }
-     ]
-    },
-    {
-     "id": "ce4d3059755de557",
-     "titolo": "HBO's Near-Perfect Samurai Series Is the Closest Thing to a Shōgun Replacement",
-     "link": "https://www.cbr.com/hbo-song-of-the-samurai-perfect-shogun-replacement/",
-     "sommario": "Shōgun left a massive void for historical drama fans, but HBO Max's impressive Song of the Samurai series is the closest thing to a replacement.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/hbo-song-of-the-samurai-perfect-shogun-replacement/",
-       "id": "ce4d3059755de557"
-      }
-     ],
-     "data": 1798259411,
-     "arg": 1,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/05/hiroyuki-sanada-looks-contemplative-in-fx-s-shogun.jpg",
-       "fonte": "CBR"
       }
      ]
     },
@@ -2781,13 +2769,9 @@
     {
      "nome": "Harry Potter",
      "quante": 11
-    },
-    {
-     "nome": "Series Perfect",
-     "quante": 3
     }
    ],
-   "totale": 74
+   "totale": 73
   },
   {
    "slug": "fumetti",
@@ -2836,23 +2820,23 @@
      ]
     },
     {
-     "id": "874097087de9a36e",
-     "titolo": "A Very Peanuts Christmas Master List",
-     "link": "https://www.cbr.com/a-very-peanuts-christmas-master-list/",
-     "sommario": "Here is a master list of all of the classic Peanuts comic strip Christmas stories that we featured this year",
+     "id": "5d8bacb2356845b2",
+     "titolo": "5 ’00s DC Villains Who Should Be Counted Among the Best of All Time Including a Joker Replacement for Dick and Damian",
+     "link": "https://comicbook.com/comics/list/5-00s-dc-villains-who-should-be-counted-among-the-best-of-all-time-including-a-joker-replacement-for-dick-and-damian/",
+     "sommario": "Image Courtesy of DC Comics DC Comics walked into the ’90s in a very good place. The company had concentrated on building up an amazing line-up of writers and editors…",
      "fonti": [
       {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/a-very-peanuts-christmas-master-list/",
-       "id": "874097087de9a36e"
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/comics/list/5-00s-dc-villains-who-should-be-counted-among-the-best-of-all-time-including-a-joker-replacement-for-dick-and-damian/",
+       "id": "5d8bacb2356845b2"
       }
      ],
-     "data": 1798259534,
+     "data": 1798253340,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/peanuts-christmas.jpg?w=1600&h=900&fit=crop",
-       "fonte": "CBR"
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/The-Flamingo.jpg?resize=2000,1125",
+       "fonte": "ComicBook"
       }
      ]
     },
@@ -2901,6 +2885,27 @@
    ],
    "altre": [
     {
+     "id": "492a9c53b5f78ba6",
+     "titolo": "36 Years Later, This Peanuts Comic About Aging Feels More Relevant Than Ever",
+     "link": "https://www.cbr.com/peanuts-comic-franklin-grampa-aging/",
+     "sommario": "Charles Schulz captures the experience of life in three panels.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/peanuts-comic-franklin-grampa-aging/",
+       "id": "492a9c53b5f78ba6"
+      }
+     ],
+     "data": 1798290012,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/05/the-peanuts-are-disheartened-during-sally-s-first-baseball-game.jpg?w=1600&h=900&fit=crop",
+       "fonte": "CBR"
+      }
+     ]
+    },
+    {
      "id": "08ee63f7e73266f6",
      "titolo": "10 Far Side Comics That Took The Joke Too Far",
      "link": "https://www.cbr.com/the-far-side-comics-that-took-the-joke-too-far/",
@@ -2918,48 +2923,6 @@
       {
        "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/02/10-far-side-comics-that-took-the-joke-too-far.jpg?w=1600&h=900&fit=crop",
        "fonte": "CBR"
-      }
-     ]
-    },
-    {
-     "id": "48ce1ecef52ecb96",
-     "titolo": "Malice, Sue Storm's Alter Ego in Fantastic Four, Explained",
-     "link": "https://www.cbr.com/fantastic-four-sue-storm-malice-explained/",
-     "sommario": "Explaining Malice, the evil side of Sue Storm and a running plot of the Fantastic Four.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/fantastic-four-sue-storm-malice-explained/",
-       "id": "48ce1ecef52ecb96"
-      }
-     ],
-     "data": 1798259411,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/fantastic-four-malice.avif?w=1200&h=675&fit=crop",
-       "fonte": "CBR"
-      }
-     ]
-    },
-    {
-     "id": "5d8bacb2356845b2",
-     "titolo": "5 ’00s DC Villains Who Should Be Counted Among the Best of All Time Including a Joker Replacement for Dick and Damian",
-     "link": "https://comicbook.com/comics/list/5-00s-dc-villains-who-should-be-counted-among-the-best-of-all-time-including-a-joker-replacement-for-dick-and-damian/",
-     "sommario": "Image Courtesy of DC Comics DC Comics walked into the ’90s in a very good place. The company had concentrated on building up an amazing line-up of writers and editors…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/comics/list/5-00s-dc-villains-who-should-be-counted-among-the-best-of-all-time-including-a-joker-replacement-for-dick-and-damian/",
-       "id": "5d8bacb2356845b2"
-      }
-     ],
-     "data": 1798253340,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/The-Flamingo.jpg?resize=2000,1125",
-       "fonte": "ComicBook"
       }
      ]
     },
@@ -3113,7 +3076,7 @@
    ],
    "resto": [],
    "argomenti": [],
-   "totale": 15
+   "totale": 14
   },
   {
    "slug": "videogiochi",
@@ -3463,6 +3426,27 @@
     }
    ],
    "resto": [
+    {
+     "id": "277f74c2a3ef071f",
+     "titolo": "‘We Just Killed God…’: Inside the Development of 2026’s Most Exciting Game Reveal",
+     "link": "https://www.polygon.com/veera-visai-games-interview/",
+     "sommario": "Visai Games reveals how its latest game, the perspective-shifting Veera, was born from a love of Captain Toad and Indian history.",
+     "fonti": [
+      {
+       "nome": "Polygon",
+       "link": "https://www.polygon.com/veera-visai-games-interview/",
+       "id": "277f74c2a3ef071f"
+      }
+     ],
+     "data": 1798290018,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/veera-child-and-adult.jpg",
+       "fonte": "Polygon"
+      }
+     ]
+    },
     {
      "id": "e6afd93557409062",
      "titolo": "New Game Boy cartridge that turns retro handheld into MP3 music player hits Kickstarter — $99 'anyway' packs a 3.5-mm jack, microSD slot, album art display, and beat-matching mini-game",
@@ -3995,27 +3979,6 @@
      "img": []
     },
     {
-     "id": "be56f5f19fcf37af",
-     "titolo": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
-     "link": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
-     "sommario": "My favorite hardware this year would have to be the Ugreen NASync DXP4800 Pro.",
-     "fonti": [
-      {
-       "nome": "PC Gamer",
-       "link": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
-       "id": "be56f5f19fcf37af"
-      }
-     ],
-     "data": 1798214400,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/Y7hHJRAAPYxWq5J5hiPymA-1920-80.webp",
-       "fonte": "PC Gamer"
-      }
-     ]
-    },
-    {
      "id": "255d8b6c8ee10d06",
      "titolo": "In 2026 AI reached its no ethical consumption under capitalism moment",
      "link": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
@@ -4032,6 +3995,27 @@
      "img": [
       {
        "url": "https://cdn.mos.cms.futurecdn.net/KnMdGwd3NGtjAtBQThgyZX-1920-80.jpg",
+       "fonte": "PC Gamer"
+      }
+     ]
+    },
+    {
+     "id": "be56f5f19fcf37af",
+     "titolo": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
+     "link": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
+     "sommario": "My favorite hardware this year would have to be the Ugreen NASync DXP4800 Pro.",
+     "fonti": [
+      {
+       "nome": "PC Gamer",
+       "link": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
+       "id": "be56f5f19fcf37af"
+      }
+     ],
+     "data": 1798214400,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/Y7hHJRAAPYxWq5J5hiPymA-1920-80.webp",
        "fonte": "PC Gamer"
       }
      ]
@@ -4058,11 +4042,16 @@
      ]
     },
     {
-     "id": "0b0a41d2b2941581",
-     "titolo": "The Beat’s Best Video Games of 2026",
-     "link": "https://www.comicsbeat.com/the-beats-best-video-games-of-2026/",
-     "sommario": "Check out the titles that stood out to the gamers on Team Beat in 2026",
+     "id": "dbce81234372c42e",
+     "titolo": "The 50 best games of 2026, ranked: 50-41",
+     "link": "https://www.eurogamer.net/the-50-best-games-of-2026-ranked",
+     "sommario": "Hello! It's that time of year again, although this time we're doing things slightly differently. Here on this page we'll be counting down our 50 best games of 2026 as…",
      "fonti": [
+      {
+       "nome": "Eurogamer",
+       "link": "https://www.eurogamer.net/the-50-best-games-of-2026-ranked",
+       "id": "dbce81234372c42e"
+      },
       {
        "nome": "Comics Beat",
        "link": "https://www.comicsbeat.com/the-beats-best-video-games-of-2026/",
@@ -4072,6 +4061,10 @@
      "data": 1798211722,
      "testo": false,
      "img": [
+      {
+       "url": "https://assetsio.gnwcdn.com/EG26_EOY_Header_50-41.jpg?width=690&quality=85&format=jpg&auto=webp",
+       "fonte": "Eurogamer"
+      },
       {
        "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/best-video-games-2026-e1797901583199-1000x553.png",
        "fonte": "Comics Beat"
@@ -4363,7 +4356,7 @@
      "quante": 3
     }
    ],
-   "totale": 60
+   "totale": 61
   },
   {
    "slug": "anime-manga",
@@ -4391,6 +4384,27 @@
       {
        "url": "https://a.storyblok.com/f/178900/1280x720/fddcf56228/murcielago_header5.jpg",
        "fonte": "Crunchyroll News"
+      }
+     ]
+    },
+    {
+     "id": "0581375aeb34f525",
+     "titolo": "One Piece’s Most Crucial Character in the Final Saga Is Not Luffy",
+     "link": "https://comicbook.com/anime/feature/one-pieces-most-crucial-character-in-the-final-saga-is-not-luffy/",
+     "sommario": "Image Courtesy of Toei Animation Warning: This article contains spoilers from the One Piece manga! This year’s Jump Festa was a huge one for fans thanks to the exciting…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/anime/feature/one-pieces-most-crucial-character-in-the-final-saga-is-not-luffy/",
+       "id": "0581375aeb34f525"
+      }
+     ],
+     "data": 1798257300,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/One-Piece-Luffy-Wano.jpg?resize=2000,1125",
+       "fonte": "ComicBook"
       }
      ]
     },
@@ -4472,7 +4486,6 @@
       }
      ],
      "data": 1798191600,
-     "arg": 0,
      "testo": true,
      "img": [
       {
@@ -4484,60 +4497,9 @@
        "fonte": "Crunchyroll News"
       }
      ]
-    },
-    {
-     "id": "78a88c7a7d4167ab",
-     "titolo": "Otaku Vampire's Love Bite Anime Casts Kana Ichinose",
-     "link": "https://www.animenewsnetwork.com/news/2026-12-24/otaku-vampire-love-bite-anime-casts-kana-ichinose/.245210",
-     "sommario": "Ichinose plays protagonist Hina Arukado",
-     "fonti": [
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-24/otaku-vampire-love-bite-anime-casts-kana-ichinose/.245210",
-       "id": "78a88c7a7d4167ab"
-      },
-      {
-       "nome": "Crunchyroll News",
-       "link": "https://crunchyroll.com/news/latest/2026/12/25/otaku-vampires-love-bite-anime-kana-ichinose-hina-alucard-cast",
-       "id": "56200ba61e86f91a"
-      }
-     ],
-     "data": 1798160100,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.animenewsnetwork.com/thumbnails/crop600x315gCG/cms/news.10/243498/ovlb-igpost-1080x1350.jpeg",
-       "fonte": "Anime News Network"
-      },
-      {
-       "url": "https://a.storyblok.com/f/178900/960x540/305bd38a7b/otaku-vampire-love-bite-header.jpg",
-       "fonte": "Crunchyroll News"
-      }
-     ]
     }
    ],
    "altre": [
-    {
-     "id": "0581375aeb34f525",
-     "titolo": "One Piece’s Most Crucial Character in the Final Saga Is Not Luffy",
-     "link": "https://comicbook.com/anime/feature/one-pieces-most-crucial-character-in-the-final-saga-is-not-luffy/",
-     "sommario": "Image Courtesy of Toei Animation Warning: This article contains spoilers from the One Piece manga! This year’s Jump Festa was a huge one for fans thanks to the exciting…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/anime/feature/one-pieces-most-crucial-character-in-the-final-saga-is-not-luffy/",
-       "id": "0581375aeb34f525"
-      }
-     ],
-     "data": 1798257300,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/One-Piece-Luffy-Wano.jpg?resize=2000,1125",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
     {
      "id": "457351c137cb0449",
      "titolo": "Tokyo Ghoul Creator Returns With Stunning Look At Its Most-Hyped Battle",
@@ -4750,6 +4712,27 @@
        "fonte": "Crunchyroll News"
       }
      ]
+    },
+    {
+     "id": "78a88c7a7d4167ab",
+     "titolo": "Otaku Vampire's Love Bite Anime Casts Kana Ichinose",
+     "link": "https://www.animenewsnetwork.com/news/2026-12-24/otaku-vampire-love-bite-anime-casts-kana-ichinose/.245210",
+     "sommario": "Ichinose plays protagonist Hina Arukado",
+     "fonti": [
+      {
+       "nome": "Anime News Network",
+       "link": "https://www.animenewsnetwork.com/news/2026-12-24/otaku-vampire-love-bite-anime-casts-kana-ichinose/.245210",
+       "id": "78a88c7a7d4167ab"
+      }
+     ],
+     "data": 1798160867,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.animenewsnetwork.com/thumbnails/crop600x315gCG/cms/news.10/243498/ovlb-igpost-1080x1350.jpeg",
+       "fonte": "Anime News Network"
+      }
+     ]
     }
    ],
    "resto": [
@@ -4892,7 +4875,6 @@
       }
      ],
      "data": 1798181411,
-     "arg": 0,
      "testo": false,
      "img": []
     },
@@ -4911,37 +4893,10 @@
      "data": 1798167600,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "7a433c80cf51f0c4",
-     "titolo": "Mera × Death: The Strange Love Between Me and the Reaper Anime Releases New Trailer Featuring Theme Songs",
-     "link": "https://crunchyroll.com/news/latest/2026/12/25/mera-death-the-strange-love-between-me-and-the-reaper-anime-trailer-3-theme-songs",
-     "sommario": "The new Monster Strike anime will premiere on January 5, 2027",
-     "fonti": [
-      {
-       "nome": "Crunchyroll News",
-       "link": "https://crunchyroll.com/news/latest/2026/12/25/mera-death-the-strange-love-between-me-and-the-reaper-anime-trailer-3-theme-songs",
-       "id": "7a433c80cf51f0c4"
-      }
-     ],
-     "data": 1798160460,
-     "arg": 0,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://a.storyblok.com/f/178900/960x540/9c374d32c9/mera-death-trailer-3.png",
-       "fonte": "Crunchyroll News"
-      }
-     ]
     }
    ],
-   "argomenti": [
-    {
-     "nome": "Theme Song",
-     "quante": 3
-    }
-   ],
-   "totale": 24
+   "argomenti": [],
+   "totale": 23
   },
   {
    "slug": "tecnologia",
@@ -5062,6 +5017,27 @@
     }
    ],
    "altre": [
+    {
+     "id": "b53fef626f0302ad",
+     "titolo": "One company says Congress just gave it a green light for deep-sea mining",
+     "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+     "sommario": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor.…",
+     "fonti": [
+      {
+       "nome": "The Verge",
+       "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+       "id": "b53fef626f0302ad"
+      }
+     ],
+     "data": 1798290000,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2288683903.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
+       "fonte": "The Verge"
+      }
+     ]
+    },
     {
      "id": "588894669ce23ab8",
      "titolo": "Europe finally builds world-class EVs — but will Americans pay the price?",
@@ -5234,27 +5210,6 @@
      ]
     },
     {
-     "id": "03bc285d81f1fb87",
-     "titolo": "What’s new with the Carv digital ski coach and how it’s making me better",
-     "link": "https://9to5mac.com/2026/12/25/whats-new-with-the-carv-digital-ski-coach-and-how-its-making-me-better/",
-     "sommario": "I’ve been using Carv , the digital ski coach with this season’s new Stelvio update, for over 30 days on the mountain. Here’s how I’ve used it to improve my skiing, boost…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/25/whats-new-with-the-carv-digital-ski-coach-and-how-its-making-me-better/",
-       "id": "03bc285d81f1fb87"
-      }
-     ],
-     "data": 1798208985,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/carv-review-ski-coach.jpg?quality=82&strip=all&resize=1200,628",
-       "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
      "id": "d0a4efe35006b2ed",
      "titolo": "World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges",
      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
@@ -5362,6 +5317,27 @@
       {
        "url": "https://cdn.mos.cms.futurecdn.net/SbNvBWUfbPVkt2pAPk8Ccm-1920-80.png",
        "fonte": "Tom's Hardware"
+      }
+     ]
+    },
+    {
+     "id": "03bc285d81f1fb87",
+     "titolo": "What’s new with the Carv digital ski coach and how it’s making me better",
+     "link": "https://9to5mac.com/2026/12/25/whats-new-with-the-carv-digital-ski-coach-and-how-its-making-me-better/",
+     "sommario": "I’ve been using Carv , the digital ski coach with this season’s new Stelvio update, for over 30 days on the mountain. Here’s how I’ve used it to improve my skiing, boost…",
+     "fonti": [
+      {
+       "nome": "9to5Mac",
+       "link": "https://9to5mac.com/2026/12/25/whats-new-with-the-carv-digital-ski-coach-and-how-its-making-me-better/",
+       "id": "03bc285d81f1fb87"
+      }
+     ],
+     "data": 1798208985,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/carv-review-ski-coach.jpg?quality=82&strip=all&w=1600",
+       "fonte": "9to5Mac"
       }
      ]
     },
@@ -5619,12 +5595,38 @@
     }
    ],
    "argomenti": [],
-   "totale": 30
+   "totale": 31
   },
   {
    "slug": "giochi-da-tavolo",
    "nome": "Giochi da Tavolo",
    "top": [
+    {
+     "id": "0ad3113bb733d4ad",
+     "titolo": "Warhammer 40k & Horus Heresy: Sound the Warhorns For The First Plastic Titan",
+     "link": "https://www.belloflostsouls.net/2026/12/warhammer-40k-horus-heresy-sound-the-warhorns-for-the-first-plastic-titan.html",
+     "sommario": "The Warhound Titan is coming to plastic in 2027, and it looks fantastic! This is a big one, folks. Literally the biggest plastic miniature ever produced by Games…",
+     "fonti": [
+      {
+       "nome": "Bell of Lost Souls",
+       "link": "https://www.belloflostsouls.net/2026/12/warhammer-40k-horus-heresy-sound-the-warhorns-for-the-first-plastic-titan.html",
+       "id": "0ad3113bb733d4ad"
+      }
+     ],
+     "data": 1798290000,
+     "arg": 0,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.belloflostsouls.net/wp-content/uploads/2026/12/horus-heresy-plastic-warhound-header.jpg",
+       "fonte": "Bell of Lost Souls"
+      },
+      {
+       "url": "https://www.belloflostsouls.net/wp-content/uploads/2026/12/horus-heresy-plastic-warhound-header-300x150.jpg",
+       "fonte": "Bell of Lost Souls"
+      }
+     ]
+    },
     {
      "id": "e827a3f8ec352868",
      "titolo": "Warhammer 40K: Anatomy of an Ork",
@@ -5722,31 +5724,6 @@
       },
       {
        "url": "https://www.belloflostsouls.net/wp-content/uploads/2021/12/dungeon-master-christmas-1400x700-1-300x150.jpg",
-       "fonte": "Bell of Lost Souls"
-      }
-     ]
-    },
-    {
-     "id": "eb1f65cd174c7500",
-     "titolo": "Grimdark Armylist: Santa Baby’s (Angron’s) Army of Angry Big Red Monsters",
-     "link": "https://www.belloflostsouls.net/2026/12/grimdark-armylist-santa-babys-angrons-army-of-angry-big-red-monsters.html",
-     "sommario": "Goatboy here, and I had a Grimdark Christmas thought—how many big red monsters can I fit in a list? I also thought – Angron needs to lead them around as well! This…",
-     "fonti": [
-      {
-       "nome": "Bell of Lost Souls",
-       "link": "https://www.belloflostsouls.net/2026/12/grimdark-armylist-santa-babys-angrons-army-of-angry-big-red-monsters.html",
-       "id": "eb1f65cd174c7500"
-      }
-     ],
-     "data": 1798185615,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.belloflostsouls.net/wp-content/uploads/2022/07/40k-angron-mini-header.jpg",
-       "fonte": "Bell of Lost Souls"
-      },
-      {
-       "url": "https://www.belloflostsouls.net/wp-content/uploads/2022/07/40k-angron-mini-header-300x150.jpg",
        "fonte": "Bell of Lost Souls"
       }
      ]
@@ -5876,6 +5853,31 @@
      ]
     },
     {
+     "id": "eb1f65cd174c7500",
+     "titolo": "Grimdark Armylist: Santa Baby’s (Angron’s) Army of Angry Big Red Monsters",
+     "link": "https://www.belloflostsouls.net/2026/12/grimdark-armylist-santa-babys-angrons-army-of-angry-big-red-monsters.html",
+     "sommario": "Goatboy here, and I had a Grimdark Christmas thought—how many big red monsters can I fit in a list? I also thought – Angron needs to lead them around as well! This…",
+     "fonti": [
+      {
+       "nome": "Bell of Lost Souls",
+       "link": "https://www.belloflostsouls.net/2026/12/grimdark-armylist-santa-babys-angrons-army-of-angry-big-red-monsters.html",
+       "id": "eb1f65cd174c7500"
+      }
+     ],
+     "data": 1798185615,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.belloflostsouls.net/wp-content/uploads/2022/07/40k-angron-mini-header.jpg",
+       "fonte": "Bell of Lost Souls"
+      },
+      {
+       "url": "https://www.belloflostsouls.net/wp-content/uploads/2022/07/40k-angron-mini-header-300x150.jpg",
+       "fonte": "Bell of Lost Souls"
+      }
+     ]
+    },
+    {
      "id": "7844e79eed3c9874",
      "titolo": "Warhammer 40K: The Baneblade Superheavy Tank – Hammer of the Astra Militarum",
      "link": "https://www.belloflostsouls.net/2026/12/warhammer-40k-the-baneblade-superheavy-tank.html",
@@ -5900,38 +5902,13 @@
        "fonte": "Bell of Lost Souls"
       }
      ]
-    },
-    {
-     "id": "b0f527c624f0b445",
-     "titolo": "Tabletop Gallery : Christmas Marines are Naughty AND Nice",
-     "link": "https://www.belloflostsouls.net/2026/12/wargames-gallery-12-24-11.html",
-     "sommario": "Merry Grimdark Christmas everybody! Everybody loves a good picture of a fully painted-up tabletop adventure. From the Grimdark, to the Mortal Realms, to a Galaxy Far,…",
-     "fonti": [
-      {
-       "nome": "Bell of Lost Souls",
-       "link": "https://www.belloflostsouls.net/2026/12/wargames-gallery-12-24-11.html",
-       "id": "b0f527c624f0b445"
-      }
-     ],
-     "data": 1798160400,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.belloflostsouls.net/wp-content/uploads/2026/12/WP-featured-MASTER-wargames-gallery-2026-text.jpg",
-       "fonte": "Bell of Lost Souls"
-      },
-      {
-       "url": "https://www.belloflostsouls.net/wp-content/uploads/2026/12/WP-featured-MASTER-wargames-gallery-2026-text-300x150.jpg",
-       "fonte": "Bell of Lost Souls"
-      }
-     ]
     }
    ],
    "resto": [],
    "argomenti": [
     {
-     "nome": "Warhammer 40K",
-     "quante": 3
+     "nome": "Warhammer 40k",
+     "quante": 4
     }
    ],
    "totale": 12
@@ -6000,7 +5977,7 @@
   },
   {
    "nome": "SlashFilm",
-   "voci": 17,
+   "voci": 18,
    "errore": null
   },
   {
@@ -6050,7 +6027,7 @@
   },
   {
    "nome": "Eurogamer",
-   "voci": 2,
+   "voci": 3,
    "errore": null
   },
   {
@@ -6090,12 +6067,12 @@
   },
   {
    "nome": "Crunchyroll News",
-   "voci": 18,
+   "voci": 16,
    "errore": null
   },
   {
    "nome": "The Verge",
-   "voci": 4,
+   "voci": 5,
    "errore": null
   },
   {
