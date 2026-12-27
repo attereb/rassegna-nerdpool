@@ -1,10 +1,31 @@
 {
- "aggiornato": 1798365681,
+ "aggiornato": 1798369278,
  "sezioni": [
   {
    "slug": "film",
    "nome": "Film",
    "top": [
+    {
+     "id": "6a123320d3e61bee",
+     "titolo": "Will Ferrell Officially Returns to Netflix in Early 2027",
+     "link": "https://collider.com/talladega-nights-get-hard-the-change-up-netflix-january-2027/",
+     "sommario": "Talladega Nights, Get Hard, and The Change-Up join Netflix in the U.S. on January 1, 2027.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/talladega-nights-get-hard-the-change-up-netflix-january-2027/",
+       "id": "6a123320d3e61bee"
+      }
+     ],
+     "data": 1798366512,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/08/talladega-nights-will-ferrell-john-c.jpg?w=1200&h=675&fit=crop",
+       "fonte": "Collider"
+      }
+     ]
+    },
     {
      "id": "45eed664804568d8",
      "titolo": "James McAvoy’s 117-Minute Supervillain Origin Story Is Officially Leaving Netflix",
@@ -65,28 +86,6 @@
      "img": [
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/08/Doctor-Doom-on-his-throne-in-Avengers-Doomsday.jpg?resize=2000,1125",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "67e92a9e17c4094e",
-     "titolo": "An Avengers: Secret Wars Release Date Change Isn’t a Worry for Joe Russo (Even Though Filming Hasn’t Begun)",
-     "link": "https://comicbook.com/movies/news/an-avengers-secret-wars-release-date-change-isnt-a-worry-for-joe-russo-even-though-filming-hasnt-begun/",
-     "sommario": "Joe Russo isn't sweating Avengers: Secret Wars' December 2027 deadline, comparing its schedule favorably to Endgame. But the numbers tell a more complicated story.…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/movies/news/an-avengers-secret-wars-release-date-change-isnt-a-worry-for-joe-russo-even-though-filming-hasnt-begun/",
-       "id": "67e92a9e17c4094e"
-      }
-     ],
-     "data": 1798331266,
-     "arg": 0,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/936467324_1140237255577913_791163418908712069_n2.jpg?resize=2000,1125",
        "fonte": "ComicBook"
       }
      ]
@@ -164,27 +163,6 @@
      ]
     },
     {
-     "id": "6ee3437b8f903718",
-     "titolo": "Warner Bros.' Brand-New Dark Fantasy Reboot Makes Lord of the Rings Look Small",
-     "link": "https://www.cbr.com/the-lord-of-the-rings-fantasy-replacement-attack-on-titan/",
-     "sommario": "The fantasy genre has another evil that does not sleep.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/the-lord-of-the-rings-fantasy-replacement-attack-on-titan/",
-       "id": "6ee3437b8f903718"
-      }
-     ],
-     "data": 1798342811,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/04/arwen-liv-tyler.jpg?w=1200&h=675&fit=crop",
-       "fonte": "CBR"
-      }
-     ]
-    },
-    {
      "id": "c64e11f737673af8",
      "titolo": "Vincent D’Onofrio’s Latest Kingpin Update Paints a Grim Picture If You’re Hoping to See Fisk In A MCU Movie",
      "link": "https://comicbook.com/tv-shows/news/vincent-donofrios-latest-kingpin-update-paints-a-grim-picture-if-youre-hoping-to-see-fisk-in-a-mcu-movie/",
@@ -244,6 +222,28 @@
       {
        "url": "https://images.thedirect.com/media/article_full/james-gunn-dc-replace.jpg",
        "fonte": "The Direct"
+      }
+     ]
+    },
+    {
+     "id": "67e92a9e17c4094e",
+     "titolo": "An Avengers: Secret Wars Release Date Change Isn’t a Worry for Joe Russo (Even Though Filming Hasn’t Begun)",
+     "link": "https://comicbook.com/movies/news/an-avengers-secret-wars-release-date-change-isnt-a-worry-for-joe-russo-even-though-filming-hasnt-begun/",
+     "sommario": "Joe Russo isn't sweating Avengers: Secret Wars' December 2027 deadline, comparing its schedule favorably to Endgame. But the numbers tell a more complicated story.…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/movies/news/an-avengers-secret-wars-release-date-change-isnt-a-worry-for-joe-russo-even-though-filming-hasnt-begun/",
+       "id": "67e92a9e17c4094e"
+      }
+     ],
+     "data": 1798331266,
+     "arg": 0,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/936467324_1140237255577913_791163418908712069_n2.jpg?resize=2000,1125",
+       "fonte": "ComicBook"
       }
      ]
     },
@@ -331,6 +331,91 @@
    ],
    "resto": [
     {
+     "id": "07e621f2a5a383c2",
+     "titolo": "7 Movies Like Dune, but Better",
+     "link": "https://collider.com/movies-like-dune-but-better/",
+     "sommario": "The Fifth Element, Serenity, Star Wars: Episode IV - A New Hope, and more make up our list of movies that are even better than Dune.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/movies-like-dune-but-better/",
+       "id": "07e621f2a5a383c2"
+      }
+     ],
+     "data": 1798369272,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/dune-3-timothe-e-chalamet.jpg",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
+     "id": "1e2be25d19075d76",
+     "titolo": "Every MCU Post-Credits Scene Killed By Avengers: Doomsday",
+     "link": "https://screenrant.com/avengers-doomsday-mcu-post-credits-scenes-ruined/",
+     "sommario": "Avengers: Doomsday kicked off the reset of the MCU by killing off or subtly resolving five major post-credits teasers that were doomed to go nowhere.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/avengers-doomsday-mcu-post-credits-scenes-ruined/",
+       "id": "1e2be25d19075d76"
+      }
+     ],
+     "data": 1798369218,
+     "arg": 1,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/brett-goldstein-as-hercules-in-thor-love-and-thunder.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "b32155a0193e1c5b",
+     "titolo": "All 6 2026 Superhero Movies, Ranked",
+     "link": "https://www.cbr.com/every-2026-superhero-movie-ranked-list/",
+     "sommario": "Six new superhero movies came out this year, and some delivered more than others.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/every-2026-superhero-movie-ranked-list/",
+       "id": "b32155a0193e1c5b"
+      }
+     ],
+     "data": 1798369211,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/doom-reaching-forward.jpg",
+       "fonte": "CBR"
+      }
+     ]
+    },
+    {
+     "id": "6c088da1d1fe5042",
+     "titolo": "The 10 Best Sci-Fi Movies Not Set in Space, Ranked",
+     "link": "https://www.polygon.com/best-sci-fi-movies-not-set-in-space-ranked/",
+     "sommario": "Children of Men and Arrival are among the best science fiction movies that aren't set in space.",
+     "fonti": [
+      {
+       "nome": "Polygon",
+       "link": "https://www.polygon.com/best-sci-fi-movies-not-set-in-space-ranked/",
+       "id": "6c088da1d1fe5042"
+      }
+     ],
+     "data": 1798367897,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/01/mcdexma_ec027.jpg",
+       "fonte": "Polygon"
+      }
+     ]
+    },
+    {
      "id": "17525b3b1af0a6d0",
      "titolo": "Marvel Studios Just Completed Its Best Trilogy Since Chris Evans' Captain America Movies",
      "link": "https://thedirect.com/article/marvel-studios-chris-evans-captain-america-movies-mcu-trilogy",
@@ -411,27 +496,6 @@
       {
        "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/la-bola-negra-still-4-1116x628.jpg",
        "fonte": "Polygon"
-      }
-     ]
-    },
-    {
-     "id": "0c0fa1f80867fda0",
-     "titolo": "Denzel Washington’s 138-Minute Psychological Thriller Still Delivers a Masterclass in Tension",
-     "link": "https://collider.com/denzel-washington-flight-thriller-streaming-paramount-plus-december-2026/",
-     "sommario": "Oscar winner Denzel Washington delivers a rare vulnerable performance in the tense 2012 thriller/drama Flight.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/denzel-washington-flight-thriller-streaming-paramount-plus-december-2026/",
-       "id": "0c0fa1f80867fda0"
-      }
-     ],
-     "data": 1798344192,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2022/05/Flight-Denzel-Washington.jpg",
-       "fonte": "Collider"
       }
      ]
     },
@@ -751,27 +815,6 @@
      ]
     },
     {
-     "id": "d2a66caf9e80cb0d",
-     "titolo": "Batman's New Movie Makes a (Very) R-Rated Change from the Comics",
-     "link": "https://www.polygon.com/batman-knightquest-jim-krieg-interview-bane/",
-     "sommario": "“It shows how powerful and savage he is.”",
-     "fonti": [
-      {
-       "nome": "Polygon",
-       "link": "https://www.polygon.com/batman-knightquest-jim-krieg-interview-bane/",
-       "id": "d2a66caf9e80cb0d"
-      }
-     ],
-     "data": 1798318817,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/knightfallpt2_knightquest_still_3840x2160_07.jpg",
-       "fonte": "Polygon"
-      }
-     ]
-    },
-    {
      "id": "c056811c4cdb3945",
      "titolo": "Avengers: Doomsday Directors Respond To Rumors Of A Marvel-Mandated Runtime",
      "link": "https://www.slashfilm.com/2356814/avengers-doomsday-directors-response-marvel-mandated-runtime-rumors/",
@@ -869,27 +912,6 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/All-You-Need-Is-Kill-Manga.jpg?w=1056",
        "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "5f4e48eec0e69550",
-     "titolo": "J.K. Rowling Takes a Subtle Jab at the 'Harry Potter' Movies While Praising HBO’s New Reboot",
-     "link": "https://www.polygon.com/jk-rowling-jabs-the-harry-potter-movies-while-praising-hbos-new-reboot/",
-     "sommario": "The new Harry Potter series premiered on Christmas Day. And it has the author's stamp of approval.",
-     "fonti": [
-      {
-       "nome": "Polygon",
-       "link": "https://www.polygon.com/jk-rowling-jabs-the-harry-potter-movies-while-praising-hbos-new-reboot/",
-       "id": "5f4e48eec0e69550"
-      }
-     ],
-     "data": 1798311617,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/dominic-mclaughlin_0.jpg",
-       "fonte": "Polygon"
       }
      ]
     },
@@ -1377,37 +1399,36 @@
     },
     {
      "nome": "Avengers Doomsday",
-     "quante": 5
+     "quante": 6
     },
     {
      "nome": "Doomsday Christmas",
      "quante": 3
     }
    ],
-   "totale": 65
+   "totale": 66
   },
   {
    "slug": "serie-tv",
    "nome": "Serie TV",
    "top": [
     {
-     "id": "a8455735e41933b0",
-     "titolo": "Disney+’s 2-Part Star Wars Series Officially Returns in 2027 After a 3-Year Wait",
-     "link": "https://collider.com/ahsoka-season-2-disney-plus-premiere-date/",
-     "sommario": "After over three years, Star Wars: Ahsoka is finally back for season 2. Read on for more.",
+     "id": "23ce3763c240b2ec",
+     "titolo": "Clint Eastwood’s Hit Tom Hanks Movie Officially Debuts on Netflix in January",
+     "link": "https://collider.com/clint-eastwood-sully-streaming-netflix-january-2027/",
+     "sommario": "Sully, the 2016 biopic directed by Clint Eastwood, is streaming on Netflix this January. Read on for more.",
      "fonti": [
       {
        "nome": "Collider",
-       "link": "https://collider.com/ahsoka-season-2-disney-plus-premiere-date/",
-       "id": "a8455735e41933b0"
+       "link": "https://collider.com/clint-eastwood-sully-streaming-netflix-january-2027/",
+       "id": "23ce3763c240b2ec"
       }
      ],
-     "data": 1798340472,
-     "arg": 2,
+     "data": 1798369212,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/ahsoka.jpg?w=1600&h=900&fit=crop",
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/clint-eastwood.jpg?w=1600&h=900&fit=crop",
        "fonte": "Collider"
       }
      ]
@@ -1472,6 +1493,7 @@
       }
      ],
      "data": 1798306200,
+     "arg": 1,
      "testo": true,
      "img": [
       {
@@ -1541,6 +1563,70 @@
    ],
    "altre": [
     {
+     "id": "17649eb513d7e365",
+     "titolo": "DC's Answer To Doctor Who Is So Good, It Ran For 6 Years",
+     "link": "https://screenrant.com/legends-of-tomorrow-dc-doctor-who-sci-fi-series/",
+     "sommario": "Doctor Who may be at the top of the leaderboard in terms of time travel sci-fi, but Legends of Tomorrow made a big push to deliver something similar.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/legends-of-tomorrow-dc-doctor-who-sci-fi-series/",
+       "id": "17649eb513d7e365"
+      }
+     ],
+     "data": 1798369218,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/peter-capaldi-as-the-twelfth-doctor-and-jenna-coleman-as-clara-oswald-in-doctor-who.jpg?w=1600&h=900&fit=crop",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "9b47e67da906cdbc",
+     "titolo": "‘Blue Eye Samurai’ Finally Returns in Early 2027",
+     "link": "https://collider.com/blue-eye-samurai-season-2-streaming-return-netflix-january-19-2027/",
+     "sommario": "Blue Eye Samurai is officially set to arrive on Netflix next month following a lengthy three-year wait for Mizu's next bloody adventure.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/blue-eye-samurai-season-2-streaming-return-netflix-january-19-2027/",
+       "id": "9b47e67da906cdbc"
+      }
+     ],
+     "data": 1798368372,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/blue-eye-samurai-season-2.jpg?w=1600&h=900&fit=crop",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
+     "id": "4d866b41c46a9a66",
+     "titolo": "Daniel Radcliffe’s Hit Sitcom Returns in 2027 as HBO’s ‘Harry Potter’ Debuts",
+     "link": "https://collider.com/st-denis-medical-fall-and-rise-of-reggie-dinkins-midseason-return-nbc-january-2027/",
+     "sommario": "NBC's hit comedies St. Denis Medical and The Fall and Rise of Reggie Dinkins are both due to return together on January 4. Here's what to expect.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/st-denis-medical-fall-and-rise-of-reggie-dinkins-midseason-return-nbc-january-2027/",
+       "id": "4d866b41c46a9a66"
+      }
+     ],
+     "data": 1798367412,
+     "arg": 0,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/leslie-uggams-reggie-dinkins-thanksgiving-episode.jpeg?w=1600&h=900&fit=crop",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
      "id": "53c966b957f4f6c0",
      "titolo": "CBS’ ‘Tracker’ Officially Loses Its Ratings Crown to Taylor Sheridan’s ‘Yellowstone’ Spin-Off",
      "link": "https://collider.com/taylor-sheridan-marshals-beats-tracker-2-million-viewers-cbs-2026/",
@@ -1562,28 +1648,6 @@
      ]
     },
     {
-     "id": "fc2cd1f6d4f36010",
-     "titolo": "Netflix’s 6-Part Psychological Thriller Miniseries Based On A Bestseller Is A 10/10 Weekend Binge",
-     "link": "https://screenrant.com/a-nearly-normal-family-netflix-psychological-thriller-bestseller-weekend-binge/",
-     "sommario": "Netflix’s A Nearly Normal Family adapts Mattias Edvardsson’s bestseller into a gripping six-part psychological thriller ideal for a weekend binge.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/a-nearly-normal-family-netflix-psychological-thriller-bestseller-weekend-binge/",
-       "id": "fc2cd1f6d4f36010"
-      }
-     ],
-     "data": 1798355718,
-     "arg": 1,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/a-nearly-normal-family-alexandra-tyrefors-as-stella.jpg?w=1600&h=900&fit=crop",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
      "id": "f4254d3be42473ca",
      "titolo": "Disney's Upcoming Fantasy Cult Classic Remake Will Redeem the Original",
      "link": "https://www.cbr.com/disney-eragon-remake-redeem-the-original/",
@@ -1601,28 +1665,6 @@
       {
        "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/11/eragon_9189a242-cropped.jpg?w=1600&h=900&fit=crop",
        "fonte": "CBR"
-      }
-     ]
-    },
-    {
-     "id": "54c966ac95f7190a",
-     "titolo": "Netflix Has 3 Elite Psychological Thriller Series You Need To Watch",
-     "link": "https://collider.com/netflix-psychological-thriller-shows-to-watch/",
-     "sommario": "These Netflix psychological thrillers explore the darker side of human nature with gripping storytelling, from Mindhunter to Lord of the Flies.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/netflix-psychological-thriller-shows-to-watch/",
-       "id": "54c966ac95f7190a"
-      }
-     ],
-     "data": 1798344732,
-     "arg": 1,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/mindhunter.jpg?w=1600&h=900&fit=crop",
-       "fonte": "Collider"
       }
      ]
     },
@@ -1692,32 +1734,6 @@
      ]
     },
     {
-     "id": "d7c72523257e86a6",
-     "titolo": "The '90s Iron Man Series That Perfectly Captured Tony Stark Before The MCU",
-     "link": "https://www.tvline.com/2345771/iron-man-90s-tv-series-tony-stark-before-mcu/",
-     "sommario": "The '90s series featured a different take on Tony Stark than fans may be used to, and also influenced the MCU's iconic version of the character.",
-     "fonti": [
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2345771/iron-man-90s-tv-series-tony-stark-before-mcu/",
-       "id": "d7c72523257e86a6"
-      }
-     ],
-     "data": 1798337520,
-     "arg": 2,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.tvline.com/img/gallery/the-90s-iron-man-series-that-perfectly-captured-tony-stark-before-the-mcu/l-intro-1797274438.jpg",
-       "fonte": "TVLine"
-      },
-      {
-       "url": "https://www.tvline.com/img/gallery/the-90s-iron-man-series-that-perfectly-captured-tony-stark-before-the-mcu/intro-1797274438.jpg",
-       "fonte": "TVLine"
-      }
-     ]
-    },
-    {
      "id": "6c8248b1c10c0e28",
      "titolo": "After Wonder Man, Yahya Abdul-Mateen II’s Other 2026 Streaming Hit Just Got Canceled",
      "link": "https://comicbook.com/tv-shows/news/after-wonder-man-yahya-abdul-mateen-iis-other-2026-streaming-hit-just-got-canceled/",
@@ -1730,6 +1746,7 @@
       }
      ],
      "data": 1798325711,
+     "arg": 1,
      "testo": true,
      "img": [
       {
@@ -1762,6 +1779,48 @@
     }
    ],
    "resto": [
+    {
+     "id": "08911faa75703b6d",
+     "titolo": "7 Time-Travel Shows That Get Better With Every Rewatch",
+     "link": "https://www.cbr.com/best-time-travel-shows-to-rewatch-list/",
+     "sommario": "Not every time-travel show gets its timelines right, but these sci-fi series make their complex stories worth following.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/best-time-travel-shows-to-rewatch-list/",
+       "id": "08911faa75703b6d"
+      }
+     ],
+     "data": 1798369211,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/05/outlander-season-8-sam-heughan.jpg",
+       "fonte": "CBR"
+      }
+     ]
+    },
+    {
+     "id": "a0b2d44f05c33342",
+     "titolo": "The Clone Wars' Best Season Is Star Wars TV At Its Finest",
+     "link": "https://screenrant.com/star-wars-tv-shows-clone-wars-season-7-finest/",
+     "sommario": "There's dozens of hours of great Star Wars TV for fans to lose themselves in, but none feel like they reach the heights of The Clone Wars at its peak.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/star-wars-tv-shows-clone-wars-season-7-finest/",
+       "id": "a0b2d44f05c33342"
+      }
+     ],
+     "data": 1798367417,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/ahsoka-fighting-maul-in-the-clone-wars-season-7.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
     {
      "id": "a048274e9eba53d7",
      "titolo": "Quote Of The Day By Tom Selleck On Dancing With Princess Diana: 'I Just Remember Apologizing That I Never...'",
@@ -1842,48 +1901,6 @@
      "img": [
       {
        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/michael-fassbender-holding-a-gun-in-the-agency.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
-     "id": "379eefd1e5b482d6",
-     "titolo": "Netflix's 60-Episode Masterpiece Deserves Kudos For Telling A Story Spanning 6 Decades",
-     "link": "https://screenrant.com/the-crown-netflix-six-decades-story/",
-     "sommario": "The Crown may not be 100% historically accurate, but it is 100% entertaining, with lavish production value and powerhouse performances.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/the-crown-netflix-six-decades-story/",
-       "id": "379eefd1e5b482d6"
-      }
-     ],
-     "data": 1798353018,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/the-crown_n0nfgz.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
-     "id": "365a89afa5628d18",
-     "titolo": "All 14 Episodes Of The Rookie Creator’s Netflix Spy Thriller Are Perfect From Start To Finish",
-     "link": "https://screenrant.com/the-recruit-netflix-spy-thriller-the-rookie-creator-14-part-perfect-binge/",
-     "sommario": "All 14 episodes of The Recruit, Alexi Hawley’s Netflix spy thriller starring Noah Centineo as a rookie CIA lawyer, are gripping from start to finish.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/the-recruit-netflix-spy-thriller-the-rookie-creator-14-part-perfect-binge/",
-       "id": "365a89afa5628d18"
-      }
-     ],
-     "data": 1798352118,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/nathan-fillion-in-the-recruit.jpg",
        "fonte": "ScreenRant"
       }
      ]
@@ -2018,27 +2035,6 @@
      ]
     },
     {
-     "id": "8d2c02f16ba4bb17",
-     "titolo": "‘Broadchurch’ Meets ‘The Exorcist’ in This Forgotten 3-Part BritBox Thriller",
-     "link": "https://collider.com/midwinter-of-the-spirit-british-horror-thriller-britbox/",
-     "sommario": "Discover Midwinter of the Spirit, the forgotten three-part British horror-thriller starring Anna Maxwell Martin that blend crime and the supernatural.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/midwinter-of-the-spirit-british-horror-thriller-britbox/",
-       "id": "8d2c02f16ba4bb17"
-      }
-     ],
-     "data": 1798339032,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/images-1-1.jpeg",
-       "fonte": "Collider"
-      }
-     ]
-    },
-    {
      "id": "c74d3cf29cca6c45",
      "titolo": "Our Boston Blue 2027 Preview Includes S02E09 & S02E10 Early Looks",
      "link": "https://bleedingcool.com/tv/our-boston-blue-2027-preview-includes-s02e09-s02e10-early-looks/",
@@ -2053,27 +2049,6 @@
      "data": 1798339027,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "883a1fad72e9abf5",
-     "titolo": "7 Shows Like ‘Stranger Things,’ but Better",
-     "link": "https://collider.com/shows-like-stranger-things-but-better/",
-     "sommario": "Twin Peaks, Dark, Dead Boy Detectives, It: Welcome to Derry, and more make up our list of shows that are even better than Stranger Things.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/shows-like-stranger-things-but-better/",
-       "id": "883a1fad72e9abf5"
-      }
-     ],
-     "data": 1798338792,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/stranger-things-season-5-millie-bobby-brown.jpg",
-       "fonte": "Collider"
-      }
-     ]
     },
     {
      "id": "cd8089602667296e",
@@ -2093,6 +2068,28 @@
       {
        "url": "https://deadline.com/wp-content/uploads/2026/12/Yellowjackets_406_DS_0511_1209_RT.jpg",
        "fonte": "Deadline"
+      }
+     ]
+    },
+    {
+     "id": "d7c72523257e86a6",
+     "titolo": "The '90s Iron Man Series That Perfectly Captured Tony Stark Before The MCU",
+     "link": "https://www.tvline.com/2345771/iron-man-90s-tv-series-tony-stark-before-mcu/",
+     "sommario": "The '90s series featured a different take on Tony Stark than fans may be used to, and also influenced the MCU's iconic version of the character.",
+     "fonti": [
+      {
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2345771/iron-man-90s-tv-series-tony-stark-before-mcu/",
+       "id": "d7c72523257e86a6"
+      }
+     ],
+     "data": 1798337520,
+     "arg": 2,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.tvline.com/img/gallery/the-90s-iron-man-series-that-perfectly-captured-tony-stark-before-the-mcu/intro-1797274438.jpg",
+       "fonte": "TVLine"
       }
      ]
     },
@@ -2151,7 +2148,6 @@
       }
      ],
      "data": 1798336800,
-     "arg": 2,
      "testo": false,
      "img": [
       {
@@ -2173,6 +2169,7 @@
       }
      ],
      "data": 1798336544,
+     "arg": 2,
      "testo": false,
      "img": [
       {
@@ -2406,6 +2403,7 @@
       }
      ],
      "data": 1798326720,
+     "arg": 2,
      "testo": false,
      "img": [
       {
@@ -2537,11 +2535,16 @@
      ]
     },
     {
-     "id": "4f3d5efe2f7c1c60",
-     "titolo": "10 Best Fox Sci-Fi Shows Of All Time, Ranked",
-     "link": "https://www.tvline.com/2354790/best-fox-sci-fi-shows-ranked/",
-     "sommario": "The Fox Network has made some highly noteworthy contributions to science fiction since it got started in the 1980s. Here's the best of the lot.",
+     "id": "bd53ba5a037d8fbc",
+     "titolo": "The 10 Best Sci-Fi Shows To Watch With Your Family, Ranked",
+     "link": "https://collider.com/best-sci-fi-shows-watch-with-family-ranked/",
+     "sommario": "These sci-fi shows make family TV nights an adventure, blending imaginative worlds with heartfelt storytelling, from Sweet Tooth to Gravity Falls.",
      "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/best-sci-fi-shows-watch-with-family-ranked/",
+       "id": "bd53ba5a037d8fbc"
+      },
       {
        "nome": "TVLine",
        "link": "https://www.tvline.com/2354790/best-fox-sci-fi-shows-ranked/",
@@ -2551,6 +2554,10 @@
      "data": 1798322520,
      "testo": false,
      "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/doctor-who-christmas-special-christmas-invasion-billie-piper-david-tennant-2.jpg",
+       "fonte": "Collider"
+      },
       {
        "url": "https://www.tvline.com/img/gallery/10-best-fox-sci-fi-shows-of-all-time-ranked/intro-1797976614.jpg",
        "fonte": "TVLine"
@@ -3058,44 +3065,23 @@
        "fonte": "The Direct"
       }
      ]
-    },
-    {
-     "id": "4c9819518fa9511c",
-     "titolo": "5 Best New Movies And Shows To Stream This Weekend On Netflix, HBO Max, Prime Video, And More (Dec. 25-27)",
-     "link": "https://www.slashfilm.com/2355160/best-movies-tv-shows-streaming-netflix-hbo-max-prime-video-december-25-27-weekend/",
-     "sommario": "Emily in Paris is drawing to a close, there's a new David Fincher movie on Netflix, and much more. Here's what to stream this weekend.",
-     "fonti": [
-      {
-       "nome": "SlashFilm",
-       "link": "https://www.slashfilm.com/2355160/best-movies-tv-shows-streaming-netflix-hbo-max-prime-video-december-25-27-weekend/",
-       "id": "4c9819518fa9511c"
-      }
-     ],
-     "data": 1798239600,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.slashfilm.com/img/gallery/5-best-new-movies-and-shows-to-stream-this-weekend-on-netflix-hbo-max-prime-video-and-more-dec-25-27/intro-1798034754.jpg",
-       "fonte": "SlashFilm"
-      }
-     ]
     }
    ],
    "argomenti": [
     {
      "nome": "Harry Potter",
-     "quante": 10
+     "quante": 11
     },
     {
-     "nome": "Psychological Thriller",
+     "nome": "Hit Stream",
      "quante": 3
     },
     {
-     "nome": "Man Series",
+     "nome": "90s Series",
      "quante": 3
     }
    ],
-   "totale": 80
+   "totale": 78
   },
   {
    "slug": "fumetti",
@@ -3208,6 +3194,27 @@
     }
    ],
    "altre": [
+    {
+     "id": "36fd5af24deba35f",
+     "titolo": "10 Best Far Side Comics That Are Officially 30 Years Old Now",
+     "link": "https://www.cbr.com/best-far-side-comics-that-are-officially-30-years-old/",
+     "sommario": "Everyone loves a milestone birthday, especially The Far Side.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/best-far-side-comics-that-are-officially-30-years-old/",
+       "id": "36fd5af24deba35f"
+      }
+     ],
+     "data": 1798369211,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/01/split-image-of-comic-strips-from-the-far-side-that-are-30-years-old.jpg?w=1600&h=900&fit=crop",
+       "fonte": "CBR"
+      }
+     ]
+    },
     {
      "id": "114d097ebdf56eb0",
      "titolo": "'Calvin and Hobbes' Best Bully Quote Is Still Among the Wisest in Comic Strip History",
@@ -3404,7 +3411,7 @@
    ],
    "resto": [],
    "argomenti": [],
-   "totale": 14
+   "totale": 15
   },
   {
    "slug": "videogiochi",
@@ -3544,31 +3551,10 @@
    ],
    "altre": [
     {
-     "id": "486ee301f1a16200",
-     "titolo": "GoT Legends Game Adds Knights Of Summer Banner December 30",
-     "link": "https://screenrant.com/game-of-thrones-knight-of-summer-december-30/",
-     "sommario": "A new Knights of Summer banner is coming to the Game of Thrones: Legends mobile game, with six Legendary Champions to pull from December 30.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/game-of-thrones-knight-of-summer-december-30/",
-       "id": "486ee301f1a16200"
-      }
-     ],
-     "data": 1798354818,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2024/06/game-of-thrones-legends-logo.png?w=1600&h=900&fit=crop",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
      "id": "4c4fc7856e3b5c0f",
      "titolo": "Marvel Rivals Switch 2 Accessory Pack Supposedly Spotted In Stores",
      "link": "https://www.nintendolife.com/news/2026/12/marvel-rivals-switch-2-accessory-pack-supposedly-spotted-in-stores",
-     "sommario": "We're ready for the game now. The free-to-play multiplayer title Marvel Rivals has apparently been in the works for the Switch 2 for some time now, but there's been no…",
+     "sommario": "We're ready for the game now. The free-to-play team-based multiplayer title Marvel Rivals has apparently been in the works for the Switch 2 for some time now, but…",
      "fonti": [
       {
        "nome": "Nintendo Life",
@@ -3749,6 +3735,27 @@
      ]
     },
     {
+     "id": "42ed19beb59dff5b",
+     "titolo": "Newly Uncovered Design Documents Reveal That GoldenEye 007’s Original Pitch Was A Virtua Cop Knock Off",
+     "link": "https://kotaku.com/newly-uncovered-design-documents-reveal-that-goldeneye-007s-original-pitch-was-a-virtua-cop-knock-off-2001013703",
+     "sommario": "Without a clear sense of what a console shooter was capable of, or even the Nintendo 64's controller scheme, Bond's polygonal debut nearly resembled one of Sega's light…",
+     "fonti": [
+      {
+       "nome": "Kotaku",
+       "link": "https://kotaku.com/newly-uncovered-design-documents-reveal-that-goldeneye-007s-original-pitch-was-a-virtua-cop-knock-off-2001013703",
+       "id": "42ed19beb59dff5b"
+      }
+     ],
+     "data": 1798322052,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://kotaku.com/app/uploads/2021/10/764b83b5e0632dd657f6e8ae469b1c6f-1280x720.jpg",
+       "fonte": "Kotaku"
+      }
+     ]
+    },
+    {
      "id": "3d9372fa8be5df47",
      "titolo": "\"Players have been getting less forgiving\": The pros and cons of launching into Early Access",
      "link": "https://www.gamesradar.com/games/action/players-have-been-getting-less-forgiving-the-pros-and-cons-of-launching-into-early-access-according-to-developers-that-made-the-leap/",
@@ -3776,6 +3783,48 @@
    ],
    "resto": [
     {
+     "id": "4c7719cbbf0b1035",
+     "titolo": "10 Most Anticipated PlayStation 5 Games Of 2027",
+     "link": "https://screenrant.com/most-anticipated-playstation-5-games-2027/",
+     "sommario": "As the PlayStation 5 prepares to say goodbye in the next few years, there are some fantastic games coming around the corner in 2027.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/most-anticipated-playstation-5-games-2027/",
+       "id": "4c7719cbbf0b1035"
+      }
+     ],
+     "data": 1798369218,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/final-fantasy-7-revelation-key-art.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "506205c83f9510f5",
+     "titolo": "26 Years Ago, One Brutal Action Thriller Changed Movies and Video Games Forever",
+     "link": "https://www.polygon.com/battle-royale-action-movie-fortnite-free-on-tubi/",
+     "sommario": "Kinji Fukasaku’s Battle Royale helped shape an entire video game genre. The brutal Japanese action thriller is free to watch on Tubi.",
+     "fonti": [
+      {
+       "nome": "Polygon",
+       "link": "https://www.polygon.com/battle-royale-action-movie-fortnite-free-on-tubi/",
+       "id": "506205c83f9510f5"
+      }
+     ],
+     "data": 1798369217,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25098985/battle_royale.jpg",
+       "fonte": "Polygon"
+      }
+     ]
+    },
+    {
      "id": "344ea196b406b4d1",
      "titolo": "I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with me forever",
      "link": "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026",
@@ -3793,6 +3842,27 @@
       {
        "url": "https://assetsio.gnwcdn.com/best-of-2026-header-onimusha.jpg?width=690&quality=85&format=jpg&auto=webp",
        "fonte": "Eurogamer"
+      }
+     ]
+    },
+    {
+     "id": "1000cf09b632f52f",
+     "titolo": "Poll: Which Nintendo 2026 Box Art Is The Best?",
+     "link": "https://www.nintendolife.com/features/poll-which-nintendo-2026-box-art-is-the-best",
+     "sommario": "Year in review. We have reached the final Box Art Brawl of 2026, and we have a special edition to finish. Before we get to that, however, let's recap what happened last…",
+     "fonti": [
+      {
+       "nome": "Nintendo Life",
+       "link": "https://www.nintendolife.com/features/poll-which-nintendo-2026-box-art-is-the-best",
+       "id": "1000cf09b632f52f"
+      }
+     ],
+     "data": 1798365600,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://images.nintendolife.com/fbb150ce38c09/small.jpg",
+       "fonte": "Nintendo Life"
       }
      ]
     },
@@ -3893,27 +3963,6 @@
      ]
     },
     {
-     "id": "e9f934256fd34a52",
-     "titolo": "5 Unplayable Dreamcast Games That Were Once Considered Masterpieces",
-     "link": "https://www.cbr.com/unplayable-dreamcast-games-once-considered-masterpieces/",
-     "sommario": "These Dreamcast games were once considered Sega's potential saviors, but they're clearly not masterpieces today.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/unplayable-dreamcast-games-once-considered-masterpieces/",
-       "id": "e9f934256fd34a52"
-      }
-     ],
-     "data": 1798343111,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/06/sonic-adventure-dreamcast-art-banner.jpg",
-       "fonte": "CBR"
-      }
-     ]
-    },
-    {
      "id": "0a7d65bf3ff5e07b",
      "titolo": "5 Upcoming Multiplayer Games That Could Break Out in 2027",
      "link": "https://comicbook.com/gaming/list/5-upcoming-multiplayer-games-that-could-break-out-in-2027/",
@@ -4000,27 +4049,6 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/n-i-n-t-e-n-d-o-s-w-i-t-c-h-2_f496cb.png?w=1056",
        "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "42ed19beb59dff5b",
-     "titolo": "Newly Uncovered Design Documents Reveal That GoldenEye 007’s Original Pitch Was A Virtua Cop Knock Off",
-     "link": "https://kotaku.com/newly-uncovered-design-documents-reveal-that-goldeneye-007s-original-pitch-was-a-virtua-cop-knock-off-2001013703",
-     "sommario": "Without a clear sense of what a console shooter was capable of, or even the Nintendo 64's controller scheme, Bond's polygonal debut nearly resembled one of Sega's light…",
-     "fonti": [
-      {
-       "nome": "Kotaku",
-       "link": "https://kotaku.com/newly-uncovered-design-documents-reveal-that-goldeneye-007s-original-pitch-was-a-virtua-cop-knock-off-2001013703",
-       "id": "42ed19beb59dff5b"
-      }
-     ],
-     "data": 1798322052,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://kotaku.com/app/uploads/2021/10/764b83b5e0632dd657f6e8ae469b1c6f-1280x720.jpg",
-       "fonte": "Kotaku"
       }
      ]
     },
@@ -4876,16 +4904,11 @@
      ]
     },
     {
-     "id": "7867efd032bdf7ba",
-     "titolo": "10 Best PlayStation 5 Games Of 2026",
-     "link": "https://screenrant.com/best-playstation-games-2026/",
-     "sommario": "Explore the best PS5 games of 2026, from GTA 6 and Resident Evil Requiem to indie hits and action adventures.",
+     "id": "dbce81234372c42e",
+     "titolo": "The 50 best games of 2026, ranked: 50-41",
+     "link": "https://www.eurogamer.net/the-50-best-games-of-2026-ranked",
+     "sommario": "Hello! It's that time of year again, although this time we're doing things slightly differently. Here on this page we'll be counting down our 50 best games of 2026 as…",
      "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/best-playstation-games-2026/",
-       "id": "7867efd032bdf7ba"
-      },
       {
        "nome": "Eurogamer",
        "link": "https://www.eurogamer.net/the-50-best-games-of-2026-ranked",
@@ -4895,10 +4918,6 @@
      "data": 1798290000,
      "testo": false,
      "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/best-ps5-of-2026.jpg",
-       "fonte": "ScreenRant"
-      },
       {
        "url": "https://assetsio.gnwcdn.com/EG26_EOY_Header_50-41.jpg?width=690&quality=85&format=jpg&auto=webp",
        "fonte": "Eurogamer"
@@ -5097,11 +5116,11 @@
    ],
    "argomenti": [
     {
-     "nome": "Locations GTA",
+     "nome": "GTA Locations",
      "quante": 5
     }
    ],
-   "totale": 80
+   "totale": 81
   },
   {
    "slug": "anime-manga",
@@ -5264,27 +5283,6 @@
     }
    ],
    "altre": [
-    {
-     "id": "7476dc1b4ea9e043",
-     "titolo": "Chainsaw Man Gives the PS5 a 1TB Upgrade With New $247 Release",
-     "link": "https://www.cbr.com/chainsaw-man-ps5-1tb-ssd-release/",
-     "sommario": "ADATA Technology has just released an amazing pair of products perfect for the PlayStation fan who loves storage and Chainsaw Man equally.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/chainsaw-man-ps5-1tb-ssd-release/",
-       "id": "7476dc1b4ea9e043"
-      }
-     ],
-     "data": 1798344011,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2023/12/makima-chainsawman.jpg?w=1200&h=675&fit=crop",
-       "fonte": "CBR"
-      }
-     ]
-    },
     {
      "id": "01b60e0bb383c365",
      "titolo": "Gundam’s Next Big Anime Confirms Spring 2027 Release With Epic Trailer – Watch Now",
@@ -5487,6 +5485,31 @@
      ]
     },
     {
+     "id": "b43f386a587d71b9",
+     "titolo": "Are You a Jirai Girl, Chihara-san? Anime Music Project Releases 6th Music Video \"Sayonara Princess\"",
+     "link": "https://crunchyroll.com/news/latest/2026/12/26/are-you-a-jirai-girl-chihara-san-anime-music-project-6th-music-video-sayonara-princess",
+     "sommario": "Crunchyroll will simulcast the rom-com series",
+     "fonti": [
+      {
+       "nome": "Crunchyroll News",
+       "link": "https://crunchyroll.com/news/latest/2026/12/26/are-you-a-jirai-girl-chihara-san-anime-music-project-6th-music-video-sayonara-princess",
+       "id": "b43f386a587d71b9"
+      }
+     ],
+     "data": 1798245240,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
+       "fonte": "Crunchyroll News"
+      },
+      {
+       "url": "https://a.storyblok.com/f/178900/960x540/822d83cbd8/mai-chihara-sayonara-princess-mv.jpg",
+       "fonte": "Crunchyroll News"
+      }
+     ]
+    },
+    {
      "id": "2ab629d4e647e045",
      "titolo": "Ghost Meets Gal! Season 2 Anime Announced for 2027",
      "link": "https://crunchyroll.com/news/latest/2026/12/26/ghost-meets-gal-season-2-anime-announced-for-2027",
@@ -5554,31 +5577,10 @@
        "fonte": "ComicBook"
       }
      ]
-    },
-    {
-     "id": "b43f386a587d71b9",
-     "titolo": "Are You a Jirai Girl, Chihara-san? Anime Music Project Releases 6th Music Video \"Sayonara Princess\"",
-     "link": "https://crunchyroll.com/news/latest/2026/12/26/are-you-a-jirai-girl-chihara-san-anime-music-project-6th-music-video-sayonara-princess",
-     "sommario": "Crunchyroll will simulcast the rom-com series",
-     "fonti": [
-      {
-       "nome": "Crunchyroll News",
-       "link": "https://crunchyroll.com/news/latest/2026/12/26/are-you-a-jirai-girl-chihara-san-anime-music-project-6th-music-video-sayonara-princess",
-       "id": "b43f386a587d71b9"
-      }
-     ],
-     "data": 1798245240,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://a.storyblok.com/f/178900/960x540/822d83cbd8/mai-chihara-sayonara-princess-mv.jpg",
-       "fonte": "Crunchyroll News"
-      }
-     ]
     }
    ],
    "argomenti": [],
-   "totale": 18
+   "totale": 17
   },
   {
    "slug": "tecnologia",
@@ -5921,22 +5923,22 @@
      ]
     },
     {
-     "id": "1d3548ece46118f4",
-     "titolo": "Walmart’s Apple Pay rollout is back on track for online shoppers",
-     "link": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/",
-     "sommario": "Apple Pay is making its way back to Walmart’s online channels. This week, I noticed the option was available again when shopping online at Walmart, following its…",
+     "id": "72a524a4f96fafef",
+     "titolo": "What the App Store reveals about how people spent Christmas Day",
+     "link": "https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026/",
+     "sommario": "One of the more interesting things about the iPhone App Store charts on Christmas Day is how much you can learn about what people received for Christmas. A lot of…",
      "fonti": [
       {
        "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/",
-       "id": "1d3548ece46118f4"
+       "link": "https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026/",
+       "id": "72a524a4f96fafef"
       }
      ],
-     "data": 1798237720,
+     "data": 1798254869,
      "testo": true,
      "img": [
       {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/apple-pay-walmart.jpg?quality=82&strip=all&resize=1200,628",
+       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/app-store-app-icon-ios-27.jpg?quality=82&strip=all&resize=1200,628",
        "fonte": "9to5Mac"
       }
      ]
@@ -6525,31 +6527,10 @@
        "fonte": "Tom's Hardware"
       }
      ]
-    },
-    {
-     "id": "72a524a4f96fafef",
-     "titolo": "What the App Store reveals about how people spent Christmas Day",
-     "link": "https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026/",
-     "sommario": "One of the more interesting things about the iPhone App Store charts on Christmas Day is how much you can learn about what people received for Christmas. A lot of…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026/",
-       "id": "72a524a4f96fafef"
-      }
-     ],
-     "data": 1798254869,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/app-store-app-icon-ios-27.jpg?quality=82&strip=all&w=1600",
-       "fonte": "9to5Mac"
-      }
-     ]
     }
    ],
    "argomenti": [],
-   "totale": 44
+   "totale": 43
   },
   {
    "slug": "giochi-da-tavolo",
@@ -6732,7 +6713,7 @@
   },
   {
    "nome": "Hollywood Reporter",
-   "voci": 10,
+   "voci": 9,
    "errore": null
   },
   {
@@ -6772,7 +6753,7 @@
   },
   {
    "nome": "SlashFilm",
-   "voci": 20,
+   "voci": 19,
    "errore": null
   },
   {
@@ -6842,7 +6823,7 @@
   },
   {
    "nome": "Nintendo Life",
-   "voci": 12,
+   "voci": 13,
    "errore": null
   },
   {
@@ -6887,7 +6868,7 @@
   },
   {
    "nome": "9to5Mac",
-   "voci": 9,
+   "voci": 8,
    "errore": null
   },
   {
