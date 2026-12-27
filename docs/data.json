@@ -1,31 +1,10 @@
 {
- "aggiornato": 1798369278,
+ "aggiornato": 1798372875,
  "sezioni": [
   {
    "slug": "film",
    "nome": "Film",
    "top": [
-    {
-     "id": "6a123320d3e61bee",
-     "titolo": "Will Ferrell Officially Returns to Netflix in Early 2027",
-     "link": "https://collider.com/talladega-nights-get-hard-the-change-up-netflix-january-2027/",
-     "sommario": "Talladega Nights, Get Hard, and The Change-Up join Netflix in the U.S. on January 1, 2027.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/talladega-nights-get-hard-the-change-up-netflix-january-2027/",
-       "id": "6a123320d3e61bee"
-      }
-     ],
-     "data": 1798366512,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/08/talladega-nights-will-ferrell-john-c.jpg?w=1200&h=675&fit=crop",
-       "fonte": "Collider"
-      }
-     ]
-    },
     {
      "id": "45eed664804568d8",
      "titolo": "James McAvoy’s 117-Minute Supervillain Origin Story Is Officially Leaving Netflix",
@@ -86,6 +65,28 @@
      "img": [
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/08/Doctor-Doom-on-his-throne-in-Avengers-Doomsday.jpg?resize=2000,1125",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "67e92a9e17c4094e",
+     "titolo": "An Avengers: Secret Wars Release Date Change Isn’t a Worry for Joe Russo (Even Though Filming Hasn’t Begun)",
+     "link": "https://comicbook.com/movies/news/an-avengers-secret-wars-release-date-change-isnt-a-worry-for-joe-russo-even-though-filming-hasnt-begun/",
+     "sommario": "Joe Russo isn't sweating Avengers: Secret Wars' December 2027 deadline, comparing its schedule favorably to Endgame. But the numbers tell a more complicated story.…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/movies/news/an-avengers-secret-wars-release-date-change-isnt-a-worry-for-joe-russo-even-though-filming-hasnt-begun/",
+       "id": "67e92a9e17c4094e"
+      }
+     ],
+     "data": 1798331266,
+     "arg": 0,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/936467324_1140237255577913_791163418908712069_n2.jpg?resize=2000,1125",
        "fonte": "ComicBook"
       }
      ]
@@ -226,24 +227,24 @@
      ]
     },
     {
-     "id": "67e92a9e17c4094e",
-     "titolo": "An Avengers: Secret Wars Release Date Change Isn’t a Worry for Joe Russo (Even Though Filming Hasn’t Begun)",
-     "link": "https://comicbook.com/movies/news/an-avengers-secret-wars-release-date-change-isnt-a-worry-for-joe-russo-even-though-filming-hasnt-begun/",
-     "sommario": "Joe Russo isn't sweating Avengers: Secret Wars' December 2027 deadline, comparing its schedule favorably to Endgame. But the numbers tell a more complicated story.…",
+     "id": "f8872f6dc3c979b1",
+     "titolo": "Avengers: Doomsday – Wait, When Exactly Did Doom Become [SPOILER]?",
+     "link": "https://bleedingcool.com/movies/avengers-doomsday-wait-when-exactly-did-doom-become-spoiler/",
+     "sommario": "Recently, director Joe Russo made a comment about the end of Avengers: Doomsday and when exactly Doom became [SPOILER].",
      "fonti": [
       {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/movies/news/an-avengers-secret-wars-release-date-change-isnt-a-worry-for-joe-russo-even-though-filming-hasnt-begun/",
-       "id": "67e92a9e17c4094e"
+       "nome": "Bleeding Cool",
+       "link": "https://bleedingcool.com/movies/avengers-doomsday-wait-when-exactly-did-doom-become-spoiler/",
+       "id": "f8872f6dc3c979b1"
       }
      ],
-     "data": 1798331266,
-     "arg": 0,
+     "data": 1798329668,
+     "arg": 1,
      "testo": true,
      "img": [
       {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/936467324_1140237255577913_791163418908712069_n2.jpg?resize=2000,1125",
-       "fonte": "ComicBook"
+       "url": "https://bleedingcool.com/wp-content/uploads/2026/11/avengers-doomsday-final-trailer-feature-image-2000x1125.jpg",
+       "fonte": "Bleeding Cool"
       }
      ]
     },
@@ -330,6 +331,27 @@
     }
    ],
    "resto": [
+    {
+     "id": "af1c28b21f0a2d11",
+     "titolo": "John Carpenter’s Very R-Rated Sci-Fi Masterpiece Officially Hits Netflix in 2027",
+     "link": "https://collider.com/john-carpenter-the-thing-streaming-netflix-january-2027/",
+     "sommario": "John Carpenter's The Thing is coming to Netflix in the New Year. Read on for more.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/john-carpenter-the-thing-streaming-netflix-january-2027/",
+       "id": "af1c28b21f0a2d11"
+      }
+     ],
+     "data": 1798372812,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/the-thing-1982-5.jpg",
+       "fonte": "Collider"
+      }
+     ]
+    },
     {
      "id": "07e621f2a5a383c2",
      "titolo": "7 Movies Like Dune, but Better",
@@ -454,27 +476,6 @@
       {
        "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/10/art-the-clown-terrifier-2-cropped-2.jpg",
        "fonte": "CBR"
-      }
-     ]
-    },
-    {
-     "id": "be8790399234df0c",
-     "titolo": "10 Highest-Rated Movies of 2026, According to Rotten Tomatoes",
-     "link": "https://collider.com/2026-highest-rated-movies-rotten-tomatoes/",
-     "sommario": "The Odyssey, Obsession, Spider-Man: Brand New Day, You Can See Everything, and more are the highest-rated 2026 movies on Rotten Tomatoes.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/2026-highest-rated-movies-rotten-tomatoes/",
-       "id": "be8790399234df0c"
-      }
-     ],
-     "data": 1798346352,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/odyssey-anne-hathaway.jpg",
-       "fonte": "Collider"
       }
      ]
     },
@@ -625,23 +626,6 @@
        "fonte": "ComicBook"
       }
      ]
-    },
-    {
-     "id": "f8872f6dc3c979b1",
-     "titolo": "Avengers: Doomsday – Wait, When Exactly Did Doom Become [SPOILER]?",
-     "link": "https://bleedingcool.com/movies/avengers-doomsday-wait-when-exactly-did-doom-become-spoiler/",
-     "sommario": "Recently, director Joe Russo made a comment about the end of Avengers: Doomsday and when exactly Doom became [SPOILER].",
-     "fonti": [
-      {
-       "nome": "Bleeding Cool",
-       "link": "https://bleedingcool.com/movies/avengers-doomsday-wait-when-exactly-did-doom-become-spoiler/",
-       "id": "f8872f6dc3c979b1"
-      }
-     ],
-     "data": 1798329668,
-     "arg": 1,
-     "testo": false,
-     "img": []
     },
     {
      "id": "26a4b4d7a9e579f2",
@@ -1076,27 +1060,6 @@
      ]
     },
     {
-     "id": "f6ccb208281e480e",
-     "titolo": "4 Nintendo Franchises That Need Live-Action Movies After Legend of Zelda",
-     "link": "https://comicbook.com/movies/list/4-nintendo-franchises-that-need-live-action-movies-after-legend-of-zelda/",
-     "sommario": "Nintendo franchises are finally making the leap to the big screen, and after The Super Mario Bros. Movie became the gaming company’s first modern animated hit, they’re…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/movies/list/4-nintendo-franchises-that-need-live-action-movies-after-legend-of-zelda/",
-       "id": "f6ccb208281e480e"
-      }
-     ],
-     "data": 1798303620,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Zelda-movie-1.jpg?w=1056",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
      "id": "cf198c35d298ad41",
      "titolo": "All 9 Movies And TV Shows In Marvel's Phase 6, Ranked",
      "link": "https://www.slashfilm.com/2356286/marvel-phase-6-movies-tv-shows-ranked/",
@@ -1406,12 +1369,33 @@
      "quante": 3
     }
    ],
-   "totale": 66
+   "totale": 64
   },
   {
    "slug": "serie-tv",
    "nome": "Serie TV",
    "top": [
+    {
+     "id": "5d68b04cb4642656",
+     "titolo": "X-Men '97 Season 3 Narrows Its Release Window on Disney+ With Official Premiere Target From Professor X Voice Actor Ross Marquand",
+     "link": "https://thedirect.com/article/x-men-97-season-3-release-window-disney-plus-professor-x-ross-marquand",
+     "sommario": "The wait for the next season of X-Men '97 will not be nearly as long as it was between Seasons 1 and 2.",
+     "fonti": [
+      {
+       "nome": "The Direct",
+       "link": "https://thedirect.com/article/x-men-97-season-3-release-window-disney-plus-professor-x-ross-marquand",
+       "id": "5d68b04cb4642656"
+      }
+     ],
+     "data": 1798370262,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://images.thedirect.com/media/article_full/xmen-97-season.jpg",
+       "fonte": "The Direct"
+      }
+     ]
+    },
     {
      "id": "23ce3763c240b2ec",
      "titolo": "Clint Eastwood’s Hit Tom Hanks Movie Officially Debuts on Netflix in January",
@@ -1455,27 +1439,6 @@
      ]
     },
     {
-     "id": "b21ebea946caf7c4",
-     "titolo": "'Superman 2: Man Of Tomorrow' Confirmed to Include 2 DC Heroes With Bad Blood",
-     "link": "https://thedirect.com/article/superman-2-man-of-tomorrow-dc-heroes-like",
-     "sommario": "James Gunn's Man of Tomorrow will reunite two major heroes with a score to settle.",
-     "fonti": [
-      {
-       "nome": "The Direct",
-       "link": "https://thedirect.com/article/superman-2-man-of-tomorrow-dc-heroes-like",
-       "id": "b21ebea946caf7c4"
-      }
-     ],
-     "data": 1798327245,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://images.thedirect.com/media/article_full/1000015140.jpg",
-       "fonte": "The Direct"
-      }
-     ]
-    },
-    {
      "id": "e1c24f075f80854d",
      "titolo": "$856M Sci-Fi Marvel Hit To Stream for Free Amid Avengers: Doomsday Hype",
      "link": "https://www.superherohype.com/news/720489-venom-2018-free-streaming-tubi-avengers-doomsday",
@@ -1493,7 +1456,6 @@
       }
      ],
      "data": 1798306200,
-     "arg": 1,
      "testo": true,
      "img": [
       {
@@ -1563,6 +1525,52 @@
    ],
    "altre": [
     {
+     "id": "1e4e9cd19b656591",
+     "titolo": "Netflix’s 24-Episode Dystopian Fantasy Series Is a Masterclass in Worldbuilding",
+     "link": "https://collider.com/sweet-tooth-netflix-dystopian-fantasy-worldbuilding-masterclass/",
+     "sommario": "Netflix’s Sweet Tooth pairs a hopeful post-apocalyptic world with consistent, carefully crafted worldbuilding.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/sweet-tooth-netflix-dystopian-fantasy-worldbuilding-masterclass/",
+       "id": "1e4e9cd19b656591"
+      }
+     ],
+     "data": 1798371852,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/06/sweet-tooth-season-3-episode-8-will-forte.jpg?w=1600&h=900&fit=crop",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
+     "id": "c9873aae0ed389ad",
+     "titolo": "After Star Trek, William Shatner Briefly Starred In A '70s Western Spy Series",
+     "link": "https://www.tvline.com/2343675/william-shatner-70s-western-spy-series-after-star-trek-barbary-coast/",
+     "sommario": "After his legendary performance on Star Trek as Captain Kirk, William Shatner briefly starred in a '70s spy series that took inspiration from Westerns.",
+     "fonti": [
+      {
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2343675/william-shatner-70s-western-spy-series-after-star-trek-barbary-coast/",
+       "id": "c9873aae0ed389ad"
+      }
+     ],
+     "data": 1798369920,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.tvline.com/img/gallery/after-star-trek-william-shatner-briefly-starred-in-a-70s-western-spy-series/l-intro-1796937180.jpg",
+       "fonte": "TVLine"
+      },
+      {
+       "url": "https://www.tvline.com/img/gallery/after-star-trek-william-shatner-briefly-starred-in-a-70s-western-spy-series/intro-1796937180.jpg",
+       "fonte": "TVLine"
+      }
+     ]
+    },
+    {
      "id": "17649eb513d7e365",
      "titolo": "DC's Answer To Doctor Who Is So Good, It Ran For 6 Years",
      "link": "https://screenrant.com/legends-of-tomorrow-dc-doctor-who-sci-fi-series/",
@@ -1627,27 +1635,6 @@
      ]
     },
     {
-     "id": "53c966b957f4f6c0",
-     "titolo": "CBS’ ‘Tracker’ Officially Loses Its Ratings Crown to Taylor Sheridan’s ‘Yellowstone’ Spin-Off",
-     "link": "https://collider.com/taylor-sheridan-marshals-beats-tracker-2-million-viewers-cbs-2026/",
-     "sommario": "Luke Grimes' Yellowstone spin-off Marshals has finished ahead of Justin Hartley's Tracker as the most-watched broadcast entertainment series of 2026.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/taylor-sheridan-marshals-beats-tracker-2-million-viewers-cbs-2026/",
-       "id": "53c966b957f4f6c0"
-      }
-     ],
-     "data": 1798365612,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/yellowstone-logo-please.jpg?w=1600&h=900&fit=crop",
-       "fonte": "Collider"
-      }
-     ]
-    },
-    {
      "id": "f4254d3be42473ca",
      "titolo": "Disney's Upcoming Fantasy Cult Classic Remake Will Redeem the Original",
      "link": "https://www.cbr.com/disney-eragon-remake-redeem-the-original/",
@@ -1691,45 +1678,23 @@
      ]
     },
     {
-     "id": "cd7b5b210977bff4",
-     "titolo": "January Is Going to be a Good Month for Walking Dead Fans With Netflix",
-     "link": "https://comicbook.com/the-walking-dead/news/january-is-going-to-be-a-good-month-for-walking-dead-fans-with-netflix/",
-     "sommario": "Courtesy of AMC The Walking Dead is one of the biggest horror TV franchises ever made, and since its debut back in 2010 has spawned six spinoff shows that between them…",
+     "id": "b21ebea946caf7c4",
+     "titolo": "'Superman 2: Man Of Tomorrow' Confirmed to Include 2 DC Heroes With Bad Blood",
+     "link": "https://thedirect.com/article/superman-2-man-of-tomorrow-dc-heroes-like",
+     "sommario": "James Gunn's Man of Tomorrow will reunite two major heroes with a score to settle.",
      "fonti": [
       {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/the-walking-dead/news/january-is-going-to-be-a-good-month-for-walking-dead-fans-with-netflix/",
-       "id": "cd7b5b210977bff4"
+       "nome": "The Direct",
+       "link": "https://thedirect.com/article/superman-2-man-of-tomorrow-dc-heroes-like",
+       "id": "b21ebea946caf7c4"
       }
      ],
-     "data": 1798342200,
+     "data": 1798327245,
      "testo": true,
      "img": [
       {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2025/05/Negan-smiling-in-the-forest-in-The-Walking-Dead.jpg?resize=2000,1125",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "5702211fbfa03206",
-     "titolo": "‘Harry Potter’ Voldemort Hand Actor Teases Makeup Process In Behind-The-Scenes Post",
-     "link": "https://deadline.com/2026/12/harry-potter-voldemort-hand-actor-makeup-process-1237258940/",
-     "sommario": "Although HBO has yet to cast “He Who Must Not Be Named,” Voldemort made a brief appearance in Harry Potter‘s first episode. Following the show’s Christmas premiere,…",
-     "fonti": [
-      {
-       "nome": "Deadline",
-       "link": "https://deadline.com/2026/12/harry-potter-voldemort-hand-actor-makeup-process-1237258940/",
-       "id": "5702211fbfa03206"
-      }
-     ],
-     "data": 1798339875,
-     "arg": 0,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://deadline.com/wp-content/uploads/2026/12/Harry-Potter_14141f.jpg?w=1024",
-       "fonte": "Deadline"
+       "url": "https://images.thedirect.com/media/article_full/1000015140.jpg",
+       "fonte": "The Direct"
       }
      ]
     },
@@ -1746,7 +1711,6 @@
       }
      ],
      "data": 1798325711,
-     "arg": 1,
      "testo": true,
      "img": [
       {
@@ -1780,6 +1744,90 @@
    ],
    "resto": [
     {
+     "id": "c8d8a909228c1a11",
+     "titolo": "NCIS: New York's Secret Connection To Gibbs Is Getting Difficult To Ignore",
+     "link": "https://screenrant.com/ncis-new-york-wyatt-alaska-gibbs-connection/",
+     "sommario": "Despite it being a stretch, Wyatt Sellers’ Alaska past and former fiancée could link NCIS: New York to one Leroy Jethro Gibbs.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/ncis-new-york-wyatt-alaska-gibbs-connection/",
+       "id": "c8d8a909228c1a11"
+      }
+     ],
+     "data": 1798372818,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/3245384_ncor_s3_1277b.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "d88dc5188b592880",
+     "titolo": "5 Elite British Detective Series That Rival American Crime Shows",
+     "link": "https://collider.com/best-british-detective-shows-better-than-american-series/",
+     "sommario": "These British detective series are masterclasses in suspense, combining intricate investigations and sharp writing, from Happy Valley to Sherlock.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/best-british-detective-shows-better-than-american-series/",
+       "id": "d88dc5188b592880"
+      }
+     ],
+     "data": 1798372752,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/benedict-cumberbatch-in-sherlock.jpg",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
+     "id": "9f74e14b17c90852",
+     "titolo": "‘NCIS’ International Spin-Off Returns for Season 4 in January",
+     "link": "https://collider.com/ncis-sydney-tuesday-timeslot-january-2027/",
+     "sommario": "NCIS’ hit spin-off series is set to return in the new year, this time with a new Tuesday timeslot. Read on for more.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/ncis-sydney-tuesday-timeslot-january-2027/",
+       "id": "9f74e14b17c90852"
+      }
+     ],
+     "data": 1798371012,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/ncis_syd_320_b10_das_1215_0078_rt-1.jpg",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
+     "id": "0505cc6f45177cea",
+     "titolo": "Before Black Mirror, This ’90s Sci-Fi Show Explored the Terrifying Possibility of Entering Someone Else’s Mind",
+     "link": "https://comicbook.com/tv-shows/feature/before-black-mirror-this-90s-sci-fi-show-explored-the-terrifying-possibility-of-entering-someone-elses-mind/",
+     "sommario": "What if you could literally invade someone’s head? Not just overhear their thoughts or figure out what they’re hiding. What if you could journey into their subconscious,…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/tv-shows/feature/before-black-mirror-this-90s-sci-fi-show-explored-the-terrifying-possibility-of-entering-someone-elses-mind/",
+       "id": "0505cc6f45177cea"
+      }
+     ],
+     "data": 1798370580,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/vr.5-.jpg?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
      "id": "08911faa75703b6d",
      "titolo": "7 Time-Travel Shows That Get Better With Every Rewatch",
      "link": "https://www.cbr.com/best-time-travel-shows-to-rewatch-list/",
@@ -1797,6 +1845,27 @@
       {
        "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/05/outlander-season-8-sam-heughan.jpg",
        "fonte": "CBR"
+      }
+     ]
+    },
+    {
+     "id": "2234506950d7fdab",
+     "titolo": "5 Sci-Fi TV Shows Finally Coming Back With New Episodes in 2027",
+     "link": "https://comicbook.com/tv-shows/list/5-sci-fi-tv-shows-finally-coming-back-with-new-episodes-in-2027/",
+     "sommario": "It is currently a great time to be a fan of television because so many high quality shows are released each year. That is true across every genre, yet sci-fi feels like…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/tv-shows/list/5-sci-fi-tv-shows-finally-coming-back-with-new-episodes-in-2027/",
+       "id": "2234506950d7fdab"
+      }
+     ],
+     "data": 1798367940,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/08/Rosario-Dawson-as-Ahsoka-Tano-in-Ahsoka-Season-2.jpg?w=1056",
+       "fonte": "ComicBook"
       }
      ]
     },
@@ -1885,27 +1954,6 @@
      ]
     },
     {
-     "id": "211f28abab70d42c",
-     "titolo": "Paramount+'s 20-Episode Spy Thriller Has A Stacked Cast & Is The Perfect Binge",
-     "link": "https://screenrant.com/the-agency-paramount-plus-spy-thriller-perfect-binge/",
-     "sommario": "Paramount+'s multi-season spy thriller series comes with one of the streamer's best casts, including multiple stars, and is a perfect weekend binge.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/the-agency-paramount-plus-spy-thriller-perfect-binge/",
-       "id": "211f28abab70d42c"
-      }
-     ],
-     "data": 1798356618,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/michael-fassbender-holding-a-gun-in-the-agency.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
      "id": "dfbb0e6fd0567b27",
      "titolo": "Ghosts 2027 Preview: S06E05 Gets \"Scary\" & 100th Episode Gets \"Real\"",
      "link": "https://bleedingcool.com/tv/ghosts-2027-preview-s06e05-gets-scary-100th-episode-gets-real/",
@@ -1920,28 +1968,6 @@
      "data": 1798349828,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "e7733900fa3d7e4b",
-     "titolo": "9 Years Later, Ridley Scott’s Netflix Hit 'All the Money in the World' Is a Thriller Masterclass",
-     "link": "https://collider.com/ridley-scott-all-the-money-in-the-world-netflix-hit-streaming-december-2026/",
-     "sommario": "The production of 2017 Ridley Scott thriller All the Money in the World was notable for scandal, but the finished product holds up.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/ridley-scott-all-the-money-in-the-world-netflix-hit-streaming-december-2026/",
-       "id": "e7733900fa3d7e4b"
-      }
-     ],
-     "data": 1798346592,
-     "arg": 1,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/all-the-money-in-the-world-mark-wahlberg.jpg",
-       "fonte": "Collider"
-      }
-     ]
     },
     {
      "id": "557358f0a4828643",
@@ -1974,6 +2000,27 @@
      "data": 1798342627,
      "testo": false,
      "img": []
+    },
+    {
+     "id": "cd7b5b210977bff4",
+     "titolo": "January Is Going to be a Good Month for Walking Dead Fans With Netflix",
+     "link": "https://comicbook.com/the-walking-dead/news/january-is-going-to-be-a-good-month-for-walking-dead-fans-with-netflix/",
+     "sommario": "Courtesy of AMC The Walking Dead is one of the biggest horror TV franchises ever made, and since its debut back in 2010 has spawned six spinoff shows that between them…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/the-walking-dead/news/january-is-going-to-be-a-good-month-for-walking-dead-fans-with-netflix/",
+       "id": "cd7b5b210977bff4"
+      }
+     ],
+     "data": 1798342200,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2025/05/Negan-smiling-in-the-forest-in-The-Walking-Dead.jpg?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
     },
     {
      "id": "2e035d7ef9a0f25e",
@@ -2011,6 +2058,28 @@
      "data": 1798340280,
      "testo": false,
      "img": []
+    },
+    {
+     "id": "5702211fbfa03206",
+     "titolo": "‘Harry Potter’ Voldemort Hand Actor Teases Makeup Process In Behind-The-Scenes Post",
+     "link": "https://deadline.com/2026/12/harry-potter-voldemort-hand-actor-makeup-process-1237258940/",
+     "sommario": "Although HBO has yet to cast “He Who Must Not Be Named,” Voldemort made a brief appearance in Harry Potter‘s first episode. Following the show’s Christmas premiere,…",
+     "fonti": [
+      {
+       "nome": "Deadline",
+       "link": "https://deadline.com/2026/12/harry-potter-voldemort-hand-actor-makeup-process-1237258940/",
+       "id": "5702211fbfa03206"
+      }
+     ],
+     "data": 1798339875,
+     "arg": 0,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://deadline.com/wp-content/uploads/2026/12/Harry-Potter_14141f.jpg",
+       "fonte": "Deadline"
+      }
+     ]
     },
     {
      "id": "bb3f928b9b538f5d",
@@ -2084,7 +2153,7 @@
       }
      ],
      "data": 1798337520,
-     "arg": 2,
+     "arg": 1,
      "testo": false,
      "img": [
       {
@@ -2169,7 +2238,7 @@
       }
      ],
      "data": 1798336544,
-     "arg": 2,
+     "arg": 1,
      "testo": false,
      "img": [
       {
@@ -2403,7 +2472,7 @@
       }
      ],
      "data": 1798326720,
-     "arg": 2,
+     "arg": 1,
      "testo": false,
      "img": [
       {
@@ -2817,27 +2886,6 @@
      ]
     },
     {
-     "id": "d6929b237ecc68b9",
-     "titolo": "Sam Raimi Created A Classic Disney Fantasy Adventure Show That Nobody Talks About Today",
-     "link": "https://www.tvline.com/2353767/sam-raimi-classic-disney-show-nobody-talks-about-today-legend-of-the-seeker/",
-     "sommario": "The Spider-Man and Evil Dead director had a hand in a few syndicated TV classics, but this one doesn't get as much attention as Xena or Hercules.",
-     "fonti": [
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2353767/sam-raimi-classic-disney-show-nobody-talks-about-today-legend-of-the-seeker/",
-       "id": "d6929b237ecc68b9"
-      }
-     ],
-     "data": 1798311120,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.tvline.com/img/gallery/sam-raimi-created-a-classic-disney-fantasy-adventure-show-that-nobody-talks-about-today/intro-1797720043.jpg",
-       "fonte": "TVLine"
-      }
-     ]
-    },
-    {
      "id": "72c90a282bc34ae0",
      "titolo": "‘Emily in Paris’ Stars on Those Romantic Gestures and Ending the Series Right Where They Started",
      "link": "https://www.thewrap.com/creative-content/tv-shows/emily-in-paris-series-finale-lily-collins-ashley-park-interview/",
@@ -3073,20 +3121,37 @@
      "quante": 11
     },
     {
-     "nome": "Hit Stream",
-     "quante": 3
-    },
-    {
      "nome": "90s Series",
      "quante": 3
     }
    ],
-   "totale": 78
+   "totale": 82
   },
   {
    "slug": "fumetti",
    "nome": "Fumetti",
    "top": [
+    {
+     "id": "b39540f312d82a80",
+     "titolo": "Marvel Switches Indiana Joneses In The Daily LITG 27th December 2026",
+     "link": "https://bleedingcool.com/comics/marvel-switches-indiana-joneses-in-the-daily-litg-27th-december-2026/",
+     "sommario": "Marvel Switches Indiana Joneses In The Daily LITG for the 27th of December 2026",
+     "fonti": [
+      {
+       "nome": "Bleeding Cool",
+       "link": "https://bleedingcool.com/comics/marvel-switches-indiana-joneses-in-the-daily-litg-27th-december-2026/",
+       "id": "b39540f312d82a80"
+      }
+     ],
+     "data": 1798372808,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://bleedingcool.com/wp-content/uploads/2026/12/template-marvel-2-2000x1125.jpg",
+       "fonte": "Bleeding Cool"
+      }
+     ]
+    },
     {
      "id": "69435f9657c1aa86",
      "titolo": "Top Comic Book Artists: #10-7",
@@ -3170,30 +3235,30 @@
        "fonte": "ComicBook"
       }
      ]
-    },
-    {
-     "id": "35c64e44e6e04677",
-     "titolo": "Marc Spector: Moon Knight #11 Preview: Whose Apprentice?",
-     "link": "https://bleedingcool.com/comics/marc-spector-moon-knight-11-preview-whose-apprentice/",
-     "sommario": "The Cult of Kali wants Moon Squire, but Marc denies the connection in Marc Spector: Moon Knight #11. Tigra joins him outside Los Angeles.",
-     "fonti": [
-      {
-       "nome": "Bleeding Cool",
-       "link": "https://bleedingcool.com/comics/marc-spector-moon-knight-11-preview-whose-apprentice/",
-       "id": "35c64e44e6e04677"
-      }
-     ],
-     "data": 1798334828,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://bleedingcool.com/wp-content/uploads/2026/12/pva-0ea4254fb470a1b91b23bfccc8ec48a7-2000x1125.jpg",
-       "fonte": "Bleeding Cool"
-      }
-     ]
     }
    ],
    "altre": [
+    {
+     "id": "6f6ca33adcf2717e",
+     "titolo": "5 Thriller Novels Readers Say Are Too Scary To Read Twice, Ranked by Goodreads",
+     "link": "https://collider.com/thriller-novels-too-scary-to-read-twice-ranked-goodreads/",
+     "sommario": "From Stephen King’s Misery to Karin Slaughter’s Pretty Girls, these five disturbing thriller novels are too scary for readers to revisit.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/thriller-novels-too-scary-to-read-twice-ranked-goodreads/",
+       "id": "6f6ca33adcf2717e"
+      }
+     ],
+     "data": 1798372272,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/gerald___s-game-cover.jpg?w=1600&h=900&fit=crop",
+       "fonte": "Collider"
+      }
+     ]
+    },
     {
      "id": "36fd5af24deba35f",
      "titolo": "10 Best Far Side Comics That Are Officially 30 Years Old Now",
@@ -3212,27 +3277,6 @@
       {
        "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/01/split-image-of-comic-strips-from-the-far-side-that-are-30-years-old.jpg?w=1600&h=900&fit=crop",
        "fonte": "CBR"
-      }
-     ]
-    },
-    {
-     "id": "114d097ebdf56eb0",
-     "titolo": "'Calvin and Hobbes' Best Bully Quote Is Still Among the Wisest in Comic Strip History",
-     "link": "https://www.polygon.com/calvin-and-hobbes-moe-best-quote-most-clever/",
-     "sommario": "Moe was Calvin’s big dumb bully in Calvin and Hobbes. Here is his best quote from the beloved comic strip.",
-     "fonti": [
-      {
-       "nome": "Polygon",
-       "link": "https://www.polygon.com/calvin-and-hobbes-moe-best-quote-most-clever/",
-       "id": "114d097ebdf56eb0"
-      }
-     ],
-     "data": 1798362257,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/screen-shot-2026-11-18-at-7-58-53-pm.jpg?w=1200&h=675&fit=crop",
-       "fonte": "Polygon"
       }
      ]
     },
@@ -3279,6 +3323,27 @@
      ]
     },
     {
+     "id": "35c64e44e6e04677",
+     "titolo": "Marc Spector: Moon Knight #11 Preview: Whose Apprentice?",
+     "link": "https://bleedingcool.com/comics/marc-spector-moon-knight-11-preview-whose-apprentice/",
+     "sommario": "The Cult of Kali wants Moon Squire, but Marc denies the connection in Marc Spector: Moon Knight #11. Tigra joins him outside Los Angeles.",
+     "fonti": [
+      {
+       "nome": "Bleeding Cool",
+       "link": "https://bleedingcool.com/comics/marc-spector-moon-knight-11-preview-whose-apprentice/",
+       "id": "35c64e44e6e04677"
+      }
+     ],
+     "data": 1798334828,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://bleedingcool.com/wp-content/uploads/2026/12/pva-0ea4254fb470a1b91b23bfccc8ec48a7-2000x1125.jpg",
+       "fonte": "Bleeding Cool"
+      }
+     ]
+    },
+    {
      "id": "c9bc5c1f3df0cbe7",
      "titolo": "5 Marvel Villains That Could Take the Spotlight in 2027",
      "link": "https://comicbook.com/comics/list/5-marvel-villains-that-could-take-the-spotlight-in-2027/",
@@ -3296,27 +3361,6 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Mephisto-and-Spider-Man.jpg?resize=2000,1125",
        "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "548ecbc3c3dc2c8f",
-     "titolo": "The Last Driver #5 Preview: Cuda Takes the Wheel",
-     "link": "https://bleedingcool.com/comics/the-last-driver-5-preview-cuda-takes-the-wheel/",
-     "sommario": "Clutch puts Cuda behind the wheel as robotic police close in on The Last Driver #5, the miniseries finale arriving from Image on December 30.",
-     "fonti": [
-      {
-       "nome": "Bleeding Cool",
-       "link": "https://bleedingcool.com/comics/the-last-driver-5-preview-cuda-takes-the-wheel/",
-       "id": "548ecbc3c3dc2c8f"
-      }
-     ],
-     "data": 1798327568,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://bleedingcool.com/wp-content/uploads/2026/12/pva-1f11115b20b24a4a5a0472777e4b68fd-2000x1125.jpg",
-       "fonte": "Bleeding Cool"
       }
      ]
     },
@@ -3409,32 +3453,54 @@
      ]
     }
    ],
-   "resto": [],
+   "resto": [
+    {
+     "id": "114d097ebdf56eb0",
+     "titolo": "'Calvin and Hobbes' Best Bully Quote Is Still Among the Wisest in Comic Strip History",
+     "link": "https://www.polygon.com/calvin-and-hobbes-moe-best-quote-most-clever/",
+     "sommario": "Moe was Calvin’s big dumb bully in Calvin and Hobbes. Here is his best quote from the beloved comic strip.",
+     "fonti": [
+      {
+       "nome": "Polygon",
+       "link": "https://www.polygon.com/calvin-and-hobbes-moe-best-quote-most-clever/",
+       "id": "114d097ebdf56eb0"
+      }
+     ],
+     "data": 1798362257,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/screen-shot-2026-11-18-at-7-58-53-pm.jpg",
+       "fonte": "Polygon"
+      }
+     ]
+    }
+   ],
    "argomenti": [],
-   "totale": 15
+   "totale": 16
   },
   {
    "slug": "videogiochi",
    "nome": "Videogiochi",
    "top": [
     {
-     "id": "054c2ca6f340df0e",
-     "titolo": "Zelda: Ocarina Of Time Remake Amiibo Masks Will Arrive In 2027",
-     "link": "https://screenrant.com/zelda-ocarina-of-time-remake-dlc-2027-psa/",
-     "sommario": "Fans should get ready, as The Legend of Zelda: Ocarina of Time remake is officially getting amiibo that unlock new masks in 2027.",
+     "id": "21df00ff602515a6",
+     "titolo": "What Happens If You Go Back To Starlet Motel After Chapter 2 in GTA 6?",
+     "link": "https://insider-gaming.com/starlet-motel-gta-6/",
+     "sommario": "Ever wondered what happens to the Starlet Hotel in GTA 6 Chapter 2, and what you find if you go back? Read on for answers. The post What Happens If You Go Back To…",
      "fonti": [
       {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/zelda-ocarina-of-time-remake-dlc-2027-psa/",
-       "id": "054c2ca6f340df0e"
+       "nome": "Insider Gaming",
+       "link": "https://insider-gaming.com/starlet-motel-gta-6/",
+       "id": "21df00ff602515a6"
       }
      ],
-     "data": 1798365617,
+     "data": 1798372800,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/zelda-young-link-with-sword.jpg?w=1600&h=900&fit=crop",
-       "fonte": "ScreenRant"
+       "url": "https://insider-gaming.com/wp-content/uploads/2026/12/What-Happens-If-You-Go-Back-To-Starlet-Motel-After-Chapter-2-in-GTA-6_-guide.jpg",
+       "fonte": "Insider Gaming"
       }
      ]
     },
@@ -3515,35 +3581,26 @@
      ]
     },
     {
-     "id": "26a32df336373c37",
-     "titolo": "Talking Point: What Are You Playing This Weekend? (26th December)",
-     "link": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-26th-december",
-     "sommario": "The boxiest of boxing days. Hello friends, hope you all had a pleasant, restful Christmas – however you celebrate! It's been a bit of a quiet one here, but Nintendo did…",
+     "id": "aab5412dffd1f533",
+     "titolo": "Game of the Year: Robert's Top 5 PS5 Games of 2026",
+     "link": "https://www.pushsquare.com/features/game-of-the-year-roberts-top-5-ps5-games-of-2026",
+     "sommario": "Love is a long, long road. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today,…",
      "fonti": [
       {
-       "nome": "Nintendo Life",
-       "link": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-26th-december",
-       "id": "26a32df336373c37"
-      },
-      {
        "nome": "Push Square",
-       "link": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-664",
-       "id": "201e7ce5423ae862"
+       "link": "https://www.pushsquare.com/features/game-of-the-year-roberts-top-5-ps5-games-of-2026",
+       "id": "aab5412dffd1f533"
       }
      ],
-     "data": 1798243200,
+     "data": 1798282800,
      "testo": true,
      "img": [
       {
-       "url": "https://images.nintendolife.com/96bd604289449/1280x720.jpg",
-       "fonte": "Nintendo Life"
+       "url": "https://images.pushsquare.com/689007f9de30a/1280x720.jpg",
+       "fonte": "Push Square"
       },
       {
-       "url": "https://images.nintendolife.com/96bd604289449/small.jpg",
-       "fonte": "Nintendo Life"
-      },
-      {
-       "url": "https://images.pushsquare.com/15f8764f04dd6/small.jpg",
+       "url": "https://images.pushsquare.com/689007f9de30a/small.jpg",
        "fonte": "Push Square"
       }
      ]
@@ -3783,6 +3840,80 @@
    ],
    "resto": [
     {
+     "id": "9cac250d8cd8eefe",
+     "titolo": "Wordle History: Today's Answer & All Past Words",
+     "link": "https://screenrant.com/wordle-history/",
+     "sommario": "Wordle is a simple daily word game that has taken the internet by storm. With only 6 chances to get the right answer, players may need a little help.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/wordle-history/",
+       "id": "9cac250d8cd8eefe"
+      }
+     ],
+     "data": 1798372819,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2024/03/sr-wordle-every-featured-image.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "4a4a01eadc895e84",
+     "titolo": "Most Memorable Valorant Esports Moments of 2026",
+     "link": "https://insider-gaming.com/most-memorable-valorant-esports-moments-of-2026/",
+     "sommario": "Insider Gaming has a look back at some of the best and most memorable moments of Valorant esports of the year to reflect on 2026. The post Most Memorable Valorant…",
+     "fonti": [
+      {
+       "nome": "Insider Gaming",
+       "link": "https://insider-gaming.com/most-memorable-valorant-esports-moments-of-2026/",
+       "id": "4a4a01eadc895e84"
+      }
+     ],
+     "data": 1798372800,
+     "testo": false,
+     "img": []
+    },
+    {
+     "id": "715ec37fd2ac8fb4",
+     "titolo": "How to Build Ganyu After Genshin Impact 7.4 Changes—Liyue Character Buffs Guide",
+     "link": "https://insider-gaming.com/ganyu-build-guide-genshin-impact/",
+     "sommario": "Here's a complete guide on how you should build Ganyu after the Liyue character buffs in Genshin Impact version 7.4. The post How to Build Ganyu After Genshin Impact 7.4…",
+     "fonti": [
+      {
+       "nome": "Insider Gaming",
+       "link": "https://insider-gaming.com/ganyu-build-guide-genshin-impact/",
+       "id": "715ec37fd2ac8fb4"
+      }
+     ],
+     "data": 1798372550,
+     "testo": false,
+     "img": []
+    },
+    {
+     "id": "554de8748f44ee53",
+     "titolo": "Indie dev runs full neural path tracing at 60 FPS on an RTX 4070 — Neushade engine shades 3D scenes with tiny 10,000-weight neural networks",
+     "link": "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks",
+     "sommario": "Game dev shows off a neural path tracing renderer running a full scene at 60 FPS on an RTX 4070 — studio creating custom game engine with neutral networks for shading",
+     "fonti": [
+      {
+       "nome": "Tom's Hardware",
+       "link": "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks",
+       "id": "554de8748f44ee53"
+      }
+     ],
+     "data": 1798370400,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/HLWKxy22ZxcARpV3YfCuoD-1920-80.png",
+       "fonte": "Tom's Hardware"
+      }
+     ]
+    },
+    {
      "id": "4c7719cbbf0b1035",
      "titolo": "10 Most Anticipated PlayStation 5 Games Of 2027",
      "link": "https://screenrant.com/most-anticipated-playstation-5-games-2027/",
@@ -3821,6 +3952,48 @@
       {
        "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25098985/battle_royale.jpg",
        "fonte": "Polygon"
+      }
+     ]
+    },
+    {
+     "id": "5108fdd86acaa1ba",
+     "titolo": "Everyone who sees my gaming setup asks what this strange keypad is, so let me tell you",
+     "link": "https://www.gamesradar.com/hardware/gaming-controllers/will-it-hurt-me-everyone-who-sees-my-gaming-setup-asks-what-this-strange-keypad-is-so-let-me-tell-you-why-its-my-favorite-gaming-peripheral/",
+     "sommario": "Years later, I'm still hooked on Azeron's gaming keypads, which combine the best parts of a keyboard and controller into one device.",
+     "fonti": [
+      {
+       "nome": "GamesRadar",
+       "link": "https://www.gamesradar.com/hardware/gaming-controllers/will-it-hurt-me-everyone-who-sees-my-gaming-setup-asks-what-this-strange-keypad-is-so-let-me-tell-you-why-its-my-favorite-gaming-peripheral/",
+       "id": "5108fdd86acaa1ba"
+      }
+     ],
+     "data": 1798369200,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/KVBoS4efQZcg3fhzeZCkHH.jpg",
+       "fonte": "GamesRadar"
+      }
+     ]
+    },
+    {
+     "id": "9c034eb0e78330b4",
+     "titolo": "DOS95 operating system runs vintage DOS, Windows 3.1, and classic Mac applications natively on both old and modern PCs — custom 32-bit OS switches between BIOS and UEFI while needing just a 486DX2 and 32 MB of RAM",
+     "link": "https://www.tomshardware.com/video-games/retro-gaming/dos95-operating-system-runs-vintage-dos-windows-and-mac-applications-natively-on-both-old-and-modern-pcs-custom-kernel-and-operating-system-comes-with-built-in-wine-and-executer-2000-needs-only-a-486dx2-and-32-mb-of-ram",
+     "sommario": "DOS95 operating system runs vintage DOS, Windows, and Mac applications natively on both old and modern PCs — custom kernel and operating system comes with built-in Wine…",
+     "fonti": [
+      {
+       "nome": "Tom's Hardware",
+       "link": "https://www.tomshardware.com/video-games/retro-gaming/dos95-operating-system-runs-vintage-dos-windows-and-mac-applications-natively-on-both-old-and-modern-pcs-custom-kernel-and-operating-system-comes-with-built-in-wine-and-executer-2000-needs-only-a-486dx2-and-32-mb-of-ram",
+       "id": "9c034eb0e78330b4"
+      }
+     ],
+     "data": 1798369200,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/pAeVY3EhxNeABkdym446tQ-1920-80.png",
+       "fonte": "Tom's Hardware"
       }
      ]
     },
@@ -3879,7 +4052,6 @@
       }
      ],
      "data": 1798360345,
-     "arg": 0,
      "testo": false,
      "img": []
     },
@@ -3900,27 +4072,6 @@
      "img": []
     },
     {
-     "id": "dbb03efc677f344b",
-     "titolo": "Wheel Of Time: War Of The Dragon Board Game Set For 2027",
-     "link": "https://screenrant.com/wheel-of-time-dragon-reborn-reward-2027-release-date-confirmed/",
-     "sommario": "Fans of the legendary Wheel of Time series are in for a treat, as a brand-new board game titled War of the Dragon is set to launch in 2027.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/wheel-of-time-dragon-reborn-reward-2027-release-date-confirmed/",
-       "id": "dbb03efc677f344b"
-      }
-     ],
-     "data": 1798358418,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/06/untitled-design-2026-06-29t125529-481.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
      "id": "650e9c08ccb60ce5",
      "titolo": "2026's Hunger Games Movie Stars Did Not Earn Nearly As Much Money As Suzanne Collins Franchise Fans Might Expect",
      "link": "https://thedirect.com/article/hunger-games-movie-2026-money-suzanne-collins-franchise",
@@ -3938,27 +4089,6 @@
       {
        "url": "https://images.thedirect.com/media/article_full/hunger-games-movie.jpg",
        "fonte": "The Direct"
-      }
-     ]
-    },
-    {
-     "id": "cd0cb171ad6aec4c",
-     "titolo": "10 Classic Game Boy Advance Games That Are 10/10 Masterpieces",
-     "link": "https://www.cbr.com/classic-game-boy-advance-games-1010-masterpieces/",
-     "sommario": "The Game Boy Advance is one of Nintendo's most underrated systems, producing a killer selection of 10/10 masterpieces that fans still adore.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/classic-game-boy-advance-games-1010-masterpieces/",
-       "id": "cd0cb171ad6aec4c"
-      }
-     ],
-     "data": 1798344911,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/metroid-fusion.jpg",
-       "fonte": "CBR"
       }
      ]
     },
@@ -4114,122 +4244,6 @@
        "fonte": "Engadget"
       }
      ]
-    },
-    {
-     "id": "45b042aa0377912f",
-     "titolo": "Every Snapmatic Animal Location In GTA 6—Hunting Legendary Animals",
-     "link": "https://insider-gaming.com/every-snapmatic-animal-location-gta-6-hunting-legendary-animals/",
-     "sommario": "Here's where to find all of the Legendary Snapmatic Animals in Grand Theft Auto 6, with each one netting you a hefty reward fee. The post Every Snapmatic Animal Location…",
-     "fonti": [
-      {
-       "nome": "Insider Gaming",
-       "link": "https://insider-gaming.com/every-snapmatic-animal-location-gta-6-hunting-legendary-animals/",
-       "id": "45b042aa0377912f"
-      }
-     ],
-     "data": 1798317078,
-     "arg": 0,
-     "testo": false,
-     "img": []
-    },
-    {
-     "id": "d54a83caa714d5b2",
-     "titolo": "GTA 6 100% Completion Walkthrough—A Long Road Trophy & Achievement Guide",
-     "link": "https://insider-gaming.com/gta-6-100-completion-a-long-road-trophy/",
-     "sommario": "Here's everything you need to do to achieve 100% completion in Grand Theft Auto 6, earning you the \"A Long Road\" trophy. The post GTA 6 100% Completion Walkthrough—A…",
-     "fonti": [
-      {
-       "nome": "Insider Gaming",
-       "link": "https://insider-gaming.com/gta-6-100-completion-a-long-road-trophy/",
-       "id": "d54a83caa714d5b2"
-      }
-     ],
-     "data": 1798316988,
-     "testo": false,
-     "img": []
-    },
-    {
-     "id": "b8a4ce18b2e4a3d6",
-     "titolo": "All Bulletproof Car Locations In GTA 6 & Where To Find Them",
-     "link": "https://insider-gaming.com/bulletproof-car-locations-gta-6/",
-     "sommario": "Here's where to find every registerable bulletproof car in Grand Theft Auto 6, as well as how to ensure they stay bulletproof. The post All Bulletproof Car Locations In…",
-     "fonti": [
-      {
-       "nome": "Insider Gaming",
-       "link": "https://insider-gaming.com/bulletproof-car-locations-gta-6/",
-       "id": "b8a4ce18b2e4a3d6"
-      }
-     ],
-     "data": 1798316919,
-     "arg": 0,
-     "testo": false,
-     "img": []
-    },
-    {
-     "id": "59123d2ba6fc3e69",
-     "titolo": "All Illegal Operations Locations & Key Valuables In GTA 6",
-     "link": "https://insider-gaming.com/all-illegal-operations-locations-key-valuables-in-gta-6/",
-     "sommario": "Here's where to find every Illegal Operation in Grand Theft Auto 6, including all necessary Key Valuables to 100% each one. The post All Illegal Operations Locations &…",
-     "fonti": [
-      {
-       "nome": "Insider Gaming",
-       "link": "https://insider-gaming.com/all-illegal-operations-locations-key-valuables-in-gta-6/",
-       "id": "59123d2ba6fc3e69"
-      }
-     ],
-     "data": 1798316754,
-     "arg": 0,
-     "testo": false,
-     "img": []
-    },
-    {
-     "id": "a9bcd7ff40b71053",
-     "titolo": "Every Chapter & Story Mission In GTA 6—Game Length, Explained",
-     "link": "https://insider-gaming.com/every-chapter-story-mission-in-gta-6-game-length-explained/",
-     "sommario": "Here's the full rundown of Grand Theft Auto 6's campaign, including every chapter and main story mission in the game. The post Every Chapter & Story Mission In GTA…",
-     "fonti": [
-      {
-       "nome": "Insider Gaming",
-       "link": "https://insider-gaming.com/every-chapter-story-mission-in-gta-6-game-length-explained/",
-       "id": "a9bcd7ff40b71053"
-      }
-     ],
-     "data": 1798316640,
-     "testo": false,
-     "img": []
-    },
-    {
-     "id": "5c2f28b8082c8c84",
-     "titolo": "Top 10 Fastest Motorcycles In GTA 6—All Locations & How To Get Them",
-     "link": "https://insider-gaming.com/top-10-fastest-motorcycles-gta-6-all-locations/",
-     "sommario": "Here's the top 10 fastest motorcycles in Grand Theft Auto 6, as well as where you can find each one scattered across Leonida. The post Top 10 Fastest Motorcycles In GTA…",
-     "fonti": [
-      {
-       "nome": "Insider Gaming",
-       "link": "https://insider-gaming.com/top-10-fastest-motorcycles-gta-6-all-locations/",
-       "id": "5c2f28b8082c8c84"
-      }
-     ],
-     "data": 1798316482,
-     "arg": 0,
-     "testo": false,
-     "img": []
-    },
-    {
-     "id": "889dd782921cb987",
-     "titolo": "All GTA 6 Cheats—Best Grand Theft Auto 6 Cheat Codes",
-     "link": "https://insider-gaming.com/all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes/",
-     "sommario": "Here's everything you need to know about cheats in Grand Theft Auto 6, including all of their inputs and what they do. The post All GTA 6 Cheats—Best Grand Theft Auto 6…",
-     "fonti": [
-      {
-       "nome": "Insider Gaming",
-       "link": "https://insider-gaming.com/all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes/",
-       "id": "889dd782921cb987"
-      }
-     ],
-     "data": 1798316370,
-     "testo": false,
-     "img": []
     },
     {
      "id": "7d378e66ba6cae5d",
@@ -4904,11 +4918,16 @@
      ]
     },
     {
-     "id": "dbce81234372c42e",
-     "titolo": "The 50 best games of 2026, ranked: 50-41",
-     "link": "https://www.eurogamer.net/the-50-best-games-of-2026-ranked",
-     "sommario": "Hello! It's that time of year again, although this time we're doing things slightly differently. Here on this page we'll be counting down our 50 best games of 2026 as…",
+     "id": "1f77f765b986e81e",
+     "titolo": "The Best Video Game Music of 2026, Ranked",
+     "link": "https://www.polygon.com/best-video-game-music-2026/",
+     "sommario": "007 First Light, GTA 6, and Ace Combat 8 have a few of our favorite tracks in a banner year for video game music.",
      "fonti": [
+      {
+       "nome": "Polygon",
+       "link": "https://www.polygon.com/best-video-game-music-2026/",
+       "id": "1f77f765b986e81e"
+      },
       {
        "nome": "Eurogamer",
        "link": "https://www.eurogamer.net/the-50-best-games-of-2026-ranked",
@@ -4918,6 +4937,10 @@
      "data": 1798290000,
      "testo": false,
      "img": [
+      {
+       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/polygon-stock-art-gta-6-real-dimez-2.jpg",
+       "fonte": "Polygon"
+      },
       {
        "url": "https://assetsio.gnwcdn.com/EG26_EOY_Header_50-41.jpg?width=690&quality=85&format=jpg&auto=webp",
        "fonte": "Eurogamer"
@@ -5030,27 +5053,6 @@
      ]
     },
     {
-     "id": "9a5623a9e531ac47",
-     "titolo": "Game of the Year: Jenny's Top 5 PS5 Games of 2026",
-     "link": "https://www.pushsquare.com/features/game-of-the-year-jennys-top-5-ps5-games-of-2026",
-     "sommario": "Resonating. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of…",
-     "fonti": [
-      {
-       "nome": "Push Square",
-       "link": "https://www.pushsquare.com/features/game-of-the-year-jennys-top-5-ps5-games-of-2026",
-       "id": "9a5623a9e531ac47"
-      }
-     ],
-     "data": 1798282800,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://images.pushsquare.com/0d69389d09a7d/small.jpg",
-       "fonte": "Push Square"
-      }
-     ]
-    },
-    {
      "id": "d76aca2a70961433",
      "titolo": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest",
      "link": "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026",
@@ -5068,6 +5070,27 @@
       {
        "url": "https://assetsio.gnwcdn.com/best-of-2026-header-ocarina.jpg?width=690&quality=85&format=jpg&auto=webp",
        "fonte": "Eurogamer"
+      }
+     ]
+    },
+    {
+     "id": "26a32df336373c37",
+     "titolo": "Talking Point: What Are You Playing This Weekend? (26th December)",
+     "link": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-26th-december",
+     "sommario": "The boxiest of boxing days. Hello friends, hope you all had a pleasant, restful Christmas – however you celebrate! It's been a bit of a quiet one here, but Nintendo did…",
+     "fonti": [
+      {
+       "nome": "Nintendo Life",
+       "link": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-26th-december",
+       "id": "26a32df336373c37"
+      }
+     ],
+     "data": 1798279200,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://images.nintendolife.com/96bd604289449/small.jpg",
+       "fonte": "Nintendo Life"
       }
      ]
     },
@@ -5114,13 +5137,8 @@
      ]
     }
    ],
-   "argomenti": [
-    {
-     "nome": "GTA Locations",
-     "quante": 5
-    }
-   ],
-   "totale": 81
+   "argomenti": [],
+   "totale": 78
   },
   {
    "slug": "anime-manga",
@@ -5284,22 +5302,22 @@
    ],
    "altre": [
     {
-     "id": "01b60e0bb383c365",
-     "titolo": "Gundam’s Next Big Anime Confirms Spring 2027 Release With Epic Trailer – Watch Now",
-     "link": "https://comicbook.com/anime/news/gundams-next-big-anime-confirms-spring-2027-release-with-epic-trailer-watch-now/",
-     "sommario": "©SUNRISE The Mobile Suit Gundam universe is getting even bigger with the start of an entirely new timeline, with the franchise’s next big anime series coming our way…",
+     "id": "1333ec94edc6b6fb",
+     "titolo": "5 Great 2026 Anime You Can Only Watch on Netflix",
+     "link": "https://comicbook.com/anime/list/5-great-2026-anime-you-can-only-watch-on-netflix/",
+     "sommario": "Netflix continues to solidify its position as the best new streaming platform for anime, and these five 2026 anime exclusives prove it. The streaming platform took major…",
      "fonti": [
       {
        "nome": "ComicBook",
-       "link": "https://comicbook.com/anime/news/gundams-next-big-anime-confirms-spring-2027-release-with-epic-trailer-watch-now/",
-       "id": "01b60e0bb383c365"
+       "link": "https://comicbook.com/anime/list/5-great-2026-anime-you-can-only-watch-on-netflix/",
+       "id": "1333ec94edc6b6fb"
       }
      ],
-     "data": 1798302420,
+     "data": 1798326780,
      "testo": true,
      "img": [
       {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Mobile-Suit-Gundam-RG-XARX-ZERO-April-2027-Anime.jpg?resize=2000,1125",
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/5-Great-2026-Anime-You-Can-Only-Watch-on-Netflix.jpg?resize=2000,1125",
        "fonte": "ComicBook"
       }
      ]
@@ -5556,31 +5574,10 @@
        "fonte": "CBR"
       }
      ]
-    },
-    {
-     "id": "1333ec94edc6b6fb",
-     "titolo": "5 Great 2026 Anime You Can Only Watch on Netflix",
-     "link": "https://comicbook.com/anime/list/5-great-2026-anime-you-can-only-watch-on-netflix/",
-     "sommario": "Netflix continues to solidify its position as the best new streaming platform for anime, and these five 2026 anime exclusives prove it. The streaming platform took major…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/anime/list/5-great-2026-anime-you-can-only-watch-on-netflix/",
-       "id": "1333ec94edc6b6fb"
-      }
-     ],
-     "data": 1798326780,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/5-Great-2026-Anime-You-Can-Only-Watch-on-Netflix.jpg?w=1056",
-       "fonte": "ComicBook"
-      }
-     ]
     }
    ],
    "argomenti": [],
-   "totale": 17
+   "totale": 16
   },
   {
    "slug": "tecnologia",
@@ -5710,6 +5707,52 @@
    ],
    "altre": [
     {
+     "id": "13d97235e4463c23",
+     "titolo": "How China’s EVs became an existential threat to the US",
+     "link": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+     "sommario": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew…",
+     "fonti": [
+      {
+       "nome": "The Verge",
+       "link": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+       "id": "13d97235e4463c23"
+      }
+     ],
+     "data": 1798372800,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+       "fonte": "The Verge"
+      }
+     ]
+    },
+    {
+     "id": "3ac94f3c6a8377c9",
+     "titolo": "Developer packs entire bootable Linux and Doom into a 4.1MB PNG image — just rename it to .html to run it in your browser",
+     "link": "https://www.tomshardware.com/software/linux/developer-packs-entire-bootable-linux-and-doom-into-a-4-1mb-png-image-just-rename-it-to-html-to-run-it-in-your-browser",
+     "sommario": "Dope OS packs Linux and Doom into PNG and GIF images that boot in a web browser once the file is renamed to .html.",
+     "fonti": [
+      {
+       "nome": "Tom's Hardware",
+       "link": "https://www.tomshardware.com/software/linux/developer-packs-entire-bootable-linux-and-doom-into-a-4-1mb-png-image-just-rename-it-to-html-to-run-it-in-your-browser",
+       "id": "3ac94f3c6a8377c9"
+      }
+     ],
+     "data": 1798371600,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/FHjZRuPcwHhqzbYStjBtUU-2560-80.jpg",
+       "fonte": "Tom's Hardware"
+      },
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/FHjZRuPcwHhqzbYStjBtUU-1920-80.jpg",
+       "fonte": "Tom's Hardware"
+      }
+     ]
+    },
+    {
      "id": "cb6ded174756ddaf",
      "titolo": "Don't waste your money by making the wrong PC upgrades",
      "link": "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money/",
@@ -5755,31 +5798,6 @@
       },
       {
        "url": "https://www.engadget.com/img/gallery/stop-using-your-cheap-smart-plugs-they-could-be-a-security-risk/intro-1797883452.jpg",
-       "fonte": "Engadget"
-      }
-     ]
-    },
-    {
-     "id": "a7368cc5f6ac9e4e",
-     "titolo": "Is it safe to leave LED lights on 24/7?",
-     "link": "https://www.engadget.com/2353087/is-it-safe-leave-led-lights-on-24-7/",
-     "sommario": "Modern bulbs are a big upgrade over the old incandescent kind. Here's how LEDs work and what to consider before you let one burn day and night.",
-     "fonti": [
-      {
-       "nome": "Engadget",
-       "link": "https://www.engadget.com/2353087/is-it-safe-leave-led-lights-on-24-7/",
-       "id": "a7368cc5f6ac9e4e"
-      }
-     ],
-     "data": 1798329600,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.engadget.com/img/gallery/is-it-safe-to-leave-led-lights-on-247/l-intro-1797880882.jpg",
-       "fonte": "Engadget"
-      },
-      {
-       "url": "https://www.engadget.com/img/gallery/is-it-safe-to-leave-led-lights-on-247/intro-1797880882.jpg",
        "fonte": "Engadget"
       }
      ]
@@ -5921,27 +5939,6 @@
        "fonte": "Tom's Hardware"
       }
      ]
-    },
-    {
-     "id": "72a524a4f96fafef",
-     "titolo": "What the App Store reveals about how people spent Christmas Day",
-     "link": "https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026/",
-     "sommario": "One of the more interesting things about the iPhone App Store charts on Christmas Day is how much you can learn about what people received for Christmas. A lot of…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026/",
-       "id": "72a524a4f96fafef"
-      }
-     ],
-     "data": 1798254869,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/app-store-app-icon-ios-27.jpg?quality=82&strip=all&resize=1200,628",
-       "fonte": "9to5Mac"
-      }
-     ]
     }
    ],
    "resto": [
@@ -6044,6 +6041,27 @@
      "data": 1798330120,
      "testo": false,
      "img": []
+    },
+    {
+     "id": "a7368cc5f6ac9e4e",
+     "titolo": "Is it safe to leave LED lights on 24/7?",
+     "link": "https://www.engadget.com/2353087/is-it-safe-leave-led-lights-on-24-7/",
+     "sommario": "Modern bulbs are a big upgrade over the old incandescent kind. Here's how LEDs work and what to consider before you let one burn day and night.",
+     "fonti": [
+      {
+       "nome": "Engadget",
+       "link": "https://www.engadget.com/2353087/is-it-safe-leave-led-lights-on-24-7/",
+       "id": "a7368cc5f6ac9e4e"
+      }
+     ],
+     "data": 1798329600,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.engadget.com/img/gallery/is-it-safe-to-leave-led-lights-on-247/intro-1797880882.jpg",
+       "fonte": "Engadget"
+      }
+     ]
     },
     {
      "id": "adc6f7c203f12569",
@@ -6527,10 +6545,31 @@
        "fonte": "Tom's Hardware"
       }
      ]
+    },
+    {
+     "id": "72a524a4f96fafef",
+     "titolo": "What the App Store reveals about how people spent Christmas Day",
+     "link": "https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026/",
+     "sommario": "One of the more interesting things about the iPhone App Store charts on Christmas Day is how much you can learn about what people received for Christmas. A lot of…",
+     "fonti": [
+      {
+       "nome": "9to5Mac",
+       "link": "https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026/",
+       "id": "72a524a4f96fafef"
+      }
+     ],
+     "data": 1798254869,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/app-store-app-icon-ios-27.jpg?quality=82&strip=all&w=1600",
+       "fonte": "9to5Mac"
+      }
+     ]
     }
    ],
    "argomenti": [],
-   "totale": 43
+   "totale": 45
   },
   {
    "slug": "giochi-da-tavolo",
@@ -6708,7 +6747,7 @@
   },
   {
    "nome": "The Direct",
-   "voci": 14,
+   "voci": 15,
    "errore": null
   },
   {
@@ -6788,7 +6827,7 @@
   },
   {
    "nome": "GamesRadar",
-   "voci": 12,
+   "voci": 13,
    "errore": null
   },
   {
@@ -6818,7 +6857,7 @@
   },
   {
    "nome": "PC Gamer",
-   "voci": 12,
+   "voci": 13,
    "errore": null
   },
   {
@@ -6848,7 +6887,7 @@
   },
   {
    "nome": "The Verge",
-   "voci": 2,
+   "voci": 3,
    "errore": null
   },
   {
@@ -6863,7 +6902,7 @@
   },
   {
    "nome": "Tom's Hardware",
-   "voci": 17,
+   "voci": 20,
    "errore": null
   },
   {
