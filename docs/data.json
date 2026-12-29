@@ -1,5 +1,5 @@
 {
- "aggiornato": 1798556070,
+ "aggiornato": 1798556483,
  "sezioni": [
   {
    "slug": "film",
@@ -449,6 +449,69 @@
    ],
    "resto": [
     {
+     "id": "05d21e5f3301306f",
+     "titolo": "Why Donnie Darko’s Writer-Director Needed 25 Years to Pass Before Attempting a Sequel",
+     "link": "https://www.cbr.com/donnie-darko-director-richard-kelly-talks-sequel/",
+     "sommario": "Director Richard Kelly explains how a sequel to Donnie Darko could only happen now that enough time has passed.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/donnie-darko-director-richard-kelly-talks-sequel/",
+       "id": "05d21e5f3301306f"
+      }
+     ],
+     "data": 1798556418,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/01/donnie-darko-arrow-bluray-cover.jpg",
+       "fonte": "CBR"
+      }
+     ]
+    },
+    {
+     "id": "93361769c4902b6b",
+     "titolo": "10 Great Volcano Movies That Bring the Heat",
+     "link": "https://www.joblo.com/top-10-volcano-movies/",
+     "sommario": "Discover the 10 best volcano movies ever made, from Dante's Peak and Volcano to classic disaster films and volcanic documentaries The post 10 Great Volcano Movies That…",
+     "fonti": [
+      {
+       "nome": "JoBlo",
+       "link": "https://www.joblo.com/top-10-volcano-movies/",
+       "id": "93361769c4902b6b"
+      }
+     ],
+     "data": 1798556400,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.joblo.com/wp-content/uploads/2021/07/jake-dee11.jpeg",
+       "fonte": "JoBlo"
+      }
+     ]
+    },
+    {
+     "id": "f9be2e484013c384",
+     "titolo": "3 Forgotten ‘80s Movies That Actually Sound Fake in 2026",
+     "link": "https://comicbook.com/movies/list/3-forgotten-80s-movies-that-actually-sound-fake-in-2026/",
+     "sommario": "As decades go, the 1980s was a wild one for entertainment. It was a decade where we got a huge selection of movies across just about every genre you can imagine, saw…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/movies/list/3-forgotten-80s-movies-that-actually-sound-fake-in-2026/",
+       "id": "f9be2e484013c384"
+      }
+     ],
+     "data": 1798556040,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/the-peanut-butter-solution.jpg?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
      "id": "704ba9803bc991b7",
      "titolo": "Michael Fassbender’s Infamous $43M Thriller Flop Is Being Removed From Free Streaming",
      "link": "https://screenrant.com/michael-fassbender-the-snow-man-leave-tubi-streaming-january-2027/",
@@ -829,27 +892,6 @@
      ]
     },
     {
-     "id": "214372de0e55a637",
-     "titolo": "Hope is Aliens Meets Armageddon",
-     "link": "https://www.cbr.com/michael-fassbender-hope-is-aliens-meets-armageddon/",
-     "sommario": "Michael Fassbender's latest sci-fi adventure pits the residents of a small Korean village against threatening alien creatures.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/michael-fassbender-hope-is-aliens-meets-armageddon/",
-       "id": "214372de0e55a637"
-      }
-     ],
-     "data": 1798542018,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/alicia-vikander-as-j-aur-behind-trees-in-2026-hope.jpg",
-       "fonte": "CBR"
-      }
-     ]
-    },
-    {
      "id": "3b1c5969a1a94ad3",
      "titolo": "Adam Schiff Resurrects ‘The Princess Bride’ Quote To Prove Dedication For Passing Federal Film Incentive",
      "link": "https://deadline.com/2026/12/federal-film-incentive-adam-schiff-2027-princess-bride-1237259534/",
@@ -1037,27 +1079,6 @@
       {
        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/edited-image-2026-12-29T101803.701.webp?w=1024",
        "fonte": "ComingSoon"
-      }
-     ]
-    },
-    {
-     "id": "98d3dcbc5b6cb103",
-     "titolo": "Horror's Most Underrated Slasher Returns After 10 Years in Bloody Sneak Peek at New Sequel",
-     "link": "https://www.cbr.com/wolf-creek-3-new-teaser-trailer/",
-     "sommario": "The ultra-violent madman returns in an official sequel in 2027.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/wolf-creek-3-new-teaser-trailer/",
-       "id": "98d3dcbc5b6cb103"
-      }
-     ],
-     "data": 1798519672,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/09/wolf-creek-person-running.jpg",
-       "fonte": "CBR"
       }
      ]
     },
@@ -2032,7 +2053,7 @@
      "quante": 3
     }
    ],
-   "totale": 90
+   "totale": 91
   },
   {
    "slug": "serie-tv",
@@ -2224,11 +2245,11 @@
       },
       {
        "nome": "GamesRadar",
-       "link": "https://www.gamesradar.com/entertainment/star-wars-tv-shows/dave-filoni-wants-to-build-more-stories-set-in-the-new-republic-era-taking-inspiration-from-the-success-of-andor-and-rogue-one/",
-       "id": "e9deadd962fee2b6"
+       "link": "https://www.gamesradar.com/entertainment/star-wars-tv-shows/dave-filoni-teases-the-future-after-ahsoka-season-2-if-i-dont-do-things-in-this-season-how-long-will-it-be-before-i-get-to-them-again/",
+       "id": "6d4f18129741509e"
       }
      ],
-     "data": 1798426800,
+     "data": 1798448400,
      "arg": 1,
      "testo": true,
      "img": [
@@ -2245,13 +2266,34 @@
        "fonte": "SlashFilm"
       },
       {
-       "url": "https://cdn.mos.cms.futurecdn.net/hSYgVEs7Z4DeTWGELab29m-1920-80.jpg",
+       "url": "https://cdn.mos.cms.futurecdn.net/u3vWWZNjYxEREcvoPvMYNo-1920-80.jpg",
        "fonte": "GamesRadar"
       }
      ]
     }
    ],
    "altre": [
+    {
+     "id": "028e25e336998c32",
+     "titolo": "OG The Boys Villain’s Return Chances In Prime Video’s 2027 Spinoff Series Get Major Update From Star",
+     "link": "https://screenrant.com/the-boys-vought-rising-stan-edgar-return-giancarlo-esposito-response/",
+     "sommario": "The Boys star teases the potential return of an original villain from the series in Prime Video's upcoming spinoff series, Vought Rising.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/the-boys-vought-rising-stan-edgar-return-giancarlo-esposito-response/",
+       "id": "028e25e336998c32"
+      }
+     ],
+     "data": 1798556432,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/jensen-ackles-as-soldier-boy-in-his-costume-in-vought-rising.jpg?w=1600&h=900&fit=crop",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
     {
      "id": "5d843902a131bbc3",
      "titolo": "Dobby's Harry Potter Season 2 Introduction Gets Exciting Early Tease From Star",
@@ -2381,31 +2423,6 @@
      ]
     },
     {
-     "id": "f11005461a8f55df",
-     "titolo": "Adria Arjona's 93-Minute R-Rated Action Thriller Is One Of HBO Max's Biggest Streaming Hits",
-     "link": "https://www.slashfilm.com/2358711/adria-arjona-r-rated-action-thriller-onslaught-streaming-hbo-max/",
-     "sommario": "Adam Wingard's latest gonzo R-rated thriller (which stars Adria Arjona) is making waves on HBO Max after a not-so-successful theatrical run.",
-     "fonti": [
-      {
-       "nome": "SlashFilm",
-       "link": "https://www.slashfilm.com/2358711/adria-arjona-r-rated-action-thriller-onslaught-streaming-hbo-max/",
-       "id": "f11005461a8f55df"
-      }
-     ],
-     "data": 1798552699,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.slashfilm.com/img/gallery/adria-arjonas-93-minute-r-rated-action-thriller-is-one-of-hbo-maxs-biggest-streaming-hits/l-intro-1798553978.jpg",
-       "fonte": "SlashFilm"
-      },
-      {
-       "url": "https://www.slashfilm.com/img/gallery/adria-arjonas-93-minute-r-rated-action-thriller-is-one-of-hbo-maxs-biggest-streaming-hits/intro-1798552658.jpg",
-       "fonte": "SlashFilm"
-      }
-     ]
-    },
-    {
      "id": "10b0354b69606e31",
      "titolo": "Fallout Season 3 Trailer Confirms a Major Faction Shake-Up for Maximus",
      "link": "https://thedirect.com/article/fallout-season-3-aaron-moten-maximus-faction",
@@ -2470,6 +2487,27 @@
     }
    ],
    "resto": [
+    {
+     "id": "140d0ada5ef6898c",
+     "titolo": "‘The Rookie’ Is Officially Bringing Back Chen’s Greatest Ally",
+     "link": "https://collider.com/the-rookie-season-9-dylan-conrique-tamara-return/",
+     "sommario": "The Rookie Season 9 is setting up the return of Chen’s greatest ally with the return of Dylan Conrique.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/the-rookie-season-9-dylan-conrique-tamara-return/",
+       "id": "140d0ada5ef6898c"
+      }
+     ],
+     "data": 1798556419,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/the-rookie-melissa-oneil.jpg",
+       "fonte": "Collider"
+      }
+     ]
+    },
     {
      "id": "34bf798163ffac64",
      "titolo": "SNL UK: BBC Doesn't Have \"Will\" or \"Money\" for Sketch Shows: Saunders",
@@ -2546,6 +2584,27 @@
       {
        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/11/christopher-walken-the-outlaws.jpg",
        "fonte": "Collider"
+      }
+     ]
+    },
+    {
+     "id": "f11005461a8f55df",
+     "titolo": "Adria Arjona's 93-Minute R-Rated Action Thriller Is One Of HBO Max's Biggest Streaming Hits",
+     "link": "https://www.slashfilm.com/2358711/adria-arjona-r-rated-action-thriller-onslaught-streaming-hbo-max/",
+     "sommario": "Adam Wingard's latest gonzo R-rated thriller (which stars Adria Arjona) is making waves on HBO Max after a not-so-successful theatrical run.",
+     "fonti": [
+      {
+       "nome": "SlashFilm",
+       "link": "https://www.slashfilm.com/2358711/adria-arjona-r-rated-action-thriller-onslaught-streaming-hbo-max/",
+       "id": "f11005461a8f55df"
+      }
+     ],
+     "data": 1798552699,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.slashfilm.com/img/gallery/adria-arjonas-93-minute-r-rated-action-thriller-is-one-of-hbo-maxs-biggest-streaming-hits/intro-1798552658.jpg",
+       "fonte": "SlashFilm"
       }
      ]
     },
@@ -2952,6 +3011,7 @@
       }
      ],
      "data": 1798516027,
+     "arg": 1,
      "testo": false,
      "img": [
       {
@@ -2994,6 +3054,7 @@
       }
      ],
      "data": 1798513875,
+     "arg": 1,
      "testo": false,
      "img": [
       {
@@ -3718,26 +3779,21 @@
      ]
     },
     {
-     "id": "6d4f18129741509e",
-     "titolo": "Dave Filoni teases the future after Ahsoka season 2: \"How long will it be before I get to them again?\"",
-     "link": "https://www.gamesradar.com/entertainment/star-wars-tv-shows/dave-filoni-teases-the-future-after-ahsoka-season-2-if-i-dont-do-things-in-this-season-how-long-will-it-be-before-i-get-to-them-again/",
-     "sommario": "It might be a long time before we see Ahsoka Tano on screen after Ahsoka season 2",
+     "id": "49d607e04c9c29c6",
+     "titolo": "‘Star Wars: Ahsoka’ Showrunner Dave Filoni Says Second Season Will Pave the Way for More New Republic Stories",
+     "link": "https://www.starwarsnewsnet.com/2026/12/star-wars-ahsoka-showrunner-dave-filoni-says-second-season-will-pave-the-way-for-more-new-republic-stories.html",
+     "sommario": "Star Wars: Ahsoka showrunner Dave Filoni wants to continue fleshing out the time of the New Republic that the second The post ‘Star Wars: Ahsoka’ Showrunner Dave Filoni…",
      "fonti": [
       {
-       "nome": "GamesRadar",
-       "link": "https://www.gamesradar.com/entertainment/star-wars-tv-shows/dave-filoni-teases-the-future-after-ahsoka-season-2-if-i-dont-do-things-in-this-season-how-long-will-it-be-before-i-get-to-them-again/",
-       "id": "6d4f18129741509e"
+       "nome": "Star Wars News Net",
+       "link": "https://www.starwarsnewsnet.com/2026/12/star-wars-ahsoka-showrunner-dave-filoni-says-second-season-will-pave-the-way-for-more-new-republic-stories.html",
+       "id": "49d607e04c9c29c6"
       }
      ],
-     "data": 1798448400,
+     "data": 1798468910,
      "arg": 1,
      "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/u3vWWZNjYxEREcvoPvMYNo-1920-80.jpg",
-       "fonte": "GamesRadar"
-      }
-     ]
+     "img": []
     },
     {
      "id": "aab11a6a5f3e7cb8",
@@ -3752,7 +3808,6 @@
       }
      ],
      "data": 1798437600,
-     "arg": 1,
      "testo": false,
      "img": [
       {
@@ -3789,20 +3844,41 @@
      "quante": 13
     },
     {
-     "nome": "Dave Filoni",
-     "quante": 3
+     "nome": "Wars Ahsoka",
+     "quante": 4
     },
     {
      "nome": "Clint Eastwood",
      "quante": 3
     }
    ],
-   "totale": 79
+   "totale": 81
   },
   {
    "slug": "fumetti",
    "nome": "Fumetti",
    "top": [
+    {
+     "id": "6260992df49b43eb",
+     "titolo": "How Doctor Doom Turns an Expressionless Mask Into a Masterclass in Villainy",
+     "link": "https://www.cbr.com/doctor-dooms-emotion-and-expression/",
+     "sommario": "Doctor Doom's mask can't emote, but comic artists from Jack Kirby to Esad Ribić made him expressive long before Avengers: Doomsday tried.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/doctor-dooms-emotion-and-expression/",
+       "id": "6260992df49b43eb"
+      }
+     ],
+     "data": 1798556418,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/01/marvel-teases-doctor-doom-s-surprising-enemies-in-new-event.jpg?w=1200&h=675&fit=crop",
+       "fonte": "CBR"
+      }
+     ]
+    },
     {
      "id": "795fe3ca7b3316af",
      "titolo": "Scott Snyder On Absolute Crisis In 2027… Or 2028…",
@@ -3886,27 +3962,6 @@
        "fonte": "Bleeding Cool"
       }
      ]
-    },
-    {
-     "id": "3624f023bf80eff4",
-     "titolo": "Star Wars Dominates Hake’s Auctions List of Biggest Vintage Collectibles of 2026 but Another Franchise Stole the #1 Spot",
-     "link": "https://comicbook.com/collectibles/news/star-wars-dominates-hakes-auctions-list-of-biggest-vintage-collectibles-of-2026-but-another-franchise-stole-the-1-spot/",
-     "sommario": "Courtesy of The Walt Disney Company 2026 has been a huge year for vintage toy auctions as many classic items have been sold for record prices across several of the…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/collectibles/news/star-wars-dominates-hakes-auctions-list-of-biggest-vintage-collectibles-of-2026-but-another-franchise-stole-the-1-spot/",
-       "id": "3624f023bf80eff4"
-      }
-     ],
-     "data": 1798514580,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/06/Obi-Wan-Kenobi-Alec-Guinness.jpg?resize=2000,1125",
-       "fonte": "ComicBook"
-      }
-     ]
     }
    ],
    "altre": [
@@ -3974,6 +4029,27 @@
      ]
     },
     {
+     "id": "3624f023bf80eff4",
+     "titolo": "Star Wars Dominates Hake’s Auctions List of Biggest Vintage Collectibles of 2026 but Another Franchise Stole the #1 Spot",
+     "link": "https://comicbook.com/collectibles/news/star-wars-dominates-hakes-auctions-list-of-biggest-vintage-collectibles-of-2026-but-another-franchise-stole-the-1-spot/",
+     "sommario": "Courtesy of The Walt Disney Company 2026 has been a huge year for vintage toy auctions as many classic items have been sold for record prices across several of the…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/collectibles/news/star-wars-dominates-hakes-auctions-list-of-biggest-vintage-collectibles-of-2026-but-another-franchise-stole-the-1-spot/",
+       "id": "3624f023bf80eff4"
+      }
+     ],
+     "data": 1798514580,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/06/Obi-Wan-Kenobi-Alec-Guinness.jpg?resize=2000,1125",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
      "id": "49cdbe584e750c88",
      "titolo": "Wolverine Will Have a Showdown With The Punisher in January to See Whose First Comic Appearance Is Worth More",
      "link": "https://comicbook.com/collectibles/news/wolverine-will-have-a-showdown-with-the-punisher-in-january-to-see-whose-first-comic-appearance-is-worth-more/",
@@ -4016,27 +4092,6 @@
       {
        "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/Memento-Mori-Cropped-1000x562.jpg",
        "fonte": "Comics Beat"
-      }
-     ]
-    },
-    {
-     "id": "2c220115265a3ff3",
-     "titolo": "5 DC Villains That Might Actually Take Over in 2027, Including One That’s Pure Nightmare Fuel",
-     "link": "https://comicbook.com/comics/list/5-dc-villains-that-might-actually-take-over-in-2027-including-one-thats-pure-nightmare-fuel/",
-     "sommario": "Image Courtesy of DC Comics 2027 is shaping up to be the year of the villains. DC’s biggest and baddest names have been on a tear these last several months, each setting…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/comics/list/5-dc-villains-that-might-actually-take-over-in-2027-including-one-thats-pure-nightmare-fuel/",
-       "id": "2c220115265a3ff3"
-      }
-     ],
-     "data": 1798501500,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Absolute-Joker-man-and-monster-forms.jpg?resize=2000,1125",
-       "fonte": "ComicBook"
       }
      ]
     },
@@ -4177,6 +4232,27 @@
      ]
     },
     {
+     "id": "2c220115265a3ff3",
+     "titolo": "5 DC Villains That Might Actually Take Over in 2027, Including One That’s Pure Nightmare Fuel",
+     "link": "https://comicbook.com/comics/list/5-dc-villains-that-might-actually-take-over-in-2027-including-one-thats-pure-nightmare-fuel/",
+     "sommario": "Image Courtesy of DC Comics 2027 is shaping up to be the year of the villains. DC’s biggest and baddest names have been on a tear these last several months, each setting…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/comics/list/5-dc-villains-that-might-actually-take-over-in-2027-including-one-thats-pure-nightmare-fuel/",
+       "id": "2c220115265a3ff3"
+      }
+     ],
+     "data": 1798501500,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Absolute-Joker-man-and-monster-forms.jpg?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
      "id": "2fa6612237f45700",
      "titolo": "5 Marvel Superhero Teams Who Protect the Multiverse, Including an Underrated X-Men Group",
      "link": "https://comicbook.com/comics/list/5-marvel-superhero-teams-who-protect-the-multiverse-including-an-underrated-x-men-group/",
@@ -4194,27 +4270,6 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2025/10/Multiversal-Avengers-Marvel-Comics.png?w=1056",
        "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "4276e806bb333806",
-     "titolo": "8 Near-Perfect Thriller Miniseries That Hook You in the First Episode",
-     "link": "https://www.polygon.com/8-near-perfect-thriller-miniseries-instant-hook/",
-     "sommario": "Ripley, Sharp Objects, and The Night Of are taut miniseries that understand the gap between show and tell.",
-     "fonti": [
-      {
-       "nome": "Polygon",
-       "link": "https://www.polygon.com/8-near-perfect-thriller-miniseries-instant-hook/",
-       "id": "4276e806bb333806"
-      }
-     ],
-     "data": 1798490541,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/patterson-sharp-objects-finale-1.webp",
-       "fonte": "Polygon"
       }
      ]
     },
@@ -4704,27 +4759,6 @@
      ]
     },
     {
-     "id": "fca507e365f487d2",
-     "titolo": "Pokémon TCG Retailer Finds Perfect Solution To Combat Scalpers",
-     "link": "https://screenrant.com/pokemon-tcg-retailer-scalping-combat-plans/",
-     "sommario": "As the Pokémon TCG continues to surge in popularity thanks to the 30th anniversary and the accompanying set, one retailer is getting creative.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/pokemon-tcg-retailer-scalping-combat-plans/",
-       "id": "fca507e365f487d2"
-      }
-     ],
-     "data": 1798553644,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/pokemon-trading-card-game-tcg-30th-celebration-booster-pack-artwork-from-the-pokemon-company.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
      "id": "0c7fe2588acbdf16",
      "titolo": "Will third time be the charm for Tomb Raider: Legacy of Atlantis?",
      "link": "https://www.videogameschronicle.com/features/will-third-time-be-the-charm-for-tomb-raider-legacy-of-atlantis/",
@@ -4868,27 +4902,6 @@
       {
        "url": "https://cdn.mos.cms.futurecdn.net/uxbqKcfdStUrdjecNzfTwa.jpg",
        "fonte": "PC Gamer"
-      }
-     ]
-    },
-    {
-     "id": "1488b632316ec56a",
-     "titolo": "25 Years Later, The Lord of the Rings Officially Brings Back 5 Iconic Characters for a New Crossover",
-     "link": "https://collider.com/fortnite-lord-of-the-rings-crossover-skins-one-ring/",
-     "sommario": "Fortnite launches its Lord of the Rings crossover with four playable characters and a chance to earn the One Ring beginning December 31.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/fortnite-lord-of-the-rings-crossover-skins-one-ring/",
-       "id": "1488b632316ec56a"
-      }
-     ],
-     "data": 1798547478,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/08/the-lord-of-the-rings-the-fellowship-of-the-ring-1.jpg",
-       "fonte": "Collider"
       }
      ]
     },
@@ -5115,6 +5128,27 @@
       {
        "url": "https://assetsio.gnwcdn.com/gta-6-best-of-2026-header.jpg?width=690&quality=85&format=jpg&auto=webp",
        "fonte": "Eurogamer"
+      }
+     ]
+    },
+    {
+     "id": "e1c660684139dbd4",
+     "titolo": "DragonSword: Awakening sales top 500,000",
+     "link": "https://www.gematsu.com/2026/12/dragonsword-awakening-sales-top-500000",
+     "sommario": "Total sales for action RPG DragonSword: Awakening have surpassed 500,000 copies, developer HOUND13 announced. “Thanks …",
+     "fonti": [
+      {
+       "nome": "Gematsu",
+       "link": "https://www.gematsu.com/2026/12/dragonsword-awakening-sales-top-500000",
+       "id": "e1c660684139dbd4"
+      }
+     ],
+     "data": 1798536651,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.gematsu.com/wp-content/uploads/2026/12/DragonSword-Sales_12-29-26.jpg",
+       "fonte": "Gematsu"
       }
      ]
     },
@@ -5495,27 +5529,6 @@
       {
        "url": "https://kotaku.com/app/uploads/2026/12/Gesundheit1-1280x720.jpg",
        "fonte": "Kotaku"
-      }
-     ]
-    },
-    {
-     "id": "ec3ef1754597764c",
-     "titolo": "Zelda Boss Teases How the Next Game in the Series Will Be Better Than Ocarina of Time Remake",
-     "link": "https://comicbook.com/gaming/news/zelda-game-new-switch-2-ocarina-of-time-remake-better-aonuma/",
-     "sommario": "Eiji Aonuma, the longtime producer of The Legend of Zelda franchise at Nintendo, has teased how the next game in the series could make major strides from the recent…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/gaming/news/zelda-game-new-switch-2-ocarina-of-time-remake-better-aonuma/",
-       "id": "ec3ef1754597764c"
-      }
-     ],
-     "data": 1798485427,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/09/NS2_TheLegendofZeldaOcarinaofTime_scrn_02.png?w=1056",
-       "fonte": "ComicBook"
       }
      ]
     },
@@ -6320,27 +6333,6 @@
        "fonte": "Nintendo Life"
       }
      ]
-    },
-    {
-     "id": "fcb3398dde373474",
-     "titolo": "Star Wars: Knights Of The Old Republic Remake Dev Says It Would Be Interested In Reviving Mass Effect",
-     "link": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-dev-says-it-would-be-interested-in-reviving-mass-effect",
-     "sommario": "It's already been discussed \"internally\". Although BioWare recently closed its doors, its legendary RPG STAR WARS: Knights of the Old Republic will be returning in the…",
-     "fonti": [
-      {
-       "nome": "Nintendo Life",
-       "link": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-dev-says-it-would-be-interested-in-reviving-mass-effect",
-       "id": "fcb3398dde373474"
-      }
-     ],
-     "data": 1798426800,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://images.nintendolife.com/62be12cb40db6/small.jpg",
-       "fonte": "Nintendo Life"
-      }
-     ]
     }
    ],
    "argomenti": [
@@ -6353,7 +6345,7 @@
      "quante": 3
     }
    ],
-   "totale": 97
+   "totale": 94
   },
   {
    "slug": "anime-manga",
@@ -6533,23 +6525,23 @@
      ]
     },
     {
-     "id": "1813e66cafbba843",
-     "titolo": "One-Punch Man Season 3 Part 2 Is Only 1 Week Away, And It Could Save The Franchise",
-     "link": "https://screenrant.com/one-punch-man-season-3-part-2-save-franchise/",
-     "sommario": "One-Punch Man Season 3 Part 2 premieres January 9, 2027, with a chance to improve on Part 1’s animation, but will it succeed?",
+     "id": "765317f736e11b1c",
+     "titolo": "The Biggest Anime Coming in 2027",
+     "link": "https://www.ign.com/articles/the-biggest-anime-coming-in-2027",
+     "sommario": "New Mashle, a One Piece Remake, Delicious in Dungeon, and much more! These are the biggest anime coming in 2027.",
      "fonti": [
       {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/one-punch-man-season-3-part-2-save-franchise/",
-       "id": "1813e66cafbba843"
+       "nome": "IGN",
+       "link": "https://www.ign.com/articles/the-biggest-anime-coming-in-2027",
+       "id": "765317f736e11b1c"
       }
      ],
-     "data": 1798552882,
+     "data": 1798552800,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/one-punch-man-saitama-featured-image.png?w=1600&h=900&fit=crop",
-       "fonte": "ScreenRant"
+       "url": "https://assets-prd.ignimgs.com/2026/12/17/lookback-lookforward-anime-blogroll-1797468540601.jpg?width=1280&format=jpg&auto=webp&quality=80",
+       "fonte": "IGN"
       }
      ]
     },
@@ -6750,27 +6742,6 @@
       {
        "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/one-piece-s-zoro-with-a-blade-between-his-teeth.jpg",
        "fonte": "CBR"
-      }
-     ]
-    },
-    {
-     "id": "765317f736e11b1c",
-     "titolo": "The Biggest Anime Coming in 2027",
-     "link": "https://www.ign.com/articles/the-biggest-anime-coming-in-2027",
-     "sommario": "New Mashle, a One Piece Remake, Delicious in Dungeon, and much more! These are the biggest anime coming in 2027.",
-     "fonti": [
-      {
-       "nome": "IGN",
-       "link": "https://www.ign.com/articles/the-biggest-anime-coming-in-2027",
-       "id": "765317f736e11b1c"
-      }
-     ],
-     "data": 1798552800,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://assets-prd.ignimgs.com/2026/12/17/lookback-lookforward-anime-blogroll-1797468540601.jpg",
-       "fonte": "IGN"
       }
      ]
     },
@@ -7031,7 +7002,7 @@
     }
    ],
    "argomenti": [],
-   "totale": 32
+   "totale": 31
   },
   {
    "slug": "tecnologia",
@@ -7416,6 +7387,27 @@
       {
        "url": "https://cdn.mos.cms.futurecdn.net/JY7kteXFCFSMBxUp2UJede-1920-80.jpg",
        "fonte": "Tom's Hardware"
+      }
+     ]
+    },
+    {
+     "id": "b2e4c25eb8dd688b",
+     "titolo": "Should you back up your security camera to an external drive?",
+     "link": "https://www.engadget.com/2354618/should-you-back-up-security-camera-external-drive/",
+     "sommario": "Backing up your security camera footage to an external hard drive or SD card comes with costs and tradeoffs that can make cloud backups more appealing.",
+     "fonti": [
+      {
+       "nome": "Engadget",
+       "link": "https://www.engadget.com/2354618/should-you-back-up-security-camera-external-drive/",
+       "id": "b2e4c25eb8dd688b"
+      }
+     ],
+     "data": 1798555500,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.engadget.com/img/gallery/should-you-back-up-your-security-camera-to-an-external-drive/intro-1797970745.jpg",
+       "fonte": "Engadget"
       }
      ]
     },
@@ -8409,27 +8401,6 @@
      ]
     },
     {
-     "id": "1a434cb547e1c0d1",
-     "titolo": "7 things you can do with your iPhone while it's locked",
-     "link": "https://www.engadget.com/2354287/iphone-locked-screen-features-things-can-do/",
-     "sommario": "There are a surprisingly large number of things somebody could do and see on your iPhone without unlocking it. Some are helpful, but others not so much.",
-     "fonti": [
-      {
-       "nome": "Engadget",
-       "link": "https://www.engadget.com/2354287/iphone-locked-screen-features-things-can-do/",
-       "id": "1a434cb547e1c0d1"
-      }
-     ],
-     "data": 1798472700,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.engadget.com/img/gallery/7-things-you-can-do-with-your-iphone-while-its-locked/intro-1797027090.jpg",
-       "fonte": "Engadget"
-      }
-     ]
-    },
-    {
      "id": "15b7a4e9afcab762",
      "titolo": "Trump refuses to sign tougher AI export control bill — but will let it become law",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
@@ -8885,6 +8856,31 @@
    "nome": "Giochi da Tavolo",
    "top": [
     {
+     "id": "b16dcad9b37bf6f0",
+     "titolo": "Remembering Legendary Warhammer Artist John Blanche",
+     "link": "https://www.belloflostsouls.net/2026/12/remembering-legendary-warhammer-artist-john-blanche.html",
+     "sommario": "Legendary artist John Blanche, a principal creator of Warhammer’s “grimdark” aesthetic, passed away this year at the age of 77. John Blanche, a foundational Warhammer…",
+     "fonti": [
+      {
+       "nome": "Bell of Lost Souls",
+       "link": "https://www.belloflostsouls.net/2026/12/remembering-legendary-warhammer-artist-john-blanche.html",
+       "id": "b16dcad9b37bf6f0"
+      }
+     ],
+     "data": 1798556400,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.belloflostsouls.net/wp-content/uploads/2026/06/john-blanche-obit-black-templars-header.jpeg",
+       "fonte": "Bell of Lost Souls"
+      },
+      {
+       "url": "https://www.belloflostsouls.net/wp-content/uploads/2026/06/john-blanche-obit-black-templars-header-300x150.jpeg",
+       "fonte": "Bell of Lost Souls"
+      }
+     ]
+    },
+    {
      "id": "dc528435b9ca938d",
      "titolo": "Astartes 2 Was the Most Anticipated Warhammer 40,000 Animation of All Time, So Why Did It Fall So Flat?",
      "link": "https://www.ign.com/articles/astartes-2-was-the-most-anticipated-warhammer-40000-animation-of-all-time-so-why-did-it-fall-so-flat",
@@ -8957,31 +8953,6 @@
      ]
     },
     {
-     "id": "3f60ca2df1e49838",
-     "titolo": "Huge LEGO ‘Lord Of The Rings’ Erebor Has 55,000 Pieces – Lets You Be King Under The Mountain",
-     "link": "https://www.belloflostsouls.net/2026/12/huge-lego-lord-of-the-rings-erebor-has-55000-pieces-lets-you-be-king-under-the-mountain.html",
-     "sommario": "This massive LEGO Erebor/The Lonely Mountain from The Lord of The Rings includes thousands of pieces and epic scenes. There are few more iconic fantasy settings than The…",
-     "fonti": [
-      {
-       "nome": "Bell of Lost Souls",
-       "link": "https://www.belloflostsouls.net/2026/12/huge-lego-lord-of-the-rings-erebor-has-55000-pieces-lets-you-be-king-under-the-mountain.html",
-       "id": "3f60ca2df1e49838"
-      }
-     ],
-     "data": 1798488000,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.belloflostsouls.net/wp-content/uploads/2026/03/erebor-lord-of-the-rings-lego-header.jpeg",
-       "fonte": "Bell of Lost Souls"
-      },
-      {
-       "url": "https://www.belloflostsouls.net/wp-content/uploads/2026/03/erebor-lord-of-the-rings-lego-header-300x150.jpeg",
-       "fonte": "Bell of Lost Souls"
-      }
-     ]
-    },
-    {
      "id": "0a4af836e9698e94",
      "titolo": "Warhammer’s 2027 Anniversary Miniatures Unveiled – Legion of the Damned And Swampcalla Shaman",
      "link": "https://www.belloflostsouls.net/2026/12/warhammers-2027-anniversary-miniatures-unveiled-legion-of-the-damned-and-swampcalla-shaman.html",
@@ -9008,6 +8979,27 @@
     }
    ],
    "altre": [
+    {
+     "id": "b1c6e07c5fb45c46",
+     "titolo": "Designer Diary: Color Jam",
+     "link": "https://boardgamegeek.com/blog/1/blogpost/191816/designer-diary-color-jam",
+     "sommario": "by Joe Kell Hey there! I’m Joe Kell and I’m one of the designers of Color Jam ! The other designer is Gene Koo , the illustrator is Erin Laue , Xoe Allred and Matthew…",
+     "fonti": [
+      {
+       "nome": "BoardGameGeek News",
+       "link": "https://boardgamegeek.com/blog/1/blogpost/191816/designer-diary-color-jam",
+       "id": "b1c6e07c5fb45c46"
+      }
+     ],
+     "data": 1798556401,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://cf.geekdo-images.com/f0KPNlSDOzF1llUaVBnxtA__small/img/Ima5PF4iu_9KgPMiZvEgjtBgFYs=/fit-in/200x150/filters:strip_icc()/pic9326810.jpg",
+       "fonte": "BoardGameGeek News"
+      }
+     ]
+    },
     {
      "id": "3bbee61d052a8c21",
      "titolo": "Magic the Gathering's best and worst sets of 2026: the good, the bad, and the universes beyond",
@@ -9047,6 +9039,31 @@
       {
        "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/dungeons-dragons-world-of-warcraft-bronze-dragons.jpg?w=1600&h=900&fit=crop",
        "fonte": "Polygon"
+      }
+     ]
+    },
+    {
+     "id": "3f60ca2df1e49838",
+     "titolo": "Huge LEGO ‘Lord Of The Rings’ Erebor Has 55,000 Pieces – Lets You Be King Under The Mountain",
+     "link": "https://www.belloflostsouls.net/2026/12/huge-lego-lord-of-the-rings-erebor-has-55000-pieces-lets-you-be-king-under-the-mountain.html",
+     "sommario": "This massive LEGO Erebor/The Lonely Mountain from The Lord of The Rings includes thousands of pieces and epic scenes. There are few more iconic fantasy settings than The…",
+     "fonti": [
+      {
+       "nome": "Bell of Lost Souls",
+       "link": "https://www.belloflostsouls.net/2026/12/huge-lego-lord-of-the-rings-erebor-has-55000-pieces-lets-you-be-king-under-the-mountain.html",
+       "id": "3f60ca2df1e49838"
+      }
+     ],
+     "data": 1798488000,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.belloflostsouls.net/wp-content/uploads/2026/03/erebor-lord-of-the-rings-lego-header.jpeg",
+       "fonte": "Bell of Lost Souls"
+      },
+      {
+       "url": "https://www.belloflostsouls.net/wp-content/uploads/2026/03/erebor-lord-of-the-rings-lego-header-300x150.jpeg",
+       "fonte": "Bell of Lost Souls"
       }
      ]
     },
@@ -9202,7 +9219,7 @@
      "quante": 3
     }
    ],
-   "totale": 13
+   "totale": 15
   }
  ],
  "fonti": [
@@ -9273,7 +9290,7 @@
   },
   {
    "nome": "JoBlo",
-   "voci": 21,
+   "voci": 22,
    "errore": null
   },
   {
@@ -9303,7 +9320,7 @@
   },
   {
    "nome": "GamesRadar",
-   "voci": 27,
+   "voci": 26,
    "errore": null
   },
   {
@@ -9328,7 +9345,7 @@
   },
   {
    "nome": "Gematsu",
-   "voci": 4,
+   "voci": 5,
    "errore": null
   },
   {
@@ -9338,7 +9355,7 @@
   },
   {
    "nome": "Nintendo Life",
-   "voci": 12,
+   "voci": 11,
    "errore": null
   },
   {
@@ -9393,12 +9410,12 @@
   },
   {
    "nome": "Bell of Lost Souls",
-   "voci": 9,
+   "voci": 10,
    "errore": null
   },
   {
    "nome": "BoardGameGeek News",
-   "voci": 1,
+   "voci": 2,
    "errore": null
   }
  ]
