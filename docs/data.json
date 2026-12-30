@@ -1,5 +1,5 @@
 {
- "aggiornato": 1798639279,
+ "aggiornato": 1798639665,
  "sezioni": [
   {
    "slug": "film",
@@ -397,6 +397,48 @@
     }
    ],
    "resto": [
+    {
+     "id": "0470b454cdd7b46a",
+     "titolo": "5 Movies From 2026 That Deserved Way More Love, From Tom Cruise to Star Wars",
+     "link": "https://www.joblo.com/most-underrated-movies-2026/",
+     "sommario": "From Tom Cruise’s Digger to Masters of the Universe, we rank the five most underrated movies of 2026 that deserved a much better reception. The post 5 Movies From 2026…",
+     "fonti": [
+      {
+       "nome": "JoBlo",
+       "link": "https://www.joblo.com/most-underrated-movies-2026/",
+       "id": "0470b454cdd7b46a"
+      }
+     ],
+     "data": 1798639373,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.joblo.com/wp-content/uploads/2026/01/joblo-headshot-alex-300x300.jpg",
+       "fonte": "JoBlo"
+      }
+     ]
+    },
+    {
+     "id": "7f98f6c398be41f4",
+     "titolo": "10 ’90s Movies That Are 10/10 Masterpieces",
+     "link": "https://www.cbr.com/best-90s-movies-list/",
+     "sommario": "The 1990s was an era of monumental change that is reflected by some of its most highly regarded classic films.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/best-90s-movies-list/",
+       "id": "7f98f6c398be41f4"
+      }
+     ],
+     "data": 1798639279,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/11/john-goodman-as-walter-and-jeff-bridges-as-the-dude-in-the-big-lebowski.jpg",
+       "fonte": "CBR"
+      }
+     ]
+    },
     {
      "id": "45db8865ffccd76f",
      "titolo": "5 Best Characters & Performances In Dune 3, Ranked",
@@ -2043,31 +2085,30 @@
      "quante": 3
     }
    ],
-   "totale": 91
+   "totale": 93
   },
   {
    "slug": "serie-tv",
    "nome": "Serie TV",
    "top": [
     {
-     "id": "ac324998e039c279",
-     "titolo": "Harry Potter Season 1 Unveils Book Character's \"Jealousy\" Of The Boy Wizard",
-     "link": "https://screenrant.com/harry-potter-season-1-petunia-dursley-jealousy-bel-powley/",
-     "sommario": "Harry Potter season 1 is taking some more nuanced approaches to several of its characters, and Bel Powley explains this approach to Petunia Dursley.",
+     "id": "d5d70beb07ec7dbb",
+     "titolo": "Rebecca Ferguson’s Apple TV Sci-Fi Hit Is Officially the Only Show to Make the Most-Pirated List 2 Years Running",
+     "link": "https://collider.com/silo-most-pirated-series-record/",
+     "sommario": "Rebecca Ferguson's hit Apple TV sci-fi series Silo returns as one of the year's most-pirated series.",
      "fonti": [
       {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/harry-potter-season-1-petunia-dursley-jealousy-bel-powley/",
-       "id": "ac324998e039c279"
+       "nome": "Collider",
+       "link": "https://collider.com/silo-most-pirated-series-record/",
+       "id": "d5d70beb07ec7dbb"
       }
      ],
-     "data": 1798635802,
-     "arg": 0,
+     "data": 1798639279,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/04/bel-powley-and-daniel-rigby-in-harry-potter.jpg?w=1600&h=900&fit=crop",
-       "fonte": "ScreenRant"
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/img_0174-1.jpg?w=1600&h=900&fit=crop",
+       "fonte": "Collider"
       }
      ]
     },
@@ -2226,6 +2267,28 @@
      ]
     },
     {
+     "id": "ac324998e039c279",
+     "titolo": "Harry Potter Season 1 Unveils Book Character's \"Jealousy\" Of The Boy Wizard",
+     "link": "https://screenrant.com/harry-potter-season-1-petunia-dursley-jealousy-bel-powley/",
+     "sommario": "Harry Potter season 1 is taking some more nuanced approaches to several of its characters, and Bel Powley explains this approach to Petunia Dursley.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/harry-potter-season-1-petunia-dursley-jealousy-bel-powley/",
+       "id": "ac324998e039c279"
+      }
+     ],
+     "data": 1798635802,
+     "arg": 0,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/04/bel-powley-and-daniel-rigby-in-harry-potter.jpg?w=1600&h=900&fit=crop",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
      "id": "857bb602ee0b4a0d",
      "titolo": "Everything You Need To Know About Netflix's Anime Series Blue Eye Samurai Before Season 2",
      "link": "https://www.tvline.com/2359802/blue-eye-samurai-season-2-netflix-anime-series-everything-need-know/",
@@ -2313,22 +2376,6 @@
        "fonte": "ComingSoon"
       }
      ]
-    },
-    {
-     "id": "832ea1b33f8881d4",
-     "titolo": "Dave Filoni addresses criticisms he’s just using the same Star Wars characters over and over",
-     "link": "https://www.joblo.com/dave-filoni-star-wars-criticisms/",
-     "sommario": "With so many Rebels characters in Ahsoka, Dave Filoni faces criticism that he's just using the same Star Wars characters again and again. The post Dave Filoni addresses…",
-     "fonti": [
-      {
-       "nome": "JoBlo",
-       "link": "https://www.joblo.com/dave-filoni-star-wars-criticisms/",
-       "id": "832ea1b33f8881d4"
-      }
-     ],
-     "data": 1798592271,
-     "testo": false,
-     "img": []
     },
     {
      "id": "98a5ed6150efcffd",
@@ -2434,6 +2481,27 @@
       {
        "url": "https://www.videogameschronicle.com/files/2026/08/KINGDOM-HEARTS-IV-Extended-D23-2026-Coco-Trailer-1-43-screenshot.jpg",
        "fonte": "VGC"
+      }
+     ]
+    },
+    {
+     "id": "5b86bcd5bcf521dc",
+     "titolo": "7 Creator Economy Trends to Look Out for in 2027",
+     "link": "https://www.thewrap.com/creative-content/tv-shows/creator-economy-trends-for-2027/",
+     "sommario": "From Hollywood investment and creator-owned IP to live experiences and lobbying for tax credits, industry leaders see a new phase of growth ahead The post 7 Creator…",
+     "fonti": [
+      {
+       "nome": "TheWrap",
+       "link": "https://www.thewrap.com/creative-content/tv-shows/creator-economy-trends-for-2027/",
+       "id": "5b86bcd5bcf521dc"
+      }
+     ],
+     "data": 1798639200,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.thewrap.com/wp-content/uploads/2026/12/The-Wrap-Up-2026-logo-6.jpg?width=1024&height=192&fit=bounds",
+       "fonte": "TheWrap"
       }
      ]
     },
@@ -2892,6 +2960,22 @@
       }
      ],
      "data": 1798594568,
+     "testo": false,
+     "img": []
+    },
+    {
+     "id": "832ea1b33f8881d4",
+     "titolo": "Dave Filoni addresses criticisms he’s just using the same Star Wars characters over and over",
+     "link": "https://www.joblo.com/dave-filoni-star-wars-criticisms/",
+     "sommario": "With so many Rebels characters in Ahsoka, Dave Filoni faces criticism that he's just using the same Star Wars characters again and again. The post Dave Filoni addresses…",
+     "fonti": [
+      {
+       "nome": "JoBlo",
+       "link": "https://www.joblo.com/dave-filoni-star-wars-criticisms/",
+       "id": "832ea1b33f8881d4"
+      }
+     ],
+     "data": 1798592271,
      "testo": false,
      "img": []
     },
@@ -3399,27 +3483,6 @@
      ]
     },
     {
-     "id": "7e72edb6aa2c294f",
-     "titolo": "10 New Shows Coming to HBO in 2027",
-     "link": "https://www.thewrap.com/creative-content/what-to-watch/new-hbo-shows-2027-release-dates/",
-     "sommario": "Including the next installment of \"The White Lotus,\" the debut of \"The People v. Gorilla Grodd\" and the final season of financial drama \"Industry\" The post 10 New Shows…",
-     "fonti": [
-      {
-       "nome": "TheWrap",
-       "link": "https://www.thewrap.com/creative-content/what-to-watch/new-hbo-shows-2027-release-dates/",
-       "id": "7e72edb6aa2c294f"
-      }
-     ],
-     "data": 1798567200,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.thewrap.com/wp-content/uploads/2026/12/ILLA2_207_09302026_1_KJL_4372_V2.jpg?width=1024&height=576&fit=bounds",
-       "fonte": "TheWrap"
-      }
-     ]
-    },
-    {
      "id": "c8ff996b4db1585c",
      "titolo": "5 TV Shows To Watch If You Like Billy The Kid",
      "link": "https://www.tvline.com/2356229/tv-shows-like-billy-the-kid/",
@@ -3616,7 +3679,7 @@
      "quante": 8
     }
    ],
-   "totale": 73
+   "totale": 74
   },
   {
    "slug": "fumetti",
@@ -3741,7 +3804,7 @@
        "id": "8450d04bedf4c788"
       }
      ],
-     "data": 1798634058,
+     "data": 1798635079,
      "testo": true,
      "img": [
       {
@@ -3751,26 +3814,22 @@
      ]
     },
     {
-     "id": "fe935287baa5642d",
-     "titolo": "Ten Years Ago, Doctor Doom Officially Took Over as Iron Man",
-     "link": "https://www.cbr.com/doom-infamous-iron-man-debut/",
-     "sommario": "A look back to 2016, when Doctor Doom took over as Iron Man following the apparent death of Tony Stark",
+     "id": "3ef8448b683230f9",
+     "titolo": "The 20 Most Underrated The Far Side Comics of All Time",
+     "link": "https://www.cbr.com/most-underrated-the-far-side-comics-of-all-time/",
+     "sommario": "Despite featuring all the key ingredients for a hilarious Far Side comic, some of Gary Larson's greatest strips are also his most underrated.",
      "fonti": [
       {
        "nome": "CBR",
-       "link": "https://www.cbr.com/doom-infamous-iron-man-debut/",
-       "id": "fe935287baa5642d"
+       "link": "https://www.cbr.com/most-underrated-the-far-side-comics-of-all-time/",
+       "id": "3ef8448b683230f9"
       }
      ],
-     "data": 1798606082,
+     "data": 1798628418,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/12/infamous-iron-man-victor-von-doom.jpg?w=1200&h=675&fit=crop",
-       "fonte": "CBR"
-      },
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2021/05/infamous-iron-man.jpg",
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/09/10-funniest-the-far-side-comics-revealing-90s-culture.jpg?w=1600&h=900&fit=crop",
        "fonte": "CBR"
       }
      ]
@@ -3959,27 +4018,6 @@
    ],
    "resto": [
     {
-     "id": "3ef8448b683230f9",
-     "titolo": "The 20 Most Underrated The Far Side Comics of All Time",
-     "link": "https://www.cbr.com/most-underrated-the-far-side-comics-of-all-time/",
-     "sommario": "Despite featuring all the key ingredients for a hilarious Far Side comic, some of Gary Larson's greatest strips are also his most underrated.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/most-underrated-the-far-side-comics-of-all-time/",
-       "id": "3ef8448b683230f9"
-      }
-     ],
-     "data": 1798628418,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/09/10-funniest-the-far-side-comics-revealing-90s-culture.jpg",
-       "fonte": "CBR"
-      }
-     ]
-    },
-    {
      "id": "c59dece3baafcc3b",
      "titolo": "5 Hilariously Dark ‘Far Side’ Comics Starring Polar Bears",
      "link": "https://www.polygon.com/best-far-side-polar-bear-comics/",
@@ -4044,7 +4082,7 @@
     }
    ],
    "argomenti": [],
-   "totale": 19
+   "totale": 18
   },
   {
    "slug": "videogiochi",
@@ -4234,6 +4272,31 @@
     }
    ],
    "altre": [
+    {
+     "id": "1066a0a908f2d63b",
+     "titolo": "PC Gamer's most-read news stories of 2026: Fallout, layoffs, crime, and more Fallout",
+     "link": "https://www.pcgamer.com/games/pc-gamers-most-read-news-stories-of-2026-fallout-layoffs-crime-and-more-fallout/",
+     "sommario": "With another year behind us, we're rounding up the biggest news stories of the year—and boy, you sure did read a lot about Fallout.",
+     "fonti": [
+      {
+       "nome": "PC Gamer",
+       "link": "https://www.pcgamer.com/games/pc-gamers-most-read-news-stories-of-2026-fallout-layoffs-crime-and-more-fallout/",
+       "id": "1066a0a908f2d63b"
+      }
+     ],
+     "data": 1798639200,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/bEEEri25hhNU2u6VgT4a2E-1920-80.png",
+       "fonte": "PC Gamer"
+      },
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/ZEXWSWXttHRF2ny4nQAhde-1920-80.jpg",
+       "fonte": "PC Gamer"
+      }
+     ]
+    },
     {
      "id": "8d00adc791bb3fa4",
      "titolo": "Xbox Ends 2026 with More Changes, More Drama, and Still No Plan",
@@ -4434,30 +4497,72 @@
        "fonte": "ComicBook"
       }
      ]
-    },
-    {
-     "id": "3ddb7517a07983a1",
-     "titolo": "LEGO Report Reveals New Pokemon Set Coming in the First Half of 2027",
-     "link": "https://comicbook.com/gaming/news/lego-pokemon-sets-2027-blastoise-report/",
-     "sommario": "A reputable LEGO insider has shed light on a new Pokemon set that should be released in the first half of 2027. In the inaugural year of its collaboration with Pokemon,…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/gaming/news/lego-pokemon-sets-2027-blastoise-report/",
-       "id": "3ddb7517a07983a1"
-      }
-     ],
-     "data": 1798568549,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/LEGO-Pokemon-Blastoise.jpg?resize=2000,1125",
-       "fonte": "ComicBook"
-      }
-     ]
     }
    ],
    "resto": [
+    {
+     "id": "09a20f5818d2b381",
+     "titolo": "The Dumbest Video Game Discourses of 2026",
+     "link": "https://www.polygon.com/worst-game-discourses-2026/",
+     "sommario": "With great video games comes weird conversations about them. These were some of the dumbest discourses of 2026.",
+     "fonti": [
+      {
+       "nome": "Polygon",
+       "link": "https://www.polygon.com/worst-game-discourses-2026/",
+       "id": "09a20f5818d2b381"
+      }
+     ],
+     "data": 1798639281,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/mixtape-1.jpg",
+       "fonte": "Polygon"
+      }
+     ]
+    },
+    {
+     "id": "f76132bdc4233bbb",
+     "titolo": "Game Of Thrones: All Regions Of Westeros, Explained",
+     "link": "https://screenrant.com/game-of-thrones-all-regions-of-westeros-explained/",
+     "sommario": "Game of Thrones and most of George R.R. Martin's fantasy stories are set in Westeros, a large continent made up of several unique regions.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/game-of-thrones-all-regions-of-westeros-explained/",
+       "id": "f76132bdc4233bbb"
+      }
+     ],
+     "data": 1798639281,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/game-of-thrones_f58ba505.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "ccd4e88eaf0ce6dd",
+     "titolo": "Vibe-Coded Website Steals 6 Years Of Work From Beloved Game UI Database: ‘I Won’t Lie, This Felt Like A Knife In My Chest’",
+     "link": "https://kotaku.com/vibe-coded-website-steals-6-years-of-work-from-beloved-game-ui-database-i-wont-lie-this-felt-like-a-knife-in-my-chest-2001014812",
+     "sommario": "Your AI slop is useless to me!",
+     "fonti": [
+      {
+       "nome": "Kotaku",
+       "link": "https://kotaku.com/vibe-coded-website-steals-6-years-of-work-from-beloved-game-ui-database-i-wont-lie-this-felt-like-a-knife-in-my-chest-2001014812",
+       "id": "ccd4e88eaf0ce6dd"
+      }
+     ],
+     "data": 1798639270,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://kotaku.com/app/uploads/2026/12/level-complete-1280x700.jpg",
+       "fonte": "Kotaku"
+      }
+     ]
+    },
     {
      "id": "5e04a2560bea1538",
      "titolo": "Sunsoft Had No Choice But To Sell A Million Copies Of A Terrible NES Game, Here’s How They Pulled It Off",
@@ -4497,27 +4602,6 @@
       {
        "url": "https://assets-prd.ignimgs.com/2026/12/30/metro-main-1798634644001.jpg",
        "fonte": "IGN"
-      }
-     ]
-    },
-    {
-     "id": "5c23c2e177f07c47",
-     "titolo": "Project Zomboid Meets World War Z In New Zombie Survival Game With A Massive Map",
-     "link": "https://screenrant.com/project-zomboid-meets-world-war-z-new-zombie-survival-game/",
-     "sommario": "Fans of Project Zomboid and World War Z might want to keep an eye on a new release that takes the zombie apocalypse a little closer to home.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/project-zomboid-meets-world-war-z-new-zombie-survival-game/",
-       "id": "5c23c2e177f07c47"
-      }
-     ],
-     "data": 1798632574,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2024/11/zombie-from-project-zomboid.jpg",
-       "fonte": "ScreenRant"
       }
      ]
     },
@@ -5166,23 +5250,23 @@
      ]
     },
     {
-     "id": "608dce0525008f4b",
-     "titolo": "No dev had a better year than Capcom, and it doesn't look like it's going to stop anytime soon",
-     "link": "https://www.gamesradar.com/games/no-dev-had-a-better-year-than-capcom-and-it-doesnt-look-like-its-going-to-stop-anytime-soon/",
-     "sommario": "Year in Review 2026 | Capcom's new Golden Age reached a fever pitch in 2026",
+     "id": "3ddb7517a07983a1",
+     "titolo": "LEGO Report Reveals New Pokemon Set Coming in the First Half of 2027",
+     "link": "https://comicbook.com/gaming/news/lego-pokemon-sets-2027-blastoise-report/",
+     "sommario": "A reputable LEGO insider has shed light on a new Pokemon set that should be released in the first half of 2027. In the inaugural year of its collaboration with Pokemon,…",
      "fonti": [
       {
-       "nome": "GamesRadar",
-       "link": "https://www.gamesradar.com/games/no-dev-had-a-better-year-than-capcom-and-it-doesnt-look-like-its-going-to-stop-anytime-soon/",
-       "id": "608dce0525008f4b"
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/gaming/news/lego-pokemon-sets-2027-blastoise-report/",
+       "id": "3ddb7517a07983a1"
       }
      ],
-     "data": 1798567200,
+     "data": 1798568549,
      "testo": false,
      "img": [
       {
-       "url": "https://cdn.mos.cms.futurecdn.net/SxFgNLCqVd73KBBc7Z85pg-1920-80.jpg",
-       "fonte": "GamesRadar"
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/LEGO-Pokemon-Blastoise.jpg?w=1056",
+       "fonte": "ComicBook"
       }
      ]
     },
@@ -5203,6 +5287,27 @@
      "img": [
       {
        "url": "https://cdn.mos.cms.futurecdn.net/aMqyvVpDnybLMvVqLnxbKi-1920-80.jpg",
+       "fonte": "GamesRadar"
+      }
+     ]
+    },
+    {
+     "id": "608dce0525008f4b",
+     "titolo": "No dev had a better year than Capcom, and it doesn't look like it's going to stop anytime soon",
+     "link": "https://www.gamesradar.com/games/no-dev-had-a-better-year-than-capcom-and-it-doesnt-look-like-its-going-to-stop-anytime-soon/",
+     "sommario": "Year in Review 2026 | Capcom's new Golden Age reached a fever pitch in 2026",
+     "fonti": [
+      {
+       "nome": "GamesRadar",
+       "link": "https://www.gamesradar.com/games/no-dev-had-a-better-year-than-capcom-and-it-doesnt-look-like-its-going-to-stop-anytime-soon/",
+       "id": "608dce0525008f4b"
+      }
+     ],
+     "data": 1798567200,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/SxFgNLCqVd73KBBc7Z85pg-1920-80.jpg",
        "fonte": "GamesRadar"
       }
      ]
@@ -5941,6 +6046,27 @@
      ]
     },
     {
+     "id": "5de8b4e11db81dde",
+     "titolo": "PC Gamer Hardware Awards: The best VR headset of 2026 is... the Steam Frame",
+     "link": "https://www.pcgamer.com/hardware/vr-hardware/pc-gamer-hardware-awards-the-best-vr-headset-of-2026-is-the-steam-frame/",
+     "sommario": "Its greatest achievement is taking the hassle out of virtual reality.",
+     "fonti": [
+      {
+       "nome": "PC Gamer",
+       "link": "https://www.pcgamer.com/hardware/vr-hardware/pc-gamer-hardware-awards-the-best-vr-headset-of-2026-is-the-steam-frame/",
+       "id": "5de8b4e11db81dde"
+      }
+     ],
+     "data": 1798545600,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/HnMQaDjwJauNP2YjCwN7z3-1920-80.jpg",
+       "fonte": "PC Gamer"
+      }
+     ]
+    },
+    {
      "id": "31480b552f24172d",
      "titolo": "Where is Mandy’s House in GTA 6? Location & How To Enter, Explained",
      "link": "https://insider-gaming.com/mandys-house-gta-6-location/",
@@ -6008,6 +6134,11 @@
        "nome": "Push Square",
        "link": "https://www.pushsquare.com/features/game-of-the-year-sammys-top-5-ps5-games-of-2026",
        "id": "7a0f9ab2ac788c1b"
+      },
+      {
+       "nome": "Insider Gaming",
+       "link": "https://insider-gaming.com/insider-gamings-best-fighting-game-of-the-year-2026/",
+       "id": "dc251d3303e87c75"
       }
      ],
      "data": 1798542000,
@@ -6194,7 +6325,7 @@
      "quante": 6
     }
    ],
-   "totale": 100
+   "totale": 104
   },
   {
    "slug": "anime-manga",
@@ -6797,26 +6928,10 @@
      "data": 1798511390,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "6b73a612538c0bed",
-     "titolo": "fhána Band to Go on Hiatus After April 2027",
-     "link": "https://www.animenewsnetwork.com/news/2026-12-28/fhana-band-to-go-on-hiatus-after-april-2027/.245316",
-     "sommario": "Group to hold final performance on April 7",
-     "fonti": [
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-28/fhana-band-to-go-on-hiatus-after-april-2027/.245316",
-       "id": "6b73a612538c0bed"
-      }
-     ],
-     "data": 1798509992,
-     "testo": false,
-     "img": []
     }
    ],
    "argomenti": [],
-   "totale": 32
+   "totale": 31
   },
   {
    "slug": "tecnologia",
@@ -8565,27 +8680,6 @@
      ]
     },
     {
-     "id": "5de8b4e11db81dde",
-     "titolo": "PC Gamer Hardware Awards: The best VR headset of 2026 is... the Steam Frame",
-     "link": "https://www.pcgamer.com/hardware/vr-hardware/pc-gamer-hardware-awards-the-best-vr-headset-of-2026-is-the-steam-frame/",
-     "sommario": "Its greatest achievement is taking the hassle out of virtual reality.",
-     "fonti": [
-      {
-       "nome": "PC Gamer",
-       "link": "https://www.pcgamer.com/hardware/vr-hardware/pc-gamer-hardware-awards-the-best-vr-headset-of-2026-is-the-steam-frame/",
-       "id": "5de8b4e11db81dde"
-      }
-     ],
-     "data": 1798545600,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/HnMQaDjwJauNP2YjCwN7z3-1920-80.jpg",
-       "fonte": "PC Gamer"
-      }
-     ]
-    },
-    {
      "id": "626c2a3bbb218a81",
      "titolo": "Open-source Linux project nearly triples battery life on M4 Max MacBook Pro",
      "link": "https://www.tomshardware.com/software/linux/open-source-linux-on-mac-project-claims-1-5-2-8x-battery-life-improvement-on-m4-max-macs-aurora-silicon-linux-found-the-biggest-gains-from-dropping-gpu-wakes-by-99-8-percent",
@@ -8659,7 +8753,7 @@
      "quante": 3
     }
    ],
-   "totale": 84
+   "totale": 83
   },
   {
    "slug": "giochi-da-tavolo",
@@ -9117,12 +9211,12 @@
   },
   {
    "nome": "SlashFilm",
-   "voci": 12,
+   "voci": 13,
    "errore": null
   },
   {
    "nome": "JoBlo",
-   "voci": 22,
+   "voci": 23,
    "errore": null
   },
   {
@@ -9172,7 +9266,7 @@
   },
   {
    "nome": "Insider Gaming",
-   "voci": 9,
+   "voci": 10,
    "errore": null
   },
   {
@@ -9182,7 +9276,7 @@
   },
   {
    "nome": "PC Gamer",
-   "voci": 11,
+   "voci": 13,
    "errore": null
   },
   {
@@ -9197,12 +9291,12 @@
   },
   {
    "nome": "Kotaku",
-   "voci": 16,
+   "voci": 17,
    "errore": null
   },
   {
    "nome": "Anime News Network",
-   "voci": 27,
+   "voci": 26,
    "errore": null
   },
   {
