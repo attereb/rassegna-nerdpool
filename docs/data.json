@@ -1,5 +1,5 @@
 {
- "aggiornato": 1798614073,
+ "aggiornato": 1798617678,
  "sezioni": [
   {
    "slug": "film",
@@ -23,7 +23,7 @@
       }
      ],
      "data": 1798585644,
-     "arg": 2,
+     "arg": 3,
      "testo": true,
      "img": [
       {
@@ -130,11 +130,16 @@
      ]
     },
     {
-     "id": "85c23dd6012181b2",
-     "titolo": "Avengers: Doomsday Theory: Doctor Doom Is A Variant Of The Real Fantastic Four Villain",
-     "link": "https://www.slashfilm.com/2357267/avengers-doomsday-theory-doctor-doom-variant-real-fantastic-four-villain/",
-     "sommario": "Is Avengers: Doomsday's Doctor Doom a variant? And could a future Marvel movie introduce the real deal? Let's look at the arguments for and against the idea.",
+     "id": "c011a22600cef36e",
+     "titolo": "Marvel Studios’ Historic Doctor Doom Post-Credit Scenes Featuring Hulk, Scarlet Witch & Doctor Strange Lead to a Major Letdown for MCU Fans After Avengers: Doomsday",
+     "link": "https://thedirect.com/article/marvel-studios-doctor-doom-post-credit-scenes-hulk-scarlet-witch-mcu-avengers-doomsday",
+     "sommario": "All the hype created by the Doctor Doom post-credits scenes for Avengers: Doomsday led to disappointment for fans.",
      "fonti": [
+      {
+       "nome": "The Direct",
+       "link": "https://thedirect.com/article/marvel-studios-doctor-doom-post-credit-scenes-hulk-scarlet-witch-mcu-avengers-doomsday",
+       "id": "c011a22600cef36e"
+      },
       {
        "nome": "SlashFilm",
        "link": "https://www.slashfilm.com/2357267/avengers-doomsday-theory-doctor-doom-variant-real-fantastic-four-villain/",
@@ -156,8 +161,8 @@
      "testo": true,
      "img": [
       {
-       "url": "https://www.slashfilm.com/img/gallery/avengers-doomsday-theory-doctor-doom-is-a-variant-of-the-real-fantastic-four-villain/l-intro-1798463880.jpg",
-       "fonte": "SlashFilm"
+       "url": "https://images.thedirect.com/media/article_full/doctor-doom-post-credits.jpg",
+       "fonte": "The Direct"
       },
       {
        "url": "https://www.slashfilm.com/img/gallery/avengers-doomsday-theory-doctor-doom-is-a-variant-of-the-real-fantastic-four-villain/intro-1798463880.jpg",
@@ -245,36 +250,6 @@
       },
       {
        "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/doomsday_bda62c.jpg?w=1024",
-       "fonte": "SuperHeroHype"
-      }
-     ]
-    },
-    {
-     "id": "96f6b349fe6aaf7a",
-     "titolo": "GTA 6 Player Discovers a Way To Play as Doctor Doom & Marvel’s Avengers",
-     "link": "https://www.comingsoon.net/games/news/2253219-gta-6-player-doctor-doom-avengers-gameplay",
-     "sommario": "GTA 6 players have found a way to play as Doctor Doom and the Avengers. The development comes weeks after GTA 6’s release, but players may not be able to do the same on…",
-     "fonti": [
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/games/news/2253219-gta-6-player-doctor-doom-avengers-gameplay",
-       "id": "96f6b349fe6aaf7a"
-      },
-      {
-       "nome": "SuperHeroHype",
-       "link": "https://www.superherohype.com/video-games/721289-gta-6-player-doctor-doom-avengers-gameplay",
-       "id": "ec96a3ba91d0122a"
-      }
-     ],
-     "data": 1798581704,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/gta-6-doctor-doom.jpg?resize=1200,630",
-       "fonte": "ComingSoon"
-      },
-      {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/gta-6-doctor-doom.jpg?w=1024",
        "fonte": "SuperHeroHype"
       }
      ]
@@ -411,9 +386,99 @@
      "data": 1798556584,
      "testo": false,
      "img": []
+    },
+    {
+     "id": "74df926b833085ce",
+     "titolo": "Marvel Confirms Steve Rogers' Avengers: Doomsday Role Was Originally Much Smaller",
+     "link": "https://www.slashfilm.com/2357523/marvel-steve-rogers-avengers-doomsday-original-plans-explained/",
+     "sommario": "Steve Rogers is the closest thing Avengers: Doomsday has to a lead character, but he was originally only supposed to have a very small role.",
+     "fonti": [
+      {
+       "nome": "SlashFilm",
+       "link": "https://www.slashfilm.com/2357523/marvel-steve-rogers-avengers-doomsday-original-plans-explained/",
+       "id": "74df926b833085ce"
+      }
+     ],
+     "data": 1798548300,
+     "arg": 0,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.slashfilm.com/img/gallery/marvel-confirms-steve-rogers-avengers-doomsday-role-was-originally-much-smaller/l-intro-1798469753.jpg",
+       "fonte": "SlashFilm"
+      },
+      {
+       "url": "https://www.slashfilm.com/img/gallery/marvel-confirms-steve-rogers-avengers-doomsday-role-was-originally-much-smaller/intro-1798469753.jpg",
+       "fonte": "SlashFilm"
+      }
+     ]
     }
    ],
    "resto": [
+    {
+     "id": "04d23d51b7d3c5b6",
+     "titolo": "Göteborg Festival Unveils First International Documentary Competition, Featuring ‘Hazara Town,’ ‘Father’s House,’ ‘Ashland’",
+     "link": "https://variety.com/2026/film/global/goteborg-festival-international-documentary-competition-1236985937/",
+     "sommario": "Three doc features that have sparked glowing reviews – Khadim Dai’s “Hazara Town,” Andreas Koefoed and Eva Mulvad’s “Father’s House” and American Wyatt Maw’s “Ashland” –…",
+     "fonti": [
+      {
+       "nome": "Variety",
+       "link": "https://variety.com/2026/film/global/goteborg-festival-international-documentary-competition-1236985937/",
+       "id": "04d23d51b7d3c5b6"
+      }
+     ],
+     "data": 1798617603,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://variety.com/wp-content/uploads/2026/10/Hazara-Town.jpg",
+       "fonte": "Variety"
+      }
+     ]
+    },
+    {
+     "id": "602e4733702bffb3",
+     "titolo": "Clint Eastwood’s Ex-Wife Dina Ruiz Reflects on Their ‘Magical’ Marriage After His Death",
+     "link": "https://www.comingsoon.net/movies/news/2253404-dina-ruiz-clint-eastwood-magical-marriage",
+     "sommario": "Dina Ruiz took to social media to reflect on her marriage to the late Clint Eastwood. She recalled the events surrounding their first meeting while expressing gratitude…",
+     "fonti": [
+      {
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/movies/news/2253404-dina-ruiz-clint-eastwood-magical-marriage",
+       "id": "602e4733702bffb3"
+      }
+     ],
+     "data": 1798616136,
+     "arg": 2,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/clint-eastwood-Dina-Ruiz.jpg?w=1024",
+       "fonte": "ComingSoon"
+      }
+     ]
+    },
+    {
+     "id": "e8827d47483bb294",
+     "titolo": "Zendaya’s Stylist Hasn’t Billed Her in 10 Years, Reveals Details of Their Arrangement",
+     "link": "https://www.comingsoon.net/movies/news/2253337-law-roach-hasnt-invoiced-zendaya-10-years",
+     "sommario": "Zendaya‘s stylist, Law Roach, reflected on his financial arrangement with the actress for each red-carpet look. He revealed that they had maintained a fixed rate since…",
+     "fonti": [
+      {
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/movies/news/2253337-law-roach-hasnt-invoiced-zendaya-10-years",
+       "id": "e8827d47483bb294"
+      }
+     ],
+     "data": 1798614471,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/edited-image-28.webp?w=1024",
+       "fonte": "ComingSoon"
+      }
+     ]
+    },
     {
      "id": "2ed7a90db178bd56",
      "titolo": "Jim Carrey Parts Ways With Lavish $30M Hawaii Mansion Just Three Months After Marriage",
@@ -437,7 +502,7 @@
     },
     {
      "id": "f9b1facae94e54a2",
-     "titolo": "'Shrek 5' Director Promises to Roast Disney Once Again",
+     "titolo": "'Shrek 5' Will Roast Disney Once Again, Says Director",
      "link": "https://thedirect.com/article/shrek-5-disney",
      "sommario": "Shrek 5 will continue the franchise’s meta humor and “skewer” Disney again.",
      "fonti": [
@@ -871,7 +936,7 @@
       }
      ],
      "data": 1798584933,
-     "arg": 3,
+     "arg": 2,
      "testo": false,
      "img": [
       {
@@ -1121,7 +1186,7 @@
       }
      ],
      "data": 1798573320,
-     "arg": 3,
+     "arg": 2,
      "testo": false,
      "img": [
       {
@@ -1484,7 +1549,7 @@
       }
      ],
      "data": 1798554701,
-     "arg": 2,
+     "arg": 3,
      "testo": false,
      "img": [
       {
@@ -1506,7 +1571,7 @@
       }
      ],
      "data": 1798553214,
-     "arg": 3,
+     "arg": 2,
      "testo": false,
      "img": []
     },
@@ -1528,28 +1593,6 @@
       {
        "url": "https://www.joblo.com/wp-content/uploads/2026/10/Kringles-Banner-1024x538.png",
        "fonte": "JoBlo"
-      }
-     ]
-    },
-    {
-     "id": "74df926b833085ce",
-     "titolo": "Marvel Confirms Steve Rogers' Avengers: Doomsday Role Was Originally Much Smaller",
-     "link": "https://www.slashfilm.com/2357523/marvel-steve-rogers-avengers-doomsday-original-plans-explained/",
-     "sommario": "Steve Rogers is the closest thing Avengers: Doomsday has to a lead character, but he was originally only supposed to have a very small role.",
-     "fonti": [
-      {
-       "nome": "SlashFilm",
-       "link": "https://www.slashfilm.com/2357523/marvel-steve-rogers-avengers-doomsday-original-plans-explained/",
-       "id": "74df926b833085ce"
-      }
-     ],
-     "data": 1798548300,
-     "arg": 0,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.slashfilm.com/img/gallery/marvel-confirms-steve-rogers-avengers-doomsday-role-was-originally-much-smaller/intro-1798469753.jpg",
-       "fonte": "SlashFilm"
       }
      ]
     },
@@ -1650,7 +1693,7 @@
       }
      ],
      "data": 1798528633,
-     "arg": 2,
+     "arg": 3,
      "testo": false,
      "img": [
       {
@@ -1905,86 +1948,27 @@
      "data": 1798488900,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "96f2618279161a7e",
-     "titolo": "Live-Action This World is Worth Fighting For Series' Trailer Reveals Theme Song by Asian Kung-fu Generation, January 7 Debut",
-     "link": "https://www.animenewsnetwork.com/news/2026-12-28/live-action-this-world-is-worth-fighting-for-series-trailer-reveals-theme-song-by-asian-kung-fu-/.245211",
-     "sommario": "Asian Kung-fu Generation perform theme song \"Watashi o Mamoranaide/Don't Fix Me\"",
-     "fonti": [
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-28/live-action-this-world-is-worth-fighting-for-series-trailer-reveals-theme-song-by-asian-kung-fu-/.245211",
-       "id": "96f2618279161a7e"
-      }
-     ],
-     "data": 1798488000,
-     "testo": false,
-     "img": []
-    },
-    {
-     "id": "fbfa9984d2ed1060",
-     "titolo": "Captain America & Bucky Team Up In Unused Avengers: Doomsday Fight Scene We Wish Was In The Actual Movie (Watch)",
-     "link": "https://thedirect.com/article/captain-america-bucky-avengers-doomdsay-fight-movie",
-     "sommario": "Avengers: Doomsday almost included a crucial team-up sequence between Sam Wilson and Bucky Barnes.",
-     "fonti": [
-      {
-       "nome": "The Direct",
-       "link": "https://thedirect.com/article/captain-america-bucky-avengers-doomdsay-fight-movie",
-       "id": "fbfa9984d2ed1060"
-      }
-     ],
-     "data": 1798487033,
-     "arg": 0,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://images.thedirect.com/media/article_full/bucky_sam_avengers_doomsday_fight.jpg",
-       "fonte": "The Direct"
-      }
-     ]
-    },
-    {
-     "id": "f090b4e339e0b9eb",
-     "titolo": "Commando 2: Alyssa Milano wants to reunite with Arnold Schwarzenegger and has an idea for the sequel (Exclusive)",
-     "link": "https://www.joblo.com/alyssa-milano-commando-2-stories/",
-     "sommario": "Alyssa Milano says she'd reprise her role as Jenny Matrix for Commando 2 while sharing fun stories about Schwarzenneger on the set. The post Commando 2: Alyssa Milano…",
-     "fonti": [
-      {
-       "nome": "JoBlo",
-       "link": "https://www.joblo.com/alyssa-milano-commando-2-stories/",
-       "id": "f090b4e339e0b9eb"
-      }
-     ],
-     "data": 1798486300,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.joblo.com/wp-content/uploads/2026/01/joblo-headshot-steve-300x300.jpg",
-       "fonte": "JoBlo"
-      }
-     ]
     }
    ],
    "argomenti": [
     {
      "nome": "Avengers Doomsday",
-     "quante": 17
+     "quante": 16
     },
     {
      "nome": "Robert Pattinson",
      "quante": 4
     },
     {
-     "nome": "James Gunn",
-     "quante": 3
+     "nome": "Clint Eastwood",
+     "quante": 4
     },
     {
-     "nome": "Clint Eastwood",
+     "nome": "James Gunn",
      "quante": 3
     }
    ],
-   "totale": 89
+   "totale": 88
   },
   {
    "slug": "serie-tv",
@@ -2114,16 +2098,11 @@
      ]
     },
     {
-     "id": "ffb3a760de4a65e7",
+     "id": "1b00fe00812f42eb",
      "titolo": "The Boys: Giancarlo Esposito Discusses Potential Role in Vought Rising Prequel Show",
-     "link": "https://www.comingsoon.net/tv/news/2253239-the-boys-giancarlo-esposito-unfinished-business-vought-rising",
+     "link": "https://www.superherohype.com/tv/721295-the-boys-giancarlo-esposito-unfinished-business-vought-rising",
      "sommario": "Giancarlo Esposito believes Vought Rising could be the perfect comeback opportunity for his villainous character from The Boys. The upcoming 1950s-set prequel series…",
      "fonti": [
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/tv/news/2253239-the-boys-giancarlo-esposito-unfinished-business-vought-rising",
-       "id": "ffb3a760de4a65e7"
-      },
       {
        "nome": "SuperHeroHype",
        "link": "https://www.superherohype.com/tv/721295-the-boys-giancarlo-esposito-unfinished-business-vought-rising",
@@ -2139,11 +2118,7 @@
      "testo": true,
      "img": [
       {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/8_32899b.jpg?resize=1200,630",
-       "fonte": "ComingSoon"
-      },
-      {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/8_76d7e8.jpg?w=1024",
+       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/8_76d7e8.jpg?resize=1200,630",
        "fonte": "SuperHeroHype"
       },
       {
@@ -2376,6 +2351,69 @@
     }
    ],
    "resto": [
+    {
+     "id": "de1bf790d24ace9f",
+     "titolo": "Five Years After Bob Saget’s Death, His Widow Gets Candid About Her Lingering Guilt",
+     "link": "https://www.comingsoon.net/tv/news/2253366-kelly-rizzo-lingering-guilt-bob-saget-death",
+     "sommario": "With five years since his passing approaching, Bob Saget‘s widow, Kelly Rizzo, recently got candid about her lingering guilt. The Full House actor married Rizzo in…",
+     "fonti": [
+      {
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/tv/news/2253366-kelly-rizzo-lingering-guilt-bob-saget-death",
+       "id": "de1bf790d24ace9f"
+      }
+     ],
+     "data": 1798615774,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/edited-image-29-1.webp?w=1024",
+       "fonte": "ComingSoon"
+      }
+     ]
+    },
+    {
+     "id": "0bb65aa990d9e2ae",
+     "titolo": "Steve Carell’s 10-Part Psychological Thriller Miniseries Deserves Its 89% Rotten Tomatoes Score",
+     "link": "https://screenrant.com/steve-carell-the-patient-10-part-psychological-thriller-rotten-tomatoes/",
+     "sommario": "The Patient stars Steve Carell as a captive therapist in a 10-part psychological thriller on Hulu that deserves its strong 89% Rotten Tomatoes score.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/steve-carell-the-patient-10-part-psychological-thriller-rotten-tomatoes/",
+       "id": "0bb65aa990d9e2ae"
+      }
+     ],
+     "data": 1798614921,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-patient-steve-carell-33c02eff57f0bbb18a05aea99b72c500.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "145ce4b79cf3da52",
+     "titolo": "Full House Star Jodie Sweetin Shares Where She Stands With the Olsen Twins",
+     "link": "https://www.comingsoon.net/tv/news/2253361-jodie-sweetin-olsen-twins-personal-reunions",
+     "sommario": "Jodie Sweetin opened up about the current state of her bond with Full House co-stars Mary-Kate and Ashley Olsen. She further reflected on the Olsen twins’ life away from…",
+     "fonti": [
+      {
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/tv/news/2253361-jodie-sweetin-olsen-twins-personal-reunions",
+       "id": "145ce4b79cf3da52"
+      }
+     ],
+     "data": 1798614399,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/full-house.jpg?w=1024",
+       "fonte": "ComingSoon"
+      }
+     ]
+    },
     {
      "id": "a271f2b1f9fb6bb6",
      "titolo": "Willem Dafoe Gets an Apology From Conan O’Brien Over Fake Feud",
@@ -2790,27 +2828,6 @@
      "data": 1798582240,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "ce197da414a71324",
-     "titolo": "‘It Was Severe’: Tulsa King’s Michael Beach Hospitalized During Health Scare, Details Revealed",
-     "link": "https://www.comingsoon.net/tv/news/2253208-severe-tulsa-king-michael-beach-hospitalized-health-scare",
-     "sommario": "Michael Beach has been hospitalized after an unexpected health scare. According to the details revealed by the Tulsa King star, Beach woke up on Monday morning, December…",
-     "fonti": [
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/tv/news/2253208-severe-tulsa-king-michael-beach-hospitalized-health-scare",
-       "id": "ce197da414a71324"
-      }
-     ],
-     "data": 1798581700,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/mmm_075631.jpg?w=1024",
-       "fonte": "ComingSoon"
-      }
-     ]
     },
     {
      "id": "3dcf935873ea9388",
@@ -3598,7 +3615,7 @@
      "quante": 3
     }
    ],
-   "totale": 73
+   "totale": 75
   },
   {
    "slug": "fumetti",
@@ -4101,6 +4118,27 @@
    ],
    "altre": [
     {
+     "id": "c6a33858efc2a449",
+     "titolo": "Kratos Is Leading Another God Of War After Laufey, Sony Says",
+     "link": "https://screenrant.com/god-of-war-laufey-kratos-gow-6-set-up/",
+     "sommario": "If you're looking forward to what God of War: Laufey is going to offer in 2027, there's more to come, thanks to an announcement from Sony.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/god-of-war-laufey-kratos-gow-6-set-up/",
+       "id": "c6a33858efc2a449"
+      }
+     ],
+     "data": 1798617621,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2024/07/tyr-1.jpg?w=1200&h=675&fit=crop",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
      "id": "9e2f20463a5c99ce",
      "titolo": "Red Dead Redemption 2 Can Now Run At 110fps On PlayStation 4 Thanks To Fans",
      "link": "https://screenrant.com/red-dead-redemption-2-110fps-mod/",
@@ -4159,27 +4197,6 @@
      "img": [
       {
        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/04/playstation-logo-in-front-of-a-night-sky.jpg?w=1600&h=900&fit=crop",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
-     "id": "0127f1fd3c675b3e",
-     "titolo": "Steam Adds 12 New Free Games You Can Play Now (December 30)",
-     "link": "https://screenrant.com/steam-11-free-games-december-30-2026/",
-     "sommario": "Steam has added 12 new free games this December, from dark fantasy RPGs to horror adventures and quirky co-op sims worth checking out today.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/steam-11-free-games-december-30-2026/",
-       "id": "0127f1fd3c675b3e"
-      }
-     ],
-     "data": 1798608621,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/steam-r-rated-games-unplayable-age-verification.jpg?w=1600&h=900&fit=crop",
        "fonte": "ScreenRant"
       }
      ]
@@ -4317,6 +4334,27 @@
    ],
    "resto": [
     {
+     "id": "0127f1fd3c675b3e",
+     "titolo": "Steam Adds 12 New Free Games You Can Play Now (December 30)",
+     "link": "https://screenrant.com/steam-11-free-games-december-30-2026/",
+     "sommario": "Steam has added 12 new free games this December, from dark fantasy RPGs to horror adventures and quirky co-op sims worth checking out today.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/steam-11-free-games-december-30-2026/",
+       "id": "0127f1fd3c675b3e"
+      }
+     ],
+     "data": 1798608621,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/steam-r-rated-games-unplayable-age-verification.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
      "id": "10a3903a68189878",
      "titolo": "Xbox Game Pass Is Losing 4 Square Enix JRPGs On December 31",
      "link": "https://screenrant.com/xbox-game-pass-losing-4-square-enix-games-december-31/",
@@ -4394,27 +4432,6 @@
      "data": 1798603929,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "8b26ca38b9bd804c",
-     "titolo": "Final Fantasy 6 Gets Unofficial HD-2D Remake",
-     "link": "https://screenrant.com/final-fantasy-6-unofficial-remake-released/",
-     "sommario": "One of Square Enix's finest RPGs is giving fans a rather unexpected reason to revisit a classic from the '90s just in time for the holidays.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/final-fantasy-6-unofficial-remake-released/",
-       "id": "8b26ca38b9bd804c"
-      }
-     ],
-     "data": 1798603221,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/final-fantasy-6-official-return-november-2026-calendar.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
     },
     {
      "id": "e3561f4f75efd1a3",
@@ -4693,6 +4710,27 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2024/11/metaphor.jpg?w=1056",
        "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "ec96a3ba91d0122a",
+     "titolo": "GTA 6 Player Discovers a Way To Play as Doctor Doom & Marvel’s Avengers",
+     "link": "https://www.superherohype.com/video-games/721289-gta-6-player-doctor-doom-avengers-gameplay",
+     "sommario": "A GTA 6 player has found a way to play as Doctor Doom and the Avengers in Rockstar’s GTA 6, giving Marvel fans an unexpected crossover.",
+     "fonti": [
+      {
+       "nome": "SuperHeroHype",
+       "link": "https://www.superherohype.com/video-games/721289-gta-6-player-doctor-doom-avengers-gameplay",
+       "id": "ec96a3ba91d0122a"
+      }
+     ],
+     "data": 1798581704,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/gta-6-doctor-doom.jpg?w=1024",
+       "fonte": "SuperHeroHype"
       }
      ]
     },
@@ -5421,27 +5459,6 @@
      ]
     },
     {
-     "id": "7fccc63029117f61",
-     "titolo": "GTA 6 Is an Entirely Different World When You Explore It on Foot",
-     "link": "https://www.ign.com/articles/gta-6-is-an-entirely-different-world-when-you-explore-it-on-foot",
-     "sommario": "The world of GTA 6 is amazing, but exploring Leonida and Vice City exclusively on foot reveals all the incredible details that you miss when driving at 100mph.",
-     "fonti": [
-      {
-       "nome": "IGN",
-       "link": "https://www.ign.com/articles/gta-6-is-an-entirely-different-world-when-you-explore-it-on-foot",
-       "id": "7fccc63029117f61"
-      }
-     ],
-     "data": 1798556400,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://assets-prd.ignimgs.com/2026/12/18/gta-6-on-foot-1797610205345.jpg",
-       "fonte": "IGN"
-      }
-     ]
-    },
-    {
      "id": "6da744cb221e393f",
      "titolo": "\"This is f**king insane\": What does generative-AI mean for video game development?",
      "link": "https://www.gamesradar.com/games/this-is-f-king-insane-what-does-generative-ai-mean-for-video-game-development/",
@@ -5868,6 +5885,27 @@
      ]
     },
     {
+     "id": "277c6dc08865996e",
+     "titolo": "Game of the Year: Khayl's Top 5 PS5 Games of 2026",
+     "link": "https://www.pushsquare.com/features/game-of-the-year-khayls-top-5-ps5-games-of-2026",
+     "sommario": "James bonding. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn…",
+     "fonti": [
+      {
+       "nome": "Push Square",
+       "link": "https://www.pushsquare.com/features/game-of-the-year-khayls-top-5-ps5-games-of-2026",
+       "id": "277c6dc08865996e"
+      }
+     ],
+     "data": 1798542000,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://images.pushsquare.com/ff90169cfe1ea/small.jpg",
+       "fonte": "Push Square"
+      }
+     ]
+    },
+    {
      "id": "6624b95a6a0cbb66",
      "titolo": "Feature: 60+ PS5 Games to Buy in PS Store's Massive January Sale (North America/Europe)",
      "link": "https://www.pushsquare.com/features/60plus-ps5-games-to-buy-in-ps-stores-massive-january-sale-north-americaeurope",
@@ -6197,64 +6235,6 @@
        "fonte": "Kotaku"
       }
      ]
-    },
-    {
-     "id": "a11e3cdefda3dcd4",
-     "titolo": "All Safehouses & Places To Sleep in GTA 6",
-     "link": "https://insider-gaming.com/safehouses-gta-6/",
-     "sommario": "There's a lot to do in GTA 6, and Jason and Lucia need rest. So find out where they can sleep in safehouses throughout the game. The post All Safehouses & Places To…",
-     "fonti": [
-      {
-       "nome": "Insider Gaming",
-       "link": "https://insider-gaming.com/safehouses-gta-6/",
-       "id": "a11e3cdefda3dcd4"
-      }
-     ],
-     "data": 1798488000,
-     "testo": false,
-     "img": []
-    },
-    {
-     "id": "277c6dc08865996e",
-     "titolo": "Game of the Year: Khayl's Top 5 PS5 Games of 2026",
-     "link": "https://www.pushsquare.com/features/game-of-the-year-khayls-top-5-ps5-games-of-2026",
-     "sommario": "James bonding. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn…",
-     "fonti": [
-      {
-       "nome": "Push Square",
-       "link": "https://www.pushsquare.com/features/game-of-the-year-khayls-top-5-ps5-games-of-2026",
-       "id": "277c6dc08865996e"
-      }
-     ],
-     "data": 1798488000,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://images.pushsquare.com/ff90169cfe1ea/small.jpg",
-       "fonte": "Push Square"
-      }
-     ]
-    },
-    {
-     "id": "982f9b2a3868c56b",
-     "titolo": "Pokémon Winds And Waves Leak Sends The Turn-Based Combat Debate Into Overdrive",
-     "link": "https://kotaku.com/pokemon-winds-waves-leaks-battle-system-turn-based-real-time-champions-2001014206",
-     "sommario": "Game Freak has said it plans to move on from turn-based battles, but when?",
-     "fonti": [
-      {
-       "nome": "Kotaku",
-       "link": "https://kotaku.com/pokemon-winds-waves-leaks-battle-system-turn-based-real-time-champions-2001014206",
-       "id": "982f9b2a3868c56b"
-      }
-     ],
-     "data": 1798486489,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://kotaku.com/app/uploads/2026/02/image-53-1280x720.jpg",
-       "fonte": "Kotaku"
-      }
-     ]
     }
    ],
    "argomenti": [
@@ -6263,7 +6243,7 @@
      "quante": 5
     }
    ],
-   "totale": 111
+   "totale": 109
   },
   {
    "slug": "anime-manga",
@@ -6664,27 +6644,6 @@
       {
        "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/09/vegeta-going-super-saiyan-the-first-time.jpg",
        "fonte": "CBR"
-      }
-     ]
-    },
-    {
-     "id": "148558d3df3c84ca",
-     "titolo": "5 Anime More Influential Than Dragon Ball Z",
-     "link": "https://screenrant.com/5-anime-more-influential-than-dragon-ball-z/",
-     "sommario": "From cyberpunk cityscapes to battles shaped by spiritual identity, each entry left a distinct mark beyond anime.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/5-anime-more-influential-than-dragon-ball-z/",
-       "id": "148558d3df3c84ca"
-      }
-     ],
-     "data": 1798603221,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/11/dragon-ball-s-goku-looks-surprised.jpg",
-       "fonte": "ScreenRant"
       }
      ]
     },
@@ -7092,43 +7051,6 @@
        "fonte": "Comics Beat"
       }
      ]
-    },
-    {
-     "id": "bf8ed9795f8c53b7",
-     "titolo": "PSYREN Anime Announces 3 Episode Broadcast on March 28, 2027",
-     "link": "https://crunchyroll.com/news/latest/2026/12/28/psyren-anime-kagetora-rescue-arc-3-episode-airing-march-28-2027",
-     "sommario": "The series will air three episodes back-to-back with the “Kagetora Rescue Arc”",
-     "fonti": [
-      {
-       "nome": "Crunchyroll News",
-       "link": "https://crunchyroll.com/news/latest/2026/12/28/psyren-anime-kagetora-rescue-arc-3-episode-airing-march-28-2027",
-       "id": "bf8ed9795f8c53b7"
-      }
-     ],
-     "data": 1798485540,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://a.storyblok.com/f/178900/1920x1080/4cb0eff37a/psyren_episode10_header.jpg",
-       "fonte": "Crunchyroll News"
-      }
-     ]
-    },
-    {
-     "id": "8bc337e52e28fd54",
-     "titolo": "HIDIVE to Stream Tsugumi Project Anime",
-     "link": "https://www.animenewsnetwork.com/news/2026-12-28/hidive-to-stream-tsugumi-project-anime/.245306",
-     "sommario": "Anime debuts on January 7",
-     "fonti": [
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-28/hidive-to-stream-tsugumi-project-anime/.245306",
-       "id": "8bc337e52e28fd54"
-      }
-     ],
-     "data": 1798485301,
-     "testo": false,
-     "img": []
     }
    ],
    "argomenti": [
@@ -7137,7 +7059,7 @@
      "quante": 3
     }
    ],
-   "totale": 44
+   "totale": 41
   },
   {
    "slug": "tecnologia",
@@ -7500,23 +7422,27 @@
      ]
     },
     {
-     "id": "e463e6b5288f5715",
-     "titolo": "Got a new Apple device for Christmas? Don’t miss this Apple One offer",
-     "link": "https://9to5mac.com/2026/12/29/apple-one-offer-new-iphone-ipad-mac/",
-     "sommario": "Your new iPhone, iPad, or Mac you got for Christmas may come with three free months of Apple One. If you set it up this week, you have until March to claim the offer.…",
+     "id": "13fef6c57bc278a8",
+     "titolo": "Here's the real reason why Apple CarPlay cuts out in some areas",
+     "link": "https://www.engadget.com/2354861/why-apple-carplay-disconnects-in-some-areas/",
+     "sommario": "As annoying as it is when wireless Apple CarPlay suddenly disconnects, it isn't without explanation. Several culprits can cause disruption.",
      "fonti": [
       {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/29/apple-one-offer-new-iphone-ipad-mac/",
-       "id": "e463e6b5288f5715"
+       "nome": "Engadget",
+       "link": "https://www.engadget.com/2354861/why-apple-carplay-disconnects-in-some-areas/",
+       "id": "13fef6c57bc278a8"
       }
      ],
-     "data": 1798563000,
+     "data": 1798562700,
      "testo": true,
      "img": [
       {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2024/11/apple-one-premier.jpg?quality=82&strip=all&resize=1200,628",
-       "fonte": "9to5Mac"
+       "url": "https://www.engadget.com/img/gallery/heres-the-real-reason-why-apple-carplay-cuts-out-in-some-areas/l-intro-1797977955.jpg",
+       "fonte": "Engadget"
+      },
+      {
+       "url": "https://www.engadget.com/img/gallery/heres-the-real-reason-why-apple-carplay-cuts-out-in-some-areas/intro-1797977955.jpg",
+       "fonte": "Engadget"
       }
      ]
     }
@@ -8039,23 +7965,23 @@
      ]
     },
     {
-     "id": "13fef6c57bc278a8",
-     "titolo": "Here's the real reason why Apple CarPlay cuts out in some areas",
-     "link": "https://www.engadget.com/2354861/why-apple-carplay-disconnects-in-some-areas/",
-     "sommario": "As annoying as it is when wireless Apple CarPlay suddenly disconnects, it isn't without explanation. Several culprits can cause disruption.",
+     "id": "e463e6b5288f5715",
+     "titolo": "Got a new Apple device for Christmas? Don’t miss this Apple One offer",
+     "link": "https://9to5mac.com/2026/12/29/apple-one-offer-new-iphone-ipad-mac/",
+     "sommario": "Your new iPhone, iPad, or Mac you got for Christmas may come with three free months of Apple One. If you set it up this week, you have until March to claim the offer.…",
      "fonti": [
       {
-       "nome": "Engadget",
-       "link": "https://www.engadget.com/2354861/why-apple-carplay-disconnects-in-some-areas/",
-       "id": "13fef6c57bc278a8"
+       "nome": "9to5Mac",
+       "link": "https://9to5mac.com/2026/12/29/apple-one-offer-new-iphone-ipad-mac/",
+       "id": "e463e6b5288f5715"
       }
      ],
-     "data": 1798562700,
+     "data": 1798563000,
      "testo": false,
      "img": [
       {
-       "url": "https://www.engadget.com/img/gallery/heres-the-real-reason-why-apple-carplay-cuts-out-in-some-areas/intro-1797977955.jpg",
-       "fonte": "Engadget"
+       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2024/11/apple-one-premier.jpg?quality=82&strip=all&w=1600",
+       "fonte": "9to5Mac"
       }
      ]
     },
@@ -8877,90 +8803,6 @@
        "fonte": "Tom's Hardware"
       }
      ]
-    },
-    {
-     "id": "13ed3187de75c5b0",
-     "titolo": "AI-powered traffic lights cause gridlock in Montréal suburb during holiday shopping rush",
-     "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program",
-     "sommario": "An AI-powered traffic light control system caused a traffic jam at a busy intersection in a Montréal suburb during the holiday rush. Saint-Jérôme city officials…",
-     "fonti": [
-      {
-       "nome": "Tom's Hardware",
-       "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program",
-       "id": "13ed3187de75c5b0"
-      }
-     ],
-     "data": 1798488000,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/dxiZodKmDm29RQNTsdizYL-1920-80.jpg",
-       "fonte": "Tom's Hardware"
-      }
-     ]
-    },
-    {
-     "id": "e8592df635a006d2",
-     "titolo": "Scientists turned fish cells into lasers",
-     "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-     "sommario": "No word on whether the fish were ill-tempered, before or after the lasers.",
-     "fonti": [
-      {
-       "nome": "Ars Technica",
-       "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-       "id": "e8592df635a006d2"
-      }
-     ],
-     "data": 1798486502,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg",
-       "fonte": "Ars Technica"
-      }
-     ]
-    },
-    {
-     "id": "3abb05c243914ff2",
-     "titolo": "Apple wins document order against OpenAI, but must narrow its searches",
-     "link": "https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/",
-     "sommario": "U.S. District Judge Edward J. Davila has partially granted Apple’s request to compel OpenAI and former Apple executive Tang Tan to turn over documents related to their…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/",
-       "id": "3abb05c243914ff2"
-      }
-     ],
-     "data": 1798486140,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-vs-openai-03.jpg?quality=82&strip=all&w=1600",
-       "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
-     "id": "1d4ee69ad0dd2a75",
-     "titolo": "MagSafe Monday: The HiWe wallet is my new everyday carry thanks to room for cash, 9 cards, and Find My",
-     "link": "https://9to5mac.com/2026/12/28/the-hiwe-wallet-is-my-everyday-carry-thanks-to-room-for-cash-9-cards-and-find-my/",
-     "sommario": "My dream MagSafe wallet holds cash and plenty of cards, supports Find My, and has a long battery life. The HiWe MagSafe wallet is the one I’m carrying every day right…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/28/the-hiwe-wallet-is-my-everyday-carry-thanks-to-room-for-cash-9-cards-and-find-my/",
-       "id": "1d4ee69ad0dd2a75"
-      }
-     ],
-     "data": 1798485180,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/bradley_820857.jpg?quality=82&strip=all&w=1600",
-       "fonte": "9to5Mac"
-      }
-     ]
     }
    ],
    "argomenti": [
@@ -8969,12 +8811,37 @@
      "quante": 3
     }
    ],
-   "totale": 84
+   "totale": 80
   },
   {
    "slug": "giochi-da-tavolo",
    "nome": "Giochi da Tavolo",
    "top": [
+    {
+     "id": "fb9bef2a37f3b505",
+     "titolo": "Warhammer: The Old World – What We Want Out Of 2027",
+     "link": "https://www.belloflostsouls.net/2026/12/warhammer-the-old-world-what-we-want-out-of-2027.html",
+     "sommario": "As Warhammer: The Old World moves into it’s fourth year with 2027, it’s time to take a look at what we want to see moving forward from GW. 2026 is pretty much all done…",
+     "fonti": [
+      {
+       "nome": "Bell of Lost Souls",
+       "link": "https://www.belloflostsouls.net/2026/12/warhammer-the-old-world-what-we-want-out-of-2027.html",
+       "id": "fb9bef2a37f3b505"
+      }
+     ],
+     "data": 1798617623,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.belloflostsouls.net/wp-content/uploads/2025/08/warhammer-old-world-core-rulebooks-header.jpg",
+       "fonte": "Bell of Lost Souls"
+      },
+      {
+       "url": "https://www.belloflostsouls.net/wp-content/uploads/2025/08/warhammer-old-world-core-rulebooks-header-300x150.jpg",
+       "fonte": "Bell of Lost Souls"
+      }
+     ]
+    },
     {
      "id": "3a3fcd25d7e2e372",
      "titolo": "Warhammer 40K – Top 5 Most Difficult to Build Minis of 2026",
@@ -9076,31 +8943,6 @@
        "fonte": "Bell of Lost Souls"
       }
      ]
-    },
-    {
-     "id": "3e6bc8721279cd76",
-     "titolo": "D&D: So Nobody In The Party Can Open The Door – Here’s What To Do",
-     "link": "https://www.belloflostsouls.net/2026/12/dd-so-nobody-in-the-party-can-open-the-door-heres-what-to-do.html",
-     "sommario": "Have you ever had a session come crashing to a halt because nobody could get through a locked door? Here’s what to do when your party seems stuck. Look, we’ve all been…",
-     "fonti": [
-      {
-       "nome": "Bell of Lost Souls",
-       "link": "https://www.belloflostsouls.net/2026/12/dd-so-nobody-in-the-party-can-open-the-door-heres-what-to-do.html",
-       "id": "3e6bc8721279cd76"
-      }
-     ],
-     "data": 1798560000,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.belloflostsouls.net/wp-content/uploads/2026/12/dnd-adventurers-at-door-header.jpg",
-       "fonte": "Bell of Lost Souls"
-      },
-      {
-       "url": "https://www.belloflostsouls.net/wp-content/uploads/2026/12/dnd-adventurers-at-door-header-300x161.jpg",
-       "fonte": "Bell of Lost Souls"
-      }
-     ]
     }
    ],
    "altre": [
@@ -9198,6 +9040,31 @@
      ]
     },
     {
+     "id": "3e6bc8721279cd76",
+     "titolo": "D&D: So Nobody In The Party Can Open The Door – Here’s What To Do",
+     "link": "https://www.belloflostsouls.net/2026/12/dd-so-nobody-in-the-party-can-open-the-door-heres-what-to-do.html",
+     "sommario": "Have you ever had a session come crashing to a halt because nobody could get through a locked door? Here’s what to do when your party seems stuck. Look, we’ve all been…",
+     "fonti": [
+      {
+       "nome": "Bell of Lost Souls",
+       "link": "https://www.belloflostsouls.net/2026/12/dd-so-nobody-in-the-party-can-open-the-door-heres-what-to-do.html",
+       "id": "3e6bc8721279cd76"
+      }
+     ],
+     "data": 1798560000,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.belloflostsouls.net/wp-content/uploads/2026/12/dnd-adventurers-at-door-header.jpg",
+       "fonte": "Bell of Lost Souls"
+      },
+      {
+       "url": "https://www.belloflostsouls.net/wp-content/uploads/2026/12/dnd-adventurers-at-door-header-300x161.jpg",
+       "fonte": "Bell of Lost Souls"
+      }
+     ]
+    },
+    {
      "id": "b1c6e07c5fb45c46",
      "titolo": "Designer Diary: Color Jam",
      "link": "https://boardgamegeek.com/blog/1/blogpost/191816/designer-diary-color-jam",
@@ -9289,39 +9156,13 @@
        "fonte": "Bell of Lost Souls"
       }
      ]
-    },
-    {
-     "id": "df6956eb2cba9876",
-     "titolo": "Warhammer 40K: Organization of the Knight Houses",
-     "link": "https://www.belloflostsouls.net/2026/12/warhammer-40k-organization-of-the-knight-houses.html",
-     "sommario": "Today we delve into the world of the Questor Imperialis and the society of the Noble Houses that own, maintain, and pilot these Lords of War! Imperial Knights are…",
-     "fonti": [
-      {
-       "nome": "Bell of Lost Souls",
-       "link": "https://www.belloflostsouls.net/2026/12/warhammer-40k-organization-of-the-knight-houses.html",
-       "id": "df6956eb2cba9876"
-      }
-     ],
-     "data": 1798524079,
-     "arg": 0,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.belloflostsouls.net/wp-content/uploads/2021/05/imperial-knight-organization-header.jpg",
-       "fonte": "Bell of Lost Souls"
-      },
-      {
-       "url": "https://www.belloflostsouls.net/wp-content/uploads/2021/05/imperial-knight-organization-header-300x150.jpg",
-       "fonte": "Bell of Lost Souls"
-      }
-     ]
     }
    ],
    "resto": [],
    "argomenti": [
     {
      "nome": "Warhammer 40K",
-     "quante": 5
+     "quante": 4
     }
    ],
    "totale": 14
@@ -9345,7 +9186,7 @@
   },
   {
    "nome": "The Direct",
-   "voci": 16,
+   "voci": 17,
    "errore": null
   },
   {
@@ -9395,7 +9236,7 @@
   },
   {
    "nome": "JoBlo",
-   "voci": 26,
+   "voci": 25,
    "errore": null
   },
   {
@@ -9445,7 +9286,7 @@
   },
   {
    "nome": "Insider Gaming",
-   "voci": 7,
+   "voci": 6,
    "errore": null
   },
   {
@@ -9465,22 +9306,22 @@
   },
   {
    "nome": "Push Square",
-   "voci": 8,
+   "voci": 7,
    "errore": null
   },
   {
    "nome": "Kotaku",
-   "voci": 20,
+   "voci": 19,
    "errore": null
   },
   {
    "nome": "Anime News Network",
-   "voci": 33,
+   "voci": 31,
    "errore": null
   },
   {
    "nome": "Crunchyroll News",
-   "voci": 6,
+   "voci": 5,
    "errore": null
   },
   {
@@ -9495,17 +9336,17 @@
   },
   {
    "nome": "Ars Technica",
-   "voci": 6,
+   "voci": 5,
    "errore": null
   },
   {
    "nome": "Tom's Hardware",
-   "voci": 21,
+   "voci": 20,
    "errore": null
   },
   {
    "nome": "9to5Mac",
-   "voci": 19,
+   "voci": 17,
    "errore": null
   },
   {
