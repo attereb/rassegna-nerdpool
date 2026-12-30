@@ -1,10 +1,41 @@
 {
- "aggiornato": 1798653683,
+ "aggiornato": 1798657272,
  "sezioni": [
   {
    "slug": "film",
    "nome": "Film",
    "top": [
+    {
+     "id": "fc8e20e01f577713",
+     "titolo": "Seth Rogen’s Mom Gets an Apology From Popular Author After Viral ‘Unattractive’ Comment",
+     "link": "https://www.comingsoon.net/movies/news/2253538-seth-rogen-mom-apology-popular-author-viral-unattractive-comment",
+     "sommario": "A popular author is apologizing to Seth Rogen‘s mother after calling him “unattractive.” Joyce Carol Oates criticized Seth over his looks, prompting his mother, Sandy…",
+     "fonti": [
+      {
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/movies/news/2253538-seth-rogen-mom-apology-popular-author-viral-unattractive-comment",
+       "id": "fc8e20e01f577713"
+      },
+      {
+       "nome": "Hollywood Reporter",
+       "link": "https://www.hollywoodreporter.com/movies/movie-news/joyce-carol-oates-apologizes-seth-rogen-mom-1236787427/",
+       "id": "8f7f0bdbf4cfc38a"
+      },
+      {
+       "nome": "TheWrap",
+       "link": "https://www.thewrap.com/creative-content/movies/joyce-carol-oates-seth-rogen-apology/",
+       "id": "4c7473cdd27bf73a"
+      }
+     ],
+     "data": 1798653150,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/5_f5da46.jpg?resize=1200,630",
+       "fonte": "ComingSoon"
+      }
+     ]
+    },
     {
      "id": "cf6711a2093b4c92",
      "titolo": "Doctor Doom Actor Officially Calls for Shelved Fantastic Four Movie to Be Released",
@@ -43,11 +74,6 @@
        "id": "434384b0cd4dbb8c"
       },
       {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/kevin-feige-reveals-mcu-canon-map-ahead-of-2028-reset/",
-       "id": "56d07b8ea24fc0a6"
-      },
-      {
        "nome": "JoBlo",
        "link": "https://www.joblo.com/mcu-canon-map/",
        "id": "e3bd94c1a0bd3ddb"
@@ -64,46 +90,6 @@
       {
        "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/doomsday-poster.jpg?w=1600&h=900&fit=crop",
        "fonte": "Polygon"
-      },
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/wooden-loki-dead-in-avengers-doomsday.jpg",
-       "fonte": "CBR"
-      }
-     ]
-    },
-    {
-     "id": "9bc1a9a9b0e5de8c",
-     "titolo": "French Box Office Bounces Back in 2026 With 18.9% Rise, Led by ‘Spider-Man: Brand New Day’",
-     "link": "https://variety.com/2026/film/global/french-box-office-2026-1236986030/",
-     "sommario": "The French box office saw a strong recovery this year with 189.8 million admissions, which represents an 18.9% rise on last year, when the total was 159.6 million.…",
-     "fonti": [
-      {
-       "nome": "Variety",
-       "link": "https://variety.com/2026/film/global/french-box-office-2026-1236986030/",
-       "id": "9bc1a9a9b0e5de8c"
-      },
-      {
-       "nome": "Deadline",
-       "link": "https://deadline.com/2026/12/french-box-office-rebounds-2026-admissions-190m-1237260065/",
-       "id": "790fa3e24ccc9963"
-      },
-      {
-       "nome": "Hollywood Reporter",
-       "link": "https://www.hollywoodreporter.com/movies/movie-news/france-box-office-hits-post-pandemic-high-film-movies-2026-1236787304/",
-       "id": "b03bac7a525f42e8"
-      }
-     ],
-     "data": 1798626932,
-     "arg": 1,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://variety.com/wp-content/uploads/2026/12/08-Spider-Man-Brand-New-Day.jpg?w=1000&h=563&crop=1",
-       "fonte": "Variety"
-      },
-      {
-       "url": "https://deadline.com/wp-content/uploads/2026/12/marsupilami.jpg",
-       "fonte": "Deadline"
       }
      ]
     },
@@ -213,6 +199,27 @@
    ],
    "altre": [
     {
+     "id": "5ce98ae29b947cec",
+     "titolo": "Pedro Pascal Fires Back at ‘Haters’ Trolling Him Over Box Office Bomb: ‘I Haven’t Heard Anything About You, and I Don’t Think I Ever Will’",
+     "link": "https://variety.com/2026/film/news/pedro-pascal-haters-movie-flop-behemoth-doomsday-1236986083/",
+     "sommario": "Pedro Pascal fired back at haters in his Instagram comments who were trolling him over the box office disappointment of “Behemoth,” Tony Gilroy’s drama film starring…",
+     "fonti": [
+      {
+       "nome": "Variety",
+       "link": "https://variety.com/2026/film/news/pedro-pascal-haters-movie-flop-behemoth-doomsday-1236986083/",
+       "id": "5ce98ae29b947cec"
+      }
+     ],
+     "data": 1798655865,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://variety.com/wp-content/uploads/2026/12/P1090LII.jpg?w=1000&h=563&crop=1",
+       "fonte": "Variety"
+      }
+     ]
+    },
+    {
      "id": "a45381faac733038",
      "titolo": "Avengers: Doomsday Cameo Revealed by Marvel’s Original Doom Actor From A Forgotten ’90s Movie",
      "link": "https://comicbook.com/movies/news/avengers-doomsday-cameo-revealed-by-marvels-original-doom-actor-from-a-forgotten-90s-movie/",
@@ -231,27 +238,6 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Joseph-Culp-Doctor-Doom-in-Fantstaic-Four-1994-Avengers-Doomsday-Cameo.jpg?w=1200",
        "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "868d21d01adb5bb9",
-     "titolo": "MCU’s New X-Men Reboot Casting Report Confirms 2 Key Character Recasts",
-     "link": "https://screenrant.com/x-men-mcu-reboot-cast-report-beast-gambit-recast/",
-     "sommario": "A casting report for the Marvel Cinematic Universe's new X-Men reboot confirms that two key characters will be recast for the upcoming movie.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/x-men-mcu-reboot-cast-report-beast-gambit-recast/",
-       "id": "868d21d01adb5bb9"
-      }
-     ],
-     "data": 1798653087,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/channing-tatum-s-gambit-powering-up-a-card-in-avengers-doomsday.jpg?w=1600&h=900&fit=crop",
-       "fonte": "ScreenRant"
       }
      ]
     },
@@ -307,27 +293,6 @@
      ]
     },
     {
-     "id": "ab786b33ba2481dd",
-     "titolo": "Marvel Confirms the Age of the MCU's First New X-Men Member",
-     "link": "https://www.cbr.com/marvel-confirms-the-age-of-the-mcus-first-new-x-men-member/",
-     "sommario": "This makes perfect sense based upon Marvel's plan for the X-Men reboot in 2028.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/marvel-confirms-the-age-of-the-mcus-first-new-x-men-member/",
-       "id": "ab786b33ba2481dd"
-      }
-     ],
-     "data": 1798649526,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/08/jean-grey-sadie-sink-spider-man-brand-new-day.jpeg?w=1600&h=900&fit=crop",
-       "fonte": "CBR"
-      }
-     ]
-    },
-    {
      "id": "4e28de72357f2925",
      "titolo": "Jumanji: Open World Brings Dwayne Johnson & More Into New Crossover After Movie’s Release",
      "link": "https://www.superherohype.com/movies/721409-jumanji-open-world-dwayne-johnson-new-crossover",
@@ -354,6 +319,27 @@
       {
        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Jumanji_-Open-World.jpg?w=1024",
        "fonte": "ComingSoon"
+      }
+     ]
+    },
+    {
+     "id": "25c8cce45122fdd9",
+     "titolo": "‘Dune: Part Three’ Crosses $400 Million Global Box Office, Outpacing First Sequel",
+     "link": "https://www.thewrap.com/creative-content/movies/dune-part-three-worldwide-box-office-beat-dune-part-two/",
+     "sommario": "The threequel beat its predecessor by two days The post ‘Dune: Part Three’ Crosses $400 Million Global Box Office, Outpacing First Sequel appeared first on TheWrap .",
+     "fonti": [
+      {
+       "nome": "TheWrap",
+       "link": "https://www.thewrap.com/creative-content/movies/dune-part-three-worldwide-box-office-beat-dune-part-two/",
+       "id": "25c8cce45122fdd9"
+      }
+     ],
+     "data": 1798647745,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.thewrap.com/wp-content/uploads/2026/12/Dune-Part-Three-Zendaya.jpg",
+       "fonte": "TheWrap"
       }
      ]
     },
@@ -390,13 +376,12 @@
        "id": "89c56dc2b1055b74"
       },
       {
-       "nome": "Hollywood Reporter",
-       "link": "https://www.hollywoodreporter.com/movies/movie-news/dune-part-three-china-screenings-dalai-lama-denis-timothee-1236787313/",
-       "id": "f79c0f042b918160"
+       "nome": "JoBlo",
+       "link": "https://www.joblo.com/dune-part-three-china-release/",
+       "id": "4ddfd62bf19cb61a"
       }
      ],
-     "data": 1798627719,
-     "arg": 4,
+     "data": 1798636957,
      "testo": true,
      "img": [
       {
@@ -406,41 +391,33 @@
      ]
     },
     {
-     "id": "86bdeede20c0dfa3",
-     "titolo": "Vin Diesel Teases 2027 Return for His R-Rated Sci-Fi Franchise After 14 Years",
-     "link": "https://www.cbr.com/vin-diesel-teases-2027-return-riddick-furya/",
-     "sommario": "Vin Diesel may return as Riddick in 2027.",
+     "id": "9bc1a9a9b0e5de8c",
+     "titolo": "French Box Office Bounces Back in 2026 With 18.9% Rise, Led by ‘Spider-Man: Brand New Day’",
+     "link": "https://variety.com/2026/film/global/french-box-office-2026-1236986030/",
+     "sommario": "The French box office saw a strong recovery this year with 189.8 million admissions, which represents an 18.9% rise on last year, when the total was 159.6 million.…",
      "fonti": [
       {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/vin-diesel-teases-2027-return-riddick-furya/",
-       "id": "86bdeede20c0dfa3"
+       "nome": "Variety",
+       "link": "https://variety.com/2026/film/global/french-box-office-2026-1236986030/",
+       "id": "9bc1a9a9b0e5de8c"
       },
       {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/movies/news/vin-diesel-teases-big-news-about-the-next-movie-in-his-cult-hit-sci-fi-franchise/",
-       "id": "dd084258327ab14b"
-      },
-      {
-       "nome": "SuperHeroHype",
-       "link": "https://www.superherohype.com/movies/721377-vin-diesel-riddick-next-movie-update",
-       "id": "2c6bfab705f6c49d"
+       "nome": "Deadline",
+       "link": "https://deadline.com/2026/12/french-box-office-rebounds-2026-admissions-190m-1237260065/",
+       "id": "790fa3e24ccc9963"
       }
      ],
-     "data": 1798596024,
+     "data": 1798627340,
+     "arg": 1,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/11/riddick_42bcf5.jpg?w=1600&h=900&fit=crop",
-       "fonte": "CBR"
+       "url": "https://variety.com/wp-content/uploads/2026/12/08-Spider-Man-Brand-New-Day.jpg?w=1000&h=563&crop=1",
+       "fonte": "Variety"
       },
       {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/07/Vin-Diesel-in-Fast-and-Furious.jpg?w=1056",
-       "fonte": "ComicBook"
-      },
-      {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Riddick.jpg?w=1024",
-       "fonte": "SuperHeroHype"
+       "url": "https://deadline.com/wp-content/uploads/2026/12/marsupilami.jpg",
+       "fonte": "Deadline"
       }
      ]
     },
@@ -472,6 +449,330 @@
     }
    ],
    "resto": [
+    {
+     "id": "4e65136cddad0c69",
+     "titolo": "A New Era For The Legend Of Zelda Begins In 4 Months",
+     "link": "https://screenrant.com/the-legend-of-zelda-movie-release-2027-new-era/",
+     "sommario": "The Legend of Zelda is finally heading to theaters in 2027, but bringing Hyrule to life could be Nintendo's biggest video game adaptation challenge",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/the-legend-of-zelda-movie-release-2027-new-era/",
+       "id": "4e65136cddad0c69"
+      }
+     ],
+     "data": 1798656921,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/untitled-3.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "d2809c50bd0eb59f",
+     "titolo": "LGBTQ+ Consultancy Firm The Queer Agenda Launched by Former NewFest Executive Director David Hatkoff (EXCLUSIVE)",
+     "link": "https://variety.com/2026/film/columns/lgbtq-consultancy-firm-queer-agenda-newfest-david-hatkoff-1236986078/",
+     "sommario": "Former NewFest executive director David Hatkoff has launched The Queer Agenda. The new consultancy and programming firm works with studios, streamers, brands and…",
+     "fonti": [
+      {
+       "nome": "Variety",
+       "link": "https://variety.com/2026/film/columns/lgbtq-consultancy-firm-queer-agenda-newfest-david-hatkoff-1236986078/",
+       "id": "d2809c50bd0eb59f"
+      }
+     ],
+     "data": 1798656831,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://variety.com/wp-content/uploads/2026/12/NewFests-Teen-Queer-Night-and-Legacy-Reception-1000.jpg",
+       "fonte": "Variety"
+      }
+     ]
+    },
+    {
+     "id": "43d7fd5fc1f8e0a7",
+     "titolo": "Mortal Kombat 3: Lewis Tan Says a Script Is Already Done and Teases Even More Characters",
+     "link": "https://www.joblo.com/mortal-kombat-3-tease-lewis-tan/",
+     "sommario": "Mortal Kombat star Lewis Tan reveals a script for Mortal Kombat 3 is already written, teases more fighters, and says to expect updates soon. The post Mortal Kombat 3:…",
+     "fonti": [
+      {
+       "nome": "JoBlo",
+       "link": "https://www.joblo.com/mortal-kombat-3-tease-lewis-tan/",
+       "id": "43d7fd5fc1f8e0a7"
+      }
+     ],
+     "data": 1798656807,
+     "testo": false,
+     "img": []
+    },
+    {
+     "id": "8a6551f66d091731",
+     "titolo": "Austin Powers Will Return in 2027 With a (Very) R-Rated Twist",
+     "link": "https://collider.com/lookalike-trailer-austin-powers/",
+     "sommario": "Watch the first trailer for the creative new short film Lookalike, about an Austin Powers impersonator.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/lookalike-trailer-austin-powers/",
+       "id": "8a6551f66d091731"
+      }
+     ],
+     "data": 1798656592,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/still-2026-11-19-023537_1-1-59c43b566507718e7e9f9b374bd04077.jpg",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
+     "id": "8cee466a6e3e6d16",
+     "titolo": "‘I Owe You’: Clint Eastwood’s Ex-Wife Dina Ruiz Breaks Silence on Late Actor’s Death",
+     "link": "https://www.comingsoon.net/movies/news/2253610-clint-eastwood-ex-wife-dina-ruiz-breaks-silence-late-actors-death",
+     "sommario": "Clint Eastwood’s ex-wife Dina Ruiz has shared an emotional tribute to the Hollywood legend The post ‘I Owe You’: Clint Eastwood’s Ex-Wife Dina Ruiz Breaks Silence on…",
+     "fonti": [
+      {
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/movies/news/2253610-clint-eastwood-ex-wife-dina-ruiz-breaks-silence-late-actors-death",
+       "id": "8cee466a6e3e6d16"
+      }
+     ],
+     "data": 1798656304,
+     "arg": 3,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Clint-Eastwood.jpg?w=1024",
+       "fonte": "ComingSoon"
+      }
+     ]
+    },
+    {
+     "id": "351741334177d6d1",
+     "titolo": "Every 'Harry Potter' Movie, Ranked by How Easy It Is to Rewatch",
+     "link": "https://collider.com/rewatchable-harry-potter-movies-ranked/",
+     "sommario": "All eight Harry Potter movies are still worth binge-watching again today, but some films in the saga are more enjoyable to rewatch.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/rewatchable-harry-potter-movies-ranked/",
+       "id": "351741334177d6d1"
+      }
+     ],
+     "data": 1798656079,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/harry-potter-and-the-order-of-the-phoenix-emma-watson-daniel-radcliffe-rupert-grint.jpg",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
+     "id": "b75ff2e1adbba69d",
+     "titolo": "Berserk Just Got a Live-Action Movie Pitch From Legendary Horror Director & It Needs to Happen",
+     "link": "https://comicbook.com/anime/news/berserk-just-got-a-live-action-movie-pitch-from-legendary-horror-director-it-needs-to-happen/",
+     "sommario": "Image Courtesy of Hakusensha Berserk is probably one of the toughest manga franchises to ever adapt into live action, but one pitch to a legendary Horror director would…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/anime/news/berserk-just-got-a-live-action-movie-pitch-from-legendary-horror-director-it-needs-to-happen/",
+       "id": "b75ff2e1adbba69d"
+      }
+     ],
+     "data": 1798655934,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Berserk-Kentaro-Miura-Anime.jpg?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "236713d2af19f6f7",
+     "titolo": "Clint Eastwood’s Ex-Wife Dina Ruiz Reflects on Their Nearly 20-Year Marriage as His Long-Lost Daughter Laurie Murray Shares Rare Photos",
+     "link": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-ex-wife-dina-ruiz-long-lost-daughter-photos-1236787372/",
+     "sommario": "Murray, who discovered that the filmmaker was her biological father late in her 30s, said, \"I have been very lucky to love and be loved by a wonderful father.\"",
+     "fonti": [
+      {
+       "nome": "Hollywood Reporter",
+       "link": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-ex-wife-dina-ruiz-long-lost-daughter-photos-1236787372/",
+       "id": "236713d2af19f6f7"
+      }
+     ],
+     "data": 1798655452,
+     "arg": 3,
+     "testo": false,
+     "img": []
+    },
+    {
+     "id": "8b0003669038283a",
+     "titolo": "Sydney Sweeney's 10 Greatest R-Rated Movies, Ranked",
+     "link": "https://www.cbr.com/sydney-sweeney-best-r-rated-movies-list/",
+     "sommario": "Sydney Sweeney has appeared in many R-rated films across her career, but some, such as Eden and The Voyeurs, are obviously greater than others.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/sydney-sweeney-best-r-rated-movies-list/",
+       "id": "8b0003669038283a"
+      }
+     ],
+     "data": 1798655419,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/12/sydney-sweeney-the-housemaid-premiere.jpg",
+       "fonte": "CBR"
+      }
+     ]
+    },
+    {
+     "id": "c59c53aefa4dc390",
+     "titolo": "The Boys’ Karen Fukuhara Heats Things Up With NSFW Lingerie Photos, Erin Moriarty Responds",
+     "link": "https://www.comingsoon.net/tv/news/2253584-the-boys-star-turns-up-the-heat-new-photos-playful-winter-message",
+     "sommario": "Karen Fukuhara‘s latest NSFW post has caught everyone’s attention, including her The Boys co-star Erin Moriarty. The 34-year-old heats things up in stunning lingerie…",
+     "fonti": [
+      {
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/tv/news/2253584-the-boys-star-turns-up-the-heat-new-photos-playful-winter-message",
+       "id": "c59c53aefa4dc390"
+      }
+     ],
+     "data": 1798655019,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/The-Boys-Karen-Fukuhara.jpg?w=1024",
+       "fonte": "ComingSoon"
+      }
+     ]
+    },
+    {
+     "id": "edde895c024f0781",
+     "titolo": "Sidney Kimmel, Film Financier, Fashion Mogul and Major Philanthropist, Dies at 98",
+     "link": "https://variety.com/2026/film/news/sidney-kimmel-dead-crazy-rich-asians-1236986168/",
+     "sommario": "Sidney Kimmel, who produced “Crazy Rich Asians,” financed 75 features after building a fortune in the fashion business and donated more than $1 billion to causes in…",
+     "fonti": [
+      {
+       "nome": "Variety",
+       "link": "https://variety.com/2026/film/news/sidney-kimmel-dead-crazy-rich-asians-1236986168/",
+       "id": "edde895c024f0781"
+      }
+     ],
+     "data": 1798654850,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://variety.com/wp-content/uploads/2026/12/GettyImages-106816323.jpg",
+       "fonte": "Variety"
+      }
+     ]
+    },
+    {
+     "id": "30f9eda52330fd03",
+     "titolo": "4 Matt Damon Masterpieces Are All Being Cut From Streaming On The Same Day This Week",
+     "link": "https://screenrant.com/matt-damon-movies-leave-streaming-january-2027/",
+     "sommario": "Four masterpiece movies starring Matt Damon are all being cut from streaming on the same day this week, leaving little time to watch them.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/matt-damon-movies-leave-streaming-january-2027/",
+       "id": "30f9eda52330fd03"
+      }
+     ],
+     "data": 1798654822,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/matt-damon-at-the-london-screening-of-the-odyssey-f7db9370e12eabfb80cebea638dc9869.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "7b85eb364e8530c0",
+     "titolo": "Back to the Future Star Christopher Lloyd Reveals 1 Franchise Regret After 37 Years",
+     "link": "https://comicbook.com/movies/news/back-to-the-future-star-christopher-lloyd-reveals-1-franchise-regret-after-37-years/",
+     "sommario": "It’s a true sign of a quality movie that over forty years after the original film, we’re still talking about Back to the Future and its sequels. One of the most…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/movies/news/back-to-the-future-star-christopher-lloyd-reveals-1-franchise-regret-after-37-years/",
+       "id": "7b85eb364e8530c0"
+      }
+     ],
+     "data": 1798654716,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/07/back-to-the-future-doc-brown.jpg?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "a13adb06d24ce994",
+     "titolo": "Heat Vision’s Top 10 Movies of 2026",
+     "link": "https://www.hollywoodreporter.com/lists/heat-vision-top-10-movies-of-2026/",
+     "sommario": "The genre movies that made an impact in a year defined by young filmmakers, international auteurs and established directors returning to form.",
+     "fonti": [
+      {
+       "nome": "Hollywood Reporter",
+       "link": "https://www.hollywoodreporter.com/lists/heat-vision-top-10-movies-of-2026/",
+       "id": "a13adb06d24ce994"
+      }
+     ],
+     "data": 1798654524,
+     "testo": false,
+     "img": []
+    },
+    {
+     "id": "07c5200f5f209ff1",
+     "titolo": "$187M Thriller That Inspired The Dark Knight Is a Streaming Hit Ahead of Christian Bale's Sequel",
+     "link": "https://www.cbr.com/heat-al-pacino-robert-de-niro-thriller-streaming-hit-ahead-of-christian-bale-sequel/",
+     "sommario": "The long-awaited sequel to one of the best films of all-time is smiling as the original takes over streaming — again.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/heat-al-pacino-robert-de-niro-thriller-streaming-hit-ahead-of-christian-bale-sequel/",
+       "id": "07c5200f5f209ff1"
+      }
+     ],
+     "data": 1798654495,
+     "arg": 2,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/07/christian-bale-as-bruce-wayne-with-the-batman-suit-in-the-dark-knight.jpg",
+       "fonte": "CBR"
+      }
+     ]
+    },
+    {
+     "id": "296c9076cd39e58e",
+     "titolo": "Spock & Kirk’s Star Trek Movie Reboot Recasting Plans Gets New Update",
+     "link": "https://screenrant.com/star-trek-movie-reboot-spock-kirk-not-involved-new-character-details-casting-report/",
+     "sommario": "Paramount's highly anticipated Star Trek movie is taking the hit science fiction franchise in a whole new direction, especially with its characters.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/star-trek-movie-reboot-spock-kirk-not-involved-new-character-details-casting-report/",
+       "id": "296c9076cd39e58e"
+      }
+     ],
+     "data": 1798653968,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/kirk-and-spock-in-star-trek.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
     {
      "id": "878be77225071e91",
      "titolo": "There Are Only 3 Superhero Movies Coming Out in 2027 – Here’s What to Expect",
@@ -599,43 +900,6 @@
      ]
     },
     {
-     "id": "4c7473cdd27bf73a",
-     "titolo": "Joyce Carol Oates Apologizes for Calling Seth Rogen ‘Thoroughly Unattractive’ After Backlash From His Mother",
-     "link": "https://www.thewrap.com/creative-content/movies/joyce-carol-oates-seth-rogen-apology/",
-     "sommario": "\"All my women friends who are mothers have sided with Seth Rogen's mother on this issue,\" the writer says The post Joyce Carol Oates Apologizes for Calling Seth Rogen…",
-     "fonti": [
-      {
-       "nome": "TheWrap",
-       "link": "https://www.thewrap.com/creative-content/movies/joyce-carol-oates-seth-rogen-apology/",
-       "id": "4c7473cdd27bf73a"
-      }
-     ],
-     "data": 1798653150,
-     "testo": false,
-     "img": []
-    },
-    {
-     "id": "a7d031d58595ae8f",
-     "titolo": "Jack Sparrow’s Pirates Of The Caribbean 6 Return Gets New Details In Casting Report",
-     "link": "https://screenrant.com/pirates-of-the-caribbean-6-jack-sparrow-return-casting-report/",
-     "sommario": "Captain Jack Sparrow's return to Pirates of the Caribbean gets closer, as the sixth installment of the franchise gets more details in a new report.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/pirates-of-the-caribbean-6-jack-sparrow-return-casting-report/",
-       "id": "a7d031d58595ae8f"
-      }
-     ],
-     "data": 1798653012,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/jack-sparrow-in-on-stranger-tides.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
      "id": "5b3dac119f0f6a75",
      "titolo": "Cowboy Bebop: The Movie Returns to Theaters in 4K for Its 25th Anniversary This January",
      "link": "https://www.joblo.com/cowboy-bebop-the-movie-anniversary-release/",
@@ -680,7 +944,7 @@
       }
      ],
      "data": 1798652548,
-     "arg": 3,
+     "arg": 2,
      "testo": false,
      "img": [
       {
@@ -707,27 +971,6 @@
       {
        "url": "https://www.thewrap.com/wp-content/uploads/2026/12/The-Debut-Rents-Due.jpg?width=1024&height=576&fit=bounds",
        "fonte": "TheWrap"
-      }
-     ]
-    },
-    {
-     "id": "c2bd683c7a2bf021",
-     "titolo": "Screen Awards 2026: Best Lead Movie Actor Nominees",
-     "link": "https://screenrant.com/best-lead-movie-actor-performances-2026/",
-     "sommario": "We break down five of 2026's best leading movie performances, including Tom Cruise in Digger and Ryan Gosling in Project Hail Mary.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/best-lead-movie-actor-performances-2026/",
-       "id": "c2bd683c7a2bf021"
-      }
-     ],
-     "data": 1798651339,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/screen-awards-2026---best-movie-actor-nominees-bf5c38f13a0b2d1309327e4985b6f067.jpg",
-       "fonte": "ScreenRant"
       }
      ]
     },
@@ -808,7 +1051,7 @@
       }
      ],
      "data": 1798650020,
-     "arg": 3,
+     "arg": 2,
      "testo": false,
      "img": [
       {
@@ -913,23 +1156,6 @@
      ]
     },
     {
-     "id": "25c8cce45122fdd9",
-     "titolo": "‘Dune: Part Three’ Crosses $400 Million Global Box Office, Outpacing First Sequel",
-     "link": "https://www.thewrap.com/creative-content/movies/dune-part-three-worldwide-box-office-beat-dune-part-two/",
-     "sommario": "The threequel beat its predecessor by two days The post ‘Dune: Part Three’ Crosses $400 Million Global Box Office, Outpacing First Sequel appeared first on TheWrap .",
-     "fonti": [
-      {
-       "nome": "TheWrap",
-       "link": "https://www.thewrap.com/creative-content/movies/dune-part-three-worldwide-box-office-beat-dune-part-two/",
-       "id": "25c8cce45122fdd9"
-      }
-     ],
-     "data": 1798647745,
-     "arg": 4,
-     "testo": false,
-     "img": []
-    },
-    {
      "id": "bcb9d635064f4f75",
      "titolo": "John Candy’s Most Underrated Movie Is Perfect for The Naked Gun Fans",
      "link": "https://comicbook.com/movies/feature/john-candys-most-underrated-movie-is-perfect-for-the-naked-gun-fans/",
@@ -994,6 +1220,27 @@
      ]
     },
     {
+     "id": "f96971b3305e7ffb",
+     "titolo": "Michael Fassbender and Idris Elba’s Very R-Rated Sci-Fi Epic Officially Finds a New Streaming Home",
+     "link": "https://collider.com/prometheus-new-streaming-home-peacock-january-2027/",
+     "sommario": "Ridley Scott's Alien-like sci-fi classic with Michael Fassbender & Idris Elba is moving streaming homes in January.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/prometheus-new-streaming-home-peacock-january-2027/",
+       "id": "f96971b3305e7ffb"
+      }
+     ],
+     "data": 1798646419,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/idris-elba-cfb68c69e05b0d6af637503f8c6def1e.jpg",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
      "id": "6e1fa03deac8da3b",
      "titolo": "Joseph Zada & McKenna Grace Star in New The Hunger Games Photos as Prequel Hits Digital Streaming | Exclusive",
      "link": "https://www.comingsoon.net/movies/news/2252947-mckenna-grace-the-hunger-games-photos-prequel-movie-streaming",
@@ -1053,16 +1300,11 @@
      ]
     },
     {
-     "id": "b8724d50e3d1ce08",
-     "titolo": "Patti Smith Concert Documentary Lands February Release at Magnolia",
-     "link": "https://www.thewrap.com/creative-content/movies/patti-smith-concert-documentary-release-date-magnolia-acquisition/",
-     "sommario": "Steven Sebring’s “Patti Smith: Year of Horses” captures the musician performing her seminal 1975 album in full The post Patti Smith Concert Documentary Lands February…",
+     "id": "b0fde1d1bd915704",
+     "titolo": "Patti Smith Concert Doc ‘Year of Horses’ Lands at Magnolia",
+     "link": "https://www.hollywoodreporter.com/movies/movie-news/patti-smith-concert-doc-magnolia-1236787360/",
+     "sommario": "The Steven Sebring-directed pic to mark the 50th anniversary of Smith’s ‘Horses’ album will hit theaters on Feb. 12, 2027.",
      "fonti": [
-      {
-       "nome": "TheWrap",
-       "link": "https://www.thewrap.com/creative-content/movies/patti-smith-concert-documentary-release-date-magnolia-acquisition/",
-       "id": "b8724d50e3d1ce08"
-      },
       {
        "nome": "Hollywood Reporter",
        "link": "https://www.hollywoodreporter.com/movies/movie-news/patti-smith-concert-doc-magnolia-1236787360/",
@@ -1095,71 +1337,6 @@
      ]
     },
     {
-     "id": "78fce790f5e43565",
-     "titolo": "Hugh Jackman and Christian Bale’s Sci-Fi Thriller Is a Rare Movie That’s Better Than the Book",
-     "link": "https://www.polygon.com/christopher-nolan-the-prestige-stream-on-hulu-disney-plus-december-2026/",
-     "sommario": "Christopher Nolan’s The Prestige, starring Hugh Jackman and Christian Bale, improves upon Christopher Priest’s sci-fi novel. It's now on Hulu.",
-     "fonti": [
-      {
-       "nome": "Polygon",
-       "link": "https://www.polygon.com/christopher-nolan-the-prestige-stream-on-hulu-disney-plus-december-2026/",
-       "id": "78fce790f5e43565"
-      }
-     ],
-     "data": 1798645136,
-     "arg": 2,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/mcdpres_ec030-1.jpg",
-       "fonte": "Polygon"
-      }
-     ]
-    },
-    {
-     "id": "6e7238cde24b6bcf",
-     "titolo": "Andrew Garfield’s New Movie Is Even More Urgent Than ‘The Social Network’ for One Terrifying Reason",
-     "link": "https://collider.com/andrew-garfield-artificial-sam-altman-open-ai-ceo/",
-     "sommario": "Andrew Garfield reveals why Artificial feels more urgent than The Social Network, praises Tom Holland’s Spider-Man: Brand New Day, and much more.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/andrew-garfield-artificial-sam-altman-open-ai-ceo/",
-       "id": "6e7238cde24b6bcf"
-      }
-     ],
-     "data": 1798644902,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/artificial-andrew-garfield-interview.jpg",
-       "fonte": "Collider"
-      }
-     ]
-    },
-    {
-     "id": "f96971b3305e7ffb",
-     "titolo": "Michael Fassbender and Idris Elba’s Very R-Rated Sci-Fi Epic Officially Finds a New Streaming Home",
-     "link": "https://collider.com/prometheus-new-streaming-home-peacock-january-2027/",
-     "sommario": "Ridley Scott's Alien-like sci-fi classic with Michael Fassbender & Idris Elba is moving streaming homes in January.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/prometheus-new-streaming-home-peacock-january-2027/",
-       "id": "f96971b3305e7ffb"
-      }
-     ],
-     "data": 1798642819,
-     "arg": 2,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/idris-elba-cfb68c69e05b0d6af637503f8c6def1e.jpg",
-       "fonte": "Collider"
-      }
-     ]
-    },
-    {
      "id": "0877fa5cb758f2b3",
      "titolo": "4 Movie Remakes Coming in 2027 To Get Excited About Right Now",
      "link": "https://comicbook.com/movies/list/4-movie-remakes-coming-in-2027-to-get-excited-about-right-now/",
@@ -1177,27 +1354,6 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/10/rei-hance-blair-witch-project.jpg?w=1056",
        "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "1a0fdd162c77b93c",
-     "titolo": "Russell Crowe’s Upcoming Action Film Gets a Family Addition as His Son Joins Cast",
-     "link": "https://www.comingsoon.net/movies/news/2253410-russell-crowe-son-tennyson-bluefly-casting",
-     "sommario": "Russell Crowe‘s son has joined the cast of his upcoming sci-fi action thriller, Bluefly. Principal photography recently wrapped on Australia’s Gold Coast. Nimród Antal,…",
-     "fonti": [
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/movies/news/2253410-russell-crowe-son-tennyson-bluefly-casting",
-       "id": "1a0fdd162c77b93c"
-      }
-     ],
-     "data": 1798641960,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/russell-crowe-1.jpg?w=1024",
-       "fonte": "ComingSoon"
       }
      ]
     },
@@ -1240,44 +1396,6 @@
       {
        "url": "https://www.joblo.com/wp-content/uploads/2026/01/joblo-headshot-alex-300x300.jpg",
        "fonte": "JoBlo"
-      }
-     ]
-    },
-    {
-     "id": "4ddfd62bf19cb61a",
-     "titolo": "Dune: Part Three Will Get a Chinese Release as Scheduled",
-     "link": "https://www.joblo.com/dune-part-three-china-release/",
-     "sommario": "Dune: Part Three's China release will be happening after all, despite having had many of its promotional events cancelled due to comments by the film's costume designer.…",
-     "fonti": [
-      {
-       "nome": "JoBlo",
-       "link": "https://www.joblo.com/dune-part-three-china-release/",
-       "id": "4ddfd62bf19cb61a"
-      }
-     ],
-     "data": 1798636957,
-     "arg": 4,
-     "testo": false,
-     "img": []
-    },
-    {
-     "id": "7e368f1c6fada29b",
-     "titolo": "Women Accounted for 12% of Directors Working on 2026’s 250 Top-Grossing Movies, Down 6% From 2022",
-     "link": "https://variety.com/2026/film/news/women-directors-2026-study-celluloid-ceiling-1236985855/",
-     "sommario": "Women accounted for just 12% of directors working on the 250 top-grossing domestic films of 2026, according to a report from the Center for the Study of Women in…",
-     "fonti": [
-      {
-       "nome": "Variety",
-       "link": "https://variety.com/2026/film/news/women-directors-2026-study-celluloid-ceiling-1236985855/",
-       "id": "7e368f1c6fada29b"
-      }
-     ],
-     "data": 1798635600,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://variety.com/wp-content/uploads/2026/12/22-The-Invite.jpg",
-       "fonte": "Variety"
       }
      ]
     },
@@ -1601,6 +1719,36 @@
      ]
     },
     {
+     "id": "dd084258327ab14b",
+     "titolo": "Vin Diesel Teases Big News About the Next Movie in His Cult-Hit Sci-Fi Franchise",
+     "link": "https://comicbook.com/movies/news/vin-diesel-teases-big-news-about-the-next-movie-in-his-cult-hit-sci-fi-franchise/",
+     "sommario": "Image Courtesy of Universal Vin Diesel has teased the return of his classic sci-fi character, Riddick, and appears to say the character is his focus in 2027. This…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/movies/news/vin-diesel-teases-big-news-about-the-next-movie-in-his-cult-hit-sci-fi-franchise/",
+       "id": "dd084258327ab14b"
+      },
+      {
+       "nome": "SuperHeroHype",
+       "link": "https://www.superherohype.com/movies/721377-vin-diesel-riddick-next-movie-update",
+       "id": "2c6bfab705f6c49d"
+      }
+     ],
+     "data": 1798596024,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/07/Vin-Diesel-in-Fast-and-Furious.jpg?w=1056",
+       "fonte": "ComicBook"
+      },
+      {
+       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Riddick.jpg?w=1024",
+       "fonte": "SuperHeroHype"
+      }
+     ]
+    },
+    {
      "id": "db17b64a9418c461",
      "titolo": "Brad Pitt’s Most Unexpected Sequel Is a Streaming Hit – Even Though The Grinch Almost Ruined It",
      "link": "https://comicbook.com/movies/news/brad-pitts-most-unexpected-sequel-is-a-streaming-hit-even-though-the-grinch-almost-spoiled-things/",
@@ -1613,7 +1761,7 @@
       }
      ],
      "data": 1798595820,
-     "arg": 3,
+     "arg": 2,
      "testo": false,
      "img": [
       {
@@ -1868,36 +2016,6 @@
      ]
     },
     {
-     "id": "a4c151926edd6c0d",
-     "titolo": "The Zelda Movie Confirms It's Quietly a Dark Ocarina of Time Remake",
-     "link": "https://www.cbr.com/zelda-movie-trailer-ocarina-of-time-story-connection/",
-     "sommario": "The Zelda movie's new Ganondorf has surprising parallels to Link from Ocarina of Time that could explain his controversial change in appearance.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/zelda-movie-trailer-ocarina-of-time-story-connection/",
-       "id": "a4c151926edd6c0d"
-      },
-      {
-       "nome": "IGN",
-       "link": "https://www.ign.com/articles/zelda-ocarina-of-time-remake-map-and-guide-update-have-you-really-reached-100",
-       "id": "4a791035b8acc8e8"
-      }
-     ],
-     "data": 1798572600,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/b887b664-0213-4b30-9f26-cd23952bf77b-8ee6314fe2f26be48df5089836871247.jpeg",
-       "fonte": "CBR"
-      },
-      {
-       "url": "https://assets-prd.ignimgs.com/2026/11/12/tlg-vod5-oo-1794514532896.png",
-       "fonte": "IGN"
-      }
-     ]
-    },
-    {
      "id": "207784676ab994b1",
      "titolo": "Marvel Releases First Official Look At Robert Downey Jr. As God Emperor Doom In Avengers: Doomsday",
      "link": "https://www.slashfilm.com/2359265/robert-downey-jr-god-emperor-doom-marvel-avengers-doomsday-official-photo/",
@@ -2081,7 +2199,6 @@
       }
      ],
      "data": 1798557600,
-     "arg": 2,
      "testo": false,
      "img": []
     },
@@ -2156,29 +2273,9 @@
       }
      ],
      "data": 1798553214,
+     "arg": 3,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "742cfe77991397e3",
-     "titolo": "The Worst Horror Movies of 2026: The Films That Left Us Horrified for All the Wrong Reasons",
-     "link": "https://www.joblo.com/worst-horror-movies-2026/",
-     "sommario": "From disappointing sequels to overhyped originals, we rank the worst horror movies of 2026 and explain why these films failed to deliver the scares. The post The Worst…",
-     "fonti": [
-      {
-       "nome": "JoBlo",
-       "link": "https://www.joblo.com/worst-horror-movies-2026/",
-       "id": "742cfe77991397e3"
-      }
-     ],
-     "data": 1798552845,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.joblo.com/wp-content/uploads/2026/10/Kringles-Banner-1024x538.png",
-       "fonte": "JoBlo"
-      }
-     ]
     },
     {
      "id": "74df926b833085ce",
@@ -2255,19 +2352,15 @@
      "quante": 5
     },
     {
-     "nome": "Sci Thriller",
-     "quante": 3
-    },
-    {
      "nome": "Streaming Hit",
-     "quante": 3
+     "quante": 4
     },
     {
-     "nome": "Dune Three",
+     "nome": "Clint Eastwood",
      "quante": 3
     }
    ],
-   "totale": 102
+   "totale": 108
   },
   {
    "slug": "serie-tv",
@@ -2305,11 +2398,16 @@
      ]
     },
     {
-     "id": "83b0cb32ca806ba8",
-     "titolo": "NYC Gay Bar Receives Death Threats After Airing ‘Harry Potter’ Series: ‘The Outrage Was Not Something We Were Equipped to Fully Handle’",
-     "link": "https://variety.com/2026/tv/news/new-york-gay-bar-harry-potter-death-threats-1236986157/",
-     "sommario": "A New York gay bar claims to have received death threats after an employee put HBO’s new “Harry Potter” series on the bar’s TV. The Phoenix Bar in Manhattan’s East…",
+     "id": "e2cd2163eb923216",
+     "titolo": "NYC Gay Bar Apologizes for Screening ‘Harry Potter’ HBO Series After Death Threats",
+     "link": "https://www.thewrap.com/culture-lifestyle/culture/nyc-gay-bar-phoenix-apologizes-harry-potter-death-threats/",
+     "sommario": "\"The outrage that followed was not something that we were fully equipped to handle,\" Phoenix Bar's owners say The post NYC Gay Bar Apologizes for Screening ‘Harry…",
      "fonti": [
+      {
+       "nome": "TheWrap",
+       "link": "https://www.thewrap.com/culture-lifestyle/culture/nyc-gay-bar-phoenix-apologizes-harry-potter-death-threats/",
+       "id": "e2cd2163eb923216"
+      },
       {
        "nome": "Variety",
        "link": "https://variety.com/2026/tv/news/new-york-gay-bar-harry-potter-death-threats-1236986157/",
@@ -2326,7 +2424,11 @@
      "testo": true,
      "img": [
       {
-       "url": "https://variety.com/wp-content/uploads/2026/12/Harry-Potter-HBO.jpg?w=1000&h=563&crop=1",
+       "url": "https://www.thewrap.com/wp-content/uploads/2026/11/Harry-Potter-HBO-S1.jpg",
+       "fonte": "TheWrap"
+      },
+      {
+       "url": "https://variety.com/wp-content/uploads/2026/12/Harry-Potter-HBO.jpg",
        "fonte": "Variety"
       }
      ]
@@ -2346,14 +2448,9 @@
        "nome": "ComingSoon",
        "link": "https://www.comingsoon.net/tv/news/2253553-hbo-harry-potter-professor-mcgonagall-maggie-smith",
        "id": "69eb3e6bf1f66b0e"
-      },
-      {
-       "nome": "Variety",
-       "link": "https://variety.com/2026/film/global/janet-mcteer-mcgonagall-hbo-harry-potter-maggie-smith-1236985970/",
-       "id": "b5e77eb0183a321d"
       }
      ],
-     "data": 1798634775,
+     "data": 1798650422,
      "arg": 0,
      "testo": true,
      "img": [
@@ -2364,79 +2461,66 @@
       {
        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Harry-Potter-Janet.jpg?w=1024",
        "fonte": "ComingSoon"
-      },
-      {
-       "url": "https://variety.com/wp-content/uploads/2026/12/HP.jpg",
-       "fonte": "Variety"
       }
      ]
     },
     {
-     "id": "2769a31b4147b5cf",
-     "titolo": "New Draco Malfoy Actor in Harry Potter Series Shares What ‘Advice’ Tom Felton Gave Him",
-     "link": "https://www.superherohype.com/news/721381-lox-pratt-tom-felton-draco-malfoy-advice-harry-potter",
-     "sommario": "Make mischief, collect a few souvenirs, and enjoy the ride. That is the spirit of the guidance the new Draco Malfoy received as he took on HBO’s Harry Potter series. His…",
+     "id": "eb92d013b7168caf",
+     "titolo": "Harry Potter Fans Debate Longstanding Hermione Mystery Following New TV Show’s Release",
+     "link": "https://www.comingsoon.net/tv/news/2253615-harry-potter-fans-hermione-first-year-detail",
+     "sommario": "Harry Potter fans are debating a major mystery involving Hermione Granger. After the latest HBO Harry Potter series dropped, fans cannot help but notice several things…",
      "fonti": [
       {
-       "nome": "SuperHeroHype",
-       "link": "https://www.superherohype.com/news/721381-lox-pratt-tom-felton-draco-malfoy-advice-harry-potter",
-       "id": "2769a31b4147b5cf"
-      },
-      {
        "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/tv/news/2253325-lox-pratt-tom-felton-draco-malfoy-advice-harry-potter",
-       "id": "7cf4a0a249dce1ea"
+       "link": "https://www.comingsoon.net/tv/news/2253615-harry-potter-fans-hermione-first-year-detail",
+       "id": "eb92d013b7168caf"
       },
       {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/tv-shows/news/tom-felton-gave-hbos-new-draco-malfoy-the-most-on-character-advice-imaginable/",
-       "id": "7e957f9cd28e5d79"
+       "nome": "SuperHeroHype",
+       "link": "https://www.superherohype.com/tv/721422-harry-potter-fans-hermione-first-year-detail",
+       "id": "2944f9db5c32920c"
       }
      ],
-     "data": 1798585591,
+     "data": 1798583461,
      "arg": 0,
      "testo": true,
      "img": [
       {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/harry-potter-9.jpg?resize=1200,630",
-       "fonte": "SuperHeroHype"
-      },
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/harry-potter-9.jpg?w=1024",
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/4_df5252.jpg?resize=1200,630",
        "fonte": "ComingSoon"
       },
       {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2025/12/Draco-Malfoy-in-Harry-Potter.jpg?w=1056",
-       "fonte": "ComicBook"
+       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/4_b75806.jpg?w=1024",
+       "fonte": "SuperHeroHype"
       }
      ]
     },
     {
-     "id": "eacbbda99e09d2a2",
-     "titolo": "Stranger Things’ New 2028 Prequel Series Takes Big Step Forward In New Production Report",
-     "link": "https://screenrant.com/other-worlds-a-stranger-things-adventure-prequel-series-production-report/",
-     "sommario": "Stranger Things' new prequel series is gearing up for production, as a new report highlights the next step towards a return to the sci-fi franchise.",
+     "id": "1b00fe00812f42eb",
+     "titolo": "The Boys: Giancarlo Esposito Discusses Potential Role in Vought Rising Prequel Show",
+     "link": "https://www.superherohype.com/tv/721295-the-boys-giancarlo-esposito-unfinished-business-vought-rising",
+     "sommario": "Giancarlo Esposito believes Vought Rising could be the perfect comeback opportunity for his villainous character from The Boys. The upcoming 1950s-set prequel series…",
      "fonti": [
       {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/other-worlds-a-stranger-things-adventure-prequel-series-production-report/",
-       "id": "eacbbda99e09d2a2"
+       "nome": "SuperHeroHype",
+       "link": "https://www.superherohype.com/tv/721295-the-boys-giancarlo-esposito-unfinished-business-vought-rising",
+       "id": "1b00fe00812f42eb"
       },
       {
        "nome": "The Direct",
-       "link": "https://thedirect.com/article/stranger-things-spin-off-millie-bobby-brown-david-harbour-netflix",
-       "id": "efe2ce0434f05ed6"
+       "link": "https://thedirect.com/article/the-boys-giancarlo-esposito-vought-rising-return-exclusive",
+       "id": "5684decad756da59"
       }
      ],
-     "data": 1798584662,
+     "data": 1798545452,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/robin-steve-nancy-and-jonathan-in-stranger-things-season-5.jpg?w=1600&h=900&fit=crop",
-       "fonte": "ScreenRant"
+       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/8_76d7e8.jpg?resize=1200,630",
+       "fonte": "SuperHeroHype"
       },
       {
-       "url": "https://images.thedirect.com/media/article_full/1000015163.jpg",
+       "url": "https://images.thedirect.com/media/article_full/the-boys-giancarlo-esposito.jpg",
        "fonte": "The Direct"
       }
      ]
@@ -2444,24 +2528,45 @@
    ],
    "altre": [
     {
-     "id": "d26176315253818e",
-     "titolo": "HBO’s Harry Potter Series Is Returning To 1 Core Theme Of J.K. Rowling’s Books",
-     "link": "https://screenrant.com/hbo-harry-potter-series-anti-bullying-jk-rowling-andy-greenwald/",
-     "sommario": "A producer on HBO’s Harry Potter TV show reveals that the creative team was intent on returning to some core themes of J.K. Rowling’s books.",
+     "id": "7767e52acfa241c4",
+     "titolo": "What’s New on Netflix for January 2027",
+     "link": "https://variety.com/feature/whats-on-netflix-movies-shows-1203517873/",
+     "sommario": "Kick off the new year right with all the shows and movies coming to Netflix in January 2027. “Ginny & Georgia” returns for its fourth season this month. The Millers face…",
      "fonti": [
       {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/hbo-harry-potter-series-anti-bullying-jk-rowling-andy-greenwald/",
-       "id": "d26176315253818e"
+       "nome": "Variety",
+       "link": "https://variety.com/feature/whats-on-netflix-movies-shows-1203517873/",
+       "id": "7767e52acfa241c4"
       }
      ],
-     "data": 1798650470,
-     "arg": 0,
+     "data": 1798657200,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/dominic-mclaughlin-3-1.jpg?w=1600&h=900&fit=crop",
-       "fonte": "ScreenRant"
+       "url": "https://variety.com/wp-content/uploads/2026/11/Ginny__Georgia_n_S4_E6_00_00_52_18R-2.jpg?w=1000&h=562&crop=1",
+       "fonte": "Variety"
+      }
+     ]
+    },
+    {
+     "id": "baa673d1705e68d1",
+     "titolo": "New Star Wars Boss Addresses Biggest Criticism of Ahsoka Season 2, And He’s Right",
+     "link": "https://comicbook.com/tv-shows/news/new-star-wars-boss-addresses-biggest-criticism-of-ahsoka-season-2-and-hes-right/",
+     "sommario": "If there is one major franchise that constantly receives heavy criticism from its rabid fanbase, it’s Star Wars. Longtime viewers seem to find major problems with…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/tv-shows/news/new-star-wars-boss-addresses-biggest-criticism-of-ahsoka-season-2-and-hes-right/",
+       "id": "baa673d1705e68d1"
+      }
+     ],
+     "data": 1798656064,
+     "arg": 1,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/03/Ahsoka-Tano-in-the-Ahsoka-show.jpg?resize=2000,1125",
+       "fonte": "ComicBook"
       }
      ]
     },
@@ -2483,6 +2588,36 @@
       {
        "url": "https://bleedingcool.com/wp-content/uploads/2026/12/MixCollage-30-Dec-2026-11-32-AM-4778-2000x1125.jpg",
        "fonte": "Bleeding Cool"
+      }
+     ]
+    },
+    {
+     "id": "933554870e972b1a",
+     "titolo": "Marshals, Tracker Score Big: 100 Most-Watched 2026 Primetime Telecasts",
+     "link": "https://bleedingcool.com/tv/marshals-tracker-score-big-100-most-watched-2026-primetime-telecasts/",
+     "sommario": "CBS's Justin Hartley-starring Tracker and Luke Grimes-starring Marshals scored 14 of the top 100 most-watched 2026 primetime telecasts.",
+     "fonti": [
+      {
+       "nome": "Bleeding Cool",
+       "link": "https://bleedingcool.com/tv/marshals-tracker-score-big-100-most-watched-2026-primetime-telecasts/",
+       "id": "933554870e972b1a"
+      },
+      {
+       "nome": "Variety",
+       "link": "https://variety.com/2026/tv/news/most-watched-tv-2026-marshals-super-bowl-oscars-world-cup-1236984065/",
+       "id": "c507cb7718463a1a"
+      }
+     ],
+     "data": 1798650000,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://bleedingcool.com/wp-content/uploads/2026/12/MixCollage-30-Dec-2026-01-22-PM-4109-2000x1125.jpg",
+       "fonte": "Bleeding Cool"
+      },
+      {
+       "url": "https://variety.com/wp-content/uploads/2026/12/Super-Bowl-Oscars-Marshals.jpg",
+       "fonte": "Variety"
       }
      ]
     },
@@ -2550,27 +2685,6 @@
      ]
     },
     {
-     "id": "45c8b41706701971",
-     "titolo": "Nick Cannon’s Netflix TV Show Breaks a Major Viewership Record With Latest Surge",
-     "link": "https://www.comingsoon.net/tv/news/2253510-nick-cannon-netflix-show-viewership-record-2026",
-     "sommario": "A reality TV show featuring Nick Cannon has recently clinched a major viewership milestone. The post Nick Cannon’s Netflix TV Show Breaks a Major Viewership Record With…",
-     "fonti": [
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/tv/news/2253510-nick-cannon-netflix-show-viewership-record-2026",
-       "id": "45c8b41706701971"
-      }
-     ],
-     "data": 1798647584,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/nc.jpg?resize=1200,630",
-       "fonte": "ComingSoon"
-      }
-     ]
-    },
-    {
      "id": "98a5ed6150efcffd",
      "titolo": "Aaron Pierre Is Confirmed to Return As Green Lantern In 'Superman 2', But There's One Reason I'm Not Convinced That Kyle Chandler's Halogram Will Be Joining Him",
      "link": "https://thedirect.com/article/superman-2-aaron-pierre-green-lantern-kyle-chandler-halogram",
@@ -2592,33 +2706,23 @@
      ]
     },
     {
-     "id": "a7f4b5fc5c6b71bf",
-     "titolo": "Harry Potter TV Show Fans Confused by Odd Hermione Scene, But Book Readers Have An Answer",
-     "link": "https://www.comingsoon.net/tv/news/2253528-harry-potter-hbo-show-hermione-strange-detail",
-     "sommario": "A Harry Potter TV show scene involving Hermione Granger has fans utterly confused. Interestingly, fans who have already read J.K. Rowling‘s books have come up with the…",
+     "id": "efe2ce0434f05ed6",
+     "titolo": "Stranger Things Spin-off Takes Huge Step Forward As Millie Bobby Brown And David Harbour’s Netflix Return In FBI Show Sets 2027 Production Start",
+     "link": "https://thedirect.com/article/stranger-things-spin-off-millie-bobby-brown-david-harbour-netflix",
+     "sommario": "The Stranger Things world is expanding, while the series' original stars move onto a new project together.",
      "fonti": [
       {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/tv/news/2253528-harry-potter-hbo-show-hermione-strange-detail",
-       "id": "a7f4b5fc5c6b71bf"
-      },
-      {
-       "nome": "SuperHeroHype",
-       "link": "https://www.superherohype.com/tv/721396-harry-potter-hbo-show-hermione-strange-detail",
-       "id": "c8e58a16e9dbcb99"
+       "nome": "The Direct",
+       "link": "https://thedirect.com/article/stranger-things-spin-off-millie-bobby-brown-david-harbour-netflix",
+       "id": "efe2ce0434f05ed6"
       }
      ],
-     "data": 1798583461,
-     "arg": 0,
+     "data": 1798584662,
      "testo": true,
      "img": [
       {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Harry-Potter-Hermione.jpg?resize=1200,630",
-       "fonte": "ComingSoon"
-      },
-      {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Harry-Potter-Hermione.jpg?w=1024",
-       "fonte": "SuperHeroHype"
+       "url": "https://images.thedirect.com/media/article_full/1000015163.jpg",
+       "fonte": "The Direct"
       }
      ]
     },
@@ -2647,39 +2751,126 @@
        "fonte": "The Direct"
       }
      ]
-    },
-    {
-     "id": "1b00fe00812f42eb",
-     "titolo": "The Boys: Giancarlo Esposito Discusses Potential Role in Vought Rising Prequel Show",
-     "link": "https://www.superherohype.com/tv/721295-the-boys-giancarlo-esposito-unfinished-business-vought-rising",
-     "sommario": "Giancarlo Esposito believes Vought Rising could be the perfect comeback opportunity for his villainous character from The Boys. The upcoming 1950s-set prequel series…",
-     "fonti": [
-      {
-       "nome": "SuperHeroHype",
-       "link": "https://www.superherohype.com/tv/721295-the-boys-giancarlo-esposito-unfinished-business-vought-rising",
-       "id": "1b00fe00812f42eb"
-      },
-      {
-       "nome": "The Direct",
-       "link": "https://thedirect.com/article/the-boys-giancarlo-esposito-vought-rising-return-exclusive",
-       "id": "5684decad756da59"
-      }
-     ],
-     "data": 1798545452,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/8_76d7e8.jpg?resize=1200,630",
-       "fonte": "SuperHeroHype"
-      },
-      {
-       "url": "https://images.thedirect.com/media/article_full/the-boys-giancarlo-esposito.jpg",
-       "fonte": "The Direct"
-      }
-     ]
     }
    ],
    "resto": [
+    {
+     "id": "0194a3f027b1932c",
+     "titolo": "Everything New on Hulu in January 2027",
+     "link": "https://www.thewrap.com/creative-content/what-to-watch/new-on-hulu-january-2027/",
+     "sommario": "Mid-season TV brings plenty of premieres this month The post Everything New on Hulu in January 2027 appeared first on TheWrap .",
+     "fonti": [
+      {
+       "nome": "TheWrap",
+       "link": "https://www.thewrap.com/creative-content/what-to-watch/new-on-hulu-january-2027/",
+       "id": "0194a3f027b1932c"
+      }
+     ],
+     "data": 1798657200,
+     "testo": false,
+     "img": []
+    },
+    {
+     "id": "9e641ec4a6b3838c",
+     "titolo": "‘Harry Potter’ Conjures Up Best-Ever Series Debut Ratings for Canada’s Crave Streamer",
+     "link": "https://variety.com/2026/tv/news/harry-potter-canada-ratings-crave-series-debut-1236986200/",
+     "sommario": "“Harry Potter and the Philosopher’s Stone” premiered to monster numbers globally for HBO/HBO Max, and now numbers are coming in from platforms that carry HBO fare in…",
+     "fonti": [
+      {
+       "nome": "Variety",
+       "link": "https://variety.com/2026/tv/news/harry-potter-canada-ratings-crave-series-debut-1236986200/",
+       "id": "9e641ec4a6b3838c"
+      }
+     ],
+     "data": 1798656275,
+     "arg": 0,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://variety.com/wp-content/uploads/2026/12/HarryPotter-dominic-mclaughlin-DiagonAlley.jpg",
+       "fonte": "Variety"
+      }
+     ]
+    },
+    {
+     "id": "375774be65962a17",
+     "titolo": "The 65\" LG Evo C6 4K OLED TV Drops Below $1,200 on Amazon, Better Than Black Friday Pricing",
+     "link": "https://www.ign.com/articles/lg-evo-c6-4k-oled-tv-deal-december-2026",
+     "sommario": "The best gaming TV.",
+     "fonti": [
+      {
+       "nome": "IGN",
+       "link": "https://www.ign.com/articles/lg-evo-c6-4k-oled-tv-deal-december-2026",
+       "id": "375774be65962a17"
+      }
+     ],
+     "data": 1798655100,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://assets-prd.ignimgs.com/2026/12/28/lgc6-1798482752163.jpg",
+       "fonte": "IGN"
+      }
+     ]
+    },
+    {
+     "id": "7d0c843c93e3e6b4",
+     "titolo": "Jeffrey Galpin, HIV Researcher and Contributor to ‘Designing Women,’ Dies at 81",
+     "link": "https://www.hollywoodreporter.com/tv/tv-news/jeffrey-galpin-dead-designing-women-hiv-researcher-1236787440/",
+     "sommario": "He helped series creator Linda Bloodworth-Thomason with the poignant Emmy-nominated episode “Killing All the Right People.”",
+     "fonti": [
+      {
+       "nome": "Hollywood Reporter",
+       "link": "https://www.hollywoodreporter.com/tv/tv-news/jeffrey-galpin-dead-designing-women-hiv-researcher-1236787440/",
+       "id": "7d0c843c93e3e6b4"
+      }
+     ],
+     "data": 1798655075,
+     "testo": false,
+     "img": []
+    },
+    {
+     "id": "92d0f8f16e727692",
+     "titolo": "Star Trek’s First Klingon: 3 Kor Actors & 6 Appearances Explained",
+     "link": "https://screenrant.com/star-trek-kor-first-klingon-every-appearance/",
+     "sommario": "Kor's in-universe story spans 113 years, and here's everything you need to know about his Star Trek appearances and actors who play him.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/star-trek-kor-first-klingon-every-appearance/",
+       "id": "92d0f8f16e727692"
+      }
+     ],
+     "data": 1798654642,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/kor-and-kirk-pointing.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "c2f3f61de6cd0fdd",
+     "titolo": "Tracker & Taylor Sheridan’s 2-Part Yellowstone Sequel Break New 2026 Viewership Records",
+     "link": "https://screenrant.com/tracker-marshals-most-watched-telecasts-record-2026-report/",
+     "sommario": "Fans of two CBS shows have reasons to celebrate after both scripted dramas reached impressive new viewership records in 2026, particular for Tracker.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/tracker-marshals-most-watched-telecasts-record-2026-report/",
+       "id": "c2f3f61de6cd0fdd"
+      }
+     ],
+     "data": 1798654532,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/colter-in-tracker-season-4-2.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
     {
      "id": "32c74fda5a9dd3b4",
      "titolo": "10 HBO Pilots So Good They Could Stand Alone",
@@ -2737,48 +2928,6 @@
      "data": 1798652229,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "9ec90902e5feca96",
-     "titolo": "No Thriller Series Blends Action & Mystery Better Than Prime Video's 32-Episode Show",
-     "link": "https://screenrant.com/reacher-prime-video-thriller-blends-action-mystery/",
-     "sommario": "No other TV show has combined the mystery of a procedural with the action spectacle of a vigilante thriller quite like Prime Video's Reacher.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/reacher-prime-video-thriller-blends-action-mystery/",
-       "id": "9ec90902e5feca96"
-      }
-     ],
-     "data": 1798651821,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/reacher_adphrv-1ddd9e2f1c8d0b08ed80cea37087639e.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
-     "id": "c507cb7718463a1a",
-     "titolo": "The 100 Most-Watched Primetime Telecasts of 2026: Football, World Cup, Oscars — Plus So Many ‘Tracker’ and ‘Marshals’ Episodes",
-     "link": "https://variety.com/2026/tv/news/most-watched-tv-2026-marshals-super-bowl-oscars-world-cup-1236984065/",
-     "sommario": "Sorry to sound like a broken record year after year, but once again it’s clear: Football rules primetime. And in 2026, even with big rival events like the Winter…",
-     "fonti": [
-      {
-       "nome": "Variety",
-       "link": "https://variety.com/2026/tv/news/most-watched-tv-2026-marshals-super-bowl-oscars-world-cup-1236984065/",
-       "id": "c507cb7718463a1a"
-      }
-     ],
-     "data": 1798650000,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://variety.com/wp-content/uploads/2026/12/Super-Bowl-Oscars-Marshals.jpg",
-       "fonte": "Variety"
-      }
-     ]
     },
     {
      "id": "3b0cf23f750d718f",
@@ -2839,23 +2988,23 @@
      ]
     },
     {
-     "id": "2a61edb7a646d38c",
-     "titolo": "34 Years Later, Sisko's Greatest Deep Space Nine Line Still Defines All of Star Trek",
-     "link": "https://www.cbr.com/star-trek-deep-space-nine-best-sisko-speech-emissary/",
-     "sommario": "In Star Trek: Deep Space Nine’s opening episode, Sisko's speech captures Starfleet's pursuit of knowledge more than any other speech in the franchise.",
+     "id": "45c8b41706701971",
+     "titolo": "Nick Cannon’s Netflix TV Show Breaks a Major Viewership Record With Latest Surge",
+     "link": "https://www.comingsoon.net/tv/news/2253510-nick-cannon-netflix-show-viewership-record-2026",
+     "sommario": "A reality TV show featuring Nick Cannon has recently clinched a major viewership milestone. The post Nick Cannon’s Netflix TV Show Breaks a Major Viewership Record With…",
      "fonti": [
       {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/star-trek-deep-space-nine-best-sisko-speech-emissary/",
-       "id": "2a61edb7a646d38c"
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/tv/news/2253510-nick-cannon-netflix-show-viewership-record-2026",
+       "id": "45c8b41706701971"
       }
      ],
-     "data": 1798648279,
+     "data": 1798647584,
      "testo": false,
      "img": [
       {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/05/avery-brooks-looks-stern-as-benjamin-sisko-in-star-trek-deep-space-nine.jpg",
-       "fonte": "CBR"
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/nc.jpg?w=1024",
+       "fonte": "ComingSoon"
       }
      ]
     },
@@ -2882,6 +3031,36 @@
      ]
     },
     {
+     "id": "ee1fe120a749f155",
+     "titolo": "David Boreanaz’s Next Big TV Show After Bones & SEAL Team Earns Incredibly Rare RT Score",
+     "link": "https://www.comingsoon.net/tv/news/2253576-david-boreanaz-big-tv-show-bones-seal-team-rare-rt-score",
+     "sommario": "David Boreanaz is making his return to television with a major new project. The series has already earned an impressive score on Rotten Tomatoes ahead of its premiere.…",
+     "fonti": [
+      {
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/tv/news/2253576-david-boreanaz-big-tv-show-bones-seal-team-rare-rt-score",
+       "id": "ee1fe120a749f155"
+      },
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/david-boreanaz-rockford-files-rotten-tomatoes-score/",
+       "id": "a380fafee09ba31b"
+      }
+     ],
+     "data": 1798645177,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/bbbb.jpg?w=1024",
+       "fonte": "ComingSoon"
+      },
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/david-boreanaz.jpg",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
      "id": "e1d463702c78b624",
      "titolo": "‘Insecure’ Alum Jean Elie Sets Vertical Mockumentary Series ‘Living Practical’",
      "link": "https://deadline.com/2026/12/jean-elie-living-practical-mockumentary-1237260103/",
@@ -2901,22 +3080,6 @@
        "fonte": "Deadline"
       }
      ]
-    },
-    {
-     "id": "91875f06e6fc79ef",
-     "titolo": "Everything New on Peacock in January 2027",
-     "link": "https://www.thewrap.com/creative-content/what-to-watch/everything-new-on-peacock-january-2027/",
-     "sommario": "\"The Traitors\" is back The post Everything New on Peacock in January 2027 appeared first on TheWrap .",
-     "fonti": [
-      {
-       "nome": "TheWrap",
-       "link": "https://www.thewrap.com/creative-content/what-to-watch/everything-new-on-peacock-january-2027/",
-       "id": "91875f06e6fc79ef"
-      }
-     ],
-     "data": 1798642800,
-     "testo": false,
-     "img": []
     },
     {
      "id": "44aeca34547d7658",
@@ -2952,6 +3115,7 @@
       }
      ],
      "data": 1798642167,
+     "arg": 1,
      "testo": false,
      "img": [
       {
@@ -2982,23 +3146,24 @@
      ]
     },
     {
-     "id": "05a490f980c0a9a8",
-     "titolo": "SNL’s Mikey Day Knows How Much Longer He Wants to Stay on the Beloved NBC Series",
-     "link": "https://www.comingsoon.net/tv/news/2253329-mikey-day-how-long-stay-saturday-night-live-snl",
-     "sommario": "Few jobs require someone to take a faceful of yogurt from Matt Damon. Mikey Day’s does, and he isn’t looking to give it up. The SNL favorite recently gave a candid and…",
+     "id": "2769a31b4147b5cf",
+     "titolo": "New Draco Malfoy Actor in Harry Potter Series Shares What ‘Advice’ Tom Felton Gave Him",
+     "link": "https://www.superherohype.com/news/721381-lox-pratt-tom-felton-draco-malfoy-advice-harry-potter",
+     "sommario": "Make mischief, collect a few souvenirs, and enjoy the ride. That is the spirit of the guidance the new Draco Malfoy received as he took on HBO’s Harry Potter series. His…",
      "fonti": [
       {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/tv/news/2253329-mikey-day-how-long-stay-saturday-night-live-snl",
-       "id": "05a490f980c0a9a8"
+       "nome": "SuperHeroHype",
+       "link": "https://www.superherohype.com/news/721381-lox-pratt-tom-felton-draco-malfoy-advice-harry-potter",
+       "id": "2769a31b4147b5cf"
       }
      ],
-     "data": 1798641720,
+     "data": 1798641480,
+     "arg": 0,
      "testo": false,
      "img": [
       {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/mikey-day.jpg?w=1024",
-       "fonte": "ComingSoon"
+       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/harry-potter-9.jpg?w=1024",
+       "fonte": "SuperHeroHype"
       }
      ]
     },
@@ -3022,43 +3187,6 @@
        "fonte": "TVLine"
       }
      ]
-    },
-    {
-     "id": "70cf1cb73feb70ea",
-     "titolo": "Chevy Chase Absent From Upcoming National Lampoon Gathering Due to Health Issues",
-     "link": "https://www.comingsoon.net/tv/news/2253320-chevy-chase-misses-national-lampoon-event-health",
-     "sommario": "When National Lampoon gathers its comedy stars in New York on January 2, 2027, one familiar name will be missing. The Community actor Chevy Chase has withdrawn from the…",
-     "fonti": [
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/tv/news/2253320-chevy-chase-misses-national-lampoon-event-health",
-       "id": "70cf1cb73feb70ea"
-      }
-     ],
-     "data": 1798641240,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/chevy-chase.jpg?w=1024",
-       "fonte": "ComingSoon"
-      }
-     ]
-    },
-    {
-     "id": "edefcb177cd56aff",
-     "titolo": "‘Expedition Unknown’ Unveils Real-Life U.S. Treasure Hunt Worth $4 Million — and 80 Percent Is Still Out There",
-     "link": "https://www.hollywoodreporter.com/tv/tv-features/jon-collins-black-treasure-hidden-clues-expedition-unknown-1236780344/",
-     "sommario": "Hider Jon Collins-Black and seeker (and Discovery Channel host) Josh Gates carry on Forrest Fenn's legacy in conversation with The Hollywood Reporter.",
-     "fonti": [
-      {
-       "nome": "Hollywood Reporter",
-       "link": "https://www.hollywoodreporter.com/tv/tv-features/jon-collins-black-treasure-hidden-clues-expedition-unknown-1236780344/",
-       "id": "edefcb177cd56aff"
-      }
-     ],
-     "data": 1798640100,
-     "testo": false,
-     "img": []
     },
     {
      "id": "9c66a250a5a8470e",
@@ -3101,22 +3229,6 @@
        "fonte": "IGN"
       }
      ]
-    },
-    {
-     "id": "b4aa951c26989edb",
-     "titolo": "Buffy: Charisma Carpenter No Fan of Cordelia's S01 Angel Thirst Line",
-     "link": "https://bleedingcool.com/tv/buffy-charisma-carpenter-no-fan-of-cordelias-s01-angel-thirst-line/",
-     "sommario": "Charisma Carpenter discusses her most hated Cordelia Chase line from Buffy the Vampire Slayer's first two seasons, and it involves Angel.",
-     "fonti": [
-      {
-       "nome": "Bleeding Cool",
-       "link": "https://bleedingcool.com/tv/buffy-charisma-carpenter-no-fan-of-cordelias-s01-angel-thirst-line/",
-       "id": "b4aa951c26989edb"
-      }
-     ],
-     "data": 1798637827,
-     "testo": false,
-     "img": []
     },
     {
      "id": "b257064477f39574",
@@ -3178,36 +3290,6 @@
       {
        "url": "https://www.tvline.com/img/gallery/how-to-watch-the-2026-fiesta-bowl/intro-1797955820.jpg",
        "fonte": "TVLine"
-      }
-     ]
-    },
-    {
-     "id": "325f946263d99183",
-     "titolo": "Fox’s Baywatch Reboot Gets Rotten Tomatoes Score & It’s Not Looking Good",
-     "link": "https://www.comingsoon.net/tv/news/2253432-baywatch-reboot-rotten-tomatoes-score",
-     "sommario": "Fox’s revival of Baywatch has received mixed reviews from critics ahead of its television debut. While some reviewers have appreciated its lighthearted approach and…",
-     "fonti": [
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/tv/news/2253432-baywatch-reboot-rotten-tomatoes-score",
-       "id": "325f946263d99183"
-      },
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/david-boreanaz-rockford-files-rotten-tomatoes-score/",
-       "id": "a380fafee09ba31b"
-      }
-     ],
-     "data": 1798634700,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Baywatch-Reboot.jpg?w=1024",
-       "fonte": "ComingSoon"
-      },
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/david-boreanaz.jpg",
-       "fonte": "Collider"
       }
      ]
     },
@@ -3410,6 +3492,7 @@
       }
      ],
      "data": 1798586961,
+     "arg": 1,
      "testo": false,
      "img": [
       {
@@ -3461,28 +3544,6 @@
      ]
     },
     {
-     "id": "c5eb416e8401b49b",
-     "titolo": "HBO’s Harry Potter Snape Actor Breaks From the Movies With a Surprising Admission",
-     "link": "https://www.superherohype.com/news/721243-hbo-harry-potter-snape-actor-breaks-from-movies",
-     "sommario": "Paapa Essiedu makes surprising admission about the original Harry Potter movies.",
-     "fonti": [
-      {
-       "nome": "SuperHeroHype",
-       "link": "https://www.superherohype.com/news/721243-hbo-harry-potter-snape-actor-breaks-from-movies",
-       "id": "c5eb416e8401b49b"
-      }
-     ],
-     "data": 1798578120,
-     "arg": 0,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Harry-Potter-cast.jpg?w=1024",
-       "fonte": "SuperHeroHype"
-      }
-     ]
-    },
-    {
      "id": "3d95f91baf8df907",
      "titolo": "The Rockford Files: David Boreanaz Explains Why He Wanted The Blessing Of James Garner's Daughter For NBC's Reboot",
      "link": "https://www.tvline.com/2359377/the-rockford-files-reboot-david-boreanaz-interview-james-garner-daughter-blessing/",
@@ -3526,6 +3587,27 @@
      ]
     },
     {
+     "id": "d590bb4131810c44",
+     "titolo": "Comics Beat’s 2026 STAR TREK Postmortem Roundtable",
+     "link": "https://www.comicsbeat.com/comics-beats-2026-star-trek-postmortem-roundtable/",
+     "sommario": "As the Secret Hideout era comes to a close, Comics Beat’s Star Trek team gathers in the Observation Lounge to debrief.",
+     "fonti": [
+      {
+       "nome": "Comics Beat",
+       "link": "https://www.comicsbeat.com/comics-beats-2026-star-trek-postmortem-roundtable/",
+       "id": "d590bb4131810c44"
+      }
+     ],
+     "data": 1798574452,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/STLD_510_Promo_ScGrab_0570_f-1000x563.jpg",
+       "fonte": "Comics Beat"
+      }
+     ]
+    },
+    {
      "id": "a408b17a06ab6c0d",
      "titolo": "Game of Thrones bounced back in 2026, and it's proof George R.R. Martin's universe still has boundless potential",
      "link": "https://www.gamesradar.com/entertainment/fantasy-shows/game-of-thrones-bounced-back-in-2026-and-its-proof-george-r-r-martins-universe-still-has-boundless-potential/",
@@ -3543,27 +3625,6 @@
       {
        "url": "https://cdn.mos.cms.futurecdn.net/yxr5ficivk97xn8n8UNWGG-1920-80.jpg",
        "fonte": "GamesRadar"
-      }
-     ]
-    },
-    {
-     "id": "6c870fd1d50105c0",
-     "titolo": "Save 56% Off the Massive 2026 98\" TCL QM8L 4K TV With Super Quantum Dot Technology",
-     "link": "https://www.ign.com/articles/tcl-qm8l-sqd-mini-led-tv-deal-december-2026",
-     "sommario": "If you're aiming for a near 100\" scren size, this is one of the best TVs you can get.",
-     "fonti": [
-      {
-       "nome": "IGN",
-       "link": "https://www.ign.com/articles/tcl-qm8l-sqd-mini-led-tv-deal-december-2026",
-       "id": "6c870fd1d50105c0"
-      }
-     ],
-     "data": 1798570800,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://assets-prd.ignimgs.com/2026/12/29/tclqm8l-1798569150917.jpg",
-       "fonte": "IGN"
       }
      ]
     },
@@ -3782,10 +3843,14 @@
    "argomenti": [
     {
      "nome": "Harry Potter",
-     "quante": 12
+     "quante": 11
+    },
+    {
+     "nome": "Wars Ahsoka",
+     "quante": 3
     }
    ],
-   "totale": 68
+   "totale": 67
   },
   {
    "slug": "fumetti",
@@ -3813,23 +3878,23 @@
      ]
     },
     {
-     "id": "ab2a6cf24ed3f29f",
-     "titolo": "Marvel and Star Wars' Space Opera Crossover Confirms Two Legendary Heroes Will Meet Face-To-Face",
-     "link": "https://www.cbr.com/star-wars-marvel-hope-assembles-3-release-date/",
-     "sommario": "The Force will be with you. Always.",
+     "id": "013361ee97d5ee47",
+     "titolo": "Tony S. Daniel Peeks Ahead To Maximum X-Men In 2027…",
+     "link": "https://bleedingcool.com/comics/tony-s-daniel-peeks-ahead-to-maximum-x-men-in-2027/",
+     "sommario": "Tony S. Daniel Peeks Ahead To Maximum X-Men In 2027... with Storm, Justice, Firestar, Colossus and Iceman against Blastaar",
      "fonti": [
       {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/star-wars-marvel-hope-assembles-3-release-date/",
-       "id": "ab2a6cf24ed3f29f"
+       "nome": "Bleeding Cool",
+       "link": "https://bleedingcool.com/comics/tony-s-daniel-peeks-ahead-to-maximum-x-men-in-2027/",
+       "id": "013361ee97d5ee47"
       }
      ],
-     "data": 1798650020,
+     "data": 1798653431,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/10/marvel-star-wars-crossover.avif?w=1200&h=675&fit=crop",
-       "fonte": "CBR"
+       "url": "https://bleedingcool.com/wp-content/uploads/2026/12/980948176-1439631764912455-5341706259463197911-n-2000x1125.jpg",
+       "fonte": "Bleeding Cool"
       }
      ]
     },
@@ -3926,6 +3991,27 @@
    ],
    "altre": [
     {
+     "id": "38b5c27cd597a14a",
+     "titolo": "The Mighty Morphin Power Rangers Face Their Biggest Challenge Of The Decade",
+     "link": "https://www.cbr.com/mighty-morphin-power-rangers-7-release-date-confirmed/",
+     "sommario": "The Mighty Morphin Power Rangers' latest battle is taking another unexpected turn, and it might just be more than the heroes can handle.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/mighty-morphin-power-rangers-7-release-date-confirmed/",
+       "id": "38b5c27cd597a14a"
+      }
+     ],
+     "data": 1798657218,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/mighty-morphin-power-rangers-7-cover-i-header-ad2a8ff381a95c4d6686749244d9ac7e.jpg?w=1600&h=900&fit=crop",
+       "fonte": "CBR"
+      }
+     ]
+    },
+    {
      "id": "e81b138cc8794ee0",
      "titolo": "Marvel Winter Break Special 2026 #1 Is a Fun Reminder That the Best Resolution Is Just to Try [REVIEW]",
      "link": "https://comicbook.com/comics/review/marvel-winter-break-special-2026-1-is-a-fun-reminder-that-the-best-resolution-is-just-to-try-review/",
@@ -3947,65 +4033,73 @@
      ]
     },
     {
-     "id": "de81c27c36276414",
-     "titolo": "Today, Venom Makes A Piece Of New York His Very Own (Spoilers)",
-     "link": "https://bleedingcool.com/comics/today-venom-makes-a-piece-of-new-york-his-very-own-spoilers/",
-     "sommario": "Today, Venom Makes A Piece Of New York His Very Own... what will Spider-Man say? (Spoilers)",
+     "id": "6b828752cf2abce4",
+     "titolo": "The Beat’s Comics Industry Survey 2026-27 Part 1: Creators are stirring",
+     "link": "https://www.comicsbeat.com/the-beats-comics-industry-survey-2026-27-part-1-creators-are-stirring/",
+     "sommario": "What was the biggest news of 2026? And what's coming for 2027? A variety of comics industry personnel give us their hottest takes as we kick off our annual Industry…",
      "fonti": [
       {
-       "nome": "Bleeding Cool",
-       "link": "https://bleedingcool.com/comics/today-venom-makes-a-piece-of-new-york-his-very-own-spoilers/",
-       "id": "de81c27c36276414"
+       "nome": "Comics Beat",
+       "link": "https://www.comicsbeat.com/the-beats-comics-industry-survey-2026-27-part-1-creators-are-stirring/",
+       "id": "6b828752cf2abce4"
       }
      ],
-     "data": 1798640292,
+     "data": 1798646120,
      "testo": true,
      "img": [
       {
-       "url": "https://bleedingcool.com/wp-content/uploads/2026/12/venom-3-d-2000x1125.jpg",
-       "fonte": "Bleeding Cool"
+       "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/Solar_Shores_01_002_003_Lettered.jpg",
+       "fonte": "Comics Beat"
+      },
+      {
+       "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/Solar_Shores_01_002_003_Lettered-1000x759.jpg",
+       "fonte": "Comics Beat"
       }
      ]
     },
     {
-     "id": "f3ec6dc5321b6420",
-     "titolo": "Dealing With Grief, The Jean Grey Way (XSpoilers)",
-     "link": "https://bleedingcool.com/comics/dealing-with-grief-the-jean-grey-way-xspoilers/",
-     "sommario": "Dealing With Grief, The Jean Grey Way... (Jean Grey #2 XSpoilers)",
+     "id": "1cfbf4908dfdf2f0",
+     "titolo": "Interview: How Leah Newman’s musical family inspired her to pursue voice acting",
+     "link": "https://www.comicsbeat.com/interview-how-leah-newman-voice-acting/",
+     "sommario": "The young voice actress discusses her latest animated project and much more!",
      "fonti": [
       {
-       "nome": "Bleeding Cool",
-       "link": "https://bleedingcool.com/comics/dealing-with-grief-the-jean-grey-way-xspoilers/",
-       "id": "f3ec6dc5321b6420"
+       "nome": "Comics Beat",
+       "link": "https://www.comicsbeat.com/interview-how-leah-newman-voice-acting/",
+       "id": "1cfbf4908dfdf2f0"
       }
      ],
-     "data": 1798637412,
+     "data": 1798642853,
      "testo": true,
      "img": [
       {
-       "url": "https://bleedingcool.com/wp-content/uploads/2026/12/jean-grey-5-2000x1125.jpg",
-       "fonte": "Bleeding Cool"
+       "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/Leah-Newman-feature-1.jpg",
+       "fonte": "Comics Beat"
+      },
+      {
+       "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/Leah-Newman-feature-1-1000x587.jpg",
+       "fonte": "Comics Beat"
       }
      ]
     },
     {
-     "id": "9ef139c25abd540f",
-     "titolo": "Emma Frost In A Hot Tub With Susan Storm For 44 Minutes (Spoilers)",
-     "link": "https://bleedingcool.com/comics/emma-frost-in-a-hot-tub-with-susan-storm-for-44-minutes-spoilers/",
-     "sommario": "Emma Frost In A Hot Tub With Susan Storm For 44 Minutes... And That's Not All, in the Marvel Winter Break 2026 Special (Spoilers)",
+     "id": "71d38363d4dd2862",
+     "titolo": "Wolverine: Paradise #3 Proves Marvel Still Knows How to Put Out Good Wolverine Comics (Review)",
+     "link": "https://comicbook.com/comics/review/wolverine-paradise-3-proves-marvel-still-knows-how-to-put-out-good-wolverine-comics-review/",
+     "sommario": "Image Courtesy of Marvel Comics Wolverine is the best there is at what he does, but right now, it’s hard to pinpoint what that is. 2024 was the ol’ Canucklehead’s big…",
      "fonti": [
       {
-       "nome": "Bleeding Cool",
-       "link": "https://bleedingcool.com/comics/emma-frost-in-a-hot-tub-with-susan-storm-for-44-minutes-spoilers/",
-       "id": "9ef139c25abd540f"
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/comics/review/wolverine-paradise-3-proves-marvel-still-knows-how-to-put-out-good-wolverine-comics-review/",
+       "id": "71d38363d4dd2862"
       }
      ],
-     "data": 1798635132,
+     "data": 1798639740,
      "testo": true,
      "img": [
       {
-       "url": "https://bleedingcool.com/wp-content/uploads/2026/12/template-xmen-2000x1125.jpg",
-       "fonte": "Bleeding Cool"
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Wolverine-Paradise.jpg?resize=2000,1125",
+       "fonte": "ComicBook"
       }
      ]
     },
@@ -4117,30 +4211,30 @@
        "fonte": "ComicBook"
       }
      ]
-    },
-    {
-     "id": "fa5880868a322b17",
-     "titolo": "DC Just Reunited One of Its Most Troubled Couples But It’s Still Not Happily Ever After",
-     "link": "https://comicbook.com/comics/feature/dc-just-reunited-one-of-its-most-troubled-couples-but-its-still-not-happily-ever-after/",
-     "sommario": "Image Courtesy of DC Comics While there have been a number of shocking and controversial deaths in DC Comics over the years, there are few that are as infamous as the…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/comics/feature/dc-just-reunited-one-of-its-most-troubled-couples-but-its-still-not-happily-ever-after/",
-       "id": "fa5880868a322b17"
-      }
-     ],
-     "data": 1798585163,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/05/Green-Lantern-Kyle-Rayner.jpg?resize=2000,1125",
-       "fonte": "ComicBook"
-      }
-     ]
     }
    ],
    "resto": [
+    {
+     "id": "ac0191ee6e9c548c",
+     "titolo": "10 Best Far Side Comics Set Underground",
+     "link": "https://screenrant.com/10-best-far-side-comics-set-underground/",
+     "sommario": "Gary Larson's underground humor.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/10-best-far-side-comics-set-underground/",
+       "id": "ac0191ee6e9c548c"
+      }
+     ],
+     "data": 1798654312,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/far-side-prisoners-tuneling-through-the-ocean-floor.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
     {
      "id": "28caef8a9a6a8c9b",
      "titolo": "10 Biggest Comic Book Sales of 2026 Including Nicolas Cage’s Action Comics #1",
@@ -4184,6 +4278,27 @@
      ]
     },
     {
+     "id": "6357956a5facb19a",
+     "titolo": "Wednesday Comics Reviews: DIE: LOADED #12 is a tragic conclusion to the series",
+     "link": "https://www.comicsbeat.com/wednesday-comics-reviews-die-loaded-12-review/",
+     "sommario": "The conclusion of Kieron Gillen & Stephanie Hans's latest headlines an otherwise light week of new comic releases to close out the year.",
+     "fonti": [
+      {
+       "nome": "Comics Beat",
+       "link": "https://www.comicsbeat.com/wednesday-comics-reviews-die-loaded-12-review/",
+       "id": "6357956a5facb19a"
+      }
+     ],
+     "data": 1798646433,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/Die-Loaded-12-1000x542.jpg",
+       "fonte": "Comics Beat"
+      }
+     ]
+    },
+    {
      "id": "03f0374517a60ce6",
      "titolo": "DIE: Loaded #12 Closes Down This Phase of the Story in the Bleakest Way Possible (Review)",
      "link": "https://comicbook.com/comics/review/die-loaded-12-closes-down-this-phase-of-the-story-in-the-bleakest-way-possible-review/",
@@ -4200,27 +4315,6 @@
      "img": [
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/DIE-Loaded.pxd_.jpg?w=1056",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "71d38363d4dd2862",
-     "titolo": "Wolverine: Paradise #3 Proves Marvel Still Knows How to Put Out Good Wolverine Comics (Review)",
-     "link": "https://comicbook.com/comics/review/wolverine-paradise-3-proves-marvel-still-knows-how-to-put-out-good-wolverine-comics-review/",
-     "sommario": "Image Courtesy of Marvel Comics Wolverine is the best there is at what he does, but right now, it’s hard to pinpoint what that is. 2024 was the ol’ Canucklehead’s big…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/comics/review/wolverine-paradise-3-proves-marvel-still-knows-how-to-put-out-good-wolverine-comics-review/",
-       "id": "71d38363d4dd2862"
-      }
-     ],
-     "data": 1798639740,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Wolverine-Paradise.jpg?w=1056",
        "fonte": "ComicBook"
       }
      ]
@@ -4245,21 +4339,47 @@
        "fonte": "ComicBook"
       }
      ]
+    },
+    {
+     "id": "7223e9f2d3248b6d",
+     "titolo": "Graphic Novel Review: LO! AN AMAZON! defies time",
+     "link": "https://www.comicsbeat.com/review-lo-an-amazon/",
+     "sommario": "The Talbots' graphic novel LO! AN AMAZON! takes us into the past, where Mary Wollstonecraft's work refuses to be resigned.",
+     "fonti": [
+      {
+       "nome": "Comics Beat",
+       "link": "https://www.comicsbeat.com/review-lo-an-amazon/",
+       "id": "7223e9f2d3248b6d"
+      }
+     ],
+     "data": 1798565378,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/lo-banner-1000x583.jpg",
+       "fonte": "Comics Beat"
+      }
+     ]
     }
    ],
    "argomenti": [],
-   "totale": 20
+   "totale": 22
   },
   {
    "slug": "videogiochi",
    "nome": "Videogiochi",
    "top": [
     {
-     "id": "412803a29bd833dd",
-     "titolo": "PlayStation Plus January 2027 Free Games Lineup Officially Revealed",
-     "link": "https://www.polygon.com/playstation-plus-january-2027-games-announced-ps4-ps5-free-essential/",
-     "sommario": "Sony's free PlayStation Plus Essential games for January 2027 have been announced, and include four wildly different games.",
+     "id": "61680d0efc8108fa",
+     "titolo": "First PlayStation Plus Games for 2027 Confirmed",
+     "link": "https://www.ign.com/articles/first-playstation-plus-games-for-2027-confirmed",
+     "sommario": "PlayStation has revealed the free games coming to PlayStation Plus in January 2027.",
      "fonti": [
+      {
+       "nome": "IGN",
+       "link": "https://www.ign.com/articles/first-playstation-plus-games-for-2027-confirmed",
+       "id": "61680d0efc8108fa"
+      },
       {
        "nome": "Polygon",
        "link": "https://www.polygon.com/playstation-plus-january-2027-games-announced-ps4-ps5-free-essential/",
@@ -4285,7 +4405,11 @@
      "testo": true,
      "img": [
       {
-       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/ghost-of-yotei-legends.jpg?w=1600&h=900&fit=crop",
+       "url": "https://assets-prd.ignimgs.com/2026/12/30/62b37295655b2d8bd7a57277d58a4dc922e1616c-1798654908974.jpg?width=1280&format=jpg&auto=webp&quality=80",
+       "fonte": "IGN"
+      },
+      {
+       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/ghost-of-yotei-legends.jpg",
        "fonte": "Polygon"
       },
       {
@@ -4295,10 +4419,6 @@
       {
        "url": "https://www.gematsu.com/wp-content/uploads/2026/12/PS-Plus_12-30-26.jpg",
        "fonte": "Gematsu"
-      },
-      {
-       "url": "https://images.pushsquare.com/6e2ccd953d3be/small.jpg",
-       "fonte": "Push Square"
       }
      ]
     },
@@ -4312,11 +4432,6 @@
        "nome": "ComicBook",
        "link": "https://comicbook.com/gaming/news/gta-6-update-relationship-system-jason-lucia-change/",
        "id": "13723b1de4dec834"
-      },
-      {
-       "nome": "Polygon",
-       "link": "https://www.polygon.com/grand-theft-auto-6-gta-6-relationship-meter-controversy/",
-       "id": "96709a7a0e35fa10"
       },
       {
        "nome": "Push Square",
@@ -4336,10 +4451,6 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/06/g-t-a-6.png?resize=2000,1125",
        "fonte": "ComicBook"
-      },
-      {
-       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jason_and_lucia_13.jpg",
-       "fonte": "Polygon"
       },
       {
        "url": "https://images.pushsquare.com/ea104c207e1dc/small.jpg",
@@ -4472,44 +4583,44 @@
    ],
    "altre": [
     {
-     "id": "f237f69937d3bc89",
-     "titolo": "Games Of The Year 2026, According To Kotaku Readers",
-     "link": "https://kotaku.com/games-of-the-year-2026-according-to-kotaku-readers-2001014842",
-     "sommario": "Thank you for introducing me to 868-BACK and Endacopia , everyone!",
+     "id": "6ba011413216d0d9",
+     "titolo": "GTA 6 is \"a smart game that assumes its players are smart,\" veteran dev says",
+     "link": "https://www.gamesradar.com/games/grand-theft-auto/its-one-thing-to-spend-a-lot-of-money-its-another-thing-to-spend-it-this-well-gta-6-is-a-smart-game-that-assumes-its-players-are-smart-veteran-dev-says/",
+     "sommario": "Rockstar created an \"anecdote engine\"",
      "fonti": [
       {
-       "nome": "Kotaku",
-       "link": "https://kotaku.com/games-of-the-year-2026-according-to-kotaku-readers-2001014842",
-       "id": "f237f69937d3bc89"
+       "nome": "GamesRadar",
+       "link": "https://www.gamesradar.com/games/grand-theft-auto/its-one-thing-to-spend-a-lot-of-money-its-another-thing-to-spend-it-this-well-gta-6-is-a-smart-game-that-assumes-its-players-are-smart-veteran-dev-says/",
+       "id": "6ba011413216d0d9"
       }
      ],
-     "data": 1798653607,
-     "testo": false,
+     "data": 1798654263,
+     "testo": true,
      "img": [
       {
-       "url": "https://kotaku.com/app/uploads/2026/12/ace-combat-1-1280x720.jpg",
-       "fonte": "Kotaku"
+       "url": "https://cdn.mos.cms.futurecdn.net/WXcVqu7yt4KSLhe4AgGHGA-1920-80.jpg",
+       "fonte": "GamesRadar"
       }
      ]
     },
     {
-     "id": "7935e4541e642389",
-     "titolo": "Ex-PlayStation boss says console wars were \"theater\" and Sony, Xbox, and Nintendo are \"cordial\"",
-     "link": "https://www.gamesradar.com/games/ex-playstation-boss-says-public-console-wars-were-just-theater-relationships-between-sony-xbox-and-nintendo-are-always-cordial/",
-     "sommario": "It's just WWE, really",
+     "id": "2224961ec51b4ae9",
+     "titolo": "The 'Pokémon' Card Valentine's Day Situation Is Totally Out Of Control",
+     "link": "https://www.polygon.com/pokemon-valentines-day-tcg-price-release-mew-card-real-fake-holofoil/",
+     "sommario": "Pokémon TCG fans want a Mew card that doesn't exist in the Valentine's Day Box that releases in January 2027",
      "fonti": [
       {
-       "nome": "GamesRadar",
-       "link": "https://www.gamesradar.com/games/ex-playstation-boss-says-public-console-wars-were-just-theater-relationships-between-sony-xbox-and-nintendo-are-always-cordial/",
-       "id": "7935e4541e642389"
+       "nome": "Polygon",
+       "link": "https://www.polygon.com/pokemon-valentines-day-tcg-price-release-mew-card-real-fake-holofoil/",
+       "id": "2224961ec51b4ae9"
       }
      ],
-     "data": 1798651927,
+     "data": 1798654068,
      "testo": true,
      "img": [
       {
-       "url": "https://cdn.mos.cms.futurecdn.net/eXESjQp3rquJ72YoCCPJN3-1920-80.jpg",
-       "fonte": "GamesRadar"
+       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/sylveon.jpg?w=1200&h=675&fit=crop",
+       "fonte": "Polygon"
       }
      ]
     },
@@ -4713,6 +4824,206 @@
     }
    ],
    "resto": [
+    {
+     "id": "03452bf9ea2297be",
+     "titolo": "Every Delisted Game in 2026",
+     "link": "https://www.polygon.com/all-delisted-games-2026/",
+     "sommario": "It's never easy to say goodbye to games we never got to play, but like most years, 2026 has required many players to do precisely that.",
+     "fonti": [
+      {
+       "nome": "Polygon",
+       "link": "https://www.polygon.com/all-delisted-games-2026/",
+       "id": "03452bf9ea2297be"
+      }
+     ],
+     "data": 1798657221,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/too-human-cover-art-cropped.jpg",
+       "fonte": "Polygon"
+      }
+     ]
+    },
+    {
+     "id": "dc9bd4e73c5dba37",
+     "titolo": "Titan Quest II Unveils Its Final Chapter Arriving January 19, 2027",
+     "link": "https://bleedingcool.com/games/titan-quest-ii-unveils-its-final-chapter-arriving-january-19-2027/",
+     "sommario": "Titan Quest II reveals the final chapter of the game being added while in Early Access, but not indicating it's being fully released.",
+     "fonti": [
+      {
+       "nome": "Bleeding Cool",
+       "link": "https://bleedingcool.com/games/titan-quest-ii-unveils-its-final-chapter-arriving-january-19-2027/",
+       "id": "dc9bd4e73c5dba37"
+      }
+     ],
+     "data": 1798656429,
+     "testo": false,
+     "img": []
+    },
+    {
+     "id": "82792c4a9d89597b",
+     "titolo": "Metro 2039 Banned in Russia Ahead of February Release",
+     "link": "https://www.cbr.com/metro-2039-banned-russia-4a-games-undesirable/",
+     "sommario": "Developer 4A Games has been labeled \"undesirable\" by the Russian state, effectively banning the sale and purchase of Metro 2039 before its release.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/metro-2039-banned-russia-4a-games-undesirable/",
+       "id": "82792c4a9d89597b"
+      }
+     ],
+     "data": 1798655427,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/metro-2039-mutant-25b7c6ae9096a5d17407f7940057f76b.jpg",
+       "fonte": "CBR"
+      }
+     ]
+    },
+    {
+     "id": "d47fff5861a69f1a",
+     "titolo": "6 Action RPGs With Virtually Perfect Character Progression",
+     "link": "https://www.cbr.com/6-action-rpgs-with-virtually-perfect-character-progression/",
+     "sommario": "A great action RPG knows how to make characters feel stronger as they get into the game.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/6-action-rpgs-with-virtually-perfect-character-progression/",
+       "id": "d47fff5861a69f1a"
+      }
+     ],
+     "data": 1798655419,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/03/kingdoms-of-amalur-knight-holding-fiery-blades.jpg",
+       "fonte": "CBR"
+      }
+     ]
+    },
+    {
+     "id": "f237f69937d3bc89",
+     "titolo": "Games Of The Year 2026, According To Kotaku Readers",
+     "link": "https://kotaku.com/games-of-the-year-2026-according-to-kotaku-readers-2001014842",
+     "sommario": "Thank you for introducing me to 868-BACK and Endacopia , everyone!",
+     "fonti": [
+      {
+       "nome": "Kotaku",
+       "link": "https://kotaku.com/games-of-the-year-2026-according-to-kotaku-readers-2001014842",
+       "id": "f237f69937d3bc89"
+      }
+     ],
+     "data": 1798653607,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://kotaku.com/app/uploads/2026/12/ace-combat-1-1280x720.jpg",
+       "fonte": "Kotaku"
+      }
+     ]
+    },
+    {
+     "id": "61efb23d101b03b8",
+     "titolo": "From GTA to The Witcher, devs explain what the next generation of NPCs will offer us",
+     "link": "https://www.gamesradar.com/games/from-gta-to-the-witcher-devs-explain-what-the-next-generation-of-npcs-will-offer-us-and-how-they-got-here/",
+     "sommario": "Much of our time in games is spent surrounded by NPCs - but what comes next?",
+     "fonti": [
+      {
+       "nome": "GamesRadar",
+       "link": "https://www.gamesradar.com/games/from-gta-to-the-witcher-devs-explain-what-the-next-generation-of-npcs-will-offer-us-and-how-they-got-here/",
+       "id": "61efb23d101b03b8"
+      }
+     ],
+     "data": 1798653600,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/LU6Wha55S3XjSaEsWtDos3-1920-80.jpg",
+       "fonte": "GamesRadar"
+      }
+     ]
+    },
+    {
+     "id": "4795fe6037d27b27",
+     "titolo": "Peter Molyneux: \"One person travelled all the way from Italy to work on Black & White",
+     "link": "https://www.gamesradar.com/games/quote-of-the-day-from-peter-molyneux-one-person-travelled-all-the-way-from-italy-to-work-on-black-and-white-he-just-sat-outside-for-two-days-in-the-rain/",
+     "sommario": "Black & White drew would-be devs from all over",
+     "fonti": [
+      {
+       "nome": "GamesRadar",
+       "link": "https://www.gamesradar.com/games/quote-of-the-day-from-peter-molyneux-one-person-travelled-all-the-way-from-italy-to-work-on-black-and-white-he-just-sat-outside-for-two-days-in-the-rain/",
+       "id": "4795fe6037d27b27"
+      }
+     ],
+     "data": 1798653600,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/7bgQobLHp94XCop2GHBdpf-1920-80.jpg",
+       "fonte": "GamesRadar"
+      }
+     ]
+    },
+    {
+     "id": "3870fffbe0f4b9da",
+     "titolo": "\"Making comics helped me to set my priorities,\" says the dev behind my favorite gaming narrative this year",
+     "link": "https://www.gamesradar.com/games/adventure/making-comics-helped-me-to-set-my-priorities-says-the-dev-behind-my-favorite-gaming-narrative-this-year/",
+     "sommario": "Year in Review 2026 | \"To me, story is everything,\" says Perfect Tides: Station to Station creator Meredith Gran",
+     "fonti": [
+      {
+       "nome": "GamesRadar",
+       "link": "https://www.gamesradar.com/games/adventure/making-comics-helped-me-to-set-my-priorities-says-the-dev-behind-my-favorite-gaming-narrative-this-year/",
+       "id": "3870fffbe0f4b9da"
+      }
+     ],
+     "data": 1798653600,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/aCvPmeGAeuchjBNYC8S5Gi-1920-80.jpg",
+       "fonte": "GamesRadar"
+      }
+     ]
+    },
+    {
+     "id": "533a92f28d0316d0",
+     "titolo": "17 Biggest PC Games & Exclusives Coming in 2027",
+     "link": "https://insider-gaming.com/17-biggest-pc-games-exclusives-coming-in-2027/",
+     "sommario": "With so many good games to choose from for PC in 2027, we picked 17 that we're most excited to start playing in the new year. The post 17 Biggest PC Games & Exclusives…",
+     "fonti": [
+      {
+       "nome": "Insider Gaming",
+       "link": "https://insider-gaming.com/17-biggest-pc-games-exclusives-coming-in-2027/",
+       "id": "533a92f28d0316d0"
+      }
+     ],
+     "data": 1798653600,
+     "testo": false,
+     "img": []
+    },
+    {
+     "id": "7935e4541e642389",
+     "titolo": "Ex-PlayStation boss says console wars were \"theater\" and Sony, Xbox, and Nintendo are \"cordial\"",
+     "link": "https://www.gamesradar.com/games/ex-playstation-boss-says-public-console-wars-were-just-theater-relationships-between-sony-xbox-and-nintendo-are-always-cordial/",
+     "sommario": "It's just WWE, really",
+     "fonti": [
+      {
+       "nome": "GamesRadar",
+       "link": "https://www.gamesradar.com/games/ex-playstation-boss-says-public-console-wars-were-just-theater-relationships-between-sony-xbox-and-nintendo-are-always-cordial/",
+       "id": "7935e4541e642389"
+      }
+     ],
+     "data": 1798651927,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/eXESjQp3rquJ72YoCCPJN3-1920-80.jpg",
+       "fonte": "GamesRadar"
+      }
+     ]
+    },
     {
      "id": "626c194a86a3e70e",
      "titolo": "Epic Games Store’s Final Free Daily Holiday Game Is an Underrated Soulslike",
@@ -5062,7 +5373,7 @@
     },
     {
      "id": "10e9db3be1989f71",
-     "titolo": "GTA 6 Dataminers Claim To Have Found A Currently Unused Setting To Reduce The Vignette",
+     "titolo": "GTA 6 Dataminers Claim To Have Discovered An Unused Setting That Addresses One Of The Game’s Most Debated Features",
      "link": "https://kotaku.com/gta-6-dataminers-claim-theyve-found-a-currently-unused-setting-to-reduce-the-vignette-2001014820",
      "sommario": "Players might soon have an option to reduce that dark area at the top of the screen",
      "fonti": [
@@ -5524,27 +5835,6 @@
      ]
     },
     {
-     "id": "60cd7e8a79a3d1db",
-     "titolo": "Persona, Metaphor Director Teases That His Next Game Will Revolutionize RPGs",
-     "link": "https://comicbook.com/gaming/news/persona-metaphor-director-new-game-rpg-tease/",
-     "sommario": "Persona 5 and Metaphor: ReFantazio director Katsura Hashino has revealed that he’s already working on a new RPG that he hopes will greatly push the genre forward. While…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/gaming/news/persona-metaphor-director-new-game-rpg-tease/",
-       "id": "60cd7e8a79a3d1db"
-      }
-     ],
-     "data": 1798581976,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2024/11/metaphor.jpg?w=1056",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
      "id": "ec96a3ba91d0122a",
      "titolo": "GTA 6 Player Discovers a Way To Play as Doctor Doom & Marvel’s Avengers",
      "link": "https://www.superherohype.com/video-games/721289-gta-6-player-doctor-doom-avengers-gameplay",
@@ -5688,6 +5978,27 @@
       {
        "url": "https://cdn.mos.cms.futurecdn.net/r4ngu6QqGaPNKvEq7jxtYn-1920-80.jpg",
        "fonte": "GamesRadar"
+      }
+     ]
+    },
+    {
+     "id": "4a791035b8acc8e8",
+     "titolo": "Zelda Ocarina of Time Remake Map and Guide Update: Have You Really Reached 100%?",
+     "link": "https://www.ign.com/articles/zelda-ocarina-of-time-remake-map-and-guide-update-have-you-really-reached-100",
+     "sommario": "",
+     "fonti": [
+      {
+       "nome": "IGN",
+       "link": "https://www.ign.com/articles/zelda-ocarina-of-time-remake-map-and-guide-update-have-you-really-reached-100",
+       "id": "4a791035b8acc8e8"
+      }
+     ],
+     "data": 1798572600,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://assets-prd.ignimgs.com/2026/11/12/tlg-vod5-oo-1794514532896.png",
+       "fonte": "IGN"
       }
      ]
     },
@@ -6346,22 +6657,6 @@
      ]
     },
     {
-     "id": "de764cd524b173d9",
-     "titolo": "NYT Connections Hints Today (#1297)—Answers for Tuesday, December 29",
-     "link": "https://insider-gaming.com/nyt-connections-hints-solutions-december-29-1297/",
-     "sommario": "Welcome to another NYT Connections guide! In this handy walkthrough, you'll find the best NYT Connections hints, answers, and tips anywhere. The post NYT Connections…",
-     "fonti": [
-      {
-       "nome": "Insider Gaming",
-       "link": "https://insider-gaming.com/nyt-connections-hints-solutions-december-29-1297/",
-       "id": "de764cd524b173d9"
-      }
-     ],
-     "data": 1798545640,
-     "testo": false,
-     "img": []
-    },
-    {
      "id": "7eb9cfb8c0fcba32",
      "titolo": "All new Lego January 2027 releases, from Dune and Star Wars to a Super Mario revamp",
      "link": "https://www.gamesradar.com/toys-collectibles/lego-january-2027-releases/",
@@ -6383,22 +6678,22 @@
      ]
     },
     {
-     "id": "5de8b4e11db81dde",
-     "titolo": "PC Gamer Hardware Awards: The best VR headset of 2026 is... the Steam Frame",
-     "link": "https://www.pcgamer.com/hardware/vr-hardware/pc-gamer-hardware-awards-the-best-vr-headset-of-2026-is-the-steam-frame/",
-     "sommario": "Its greatest achievement is taking the hassle out of virtual reality.",
+     "id": "1e12f5b9ece7cb53",
+     "titolo": "PC Gamer Hardware Awards: The best PC case of 2026 is... the Corsair Air 5400",
+     "link": "https://www.pcgamer.com/hardware/pc-cases/pc-gamer-hardware-awards-the-best-pc-case-of-2026-is-the-corsair-air-5400/",
+     "sommario": "A classic reborn and better than ever.",
      "fonti": [
       {
        "nome": "PC Gamer",
-       "link": "https://www.pcgamer.com/hardware/vr-hardware/pc-gamer-hardware-awards-the-best-vr-headset-of-2026-is-the-steam-frame/",
-       "id": "5de8b4e11db81dde"
+       "link": "https://www.pcgamer.com/hardware/pc-cases/pc-gamer-hardware-awards-the-best-pc-case-of-2026-is-the-corsair-air-5400/",
+       "id": "1e12f5b9ece7cb53"
       }
      ],
      "data": 1798545600,
      "testo": false,
      "img": [
       {
-       "url": "https://cdn.mos.cms.futurecdn.net/HnMQaDjwJauNP2YjCwN7z3-1920-80.jpg",
+       "url": "https://cdn.mos.cms.futurecdn.net/z9zsu7kZKyrRRWQ44E8eW3-1920-80.webp",
        "fonte": "PC Gamer"
       }
      ]
@@ -6600,16 +6895,58 @@
    ],
    "argomenti": [
     {
-     "nome": "GTA Rockstar",
+     "nome": "Rockstar GTA",
      "quante": 4
     }
    ],
-   "totale": 107
+   "totale": 116
   },
   {
    "slug": "anime-manga",
    "nome": "Anime e Manga",
    "top": [
+    {
+     "id": "070db39d995ebfb8",
+     "titolo": "Frieren: Beyond Journey’s End Star Joins New Vampire Anime From a Legendary Creator",
+     "link": "https://comicbook.com/anime/news/frieren-beyond-journeys-end-star-joins-new-vampire-anime-from-a-legendary-creator/",
+     "sommario": "©Julietta Suzuki, HAKUSENSHA/Otaku Vampire’s Love Bite Project / Shogakukan A major voice star from Frieren: Beyond Journey’s End will lead the cast of a new vampire…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/anime/news/frieren-beyond-journeys-end-star-joins-new-vampire-anime-from-a-legendary-creator/",
+       "id": "070db39d995ebfb8"
+      }
+     ],
+     "data": 1798654277,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Otaku-Vampires-Love-Bite-Frieren-Kana-Ichinose.jpg?resize=2000,1125",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "fa323241f834f406",
+     "titolo": "March on Earth's Mikase Hayashi Launches New Manga in January",
+     "link": "https://www.animenewsnetwork.com/news/2026-12-30/march-on-earth-mikase-hayashi-launches-new-manga-in-january/.245199",
+     "sommario": "Ao wa Megutte Haru ni Naru centers on amnesiac girl sent back in time to high school",
+     "fonti": [
+      {
+       "nome": "Anime News Network",
+       "link": "https://www.animenewsnetwork.com/news/2026-12-30/march-on-earth-mikase-hayashi-launches-new-manga-in-january/.245199",
+       "id": "fa323241f834f406"
+      }
+     ],
+     "data": 1798653600,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.animenewsnetwork.com/thumbnails/crop600x315gC7/cms/news.10/245199/aowamegutte.jpg",
+       "fonte": "Anime News Network"
+      }
+     ]
+    },
     {
      "id": "93977f858eb14af8",
      "titolo": "Gridman Universe to Expand With New Gridman Anime (First Look Revealed)",
@@ -6628,48 +6965,6 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/New-Gridman-Universe-Anime-First-Look.jpg?resize=2000,1125",
        "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "1e1282a821d21155",
-     "titolo": "Duel Masters GT Manga Launches 4th Part 'Girls of Traversal'",
-     "link": "https://www.animenewsnetwork.com/news/2026-12-30/duel-masters-gt-manga-launches-4th-part-girls-of-traversal/.245349",
-     "sommario": "Duel Masters GT4 -Girls of Traversal- features Techno Samurai",
-     "fonti": [
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-30/duel-masters-gt-manga-launches-4th-part-girls-of-traversal/.245349",
-       "id": "1e1282a821d21155"
-      }
-     ],
-     "data": 1798650000,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.animenewsnetwork.com/thumbnails/crop600x315g70/cms/news.10/245349/duel-masters-gt-part-4.jpg",
-       "fonte": "Anime News Network"
-      }
-     ]
-    },
-    {
-     "id": "861fa6533e507529",
-     "titolo": "Japan Has Already Officially Crowned Its Top Anime Series of Winter 2027",
-     "link": "https://www.cbr.com/japan-top-anime-series-winter-2027-rankingoo/",
-     "sommario": "The best anime of winter 2027 simply can't be missed.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/japan-top-anime-series-winter-2027-rankingoo/",
-       "id": "861fa6533e507529"
-      }
-     ],
-     "data": 1798648519,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/shangri-la-frontier-mashle-i-got-a-cheat-skill-in-another-world.jpg?w=1600&h=900&fit=crop",
-       "fonte": "CBR"
       }
      ]
     },
@@ -6726,6 +7021,48 @@
     }
    ],
    "altre": [
+    {
+     "id": "54f251f1a34440e8",
+     "titolo": "Sanrio Reunites Hello Kitty, Kuromi & Cinnamoroll for New $286 Luxury Watch Collection",
+     "link": "https://www.cbr.com/hello-kitty-kuromi-cinnamoroll-makihana-watch-collection/",
+     "sommario": "Fans can now keep track of the time with a stylish new set of fashion watches inspired by 3 of Sanrio's most beloved kawaii icons.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/hello-kitty-kuromi-cinnamoroll-makihana-watch-collection/",
+       "id": "54f251f1a34440e8"
+      }
+     ],
+     "data": 1798654819,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/sanrio-reunites-hello-kitty-kuromi-cinnamoroll-for-new-286-luxury-watch-collection.jpg?w=1600&h=900&fit=crop",
+       "fonte": "CBR"
+      }
+     ]
+    },
+    {
+     "id": "1e1282a821d21155",
+     "titolo": "Duel Masters GT Manga Launches 4th Part 'Girls of Traversal'",
+     "link": "https://www.animenewsnetwork.com/news/2026-12-30/duel-masters-gt-manga-launches-4th-part-girls-of-traversal/.245349",
+     "sommario": "Duel Masters GT4 -Girls of Traversal- features Techno Samurai",
+     "fonti": [
+      {
+       "nome": "Anime News Network",
+       "link": "https://www.animenewsnetwork.com/news/2026-12-30/duel-masters-gt-manga-launches-4th-part-girls-of-traversal/.245349",
+       "id": "1e1282a821d21155"
+      }
+     ],
+     "data": 1798650000,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.animenewsnetwork.com/thumbnails/crop600x315g70/cms/news.10/245349/duel-masters-gt-part-4.jpg",
+       "fonte": "Anime News Network"
+      }
+     ]
+    },
     {
      "id": "987269839a192ff7",
      "titolo": "Crunchyroll’s Darkest Fall 2026 Anime Ends Its First Cour With a Shocking Twist and Creator Tribute",
@@ -6893,48 +7230,6 @@
        "fonte": "Anime News Network"
       }
      ]
-    },
-    {
-     "id": "1bf6eb2d908d070a",
-     "titolo": "Hideyoshico Launches New Seventh Sense Fantasy Manga",
-     "link": "https://www.animenewsnetwork.com/news/2026-12-29/hideyoshico-launches-new-seventh-sense-fantasy-manga/.245313",
-     "sommario": "Otherworld fantasy BL story debuts on February 25",
-     "fonti": [
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-29/hideyoshico-launches-new-seventh-sense-fantasy-manga/.245313",
-       "id": "1bf6eb2d908d070a"
-      }
-     ],
-     "data": 1798570800,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH3/cms/news.10/245313/hahntfbbuaaucs7.jpg",
-       "fonte": "Anime News Network"
-      }
-     ]
-    },
-    {
-     "id": "4a6d4395e9fe760e",
-     "titolo": "Mihona Fujii Launches New Pappara-legal! Romantic Comedy Manga",
-     "link": "https://www.animenewsnetwork.com/news/2026-12-29/mihona-fujii-launches-new-pappara-legal-romantic-comedy-manga/.245314",
-     "sommario": "Legal rom-com manga debuts on January 28",
-     "fonti": [
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2026-12-29/mihona-fujii-launches-new-pappara-legal-romantic-comedy-manga/.245314",
-       "id": "4a6d4395e9fe760e"
-      }
-     ],
-     "data": 1798567200,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.animenewsnetwork.com/thumbnails/crop600x315gED/cms/news.10/245314/hamswlibmaa7tof.jpg",
-       "fonte": "Anime News Network"
-      }
-     ]
     }
    ],
    "resto": [
@@ -6956,27 +7251,6 @@
       {
        "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/09/solo-leveling-s-sung-jinwoo-smirking.jpg",
        "fonte": "CBR"
-      }
-     ]
-    },
-    {
-     "id": "08e5d3e8cc297791",
-     "titolo": "10 Anime Shows and Movies of 2026, Ranked",
-     "link": "https://www.polygon.com/best-anime-2026-ranked/",
-     "sommario": "The best anime of 2026, ranked, including Jujutsu Kaisen, Cyberpunk: Edgerunners 2, Witch Hat Atelier, and more.",
-     "fonti": [
-      {
-       "nome": "Polygon",
-       "link": "https://www.polygon.com/best-anime-2026-ranked/",
-       "id": "08e5d3e8cc297791"
-      }
-     ],
-     "data": 1798646421,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/fool-night-7.jpg",
-       "fonte": "Polygon"
       }
      ]
     },
@@ -7109,27 +7383,6 @@
      "img": []
     },
     {
-     "id": "12348bd299b65936",
-     "titolo": "Dragon Ball: Vegeta Is Still One of the Greatest Shonen Jump Rivals After 37 Years",
-     "link": "https://comicbook.com/anime/feature/dragon-ball-vegeta-is-still-one-of-the-greatest-shonen-jump-rivals-after-37-years/",
-     "sommario": "Image Courtesy of Toei Animation Numerous characters in the Dragon Ball universe stand out in the pantheon of anime, but few pull attention from the intended main…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/anime/feature/dragon-ball-vegeta-is-still-one-of-the-greatest-shonen-jump-rivals-after-37-years/",
-       "id": "12348bd299b65936"
-      }
-     ],
-     "data": 1798585920,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Vegeta-and-Bulma.jpg?w=1056",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
      "id": "5c135f3df9efd8c7",
      "titolo": "Gundam Wing 0.5 Point Half Preventer-7 Manga Ends",
      "link": "https://www.animenewsnetwork.com/news/2026-12-29/gundam-wing-0.5-point-half-preventer-7-manga-ends/.245283",
@@ -7162,6 +7415,22 @@
      "img": []
     },
     {
+     "id": "1bf6eb2d908d070a",
+     "titolo": "Hideyoshico Launches New Seventh Sense Fantasy Manga",
+     "link": "https://www.animenewsnetwork.com/news/2026-12-29/hideyoshico-launches-new-seventh-sense-fantasy-manga/.245313",
+     "sommario": "Otherworld fantasy BL story debuts on February 25",
+     "fonti": [
+      {
+       "nome": "Anime News Network",
+       "link": "https://www.animenewsnetwork.com/news/2026-12-29/hideyoshico-launches-new-seventh-sense-fantasy-manga/.245313",
+       "id": "1bf6eb2d908d070a"
+      }
+     ],
+     "data": 1798570800,
+     "testo": false,
+     "img": []
+    },
+    {
      "id": "1c7c32a4ba0ea8f9",
      "titolo": "Robert Eggers’ Composer Wants Him to Direct a Movie Based on Berserk",
      "link": "https://www.joblo.com/robert-eggers-berserk/",
@@ -7174,6 +7443,22 @@
       }
      ],
      "data": 1798570800,
+     "testo": false,
+     "img": []
+    },
+    {
+     "id": "4a6d4395e9fe760e",
+     "titolo": "Mihona Fujii Launches New Pappara-legal! Romantic Comedy Manga",
+     "link": "https://www.animenewsnetwork.com/news/2026-12-29/mihona-fujii-launches-new-pappara-legal-romantic-comedy-manga/.245314",
+     "sommario": "Legal rom-com manga debuts on January 28",
+     "fonti": [
+      {
+       "nome": "Anime News Network",
+       "link": "https://www.animenewsnetwork.com/news/2026-12-29/mihona-fujii-launches-new-pappara-legal-romantic-comedy-manga/.245314",
+       "id": "4a6d4395e9fe760e"
+      }
+     ],
+     "data": 1798567200,
      "testo": false,
      "img": []
     },
@@ -7264,6 +7549,27 @@
    "nome": "Tecnologia",
    "top": [
     {
+     "id": "664f0585c9286f36",
+     "titolo": "Apple Wallet’s Digital ID feature now more useful in these US states",
+     "link": "https://9to5mac.com/2026/12/30/apple-wallets-digital-id-feature-now-more-useful-in-these-us-states/",
+     "sommario": "Apple Wallet introduced a new Digital ID feature in iOS 26 that recently got more useful in the biggest US states. Here’s how. more…",
+     "fonti": [
+      {
+       "nome": "9to5Mac",
+       "link": "https://9to5mac.com/2026/12/30/apple-wallets-digital-id-feature-now-more-useful-in-these-us-states/",
+       "id": "664f0585c9286f36"
+      }
+     ],
+     "data": 1798655194,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2025/06/apple-wallet-app-ios-26.jpg?quality=82&strip=all&resize=1200,628",
+       "fonte": "9to5Mac"
+      }
+     ]
+    },
+    {
      "id": "14f4ded11d3c1a6c",
      "titolo": "Snap has agreed to pay $350 million to settle suit involving underage social media addiction",
      "link": "https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/",
@@ -7346,27 +7652,6 @@
      ]
     },
     {
-     "id": "97ecd65aa4af351b",
-     "titolo": "Apple rolls out age confirmation for new Apple Accounts in California",
-     "link": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/",
-     "sommario": "Earlier this month, Apple detailed its plans to comply with new age assurance legislation taking effect in California. In a new support document published today, the…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/",
-       "id": "97ecd65aa4af351b"
-      }
-     ],
-     "data": 1798589664,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2023/12/Apple-Park.jpg?quality=82&strip=all&resize=1200,628",
-       "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
      "id": "b0262e27c2224b6d",
      "titolo": "Meta AI chief says 'humans are so stupid' in leaked comments",
      "link": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
@@ -7402,6 +7687,28 @@
     }
    ],
    "altre": [
+    {
+     "id": "c537fbd432c8a4a5",
+     "titolo": "Chinese chip smuggler builds legitimate data center business while selling $400 million worth of banned Nvidia chips",
+     "link": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips",
+     "sommario": "The intersection of chip smuggling and legitimate businesses highlight the complexity that U.S. export controls face.",
+     "fonti": [
+      {
+       "nome": "Tom's Hardware",
+       "link": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips",
+       "id": "c537fbd432c8a4a5"
+      }
+     ],
+     "data": 1798652700,
+     "arg": 2,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/Uv5wjssM7zH4Bq9VGAsRV3-1920-80.jpg",
+       "fonte": "Tom's Hardware"
+      }
+     ]
+    },
     {
      "id": "d371e1f015ddd430",
      "titolo": "Apple Photos in iOS 27 has four hidden features that are easy to miss",
@@ -7561,23 +7868,23 @@
      ]
     },
     {
-     "id": "b0383381971fbc62",
-     "titolo": "Google pulls yet another Pixel AI feature that it hyped at launch",
-     "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-     "sommario": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to…",
+     "id": "97ecd65aa4af351b",
+     "titolo": "Apple rolls out age confirmation for new Apple Accounts in California",
+     "link": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/",
+     "sommario": "Earlier this month, Apple detailed its plans to comply with new age assurance legislation taking effect in California. In a new support document published today, the…",
      "fonti": [
       {
-       "nome": "The Verge",
-       "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-       "id": "b0383381971fbc62"
+       "nome": "9to5Mac",
+       "link": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/",
+       "id": "97ecd65aa4af351b"
       }
      ],
-     "data": 1798628448,
+     "data": 1798589664,
      "testo": true,
      "img": [
       {
-       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
-       "fonte": "The Verge"
+       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2023/12/Apple-Park.jpg?quality=82&strip=all&resize=1200,628",
+       "fonte": "9to5Mac"
       }
      ]
     },
@@ -7601,30 +7908,30 @@
        "fonte": "9to5Mac"
       }
      ]
-    },
-    {
-     "id": "13ba79bf2e95146d",
-     "titolo": "New Home Screen changes in the works for iPhone, per leak",
-     "link": "https://9to5mac.com/2026/12/29/new-home-screen-changes-in-the-works-for-iphone-per-leak/",
-     "sommario": "Apple is working on a variety of changes for the iPhone’s Home Screen, and leaker pdfu has just uncovered them in iOS 27 code. Here’s what’s in the works. more…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/29/new-home-screen-changes-in-the-works-for-iphone-per-leak/",
-       "id": "13ba79bf2e95146d"
-      }
-     ],
-     "data": 1798561629,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-18-pro-glacier-plant-home-screen-ios-27.jpg?quality=82&strip=all&resize=1200,628",
-       "fonte": "9to5Mac"
-      }
-     ]
     }
    ],
    "resto": [
+    {
+     "id": "bc25b8d465142e14",
+     "titolo": "Trump signs ban on prediction market gambling involving war and death",
+     "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+     "sommario": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission…",
+     "fonti": [
+      {
+       "nome": "The Verge",
+       "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+       "id": "bc25b8d465142e14"
+      }
+     ],
+     "data": 1798655125,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+       "fonte": "The Verge"
+      }
+     ]
+    },
     {
      "id": "a04b7a909cc26db5",
      "titolo": "Kindle Scribe vs. Onyx Boox Note: How do these writing tablets compare?",
@@ -7643,28 +7950,6 @@
       {
        "url": "https://www.engadget.com/img/gallery/kindle-scribe-vs-onyx-boox-note-how-do-these-writing-tablets-compare/intro-1798091756.jpg",
        "fonte": "Engadget"
-      }
-     ]
-    },
-    {
-     "id": "c537fbd432c8a4a5",
-     "titolo": "Chinese chip smuggler builds legitimate data center business while selling $400 million worth of banned B200 chips — increasingly common scheme gives front companies financing and political backing to buy substantial quantity of AI chips",
-     "link": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips",
-     "sommario": "The intersection of chip smuggling and legitimate businesses highlight the complexity that U.S. export controls face.",
-     "fonti": [
-      {
-       "nome": "Tom's Hardware",
-       "link": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips",
-       "id": "c537fbd432c8a4a5"
-      }
-     ],
-     "data": 1798652700,
-     "arg": 2,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/Uv5wjssM7zH4Bq9VGAsRV3-1920-80.jpg",
-       "fonte": "Tom's Hardware"
       }
      ]
     },
@@ -8023,6 +8308,27 @@
      ]
     },
     {
+     "id": "b0383381971fbc62",
+     "titolo": "Google pulls yet another Pixel AI feature that it hyped at launch",
+     "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+     "sommario": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to…",
+     "fonti": [
+      {
+       "nome": "The Verge",
+       "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+       "id": "b0383381971fbc62"
+      }
+     ],
+     "data": 1798628448,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&strip=all&crop=0,0,100,100",
+       "fonte": "The Verge"
+      }
+     ]
+    },
+    {
      "id": "16738ae13944eef4",
      "titolo": "Trump's paid access to Truth Social posts could be unconstitutional, judge says",
      "link": "https://www.engadget.com/2359775/truth-social-federal-court-ruling-likely-violates-constitution/",
@@ -8360,15 +8666,15 @@
      ]
     },
     {
-     "id": "9f9b2d80ee3679cb",
-     "titolo": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM",
-     "link": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
-     "sommario": "Chinese GPU and AI accelerator company Moore Threads has unveiled its S180 GPU, a new high-end graphics card that promises RTX 5080-class gaming and compute performance…",
+     "id": "77254f36a8fc76b8",
+     "titolo": "Early Moore Threads S180 RT performance falls short of its paper potential — new Chinese flagship card trades blows with the RTX 5060 in ray-traced 3DMark Speed Way test",
+     "link": "https://www.tomshardware.com/pc-components/gpus/early-moore-threads-s180-rt-performance-falls-short-of-its-paper-potential-new-chinese-flagship-card-trades-blows-with-the-rtx-5060-in-ray-traced-3dmark-speed-way-test",
+     "sommario": "Moore Threads' brand-new S180 GPU trades blows with the RTX 5080 on paper, but an early performance result from the ray-traced 3DMark Speed Way benchmark puts its RT…",
      "fonti": [
       {
        "nome": "Tom's Hardware",
-       "link": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
-       "id": "9f9b2d80ee3679cb"
+       "link": "https://www.tomshardware.com/pc-components/gpus/early-moore-threads-s180-rt-performance-falls-short-of-its-paper-potential-new-chinese-flagship-card-trades-blows-with-the-rtx-5060-in-ray-traced-3dmark-speed-way-test",
+       "id": "77254f36a8fc76b8"
       }
      ],
      "data": 1798574386,
@@ -8376,7 +8682,7 @@
      "testo": false,
      "img": [
       {
-       "url": "https://cdn.mos.cms.futurecdn.net/i3TqDwA3WWE4ivLRBhM3zG-1920-80.jpg",
+       "url": "https://cdn.mos.cms.futurecdn.net/Zagr5bXpUJKsCMkufkGk7e-1920-80.png",
        "fonte": "Tom's Hardware"
       }
      ]
@@ -8399,48 +8705,6 @@
       {
        "url": "https://www.engadget.com/img/gallery/these-5-macbook-pro-settings-can-help-boost-your-productivity/intro-1798024832.jpg",
        "fonte": "Engadget"
-      }
-     ]
-    },
-    {
-     "id": "3d9329c874c2880e",
-     "titolo": "Score $100 Off the Apple Watch Series 12 Ahead of the New Year",
-     "link": "https://www.ign.com/articles/apple-watch-deal-december-2026",
-     "sommario": "Stay on track with your 2027 resolutions using Apple’s latest smartwatch.",
-     "fonti": [
-      {
-       "nome": "IGN",
-       "link": "https://www.ign.com/articles/apple-watch-deal-december-2026",
-       "id": "3d9329c874c2880e"
-      }
-     ],
-     "data": 1798570800,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://assets-prd.ignimgs.com/2026/11/23/applewatch12brown-1795470997597.jpg",
-       "fonte": "IGN"
-      }
-     ]
-    },
-    {
-     "id": "b868806dba2176cc",
-     "titolo": "The HyperX OMEN AMD Ryzen 9 8940HX RTX 5070 Gaming Laptop Drops to $1,450 After a $940 Discount",
-     "link": "https://www.ign.com/articles/hp-hyperx-omen-rtx-5070-gaming-laptop-deal-december-2026",
-     "sommario": "More powerful than the Steam Machine.",
-     "fonti": [
-      {
-       "nome": "IGN",
-       "link": "https://www.ign.com/articles/hp-hyperx-omen-rtx-5070-gaming-laptop-deal-december-2026",
-       "id": "b868806dba2176cc"
-      }
-     ],
-     "data": 1798570500,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://assets-prd.ignimgs.com/2026/12/29/hyperxomen15-1798567921251.jpg",
-       "fonte": "IGN"
       }
      ]
     },
@@ -8676,6 +8940,27 @@
      ]
     },
     {
+     "id": "13ba79bf2e95146d",
+     "titolo": "New Home Screen changes in the works for iPhone, per leak",
+     "link": "https://9to5mac.com/2026/12/29/new-home-screen-changes-in-the-works-for-iphone-per-leak/",
+     "sommario": "Apple is working on a variety of changes for the iPhone’s Home Screen, and leaker pdfu has just uncovered them in iOS 27 code. Here’s what’s in the works. more…",
+     "fonti": [
+      {
+       "nome": "9to5Mac",
+       "link": "https://9to5mac.com/2026/12/29/new-home-screen-changes-in-the-works-for-iphone-per-leak/",
+       "id": "13ba79bf2e95146d"
+      }
+     ],
+     "data": 1798561629,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-18-pro-glacier-plant-home-screen-ios-27.jpg?quality=82&strip=all&w=1600",
+       "fonte": "9to5Mac"
+      }
+     ]
+    },
+    {
      "id": "a07c06082d516601",
      "titolo": "Soaring PC hardware prices fuel workplace GPU, RAM, and SSD hardware theft in South Korea",
      "link": "https://www.tomshardware.com/pc-components/ram/soaring-pc-hardware-prices-fuel-workplace-gpu-ram-and-ssd-hardware-theft-in-south-korea-usd128-000-sk-hynix-ram-heist-stolen-battery-plant-ssds-and-warehouse-gpu-theft-detailed",
@@ -8693,27 +8978,6 @@
       {
        "url": "https://cdn.mos.cms.futurecdn.net/dAQ6ieKbFEfyJGBynUphkb-1920-80.jpg",
        "fonte": "Tom's Hardware"
-      }
-     ]
-    },
-    {
-     "id": "9b6ce95c127bad81",
-     "titolo": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
-     "link": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
-     "sommario": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3…",
-     "fonti": [
-      {
-       "nome": "The Verge",
-       "link": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
-       "id": "9b6ce95c127bad81"
-      }
-     ],
-     "data": 1798560290,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&strip=all&crop=0,0,100,100",
-       "fonte": "The Verge"
       }
      ]
     },
@@ -9138,7 +9402,7 @@
      "quante": 3
     }
    ],
-   "totale": 86
+   "totale": 85
   },
   {
    "slug": "giochi-da-tavolo",
@@ -9663,8 +9927,8 @@
   },
   {
    "nome": "Comics Beat",
-   "voci": 0,
-   "errore": "HTTPError: HTTP Error 520: <none>"
+   "voci": 5,
+   "errore": null
   },
   {
    "nome": "IGN",
@@ -9673,7 +9937,7 @@
   },
   {
    "nome": "GamesRadar",
-   "voci": 23,
+   "voci": 27,
    "errore": null
   },
   {
@@ -9723,7 +9987,7 @@
   },
   {
    "nome": "Anime News Network",
-   "voci": 25,
+   "voci": 26,
    "errore": null
   },
   {
@@ -9748,12 +10012,12 @@
   },
   {
    "nome": "Tom's Hardware",
-   "voci": 32,
+   "voci": 33,
    "errore": null
   },
   {
    "nome": "9to5Mac",
-   "voci": 21,
+   "voci": 22,
    "errore": null
   },
   {
