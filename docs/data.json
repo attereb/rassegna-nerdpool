@@ -1,10 +1,31 @@
 {
- "aggiornato": 1798815140,
+ "aggiornato": 1798815670,
  "sezioni": [
   {
    "slug": "film",
    "nome": "Film",
    "top": [
+    {
+     "id": "c82868429a26d0d6",
+     "titolo": "The Most Anticipated Movies of 2027",
+     "link": "https://www.hollywoodreporter.com/lists/most-anticipated-movies-films-2027/",
+     "sommario": "Sequels, prequels, threequels and even some originals are coming up, with audiences expecting new ‘Lord of the Rings,' ‘The Mummy,' 'Star Wars' and Superman films.",
+     "fonti": [
+      {
+       "nome": "Hollywood Reporter",
+       "link": "https://www.hollywoodreporter.com/lists/most-anticipated-movies-films-2027/",
+       "id": "c82868429a26d0d6"
+      }
+     ],
+     "data": 1798815600,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/The-Summer-I-Turned-Pretty-Spider-Man-Beyond-the-Spider-Verse-The-Thomas-Crown-Affair-and-Spaceballs-The-New-One-Split-Publicity-H-2026.jpg?w=1296&h=730&crop=1",
+       "fonte": "Hollywood Reporter"
+      }
+     ]
+    },
     {
      "id": "5d7c5484fceb8bf1",
      "titolo": "Avengers: Secret Wars Needs to End the Original Avengers Era",
@@ -44,28 +65,6 @@
       {
        "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2020/05/greyhoundheader2.jpg?w=1200&h=675&fit=crop",
        "fonte": "CBR"
-      }
-     ]
-    },
-    {
-     "id": "04013543054b17c4",
-     "titolo": "The MCU’s First and Only R-Rated Movie Is a Streaming Hit as ‘Avengers: Doomsday’ Dominates Theaters",
-     "link": "https://collider.com/deadpool-and-wolverine-streaming-success-disney-plus-december-2026/",
-     "sommario": "Deadpool & Wolverine is a major streaming hit ahead of the lead characters' expected return in Avengers: Secret Wars.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/deadpool-and-wolverine-streaming-success-disney-plus-december-2026/",
-       "id": "04013543054b17c4"
-      }
-     ],
-     "data": 1798812018,
-     "arg": 0,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/marvel-logo.jpg?w=1600&h=900&fit=crop",
-       "fonte": "Collider"
       }
      ]
     },
@@ -124,23 +123,24 @@
    ],
    "altre": [
     {
-     "id": "bb9af0834b461463",
-     "titolo": "After KPop Demon Hunters 2, These 6 Netflix Animated Movies All Deserve Sequels",
-     "link": "https://screenrant.com/netflix-animated-movies-need-sequels-kpop-demon-hunters-2/",
-     "sommario": "KPop Demon Hunters has taken the world by storm, but it isn't the only Netflix animation deserving of a sequel. Here are six we're desperate to see!",
+     "id": "04013543054b17c4",
+     "titolo": "The MCU’s First and Only R-Rated Movie Is a Streaming Hit as ‘Avengers: Doomsday’ Dominates Theaters",
+     "link": "https://collider.com/deadpool-and-wolverine-streaming-success-disney-plus-december-2026/",
+     "sommario": "Deadpool & Wolverine is a major streaming hit ahead of the lead characters' expected return in Avengers: Secret Wars.",
      "fonti": [
       {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/netflix-animated-movies-need-sequels-kpop-demon-hunters-2/",
-       "id": "bb9af0834b461463"
+       "nome": "Collider",
+       "link": "https://collider.com/deadpool-and-wolverine-streaming-success-disney-plus-december-2026/",
+       "id": "04013543054b17c4"
       }
      ],
-     "data": 1798812021,
+     "data": 1798812018,
+     "arg": 0,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/zoey-and-mira-in-kpop-demon-hunters.jpg?w=1600&h=900&fit=crop",
-       "fonte": "ScreenRant"
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/marvel-logo.jpg?w=1600&h=900&fit=crop",
+       "fonte": "Collider"
       }
      ]
     },
@@ -337,6 +337,49 @@
    ],
    "resto": [
     {
+     "id": "48c883fe778f067c",
+     "titolo": "Sydney Sweeney & Margaret Qualley’s NSFW Movie With New Sequel Finds New Streaming Home Today",
+     "link": "https://www.comingsoon.net/movies/news/2253786-leonardo-dicaprio-r-rated-400-million-hollywood-hit-peacock",
+     "sommario": "A popular streaming service is adding Sydney Sweeney and Margaret Qualley's R-rated Hollywood hit to the service in January 2027. The post Sydney Sweeney & Margaret…",
+     "fonti": [
+      {
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/movies/news/2253786-leonardo-dicaprio-r-rated-400-million-hollywood-hit-peacock",
+       "id": "48c883fe778f067c"
+      }
+     ],
+     "data": 1798815600,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/12_b984d3.jpg?w=1024",
+       "fonte": "ComingSoon"
+      }
+     ]
+    },
+    {
+     "id": "e10123980e047978",
+     "titolo": "5 MCU Characters Who Avengers: Doomsday Handled Poorly, Including 1 That Could Ruin The Franchise’s Future",
+     "link": "https://comicbook.com/movies/list/5-mcu-characters-who-avengers-doomsday-handled-poorly-including-1-that-could-ruin-the-franchises-future/",
+     "sommario": "Image Courtesy of Marvel The reception from critics and fans about Avengers: Doomsday continues to be mostly negative, with the film being considered a far cry from…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/movies/list/5-mcu-characters-who-avengers-doomsday-handled-poorly-including-1-that-could-ruin-the-franchises-future/",
+       "id": "e10123980e047978"
+      }
+     ],
+     "data": 1798815300,
+     "arg": 0,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Loki-in-Avengers-Doomsday.jpg?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
      "id": "9cef94ab8842e080",
      "titolo": "10 Most Universally Loved Comic Book Movies Of All Time, Ranked",
      "link": "https://screenrant.com/comic-book-movies-universally-loved/",
@@ -437,6 +480,27 @@
      ]
     },
     {
+     "id": "9049f8b3f4ae74f8",
+     "titolo": "The 10 Best Movies You May Have Missed in 2026",
+     "link": "https://www.joblo.com/the-10-best-movies-you-may-have-missed-in-2026/",
+     "sommario": "We pick ten movies that you likely didn't see when they first were released, but demand a spot in your upcoming rotation. The post The 10 Best Movies You May Have Missed…",
+     "fonti": [
+      {
+       "nome": "JoBlo",
+       "link": "https://www.joblo.com/the-10-best-movies-you-may-have-missed-in-2026/",
+       "id": "9049f8b3f4ae74f8"
+      }
+     ],
+     "data": 1798812000,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.joblo.com/wp-content/uploads/2026/01/joblo-headshot-alex-300x300.jpg",
+       "fonte": "JoBlo"
+      }
+     ]
+    },
+    {
      "id": "77a674a13be73db9",
      "titolo": "European Film & TV Biz Gears Up For Key Election Year In 2027 Amid Rise Of Far-Right",
      "link": "https://deadline.com/2027/01/european-film-tv-biz-2027-elections-1237260054/",
@@ -517,27 +581,6 @@
       {
        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/img_5948-1-689716bbab8594410a6c72529637d6b5.jpg",
        "fonte": "Collider"
-      }
-     ]
-    },
-    {
-     "id": "e8363e0231aa3fdf",
-     "titolo": "5 Lessons the MCU Can Learn From Spider-Man: Brand New Day",
-     "link": "https://www.cbr.com/mcu-lessons-from-spider-man-brand-new-day-list/",
-     "sommario": "Spider-Man: Brand New Day was a massive success, and other Marvel Cinematic Universe projects should emulate its greatest aspects.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/mcu-lessons-from-spider-man-brand-new-day-list/",
-       "id": "e8363e0231aa3fdf"
-      }
-     ],
-     "data": 1798804819,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/08/spider-man-brand-new-day-tom-holland-struggling-with-new-powers.jpg",
-       "fonte": "CBR"
       }
      ]
     },
@@ -1129,48 +1172,6 @@
      ]
     },
     {
-     "id": "b4c6d7275280e34b",
-     "titolo": "MCU Fans Blast Marvel After Don Cheadle’s Marvel Spinoff Hits a Dead End",
-     "link": "https://comicbook.com/movies/news/mcu-fans-blast-marvel-after-don-cheadles-marvel-spinoff-hits-a-dead-end/",
-     "sommario": "Image courtesy of Marvel Studios The history of Armor Wars as a project in the Marvel Cinematic Universe has been a messy one. An adaptation of the comic book arc of the…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/movies/news/mcu-fans-blast-marvel-after-don-cheadles-marvel-spinoff-hits-a-dead-end/",
-       "id": "b4c6d7275280e34b"
-      }
-     ],
-     "data": 1798739816,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/02/war-machine-mcu.jpg?w=1056",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "95a8a75268ae70ff",
-     "titolo": "Black Panther 3 Will Introduce a New Villain to the MCU, But Which One?",
-     "link": "https://comicbook.com/movies/news/black-panther-3-will-introduce-a-new-villain-to-the-mcu-but-which-one/",
-     "sommario": "Black Panther 3 is gearing up to film next year ahead of a 2028 premiere, and it’s poised to bring a new villain to the MCU. This past summer at San Diego Comic-Con,…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/movies/news/black-panther-3-will-introduce-a-new-villain-to-the-mcu-but-which-one/",
-       "id": "95a8a75268ae70ff"
-      }
-     ],
-     "data": 1798739557,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2025/08/TChallas-Black-Panther-about-to-launch-from-the-ship-in-Black-Panther.jpg?w=1056",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
      "id": "dcfbf3c0dab3aac8",
      "titolo": "Most Overrated Films of 2026: The UnPopular Opinion",
      "link": "https://www.joblo.com/most-overrated-films-of-2026-the-unpopular-opinion/",
@@ -1214,21 +1215,11 @@
      ]
     },
     {
-     "id": "5efc45b00c30f8c4",
-     "titolo": "The Best Horror Movies of 2026",
-     "link": "https://www.hollywoodreporter.com/lists/the-best-horror-movies-2026/",
-     "sommario": "From the films that dominated the headlines for months to the ones that flew under the radar, these were the essential watches of the year.",
+     "id": "8f8d8c558387d463",
+     "titolo": "The Beat’s Best Horror Films of 2026",
+     "link": "https://www.comicsbeat.com/the-beats-best-horror-films-of-2026/",
+     "sommario": "Check out some of The Beat's favorite horror films of the year!",
      "fonti": [
-      {
-       "nome": "Hollywood Reporter",
-       "link": "https://www.hollywoodreporter.com/lists/the-best-horror-movies-2026/",
-       "id": "5efc45b00c30f8c4"
-      },
-      {
-       "nome": "JoBlo",
-       "link": "https://www.joblo.com/the-10-best-movies-you-may-have-missed-in-2026/",
-       "id": "9049f8b3f4ae74f8"
-      },
       {
        "nome": "Comics Beat",
        "link": "https://www.comicsbeat.com/the-beats-best-horror-films-of-2026/",
@@ -1238,10 +1229,6 @@
      "data": 1798732816,
      "testo": false,
      "img": [
-      {
-       "url": "https://www.joblo.com/wp-content/uploads/2026/01/joblo-headshot-alex-300x300.jpg",
-       "fonte": "JoBlo"
-      },
       {
        "url": "https://www.comicsbeat.com/wp-content/uploads/2026/12/Top-20-Comics-10-1000x563.png",
        "fonte": "Comics Beat"
@@ -1444,7 +1431,7 @@
    "argomenti": [
     {
      "nome": "Avengers Doomsday",
-     "quante": 10
+     "quante": 11
     }
    ],
    "totale": 68
@@ -1500,27 +1487,24 @@
      ]
     },
     {
-     "id": "6256cc18db3de54b",
-     "titolo": "Netflix’s New Adaptation Of 182-Year-Old Swashbuckling Classic Confirms Release Date",
-     "link": "https://screenrant.com/the-countess-of-monte-cristo-netflix-release-date-confirmed/",
-     "sommario": "Netflix is adapting a classic swashbuckling story into a television series and has now set a 2027 release date that won't be too long of a wait.",
+     "id": "7d569212740254c8",
+     "titolo": "HBO's Harry Potter Show Features A New Hermione & McGonagall Scene That’s Absent From the Movies and Book Series (And It Perfectly Sets Up Hermione's 'Goblet of Fire’ Story)",
+     "link": "https://thedirect.com/article/hbo-harry-potter-show-hermione-mcgonagall-scene-book-series-goblet-of-fire",
+     "sommario": "HBO’s Harry Potter is already teasing Hermione’s Goblet of Fire storyline.",
      "fonti": [
       {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/the-countess-of-monte-cristo-netflix-release-date-confirmed/",
-       "id": "6256cc18db3de54b"
+       "nome": "The Direct",
+       "link": "https://thedirect.com/article/hbo-harry-potter-show-hermione-mcgonagall-scene-book-series-goblet-of-fire",
+       "id": "7d569212740254c8"
       }
      ],
-     "data": 1798810354,
+     "data": 1798761655,
+     "arg": 0,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/01/sam-claflin-s-edmond-dantes-in-the-count-of-monte-cristo.jpg?w=1600&h=900&fit=crop",
-       "fonte": "ScreenRant"
-      },
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2027/01/mercedes-standing-next-to-someone-ni-the-countess-of-monte-cristo-d6db62c6e7383b57a83e41da85e67544.jpg",
-       "fonte": "ScreenRant"
+       "url": "https://images.thedirect.com/media/article_full/harry-potter-Hermione.jpg",
+       "fonte": "The Direct"
       }
      ]
     },
@@ -1605,6 +1589,48 @@
    ],
    "altre": [
     {
+     "id": "806f68db3feeab43",
+     "titolo": "Netflix's Most-Watched Fantasy Show Of All Time Beats Even One Piece & Avatar",
+     "link": "https://screenrant.com/the-witcher-netflix-biggest-fantasy-show-all-time/",
+     "sommario": "According to Netflix's What We Watched report, their most-watched fantasy show isn't One Piece or Avatar: The Last Airbender — it's The Witcher.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/the-witcher-netflix-biggest-fantasy-show-all-time/",
+       "id": "806f68db3feeab43"
+      }
+     ],
+     "data": 1798815621,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/one-piece_h8l4wg.jpg?w=1600&h=900&fit=crop",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "ebfc9f1058b0b07a",
+     "titolo": "2026’s Most Overlooked R-Rated Sci-Fi Thriller Is Now Streaming on HBO Max",
+     "link": "https://www.polygon.com/onslaught-2026-streaming-release-hbo-max/",
+     "sommario": "Director Adam Wingard's most recent horror-thriller may still find its footing.",
+     "fonti": [
+      {
+       "nome": "Polygon",
+       "link": "https://www.polygon.com/onslaught-2026-streaming-release-hbo-max/",
+       "id": "ebfc9f1058b0b07a"
+      }
+     ],
+     "data": 1798815621,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/onslaught-4.jpg?w=1600&h=900&fit=crop",
+       "fonte": "Polygon"
+      }
+     ]
+    },
+    {
      "id": "8ae8e415f1c8c2de",
      "titolo": "Michaela Coel And John Goodman's Political Thriller Netflix Miniseries Deserves More Love",
      "link": "https://www.tvline.com/2358635/michaela-coel-john-goodman-forgotten-netflix-thriller-black-earth-rising/",
@@ -1633,7 +1659,7 @@
      "id": "76ffe43d9869a8d7",
      "titolo": "Netflix’s Polarizing New 8-Part Series Hits A Rare Achievement In 3 Days",
      "link": "https://screenrant.com/netflix-raising-the-cannons-streaming-success-december-2026/",
-     "sommario": "Raising the Cannons may be controversial among viewers, but the show is doing something right as it hits a rare Netflix achievement in just 3 days.",
+     "sommario": "Nick Cannon's series Raising the Cannons may be controversial, but the show has achieved a rare Netflix milestone in just three days.",
      "fonti": [
       {
        "nome": "ScreenRant",
@@ -1645,28 +1671,28 @@
      "testo": true,
      "img": [
       {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2024/09/nick-cannon-presents-wild-n-out-1.jpg?w=1200&h=675&fit=crop",
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2027/01/nick-cannon-sitting-on-a-red-couch-in-raising-the-cannons-066e835871b707980a2c788e31d10945.jpg?w=1600&h=900&fit=crop",
        "fonte": "ScreenRant"
       }
      ]
     },
     {
-     "id": "bcba96fc2dfe1110",
-     "titolo": "Don’t Miss All Seasons of Hit TNT Crime Series Before They Leave Netflix",
-     "link": "https://www.comingsoon.net/tv/news/2252814-rizzoli-and-isles-all-seasons-leaving-netflix-january",
-     "sommario": "Your Netflix watchlist may need some reshuffling this January. A long-running TNT favorite is nearing the end of its streaming license in the United States, giving crime…",
+     "id": "809f9783d9e745bc",
+     "titolo": "Two Seasons of Hit CBS Sequel Series Are Coming to Netflix",
+     "link": "https://www.comingsoon.net/tv/news/2252915-elsbeth-seasons-1-2-netflix-streaming-release",
+     "sommario": "Netflix is expanding its television lineup with the addition of a popular CBS crime drama. Two seasons of Elsbeth, featuring Carrie Preston as attorney, are set to…",
      "fonti": [
       {
        "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/tv/news/2252814-rizzoli-and-isles-all-seasons-leaving-netflix-january",
-       "id": "bcba96fc2dfe1110"
+       "link": "https://www.comingsoon.net/tv/news/2252915-elsbeth-seasons-1-2-netflix-streaming-release",
+       "id": "809f9783d9e745bc"
       }
      ],
      "data": 1798812000,
      "testo": true,
      "img": [
       {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Netflix_c07717.jpg?resize=1200,630",
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/cbslogostreaming.webp?resize=1200,630",
        "fonte": "ComingSoon"
       }
      ]
@@ -1783,52 +1809,30 @@
        "fonte": "The Direct"
       }
      ]
-    },
-    {
-     "id": "3718b9c6b318a098",
-     "titolo": "Avengers: Doomday’s Mistakes Have Caused This 4-Year Old MCU Show To Rise In Popularity",
-     "link": "https://comicbook.com/tv-shows/feature/avengers-doomdays-mistakes-have-caused-this-4-year-old-mcu-show-to-rise-in-popularity/",
-     "sommario": "Image Courtesy of Marvel It has now been more than a week since Avengers: Doomsday hit theaters, and while the global box office numbers are impressive, the reception…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/tv-shows/feature/avengers-doomdays-mistakes-have-caused-this-4-year-old-mcu-show-to-rise-in-popularity/",
-       "id": "3718b9c6b318a098"
-      }
-     ],
-     "data": 1798792740,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Doctor-Doom-in-Avengers-Doomsday-6.jpg?resize=2000,1125",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "7d569212740254c8",
-     "titolo": "HBO's Harry Potter Show Features A New Hermione & McGonagall Scene That’s Absent From the Movies and Book Series (And It Perfectly Sets Up Hermione's 'Goblet of Fire’ Story)",
-     "link": "https://thedirect.com/article/hbo-harry-potter-show-hermione-mcgonagall-scene-book-series-goblet-of-fire",
-     "sommario": "HBO’s Harry Potter is already teasing Hermione’s Goblet of Fire storyline.",
-     "fonti": [
-      {
-       "nome": "The Direct",
-       "link": "https://thedirect.com/article/hbo-harry-potter-show-hermione-mcgonagall-scene-book-series-goblet-of-fire",
-       "id": "7d569212740254c8"
-      }
-     ],
-     "data": 1798761655,
-     "arg": 0,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://images.thedirect.com/media/article_full/harry-potter-Hermione.jpg",
-       "fonte": "The Direct"
-      }
-     ]
     }
    ],
    "resto": [
+    {
+     "id": "8d283d37a369f65a",
+     "titolo": "The 10 Best TV Shows Of The 2000s, Ranked",
+     "link": "https://www.cbr.com/best-tv-shows-2000s/",
+     "sommario": "The 2000s saw the birth of a new Golden Age of Television, introducing stellar series like The Sopranos and Breaking Bad.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/best-tv-shows-2000s/",
+       "id": "8d283d37a369f65a"
+      }
+     ],
+     "data": 1798815619,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/dexter-morgan-stands-in-front-of-a-news-van-in-dexter-61ba69904dbc335c70013a231d87ceed.jpg",
+       "fonte": "CBR"
+      }
+     ]
+    },
     {
      "id": "153a4b852cfa1c9a",
      "titolo": "5 Nearly Canceled Sitcoms That Became Massive Hits",
@@ -2119,27 +2123,6 @@
      ]
     },
     {
-     "id": "eb082e44a8aaf9ef",
-     "titolo": "ABC Is Already Lining Up John Nolan's Replacement for The Rookie Season 9",
-     "link": "https://www.cbr.com/abc-the-rookie-setting-up-john-nolan-replacement/",
-     "sommario": "A new character coming in The Rookie Season 9 could end up being a replacement for Nathan Fillion's John Nolan if he leaves the show.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/abc-the-rookie-setting-up-john-nolan-replacement/",
-       "id": "eb082e44a8aaf9ef"
-      }
-     ],
-     "data": 1798801218,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/nathan-fillion-on-the-phone-with-cuts-and-bruises-on-his-face-from-the-rookie-cf5c7873394aa11c8a29598bbbca1516.jpg",
-       "fonte": "CBR"
-      }
-     ]
-    },
-    {
      "id": "f8efbd5556ae04f0",
      "titolo": "5 Great Sci-Fi Books You Probably Missed In 2026, Including a Must-Read for Dungeon Crawler Carl Fans",
      "link": "https://comicbook.com/tv-shows/list/5-great-sci-fi-books-you-probably-missed-in-2026-including-a-must-read-for-dungeon-crawler-carl-fans/",
@@ -2178,6 +2161,27 @@
       {
        "url": "https://www.tvline.com/img/gallery/quote-of-the-day-by-michael-j-fox-i-was-dumpster-diving-because-i-knew/intro-1797429373.jpg",
        "fonte": "TVLine"
+      }
+     ]
+    },
+    {
+     "id": "3718b9c6b318a098",
+     "titolo": "Avengers: Doomday’s Mistakes Have Caused This 4-Year Old MCU Show To Rise In Popularity",
+     "link": "https://comicbook.com/tv-shows/feature/avengers-doomdays-mistakes-have-caused-this-4-year-old-mcu-show-to-rise-in-popularity/",
+     "sommario": "Image Courtesy of Marvel It has now been more than a week since Avengers: Doomsday hit theaters, and while the global box office numbers are impressive, the reception…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/tv-shows/feature/avengers-doomdays-mistakes-have-caused-this-4-year-old-mcu-show-to-rise-in-popularity/",
+       "id": "3718b9c6b318a098"
+      }
+     ],
+     "data": 1798792740,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Doctor-Doom-in-Avengers-Doomsday-6.jpg?w=1056",
+       "fonte": "ComicBook"
       }
      ]
     },
@@ -2920,12 +2924,33 @@
      "quante": 3
     }
    ],
-   "totale": 68
+   "totale": 69
   },
   {
    "slug": "fumetti",
    "nome": "Fumetti",
    "top": [
+    {
+     "id": "ddaba580f96a528c",
+     "titolo": "First Look At Adam Smith & Bob Quinn's Hide Nor Hair From DC Vertigo",
+     "link": "https://bleedingcool.com/comics/first-look-at-adam-smith-bob-quinns-hide-nor-hair-from-dc-vertigo/",
+     "sommario": "First Look Inside Adam Smith And Bob Quinn's Hide Nor Hair From DC Vertigo Next Week",
+     "fonti": [
+      {
+       "nome": "Bleeding Cool",
+       "link": "https://bleedingcool.com/comics/first-look-at-adam-smith-bob-quinns-hide-nor-hair-from-dc-vertigo/",
+       "id": "ddaba580f96a528c"
+      }
+     ],
+     "data": 1798815429,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://bleedingcool.com/wp-content/uploads/2027/01/8c459b2e-3d2d-4425-9f6b-ba46cfdfb7dd-2000x1125.jpeg",
+       "fonte": "Bleeding Cool"
+      }
+     ]
+    },
     {
      "id": "15d8e67a581de190",
      "titolo": "Absolute Wonder Woman Leads Last Week's Top 400 Bestselling Comics",
@@ -2990,27 +3015,6 @@
      ]
     },
     {
-     "id": "2ea245326ca83b60",
-     "titolo": "DC Fans Keep Harassing Wonder Woman's Writer Over Diana's New Child, So She's Hired A Personal Social Media Assistant To Prevent More Bullying",
-     "link": "https://thedirect.com/article/dc-wonder-woman-diana-baby-stephanie-williams",
-     "sommario": "Comic book writer Stephanie Williams has been facing relentless harassment over a decision beyond her control.",
-     "fonti": [
-      {
-       "nome": "The Direct",
-       "link": "https://thedirect.com/article/dc-wonder-woman-diana-baby-stephanie-williams",
-       "id": "2ea245326ca83b60"
-      }
-     ],
-     "data": 1798734145,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://images.thedirect.com/media/article_full/wonder-woman-dc-1.jpg",
-       "fonte": "The Direct"
-      }
-     ]
-    },
-    {
      "id": "930f02ec2edd344c",
      "titolo": "Beloved Marvel hero joins the LGBTQ+ community in WINTER BREAK SPECIAL",
      "link": "https://www.comicsbeat.com/marvel-winter-break-special-spoilers/",
@@ -3037,6 +3041,27 @@
     }
    ],
    "altre": [
+    {
+     "id": "d619ce02d5702859",
+     "titolo": "Baldur's Gate III's Shadowheart Is Finally Returning In New Comic",
+     "link": "https://screenrant.com/baldurs-gate-iii-shadowheart-return-new-comic/",
+     "sommario": "Shadowheart from Baldur's Gate 3 is returning in Dark Horse's new Baldur's Gate III comic, making her comic debut in issue #2 in April 2027.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/baldurs-gate-iii-shadowheart-return-new-comic/",
+       "id": "d619ce02d5702859"
+      }
+     ],
+     "data": 1798815621,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/baldur-s-gate-3-shadowheart.png?w=1600&h=900&fit=crop",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
     {
      "id": "5c6a6ac5a6b1f929",
      "titolo": "30 Years Later, Superman's Definitive Best Redesign Still Has No Equal",
@@ -3122,27 +3147,6 @@
      ]
     },
     {
-     "id": "aff656147755f130",
-     "titolo": "55 Years Ago, Darkseid Made a Deal That Helped Create One of DC’s Most Beloved Cult Heroes",
-     "link": "https://comicbook.com/comics/feature/55-years-ago-darkseid-made-a-deal-that-helped-create-one-of-dcs-most-beloved-cult-heroes/",
-     "sommario": "Image Courtesy of DC Comics It has been 55 years since Darkseid made a deal in DC Comics that helped create one of the comic line’s most popular cult characters. In…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/comics/feature/55-years-ago-darkseid-made-a-deal-that-helped-create-one-of-dcs-most-beloved-cult-heroes/",
-       "id": "aff656147755f130"
-      }
-     ],
-     "data": 1798765920,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/06/Darkseid-in-DC-Comics-2.jpg?resize=2000,1125",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
      "id": "7ed4dc0b066fcd18",
      "titolo": "Chappell Roan Says She Got Past ‘Hell’ of Writer’s Block and Her Second Album Is ‘80% Written’: ‘I’m Happy Again, Therefore It’s So Much Easier to Make Fun Songs’",
      "link": "https://variety.com/2026/music/news/chappell-roan-newsletter-end-year-second-album-1236987275/",
@@ -3164,23 +3168,23 @@
      ]
     },
     {
-     "id": "935cae4278962be8",
-     "titolo": "Challenges of Doom: Magneto #1 Preview Teases Epic Showdown Between Two of Marvel’s Greatest Villains [EXCLUSIVE]",
-     "link": "https://comicbook.com/comics/news/challenges-of-doom-magneto-1-preview-teases-epic-showdown-between-two-of-marvels-greatest-villains-exclusive/",
-     "sommario": "There are few Marvel antagonists as complex, interesting, and powerful as Doctor Doom and Magneto. Doctor Doom in particular has been having a major moment lately with…",
+     "id": "2ea245326ca83b60",
+     "titolo": "DC Fans Keep Harassing Wonder Woman's Writer Over Diana's New Child, So She's Hired A Personal Social Media Assistant To Prevent More Bullying",
+     "link": "https://thedirect.com/article/dc-wonder-woman-diana-baby-stephanie-williams",
+     "sommario": "Comic book writer Stephanie Williams has been facing relentless harassment over a decision beyond her control.",
      "fonti": [
       {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/comics/news/challenges-of-doom-magneto-1-preview-teases-epic-showdown-between-two-of-marvels-greatest-villains-exclusive/",
-       "id": "935cae4278962be8"
+       "nome": "The Direct",
+       "link": "https://thedirect.com/article/dc-wonder-woman-diana-baby-stephanie-williams",
+       "id": "2ea245326ca83b60"
       }
      ],
-     "data": 1798743716,
+     "data": 1798734145,
      "testo": true,
      "img": [
       {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/11/challenges-of-doom-magneto-exclusive.jpg?resize=2000,1125",
-       "fonte": "ComicBook"
+       "url": "https://images.thedirect.com/media/article_full/wonder-woman-dc-1.jpg",
+       "fonte": "The Direct"
       }
      ]
     },
@@ -3261,6 +3265,27 @@
     }
    ],
    "resto": [
+    {
+     "id": "3616577204e6e9f6",
+     "titolo": "10 Funniest The Far Side Comic Strips About Airplanes and Pilots",
+     "link": "https://www.cbr.com/funniest-the-far-side-comic-strips-about-airplanes-and-pilots/",
+     "sommario": "From life's many joys and trials, airplane rides were one setting Gary Larson used wisely in The Far Side, and pilots were frequent stars as well.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/funniest-the-far-side-comic-strips-about-airplanes-and-pilots/",
+       "id": "3616577204e6e9f6"
+      }
+     ],
+     "data": 1798815619,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/12/10-funniest-the-far-side-comic-strips-about-airplanes-and-pilots-ranked.jpg",
+       "fonte": "CBR"
+      }
+     ]
+    },
     {
      "id": "0bb115ee39f686ed",
      "titolo": "The 8 Most Immersive Sci-Fi Audiobooks of All Time, Ranked",
@@ -3367,29 +3392,50 @@
      ]
     },
     {
-     "id": "98a1382dcf060824",
-     "titolo": "5 Marvel Heroes Who Deserve the Immortal Hulk Treatment, Including the Hero Al Ewing Has to Write",
-     "link": "https://comicbook.com/comics/list/5-marvel-heroes-who-deserve-the-immortal-hulk-treatment-including-the-hero-al-ewing-has-to-write/",
-     "sommario": "Image Courtesy of Marvel Comics Immortal Hulk was one of the most revolutionary comics Marvel has ever released. It took decades of contradictory and over-bloated lore…",
+     "id": "aff656147755f130",
+     "titolo": "55 Years Ago, Darkseid Made a Deal That Helped Create One of DC’s Most Beloved Cult Heroes",
+     "link": "https://comicbook.com/comics/feature/55-years-ago-darkseid-made-a-deal-that-helped-create-one-of-dcs-most-beloved-cult-heroes/",
+     "sommario": "Image Courtesy of DC Comics It has been 55 years since Darkseid made a deal in DC Comics that helped create one of the comic line’s most popular cult characters. In…",
      "fonti": [
       {
        "nome": "ComicBook",
-       "link": "https://comicbook.com/comics/list/5-marvel-heroes-who-deserve-the-immortal-hulk-treatment-including-the-hero-al-ewing-has-to-write/",
-       "id": "98a1382dcf060824"
+       "link": "https://comicbook.com/comics/feature/55-years-ago-darkseid-made-a-deal-that-helped-create-one-of-dcs-most-beloved-cult-heroes/",
+       "id": "aff656147755f130"
       }
      ],
-     "data": 1798740660,
+     "data": 1798765920,
      "testo": false,
      "img": [
       {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Marvel-Silver-Surfer.jpg?w=1056",
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/06/Darkseid-in-DC-Comics-2.jpg?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "935cae4278962be8",
+     "titolo": "Challenges of Doom: Magneto #1 Preview Teases Epic Showdown Between Two of Marvel’s Greatest Villains [EXCLUSIVE]",
+     "link": "https://comicbook.com/comics/news/challenges-of-doom-magneto-1-preview-teases-epic-showdown-between-two-of-marvels-greatest-villains-exclusive/",
+     "sommario": "There are few Marvel antagonists as complex, interesting, and powerful as Doctor Doom and Magneto. Doctor Doom in particular has been having a major moment lately with…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/comics/news/challenges-of-doom-magneto-1-preview-teases-epic-showdown-between-two-of-marvels-greatest-villains-exclusive/",
+       "id": "935cae4278962be8"
+      }
+     ],
+     "data": 1798743716,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/11/challenges-of-doom-magneto-exclusive.jpg?w=1056",
        "fonte": "ComicBook"
       }
      ]
     }
    ],
    "argomenti": [],
-   "totale": 21
+   "totale": 23
   },
   {
    "slug": "videogiochi",
@@ -3413,31 +3459,6 @@
       {
        "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/06/lego-official-logo-in-red-white-black-and-yellow.jpg?w=1600&h=900&fit=crop",
        "fonte": "CBR"
-      }
-     ]
-    },
-    {
-     "id": "9a2d50aebc726392",
-     "titolo": "Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large",
-     "link": "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/",
-     "sommario": "I didn't think Cyberleek would elude capture this long, and now I'm wondering if they're actually going to get away with it.",
-     "fonti": [
-      {
-       "nome": "PC Gamer",
-       "link": "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/",
-       "id": "9a2d50aebc726392"
-      }
-     ],
-     "data": 1798812000,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/r3WBJp34y49n9WpsEZ3CnZ-1920-80.jpg",
-       "fonte": "PC Gamer"
-      },
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/BjkLshfWp7coEXobgXaMD3-1920-80.png",
-       "fonte": "PC Gamer"
       }
      ]
     },
@@ -3468,6 +3489,36 @@
       {
        "url": "https://images.pushsquare.com/67d16d8bcc974/small.jpg",
        "fonte": "Push Square"
+      }
+     ]
+    },
+    {
+     "id": "753b3f7442abc7ed",
+     "titolo": "Metro 2039 Dev Labeled ‘Undesirable’ by Russian Government a Month From Launch",
+     "link": "https://insider-gaming.com/metro-2039-devs-undesirable-russian-government/",
+     "sommario": "The Russian government has branded 4A Games and Metro 'undesirable' mere weeks before the game is scheduled to be released. The post Metro 2039 Dev Labeled ‘Undesirable’…",
+     "fonti": [
+      {
+       "nome": "Insider Gaming",
+       "link": "https://insider-gaming.com/metro-2039-devs-undesirable-russian-government/",
+       "id": "753b3f7442abc7ed"
+      },
+      {
+       "nome": "Eurogamer",
+       "link": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
+       "id": "79dbf15249e8785c"
+      }
+     ],
+     "data": 1798736250,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://insider-gaming.com/wp-content/uploads/2027/01/m2039_revealscreenshot_06_metro_station_4k-scaled.jpg",
+       "fonte": "Insider Gaming"
+      },
+      {
+       "url": "https://assetsio.gnwcdn.com/metro-2039_qZB5f9I.jpg?width=690&quality=85&format=jpg&auto=webp",
+       "fonte": "Eurogamer"
       }
      ]
     },
@@ -3543,23 +3594,48 @@
    ],
    "altre": [
     {
-     "id": "558ef1676d01ef77",
-     "titolo": "Silent Hill Meets The Legend Of Zelda In New Open-World Horror You Can Try Free Now",
-     "link": "https://screenrant.com/silent-hill-meets-zelda-unsound-love-open-world-horror-free-demo/",
-     "sommario": "An upcoming game on Steam has all the puzzling and adventure vibes of a Zelda game, mixed with the creepiness and horror of a Silent Hill title.",
+     "id": "0b3f9d843bbaa678",
+     "titolo": "The Walking Dead Leak Teases New Remaster of the Beloved Telltale Series",
+     "link": "https://comicbook.com/gaming/news/the-walking-dead-leak-teases-new-remaster-of-the-beloved-telltale-series/",
+     "sommario": "Courtesy of Skybound Games Back in 2020, developer Skybound Games released The Walking Dead: The Telltale Definitive Series, packaging all of Telltale’s iconic The…",
      "fonti": [
       {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/silent-hill-meets-zelda-unsound-love-open-world-horror-free-demo/",
-       "id": "558ef1676d01ef77"
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/gaming/news/the-walking-dead-leak-teases-new-remaster-of-the-beloved-telltale-series/",
+       "id": "0b3f9d843bbaa678"
       }
      ],
-     "data": 1798812021,
+     "data": 1798815600,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/unsound-love-screenshot-of-someone-crawling-under-table-while-creepy-knife-man-above.jpg?w=1600&h=900&fit=crop",
-       "fonte": "ScreenRant"
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Telltales-The-Walking-Dead-Definitive-Series-cover-art.jpg?resize=2000,1125",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "9a2d50aebc726392",
+     "titolo": "Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large",
+     "link": "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/",
+     "sommario": "I didn't think Cyberleek would elude capture this long, and now I'm wondering if they're actually going to get away with it.",
+     "fonti": [
+      {
+       "nome": "PC Gamer",
+       "link": "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/",
+       "id": "9a2d50aebc726392"
+      }
+     ],
+     "data": 1798812000,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/r3WBJp34y49n9WpsEZ3CnZ-1920-80.jpg",
+       "fonte": "PC Gamer"
+      },
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/BjkLshfWp7coEXobgXaMD3-1920-80.png",
+       "fonte": "PC Gamer"
       }
      ]
     },
@@ -3677,27 +3753,6 @@
      ]
     },
     {
-     "id": "f98928669f7eaf6d",
-     "titolo": "Eye of Sauron and The One Ring location in Fortnite Infinite Season 1",
-     "link": "https://www.polygon.com/fortnite-infinite-eye-sauron-one-ring-location-live-event/",
-     "sommario": "The Eye of Sauron greets you for the new year in Fortnite Infinite Season 1, but it also points to almighty and precious One Ring.",
-     "fonti": [
-      {
-       "nome": "Polygon",
-       "link": "https://www.polygon.com/fortnite-infinite-eye-sauron-one-ring-location-live-event/",
-       "id": "f98928669f7eaf6d"
-      }
-     ],
-     "data": 1798754732,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/eye-of-sauron-nye_fni-11741c8e2105c9c5c991dae8bac0d364.jpg?w=1600&h=900&fit=crop",
-       "fonte": "Polygon"
-      }
-     ]
-    },
-    {
      "id": "31651050c0bb2759",
      "titolo": "Final Fantasy 7 lead \"really worried\" it wouldn't sell, then it sold 2 million copies at launch",
      "link": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-lead-really-worried-the-iconic-jrpg-wouldnt-sell-before-it-launched-and-immediately-sold-2-million-copies/",
@@ -3766,6 +3821,48 @@
     }
    ],
    "resto": [
+    {
+     "id": "717a2e1ff8ec49a3",
+     "titolo": "The Elder Scrolls 6: Sentinel Gets Promising Update From Bethesda",
+     "link": "https://screenrant.com/elder-scrolls-6-sentinel-release-update-confirmed/",
+     "sommario": "Things are finally starting to move around The Elder Scrolls VI after years of silence, and the latest update is a markedly positive one.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/elder-scrolls-6-sentinel-release-update-confirmed/",
+       "id": "717a2e1ff8ec49a3"
+      }
+     ],
+     "data": 1798815621,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/the-elder-scrolls-6-sentinel-teaser.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "be67fd8bc1657b7d",
+     "titolo": "Kojima Productions Wants Fans to Help Influence the Future of Death Stranding",
+     "link": "https://comicbook.com/gaming/news/kojima-productions-wants-fans-to-help-influence-the-future-of-death-stranding/",
+     "sommario": "Kojima Productions is turning to the Death Stranding community for help deciding what comes next for the franchise. The studio has published an official survey asking…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/gaming/news/kojima-productions-wants-fans-to-help-influence-the-future-of-death-stranding/",
+       "id": "be67fd8bc1657b7d"
+      }
+     ],
+     "data": 1798815576,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2025/06/Death-Stranding-2-Gun-Pose.jpg?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
     {
      "id": "bcbb3414f2a7caf6",
      "titolo": "NYT Connections Hints Today (#1300)—Answers for Friday, January 1",
@@ -4000,20 +4097,25 @@
      "img": []
     },
     {
-     "id": "86cb340e865cee90",
-     "titolo": "Ever After Again: A Stories Adventure Officially Launches January 28",
-     "link": "https://bleedingcool.com/games/ever-after-again-a-stories-adventure-officially-launches-january-28/",
-     "sommario": "Embark on a new journey in the Stories franchise, as Ever After Again: A Stories Adventure will launch for PC and consoles on January 28.",
+     "id": "f98928669f7eaf6d",
+     "titolo": "Eye of Sauron and The One Ring location in Fortnite Infinite Season 1",
+     "link": "https://www.polygon.com/fortnite-infinite-eye-sauron-one-ring-location-live-event/",
+     "sommario": "The Eye of Sauron greets you for the new year in Fortnite Infinite Season 1, but it also points to almighty and precious One Ring.",
      "fonti": [
       {
-       "nome": "Bleeding Cool",
-       "link": "https://bleedingcool.com/games/ever-after-again-a-stories-adventure-officially-launches-january-28/",
-       "id": "86cb340e865cee90"
+       "nome": "Polygon",
+       "link": "https://www.polygon.com/fortnite-infinite-eye-sauron-one-ring-location-live-event/",
+       "id": "f98928669f7eaf6d"
       }
      ],
-     "data": 1798768509,
+     "data": 1798754732,
      "testo": false,
-     "img": []
+     "img": [
+      {
+       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/eye-of-sauron-nye_fni-11741c8e2105c9c5c991dae8bac0d364.jpg",
+       "fonte": "Polygon"
+      }
+     ]
     },
     {
      "id": "a8e02efe6001ecc9",
@@ -4209,27 +4311,6 @@
      "img": []
     },
     {
-     "id": "670552eb9a70a387",
-     "titolo": "5 Surprising Truths Hiding in Steam's Best-Selling Games of 2026",
-     "link": "https://www.polygon.com/steam-best-selling-top-played-2026-analysis/",
-     "sommario": "Valve's best-selling games of 2026 charts illuminate unexpected trends for AI games, sport titles, and even GTA 6's PC port.",
-     "fonti": [
-      {
-       "nome": "Polygon",
-       "link": "https://www.polygon.com/steam-best-selling-top-played-2026-analysis/",
-       "id": "670552eb9a70a387"
-      }
-     ],
-     "data": 1798745118,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22688609/InkeeWang_210625_ecl1087_Steam_0001.jpg",
-       "fonte": "Polygon"
-      }
-     ]
-    },
-    {
      "id": "99e10108b8bff09f",
      "titolo": "Anti-Piracy Measure Reportedly Morphs Cutesy New Ant Colony Sim Into A Horror Game With Multiple Endings",
      "link": "https://kotaku.com/anti-piracy-measure-reportedly-morphs-cutesy-new-ant-colony-sim-into-a-horror-game-with-multiple-endings-2001015289",
@@ -4356,27 +4437,6 @@
      ]
     },
     {
-     "id": "fe14a5dba069230c",
-     "titolo": "Doom's John Romero: \"Our goal was to just destroy the previous game we made\"",
-     "link": "https://www.gamesradar.com/games/fps/quote-of-the-day-from-john-romero-our-goal-was-to-just-destroy-the-previous-game-we-made/",
-     "sommario": "\"We didn't think we couldn't do any better than Doom\"",
-     "fonti": [
-      {
-       "nome": "GamesRadar",
-       "link": "https://www.gamesradar.com/games/fps/quote-of-the-day-from-john-romero-our-goal-was-to-just-destroy-the-previous-game-we-made/",
-       "id": "fe14a5dba069230c"
-      }
-     ],
-     "data": 1798740000,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/m5FBhkfAvBrHhBQDdAHrzE-1920-80.jpg",
-       "fonte": "GamesRadar"
-      }
-     ]
-    },
-    {
      "id": "900c2f4b46b004cc",
      "titolo": "Procedural Generation: The curous case of the detective game boom",
      "link": "https://www.gamesradar.com/games/procedural-generation-the-curous-case-of-the-detective-game-boom/",
@@ -4414,6 +4474,27 @@
      "img": [
       {
        "url": "https://cdn.mos.cms.futurecdn.net/tSotd3hSygDrUj6FDZTiYM-1920-80.jpg",
+       "fonte": "GamesRadar"
+      }
+     ]
+    },
+    {
+     "id": "fe14a5dba069230c",
+     "titolo": "Doom's John Romero: \"Our goal was to just destroy the previous game we made\"",
+     "link": "https://www.gamesradar.com/games/fps/quote-of-the-day-from-john-romero-our-goal-was-to-just-destroy-the-previous-game-we-made/",
+     "sommario": "\"We didn't think we couldn't do any better than Doom\"",
+     "fonti": [
+      {
+       "nome": "GamesRadar",
+       "link": "https://www.gamesradar.com/games/fps/quote-of-the-day-from-john-romero-our-goal-was-to-just-destroy-the-previous-game-we-made/",
+       "id": "fe14a5dba069230c"
+      }
+     ],
+     "data": 1798740000,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/m5FBhkfAvBrHhBQDdAHrzE-1920-80.jpg",
        "fonte": "GamesRadar"
       }
      ]
@@ -4478,27 +4559,6 @@
       {
        "url": "https://images.nintendolife.com/ed676ae4ccc9a/small.jpg",
        "fonte": "Nintendo Life"
-      }
-     ]
-    },
-    {
-     "id": "79dbf15249e8785c",
-     "titolo": "Russia declares Metro developer 4A Games \"undesirable\" weeks before Metro 2039's release",
-     "link": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
-     "sommario": "Russia has declared Metro 2039 developer 4A Games an \"undesirable\" organisation. Read more",
-     "fonti": [
-      {
-       "nome": "Eurogamer",
-       "link": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
-       "id": "79dbf15249e8785c"
-      }
-     ],
-     "data": 1798736250,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://assetsio.gnwcdn.com/metro-2039_qZB5f9I.jpg?width=690&quality=85&format=jpg&auto=webp",
-       "fonte": "Eurogamer"
       }
      ]
     },
@@ -5020,22 +5080,6 @@
      ]
     },
     {
-     "id": "663b8da166886cde",
-     "titolo": "How To Find Nudist Rooftop Bar In GTA 6—Calique Bar Location",
-     "link": "https://insider-gaming.com/nudist-rooftop-bar-gta-6-calique-bar-location/",
-     "sommario": "If you're looking for a nudist location in GTA 6, you should check out the Calique Rooftop Bar right in the heart of Vice City. The post How To Find Nudist Rooftop Bar…",
-     "fonti": [
-      {
-       "nome": "Insider Gaming",
-       "link": "https://insider-gaming.com/nudist-rooftop-bar-gta-6-calique-bar-location/",
-       "id": "663b8da166886cde"
-      }
-     ],
-     "data": 1798718400,
-     "testo": false,
-     "img": []
-    },
-    {
      "id": "885ce81301fb05d7",
      "titolo": "PC Gamer Hardware Awards 2026: All the best hardware from what's been a tough year for PC gamers",
      "link": "https://www.pcgamer.com/hardware/pc-gamer-hardware-awards-2026-all-the-best-hardware-from-whats-been-a-tough-year-for-pc-gamers/",
@@ -5223,31 +5267,10 @@
        "fonte": "PC Gamer"
       }
      ]
-    },
-    {
-     "id": "4809bed35404864d",
-     "titolo": "Sonic Racing: CrossWorlds Balance Update Announced For January",
-     "link": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-balance-update-announced-for-january",
-     "sommario": "\"We received a wide range of feedback from players\". Sonic Racing: CrossWorlds has been a fun ride so far, but on the competitive front recently there has been some…",
-     "fonti": [
-      {
-       "nome": "Nintendo Life",
-       "link": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-balance-update-announced-for-january",
-       "id": "4809bed35404864d"
-      }
-     ],
-     "data": 1798686000,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://images.nintendolife.com/258067e321b4c/small.jpg",
-       "fonte": "Nintendo Life"
-      }
-     ]
     }
    ],
    "argomenti": [],
-   "totale": 87
+   "totale": 85
   },
   {
    "slug": "anime-manga",
@@ -7221,6 +7244,27 @@
    ],
    "altre": [
     {
+     "id": "a98a5fc5b13fba91",
+     "titolo": "Designer Diary: Class of '89",
+     "link": "https://boardgamegeek.com/blog/1/blogpost/195338/designer-diary-class-of-89",
+     "sommario": "by Kory Jordan Starting With “Stuff” A lot of designers begin with a theme. That part of my process is not unusual. What is different is how I go looking for it. It was…",
+     "fonti": [
+      {
+       "nome": "BoardGameGeek News",
+       "link": "https://boardgamegeek.com/blog/1/blogpost/195338/designer-diary-class-of-89",
+       "id": "a98a5fc5b13fba91"
+      }
+     ],
+     "data": 1798815602,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://cf.geekdo-images.com/vmm2TEZOMEfyqNcHbbXfZQ__small/img/qYR761wNffQZKfLAcLxcgdLqO9A=/fit-in/200x150/filters:strip_icc()/pic9741100.jpg",
+       "fonte": "BoardGameGeek News"
+      }
+     ]
+    },
+    {
      "id": "0d6712165fa9ea69",
      "titolo": "Celebrating 20 Years Of BoLS – Happy New Year From The Team!",
      "link": "https://www.belloflostsouls.net/2027/01/celebrating-20-years-of-bols-happy-new-year-from-the-team-2.html",
@@ -7438,27 +7482,6 @@
        "fonte": "GamesRadar"
       }
      ]
-    },
-    {
-     "id": "b419773a993c9c80",
-     "titolo": "I played Vampire the Masquerade for a whole year without knowing vampires were real",
-     "link": "https://www.wargamer.com/vampire-the-masquerade/normal-men",
-     "sommario": "A TTRPG manifesto about the mundane joys of roleplaying as Normal, Innocent Men.",
-     "fonti": [
-      {
-       "nome": "Wargamer",
-       "link": "https://www.wargamer.com/vampire-the-masquerade/normal-men",
-       "id": "b419773a993c9c80"
-      }
-     ],
-     "data": 1798709429,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/vampire-the-masquerade-normal-men-1.jpg",
-       "fonte": "Wargamer"
-      }
-     ]
     }
    ],
    "resto": [
@@ -7483,6 +7506,27 @@
        "fonte": "Wargamer"
       }
      ]
+    },
+    {
+     "id": "b419773a993c9c80",
+     "titolo": "I played Vampire the Masquerade for a whole year without knowing vampires were real",
+     "link": "https://www.wargamer.com/vampire-the-masquerade/normal-men",
+     "sommario": "A TTRPG manifesto about the mundane joys of roleplaying as Normal, Innocent Men.",
+     "fonti": [
+      {
+       "nome": "Wargamer",
+       "link": "https://www.wargamer.com/vampire-the-masquerade/normal-men",
+       "id": "b419773a993c9c80"
+      }
+     ],
+     "data": 1798709429,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/vampire-the-masquerade-normal-men-1.jpg",
+       "fonte": "Wargamer"
+      }
+     ]
     }
    ],
    "argomenti": [
@@ -7491,7 +7535,7 @@
      "quante": 6
     }
    ],
-   "totale": 16
+   "totale": 17
   }
  ],
  "fonti": [
@@ -7552,7 +7596,7 @@
   },
   {
    "nome": "ComingSoon",
-   "voci": 10,
+   "voci": 12,
    "errore": null
   },
   {
@@ -7627,7 +7671,7 @@
   },
   {
    "nome": "Nintendo Life",
-   "voci": 13,
+   "voci": 12,
    "errore": null
   },
   {
@@ -7687,7 +7731,7 @@
   },
   {
    "nome": "BoardGameGeek News",
-   "voci": 0,
+   "voci": 1,
    "errore": null
   }
  ]
