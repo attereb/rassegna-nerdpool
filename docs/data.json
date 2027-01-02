@@ -1,31 +1,10 @@
 {
- "aggiornato": 1798912872,
+ "aggiornato": 1798916490,
  "sezioni": [
   {
    "slug": "film",
    "nome": "Film",
    "top": [
-    {
-     "id": "ee89d52aacd4834e",
-     "titolo": "Disney’s $200 Million Flop Removed From 50 Theaters After Plunging Off Box Office Chart",
-     "link": "https://screenrant.com/disney-hexed-box-office-theater-removal-week-6/",
-     "sommario": "Disney's new movie, which is underperforming against its reported $200 million budget, is removed from more theaters after plummeting from the Top 10.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/disney-hexed-box-office-theater-removal-week-6/",
-       "id": "ee89d52aacd4834e"
-      }
-     ],
-     "data": 1798912821,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/a-character-from-hexed-looking-unimpressed.jpg?w=1600&h=900&fit=crop",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
     {
      "id": "d2f716ddc687583b",
      "titolo": "Mark Wahlberg’s Indiana Jones Rival Officially Has a New Streaming Home",
@@ -69,32 +48,42 @@
      ]
     },
     {
-     "id": "30ebaca383983001",
-     "titolo": "Mia Goth’s Forgotten Psychological Thriller Officially Sets Netflix Release Date",
-     "link": "https://collider.com/mia-goth-nymphomaniac-netflix-release-date-january-2027/",
-     "sommario": "The psychological epic Nymphomaniac, released in two parts to accommodate its length, is officially coming to Netflix this January. Find out more.",
+     "id": "9a79c79757bdc972",
+     "titolo": "Marvel Officially Confirms Its Plans For MCU Output After Avengers: Secret Wars",
+     "link": "https://www.slashfilm.com/2359218/marvel-plans-mcu-output-avengers-secret-wars/",
+     "sommario": "Marvel Studios boss Kevin Feige has laid out plans for a 'cadence' of MCU movies and TV shows after Secret Wars, and it looks a lot like the old cadence.",
      "fonti": [
       {
-       "nome": "Collider",
-       "link": "https://collider.com/mia-goth-nymphomaniac-netflix-release-date-january-2027/",
-       "id": "30ebaca383983001"
+       "nome": "SlashFilm",
+       "link": "https://www.slashfilm.com/2359218/marvel-plans-mcu-output-avengers-secret-wars/",
+       "id": "9a79c79757bdc972"
       }
      ],
-     "data": 1798905619,
+     "data": 1798902000,
+     "arg": 2,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/12/mia-goth.jpg?w=1600&h=900&fit=crop",
-       "fonte": "Collider"
+       "url": "https://www.slashfilm.com/img/gallery/marvel-officially-confirms-its-plans-for-mcu-output-after-avengers-secret-wars/l-intro-1798563516.jpg",
+       "fonte": "SlashFilm"
+      },
+      {
+       "url": "https://www.slashfilm.com/img/gallery/marvel-officially-confirms-its-plans-for-mcu-output-after-avengers-secret-wars/intro-1798563516.jpg",
+       "fonte": "SlashFilm"
       }
      ]
     },
     {
-     "id": "d869e520edf57b3c",
-     "titolo": "‘Doomsday’ Uncorks $21M on New Year’s Day as ‘Jumanji’ Crosses $100M at Domestic Box Office",
-     "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-new-years-box-office-jumanji-pendulum-1236788845/",
-     "sommario": "Joseph Gordon-Levitt thriller 'Pendulum' is the lone newcomer in wide release for the holiday frame.",
+     "id": "b8b1ba730b315b0b",
+     "titolo": "Box Office Update: Avengers: Doomsday Eyes $770 Million as Jumanji Surprises and Dune Holds Strong",
+     "link": "https://www.joblo.com/avengers-doomsday-jumanji-dune-box-office-update/",
+     "sommario": "Avengers: Doomsday is heading for a $57 million weekend as Jumanji: Open World exceeds expectations and Dune: Part Three continues to hold strong. The post Box Office…",
      "fonti": [
+      {
+       "nome": "JoBlo",
+       "link": "https://www.joblo.com/avengers-doomsday-jumanji-dune-box-office-update/",
+       "id": "b8b1ba730b315b0b"
+      },
       {
        "nome": "Hollywood Reporter",
        "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-new-years-box-office-jumanji-pendulum-1236788845/",
@@ -113,20 +102,112 @@
      ],
      "data": 1798877288,
      "arg": 0,
-     "testo": true,
+     "testo": false,
      "img": [
-      {
-       "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/XEC1440_comp_WTA_v0650.1048-H-2026.jpg?w=1296&h=730&crop=1",
-       "fonte": "Hollywood Reporter"
-      },
       {
        "url": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD060.jpg",
        "fonte": "Variety"
       }
      ]
+    },
+    {
+     "id": "aee40c450664ddd0",
+     "titolo": "One of Arnold Schwarzenegger’s Most Divisive Sequels Ever Streams on Peacock Today",
+     "link": "https://www.superherohype.com/movies/721615-arnold-schwarzenegger-billion-dollar-action-movie-trilogy-peacock",
+     "sommario": "Arnold Schwarzenegger's most divisive sequels to one of his classic films is now available to stream on Peacock.",
+     "fonti": [
+      {
+       "nome": "SuperHeroHype",
+       "link": "https://www.superherohype.com/movies/721615-arnold-schwarzenegger-billion-dollar-action-movie-trilogy-peacock",
+       "id": "aee40c450664ddd0"
+      },
+      {
+       "nome": "ComingSoon",
+       "link": "https://www.comingsoon.net/movies/news/2253819-arnold-schwarzenegger-billion-dollar-action-movie-trilogy-peacock",
+       "id": "4904cc9d0d4acf48"
+      }
+     ],
+     "data": 1798830000,
+     "arg": 1,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/04/Arnold-Schwarzeneggers-Iconic-Action-Sequel-Is-Leaving-Netflix.jpg?resize=1200,630",
+       "fonte": "SuperHeroHype"
+      },
+      {
+       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/04/Arnold-Schwarzeneggers-Iconic-Action-Sequel-Is-Leaving-Netflix.jpg?w=1024",
+       "fonte": "ComingSoon"
+      }
+     ]
     }
    ],
    "altre": [
+    {
+     "id": "87bb7152576cfc5e",
+     "titolo": "Sydney Sweeney Reportedly a Frontrunner for Robert Pattinson’s James Bond Reboot",
+     "link": "https://collider.com/robert-pattinson-james-bond-reboot-sydney-sweeney-frontrunner/",
+     "sommario": "Sydney Sweeney is officially in the running to be the next Bond Girl opposite Robert Pattinson’s new 007. Read on for more.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/robert-pattinson-james-bond-reboot-sydney-sweeney-frontrunner/",
+       "id": "87bb7152576cfc5e"
+      }
+     ],
+     "data": 1798915307,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/sydney-sweeney-2.jpg?w=1600&h=900&fit=crop",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
+     "id": "fd85e7b13410f026",
+     "titolo": "Robert Downey Jr. Says His MCU Return in ‘Avengers: Doomsday’ Lifted a ‘7-Year Depression’",
+     "link": "https://variety.com/2027/film/news/robert-downey-jr-mcu-return-avengers-doomsday-depression-1236987645/",
+     "sommario": "Robert Downey Jr. was recently resurrected within the MCU as the supervillain Doctor Doom in “Avengers: Doomsday,” a move by co-directors Joe and Anthony Russo that he…",
+     "fonti": [
+      {
+       "nome": "Variety",
+       "link": "https://variety.com/2027/film/news/robert-downey-jr-mcu-return-avengers-doomsday-depression-1236987645/",
+       "id": "fd85e7b13410f026"
+      }
+     ],
+     "data": 1798914338,
+     "arg": 0,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://variety.com/wp-content/uploads/2027/01/GettyImages-2241649356.jpg?w=1000&h=563&crop=1",
+       "fonte": "Variety"
+      }
+     ]
+    },
+    {
+     "id": "ae7817de3ab9e312",
+     "titolo": "The Strange Doomsday Detail That Forshadows 3 Unhappy Endings for Fan-Favorite Avengers",
+     "link": "https://comicbook.com/movies/news/the-strange-doomsday-detail-that-forshadows-3-unhappy-endings-for-fan-favorite-avengers/",
+     "sommario": "Easter eggs, plot details, and fan theories abound following the release of Avengers: Doomsday, the long-awaited penultimate entry of the Multiverse Saga. And now, after…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/movies/news/the-strange-doomsday-detail-that-forshadows-3-unhappy-endings-for-fan-favorite-avengers/",
+       "id": "ae7817de3ab9e312"
+      }
+     ],
+     "data": 1798913676,
+     "arg": 0,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/avengers-doomsday-chris-evans-steve-rogers-hemsworth-thor-simu-liu-shang-chi.jpg?resize=2000,1125",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
     {
      "id": "3caa79b10a3f83de",
      "titolo": "Doomsday’s Directors Had One Rule For Ryan Reynolds’ Deadpool to Appear in An Avengers Movie",
@@ -210,27 +291,6 @@
      ]
     },
     {
-     "id": "217e8369cf69e675",
-     "titolo": "Marvel Outgrossed Warner Bros. & Paramount Combined With Just 3 Movies in 2026",
-     "link": "https://www.cbr.com/marvel-warner-bros-paramount-box-office-2026/",
-     "sommario": "2026 was a massive year for the Marvel Cinematic Universe, so much so that Marvel Studios beat two of the biggest studios combined at the box office.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/marvel-warner-bros-paramount-box-office-2026/",
-       "id": "217e8369cf69e675"
-      }
-     ],
-     "data": 1798906213,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/07/steve-rogers-in-avengers_-doomsday.jpg?w=1600&h=900&fit=crop",
-       "fonte": "CBR"
-      }
-     ]
-    },
-    {
      "id": "053dc81d97da59d2",
      "titolo": "Sgt. Rock Director Explains What Happened To Colin Farrell's R-Rated DC Movie",
      "link": "https://www.slashfilm.com/2361387/sgt-rock-director-what-happened-colin-farrell-r-rated-dc-movie/",
@@ -277,63 +337,6 @@
      ]
     },
     {
-     "id": "9a79c79757bdc972",
-     "titolo": "Marvel Officially Confirms Its Plans For MCU Output After Avengers: Secret Wars",
-     "link": "https://www.slashfilm.com/2359218/marvel-plans-mcu-output-avengers-secret-wars/",
-     "sommario": "Marvel Studios boss Kevin Feige has laid out plans for a 'cadence' of MCU movies and TV shows after Secret Wars, and it looks a lot like the old cadence.",
-     "fonti": [
-      {
-       "nome": "SlashFilm",
-       "link": "https://www.slashfilm.com/2359218/marvel-plans-mcu-output-avengers-secret-wars/",
-       "id": "9a79c79757bdc972"
-      }
-     ],
-     "data": 1798902000,
-     "arg": 2,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.slashfilm.com/img/gallery/marvel-officially-confirms-its-plans-for-mcu-output-after-avengers-secret-wars/l-intro-1798563516.jpg",
-       "fonte": "SlashFilm"
-      },
-      {
-       "url": "https://www.slashfilm.com/img/gallery/marvel-officially-confirms-its-plans-for-mcu-output-after-avengers-secret-wars/intro-1798563516.jpg",
-       "fonte": "SlashFilm"
-      }
-     ]
-    },
-    {
-     "id": "aee40c450664ddd0",
-     "titolo": "One of Arnold Schwarzenegger’s Most Divisive Sequels Ever Streams on Peacock Today",
-     "link": "https://www.superherohype.com/movies/721615-arnold-schwarzenegger-billion-dollar-action-movie-trilogy-peacock",
-     "sommario": "Arnold Schwarzenegger's most divisive sequels to one of his classic films is now available to stream on Peacock.",
-     "fonti": [
-      {
-       "nome": "SuperHeroHype",
-       "link": "https://www.superherohype.com/movies/721615-arnold-schwarzenegger-billion-dollar-action-movie-trilogy-peacock",
-       "id": "aee40c450664ddd0"
-      },
-      {
-       "nome": "ComingSoon",
-       "link": "https://www.comingsoon.net/movies/news/2253819-arnold-schwarzenegger-billion-dollar-action-movie-trilogy-peacock",
-       "id": "4904cc9d0d4acf48"
-      }
-     ],
-     "data": 1798830000,
-     "arg": 1,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/04/Arnold-Schwarzeneggers-Iconic-Action-Sequel-Is-Leaving-Netflix.jpg?resize=1200,630",
-       "fonte": "SuperHeroHype"
-      },
-      {
-       "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/04/Arnold-Schwarzeneggers-Iconic-Action-Sequel-Is-Leaving-Netflix.jpg?w=1024",
-       "fonte": "ComingSoon"
-      }
-     ]
-    },
-    {
      "id": "a8a2cead184f2f24",
      "titolo": "Dave Franco’s 94% RT Wild Fantasy Movie Hits Peacock Streaming Today",
      "link": "https://www.superherohype.com/movies/721599-dave-franco-forgotten-island-peacock-release",
@@ -366,65 +369,107 @@
    ],
    "resto": [
     {
-     "id": "10b3b54827ae09e0",
-     "titolo": "Chris Hemsworth & Scarlett Johansson's Space Opera On Netflix Is 1 Of The Best Movies In A 42-Year-Old Franchise",
-     "link": "https://screenrant.com/chris-hemsworth-scarlett-johansson-transformers-one-best-franchise-movie/",
-     "sommario": "Marvel stars Chris Hemsworth and Scarlett Johansson team up again in this space opera that is on Netflix and is one of the best movies of a franchise.",
+     "id": "129b5a1368a68ebb",
+     "titolo": "Pedro Pascal's New R-Rated Drama Pulled From 30 More Theaters After Sub-$100K Weekend",
+     "link": "https://screenrant.com/pedro-pascal-behemoth-box-office-theater-removal-week-5/",
+     "sommario": "The new R-rated drama starring The Mandalorian's Pedro Pascal is removed from 30 more theaters despite a lack of new release competition.",
      "fonti": [
       {
        "nome": "ScreenRant",
-       "link": "https://screenrant.com/chris-hemsworth-scarlett-johansson-transformers-one-best-franchise-movie/",
-       "id": "10b3b54827ae09e0"
+       "link": "https://screenrant.com/pedro-pascal-behemoth-box-office-theater-removal-week-5/",
+       "id": "129b5a1368a68ebb"
       }
      ],
-     "data": 1798912581,
+     "data": 1798916422,
      "testo": false,
      "img": [
       {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2027/01/a-futuristic-city-in-transformers-one-b67aaac10adf23312217ecb2791c5682.jpg",
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2027/01/pedro-pascal-standing-in-a-snowstorm-in-behemoth-5678390889e837aead152a99f98a0309.jpg",
        "fonte": "ScreenRant"
       }
      ]
     },
     {
-     "id": "f17bbf6f5771544d",
-     "titolo": "7 Ways Sadie Sink's Jean Grey Is Different From Marvel Comics & X-Men Movies (Origin, Sister & More)",
-     "link": "https://screenrant.com/jean-grey-sadie-sink-mcu-marvel-comics-movies-changes-differences/",
-     "sommario": "The MCU's first new X-Men is a very different version from the Jean Grey we've seen before, both in Marvel's comics and on the big screen.",
+     "id": "dbc316b71751cc9a",
+     "titolo": "21 Years Later, Horror Fans Still Deserve to See Wes Craven’s Lost Werewolf Movie",
+     "link": "https://www.polygon.com/wes-craven-cursed-original-directors-cut/",
+     "sommario": "Wes Craven’s 2005 werewolf movie Cursed was radically altered by studio executives. Its original version deserves to see the light of day.",
      "fonti": [
       {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/jean-grey-sadie-sink-mcu-marvel-comics-movies-changes-differences/",
-       "id": "f17bbf6f5771544d"
+       "nome": "Polygon",
+       "link": "https://www.polygon.com/wes-craven-cursed-original-directors-cut/",
+       "id": "dbc316b71751cc9a"
       }
      ],
-     "data": 1798911621,
+     "data": 1798916421,
      "testo": false,
      "img": [
       {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2027/01/sadie-sink-as-jean-grey-in-spiderman-brand-new-day-922b55211105808cbba4ba074d44d20d.jpg",
+       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mcdcurs_ec012-630be00c78ef61004583dd011795ff8c.jpg",
+       "fonte": "Polygon"
+      }
+     ]
+    },
+    {
+     "id": "d338ac80de1f8b39",
+     "titolo": "Logan’s Run Gets a Stunning 4K Upgrade, but Is It Time for a Remake?",
+     "link": "https://www.joblo.com/logans-run-4k-review-arrow-video/",
+     "sommario": "Arrow Video’s gorgeous 4K restoration of Logan’s Run gives us a reason to revisit the 1976 sci-fi classic and wonder whether it’s finally time for a remake. The post…",
+     "fonti": [
+      {
+       "nome": "JoBlo",
+       "link": "https://www.joblo.com/logans-run-4k-review-arrow-video/",
+       "id": "d338ac80de1f8b39"
+      }
+     ],
+     "data": 1798916346,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.joblo.com/wp-content/uploads/2026/01/joblo-headshot-bumbray-300x300.jpg",
+       "fonte": "JoBlo"
+      }
+     ]
+    },
+    {
+     "id": "b7c0fe5980300e0a",
+     "titolo": "7 Coolest Sci-Fi Movie Weapons That Aren't From Star Wars Or Star Trek",
+     "link": "https://screenrant.com/coolest-sci-fi-movie-weapons-not-star-wars-trek/",
+     "sommario": "Star Wars and Star Trek are both full of iconic sci-fi weapons, but they aren't the only franchises with impressive futuristic arsenals.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/coolest-sci-fi-movie-weapons-not-star-wars-trek/",
+       "id": "b7c0fe5980300e0a"
+      }
+     ],
+     "data": 1798913781,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2024/07/frozen-empire-proton.jpeg",
        "fonte": "ScreenRant"
       }
      ]
     },
     {
-     "id": "64f0722f688c0539",
-     "titolo": "Why Star Wars Is Changing Iconic Clone Wars Planet’s Design Clarified By Dave Filoni",
-     "link": "https://screenrant.com/star-wars-ahsoka-season-2-dathomir-design-change-dave-filoni-explained/",
-     "sommario": "Ahsoka season 2 features many connections to The Clone Wars, including an iconic planet from the animated series that received a new design.",
+     "id": "1e77ff6887c61bad",
+     "titolo": "We Officially Ranked the 10 Best Mystery Films of All Time",
+     "link": "https://collider.com/best-mystery-films-of-all-time/",
+     "sommario": "From The Usual Suspects to Prisoners, these classics turn scattered clues and uneasy suspects into suspense that keeps viewers guessing.",
      "fonti": [
       {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/star-wars-ahsoka-season-2-dathomir-design-change-dave-filoni-explained/",
-       "id": "64f0722f688c0539"
+       "nome": "Collider",
+       "link": "https://collider.com/best-mystery-films-of-all-time/",
+       "id": "1e77ff6887c61bad"
       }
      ],
-     "data": 1798911083,
+     "data": 1798913357,
      "testo": false,
      "img": [
       {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2027/01/eman-esfandi-as-ezra-bridger-on-dathomir-wielding-a-lightsaber-in-ahsoka-season-2-b6ff3270c530d43c486ffbc6c76c6e94.jpg",
-       "fonte": "ScreenRant"
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/prisoners.jpeg",
+       "fonte": "Collider"
       }
      ]
     },
@@ -446,6 +491,36 @@
       {
        "url": "https://deadline.com/wp-content/uploads/2026/12/MCDAVDO_WD053.jpg",
        "fonte": "Deadline"
+      }
+     ]
+    },
+    {
+     "id": "3b62f7e2ba07f308",
+     "titolo": "The 10 Best Postmodern Movies of All Time, Ranked",
+     "link": "https://collider.com/best-postmodern-movies-all-time-ranked/",
+     "sommario": "The best postmodern movies of all time include amazingly subversive classics like The Big Lebowski, Pulp Fiction, and Synecdoche, New York.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/best-postmodern-movies-all-time-ranked/",
+       "id": "3b62f7e2ba07f308"
+      },
+      {
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2359504/best-small-town-tv-shows-ranked/",
+       "id": "8533f570caa5f28b"
+      }
+     ],
+     "data": 1798905720,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/pulp-fiction-1994-3.jpg",
+       "fonte": "Collider"
+      },
+      {
+       "url": "https://www.tvline.com/img/gallery/15-best-small-town-tv-shows-of-all-time-ranked/intro-1798581030.jpg",
+       "fonte": "TVLine"
       }
      ]
     },
@@ -472,27 +547,6 @@
      ]
     },
     {
-     "id": "093dd249be3b5cea",
-     "titolo": "6 Movies Like James Bond, but Better",
-     "link": "https://collider.com/movies-like-james-bond-but-better/",
-     "sommario": "Discover six spy movies beyond James Bond, including Bourne, The Man From U.N.C.L.E., and Tinker Tailor Soldier Spy.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/movies-like-james-bond-but-better/",
-       "id": "093dd249be3b5cea"
-      }
-     ],
-     "data": 1798903698,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/the-bourne-ultimatum-matt-damon.jpg",
-       "fonte": "Collider"
-      }
-     ]
-    },
-    {
      "id": "18905f40e29c0da2",
      "titolo": "Why Sean Connery’s Final James Bond Movie Still Divides Fans Over 40 Years Later",
      "link": "https://www.joblo.com/never-say-never-again-sean-connery-james-bond/",
@@ -514,27 +568,6 @@
      ]
     },
     {
-     "id": "227f8536a2d749c0",
-     "titolo": "Henry Cavill’s Near-Perfect Spy Thriller Is Officially a Streaming Hit Again",
-     "link": "https://collider.com/henry-cavill-mission-impossbile-fallout-streaming-success-january-2027/",
-     "sommario": "Henry Cavill's action thriller with a 98% approval rating from critics on Rotten Tomatoes is finding new life as a streaming hit.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/henry-cavill-mission-impossbile-fallout-streaming-success-january-2027/",
-       "id": "227f8536a2d749c0"
-      }
-     ],
-     "data": 1798902019,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/04/img_9105-1.jpg",
-       "fonte": "Collider"
-      }
-     ]
-    },
-    {
      "id": "61a863592c998a17",
      "titolo": "Top 10 Female Movie Anti-Heroes in Horror, Action, and Sci-Fi",
      "link": "https://www.joblo.com/genre-movie-anti-heroines/",
@@ -552,48 +585,6 @@
       {
        "url": "https://www.joblo.com/wp-content/uploads/2021/07/jake-dee11.jpeg",
        "fonte": "JoBlo"
-      }
-     ]
-    },
-    {
-     "id": "690b426a417a7fc1",
-     "titolo": "Forget ‘MobLand,’ Apple TV’s New Crime Thriller Officially Arrives This Week",
-     "link": "https://collider.com/the-wanted-man-apple-tv-release-date-january-2027/",
-     "sommario": "Apple TV’s The Wanted Man stars Hugh Laurie in a new gangster thriller from Hijack creator George Kay, premiering January 6, 2027.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/the-wanted-man-apple-tv-release-date-january-2027/",
-       "id": "690b426a417a7fc1"
-      }
-     ],
-     "data": 1798901118,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/hugh-laurie-the-wanted-man.jpg",
-       "fonte": "Collider"
-      }
-     ]
-    },
-    {
-     "id": "932c8a6db15cca88",
-     "titolo": "The 6 Most Important Fantasy Movies of the 2000s, Ranked",
-     "link": "https://collider.com/most-important-fantasy-movies-2000s-ranked/",
-     "sommario": "Harry Potter and the Sorcerer's Stone and Spirited Away are among the best fantasy movies of the 2000s.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/most-important-fantasy-movies-2000s-ranked/",
-       "id": "932c8a6db15cca88"
-      }
-     ],
-     "data": 1798900938,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/09/harry-potter-and-the-sorcerers-stone_b8c7su.jpg",
-       "fonte": "Collider"
       }
      ]
     },
@@ -680,48 +671,6 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/11/wolverine-deadpool-and-wolverine.jpg?w=1056",
        "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "954d824b08efe0e4",
-     "titolo": "Karl Urban’s R-Rated 116-Minute Action Fantasy Officially Lands on Prime Video",
-     "link": "https://www.polygon.com/mortal-kombat-2-streaming-hbo-max-prime-video/",
-     "sommario": "Mortal Kombat II stars Karl Urban as Johnny Cage, recapturing the campy fun of ’90s video game adaptations. It's now streaming on Prime Video.",
-     "fonti": [
-      {
-       "nome": "Polygon",
-       "link": "https://www.polygon.com/mortal-kombat-2-streaming-hbo-max-prime-video/",
-       "id": "954d824b08efe0e4"
-      }
-     ],
-     "data": 1798887620,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mcdmoko_wb046-eebebe032f2801ce7def304c11ce5a8a.jpg",
-       "fonte": "Polygon"
-      }
-     ]
-    },
-    {
-     "id": "d8a419824673e66e",
-     "titolo": "5 Best Gothic Horror Movies To Binge This Winter",
-     "link": "https://www.polygon.com/gothic-horror-movies-binge-winter/",
-     "sommario": "Stories about grief, obsession, madness, and devotion.",
-     "fonti": [
-      {
-       "nome": "Polygon",
-       "link": "https://www.polygon.com/gothic-horror-movies-binge-winter/",
-       "id": "d8a419824673e66e"
-      }
-     ],
-     "data": 1798887140,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/04/vampire-hunter-d-mier-link.jpg",
-       "fonte": "Polygon"
       }
      ]
     },
@@ -870,48 +819,6 @@
      "img": [
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/10/home-alone-movie-still.jpg?w=1056",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "245fdc07993e3373",
-     "titolo": "Bruce Campbell Reveals How Stephen King Saved the Evil Dead Franchise",
-     "link": "https://comicbook.com/movies/news/bruce-campbell-reveals-how-stephen-king-saved-the-evil-dead-franchise/",
-     "sommario": "Image Courtesy of Renaissance Pictures Bruce Campbell said the reason Sam Raimi was able to get financing to make Evil Dead II was Stephen King. The story of how King…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/movies/news/bruce-campbell-reveals-how-stephen-king-saved-the-evil-dead-franchise/",
-       "id": "245fdc07993e3373"
-      }
-     ],
-     "data": 1798843101,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2025/10/The-Deaditte-in-Evil-Dead-2.jpg?w=1056",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "31e9e01db58f2ee3",
-     "titolo": "Denis Villeneuve Has an Update on His Next Sci-Fi Adaptation After Five Years of Waiting",
-     "link": "https://comicbook.com/movies/news/denis-villeneuve-has-an-update-on-his-next-sci-fi-adaptation-after-four-years-of-waiting/",
-     "sommario": "It seems the last decade spent with Paul Atreides and co. on Arrakis wasn’t enough for director Denis Villeneuve when it comes to sci-fi. He now hopes to adapt another…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/movies/news/denis-villeneuve-has-an-update-on-his-next-sci-fi-adaptation-after-four-years-of-waiting/",
-       "id": "31e9e01db58f2ee3"
-      }
-     ],
-     "data": 1798842611,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2021/04/c74b51d3-152c-491f-a9aa-47fb82e3d591.jpg?w=1056",
        "fonte": "ComicBook"
       }
      ]
@@ -1374,7 +1281,7 @@
    "argomenti": [
     {
      "nome": "Avengers Doomsday",
-     "quante": 7
+     "quante": 9
     },
     {
      "nome": "Sequels Streams",
@@ -1389,72 +1296,90 @@
      "quante": 3
     }
    ],
-   "totale": 62
+   "totale": 57
   },
   {
    "slug": "serie-tv",
    "nome": "Serie TV",
    "top": [
     {
-     "id": "f0fcebc075337233",
-     "titolo": "Mahershala Ali's Anti-Blade 112-Minute Assassin Thriller With 95% RT Is a Streaming Smash Hit",
-     "link": "https://www.cbr.com/nosferatu-robert-egger-vampire-horror-streaming-hit-werwulf/",
-     "sommario": "One of the best vampire horror movies of all-time is taking another bite out of streaming.",
+     "id": "b4d80977ff222dc1",
+     "titolo": "Luke Skywalker’s Original Trilogy Officially Returns This Week for ‘Star Wars’ 50th Anniversary",
+     "link": "https://collider.com/star-wars-50th-anniversary-luke-skywalker-original-trilogy-book/",
+     "sommario": "Star Wars celebrates its 50th anniversary with a new edition of Luke Skywalker’s original trilogy featuring Ralph McQuarrie’s concept art.",
      "fonti": [
       {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/nosferatu-robert-egger-vampire-horror-streaming-hit-werwulf/",
-       "id": "f0fcebc075337233"
+       "nome": "Collider",
+       "link": "https://collider.com/star-wars-50th-anniversary-luke-skywalker-original-trilogy-book/",
+       "id": "b4d80977ff222dc1"
       }
      ],
-     "data": 1798912818,
+     "data": 1798916481,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/02/mv5bmzllmzi4ndqtndlini00m2uzltgwmwitmja5zdflmzdjzdu2xkeyxkfqcgc-_v1_ql75_ux804_.jpg?w=1200&h=675&fit=crop",
-       "fonte": "CBR"
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/star-wars-return-of-the-jedi-mark-hamill-luke-skywalker.jpg?w=1600&h=900&fit=crop",
+       "fonte": "Collider"
       }
      ]
     },
     {
-     "id": "5511c49bfa61751e",
-     "titolo": "Zach Creggers’ Resident Evil Officially Confirms Streaming Release Date On Netflix",
-     "link": "https://screenrant.com/zach-cregger-resident-evil-movie-netflix-streaming-release-date-confirmed/",
-     "sommario": "Zach Creggers pulled a knockout with his Resident Evil adaptation, and months later, the movie has officially been set to stream on Netflix.",
+     "id": "5e6405947e220084",
+     "titolo": "Is Zach Cregger's Resident Evil on Netflix? Streaming Date Confirmed",
+     "link": "https://www.pushsquare.com/news/2027/01/is-zach-creggers-resident-evil-on-netflix-streaming-date-confirmed",
+     "sommario": "Not long to wait. If you haven’t had a chance to watch Sony and Zach Cregger’s award winning adaptation of Resident Evil yet, you’ll be able to stream it on Netflix from…",
      "fonti": [
       {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/zach-cregger-resident-evil-movie-netflix-streaming-release-date-confirmed/",
-       "id": "5511c49bfa61751e"
+       "nome": "Push Square",
+       "link": "https://www.pushsquare.com/news/2027/01/is-zach-creggers-resident-evil-on-netflix-streaming-date-confirmed",
+       "id": "5e6405947e220084"
       }
      ],
-     "data": 1798911313,
+     "data": 1798912800,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2027/01/austin-abrams-firing-his-gun-in-resident-evil-71371901e2e1ce04fbafc07ad8ffe0ec.jpg?w=1600&h=900&fit=crop",
-       "fonte": "ScreenRant"
+       "url": "https://images.pushsquare.com/419459f491ede/1280x720.jpg",
+       "fonte": "Push Square"
+      },
+      {
+       "url": "https://images.pushsquare.com/419459f491ede/small.jpg",
+       "fonte": "Push Square"
       }
      ]
     },
     {
-     "id": "a64e8f509e083591",
-     "titolo": "‘Ahsoka’ Season 2 — Battle of Dathomir Is In Episode Six, ‘Andor’ VFX Artist Was Brought In, Plus More Details Revealed",
-     "link": "https://www.starwarsnewsnet.com/2027/01/ahsoka-season-2-battle-of-dathomir-is-in-episode-six-andor-vfx-artist-was-brought-in-plus-more-details-revealed.html",
-     "sommario": "Star Wars: Ahsoka Season 2 won’t hold back on the hellish spectacle of Dathomir, as a set visit revealed that The post ‘Ahsoka’ Season 2 — Battle of Dathomir Is In…",
+     "id": "24d0a9586af62c8c",
+     "titolo": "HBO's Harry Potter Premiere Has A Voldemort Easter Egg That Sets Up Goblet Of Fire",
+     "link": "https://www.slashfilm.com/2360865/harry-potter-hbo-premiere-voldemort-goblet-of-fire-easter-egg-rat/",
+     "sommario": "An Easter egg in the premiere of HBO's Harry Potter series lays the groundwork for Voldemort's return in a future season based on the book Goblet of Fire.",
      "fonti": [
       {
-       "nome": "Star Wars News Net",
-       "link": "https://www.starwarsnewsnet.com/2027/01/ahsoka-season-2-battle-of-dathomir-is-in-episode-six-andor-vfx-artist-was-brought-in-plus-more-details-revealed.html",
-       "id": "a64e8f509e083591"
+       "nome": "SlashFilm",
+       "link": "https://www.slashfilm.com/2360865/harry-potter-hbo-premiere-voldemort-goblet-of-fire-easter-egg-rat/",
+       "id": "24d0a9586af62c8c"
+      },
+      {
+       "nome": "Polygon",
+       "link": "https://www.polygon.com/harry-potter-films-dominate-streaming-after-show/",
+       "id": "194af2b7cf32b0f3"
       }
      ],
-     "data": 1798848753,
+     "data": 1798909221,
+     "arg": 0,
      "testo": true,
      "img": [
       {
-       "url": "https://www.starwarsnewsnet.com/wp-content/uploads/2027/01/AHSOKA-FF-1.2.24-scaled.jpg",
-       "fonte": "Star Wars News Net"
+       "url": "https://www.slashfilm.com/img/gallery/hbos-harry-potter-premiere-has-a-voldemort-easter-egg-that-sets-up-goblet-of-fire/l-intro-1798724106.jpg",
+       "fonte": "SlashFilm"
+      },
+      {
+       "url": "https://www.slashfilm.com/img/gallery/hbos-harry-potter-premiere-has-a-voldemort-easter-egg-that-sets-up-goblet-of-fire/intro-1798724106.jpg",
+       "fonte": "SlashFilm"
+      },
+      {
+       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/harry-potter-and-the-sorcerer-s-stone.jpeg",
+       "fonte": "Polygon"
       }
      ]
     },
@@ -1554,24 +1479,86 @@
    ],
    "altre": [
     {
-     "id": "194af2b7cf32b0f3",
-     "titolo": "The Harry Potter Movies Are Taking Over HBO Max After the New TV Show’s Premiere",
-     "link": "https://www.polygon.com/harry-potter-films-dominate-streaming-after-show/",
-     "sommario": "With the new Harry Potter TV show airing on HBO, the original films have dominated streaming alongside it.",
+     "id": "d77e768491b7da91",
+     "titolo": "All 31 Episodes Of This Game Of Thrones Star's Sci-Fi Series Are Worth Watching",
+     "link": "https://screenrant.com/terminator-sarah-connor-chronicles-sci-fi-worth-watching/",
+     "sommario": "Before she went to Westeros, one of the main stars of Game of Thrones led the cast of a severely underrated science fiction show with two seasons.",
      "fonti": [
       {
-       "nome": "Polygon",
-       "link": "https://www.polygon.com/harry-potter-films-dominate-streaming-after-show/",
-       "id": "194af2b7cf32b0f3"
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/terminator-sarah-connor-chronicles-sci-fi-worth-watching/",
+       "id": "d77e768491b7da91"
       }
      ],
-     "data": 1798909221,
-     "arg": 0,
+     "data": 1798916422,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/harry-potter-and-the-sorcerer-s-stone.jpeg?w=1600&h=900&fit=crop",
-       "fonte": "Polygon"
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/terminator-the-sarah-connor-chronicles_53ldmw-7c59d499c872261feafca6aaead93182.jpg?w=1600&h=900&fit=crop",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "f6f9ed53fbc874c3",
+     "titolo": "David Hasselhoff’s Mitch Return Status In Fox’s Baywatch Reboot Confirmed By Showrunner",
+     "link": "https://screenrant.com/baywatch-show-reboot-david-hasselhoff-mitch-return-status-matt-nix/",
+     "sommario": "Fox is preparing for a new Baywatch reboot premiering this month, and the showrunner has revealed whether David Hasselhoff could return as Mitch.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/baywatch-show-reboot-david-hasselhoff-mitch-return-status-matt-nix/",
+       "id": "f6f9ed53fbc874c3"
+      }
+     ],
+     "data": 1798915887,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2027/01/david-hasselhoff-as-mitch-smiling-in-baywatch-hawaiian-night-518520290e5284a07a38e2a4576d808b.jpg?w=1600&h=900&fit=crop",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "8137bb1472e439d4",
+     "titolo": "'The Pitt' Season 3 Needs To Address These 8 Things (or Else)",
+     "link": "https://collider.com/the-pitt-season-3-things-to-address/",
+     "sommario": "The Pitt is set to debut its highly anticipated Season 3 soon, and there are a few pressing issues that need to be addressed in the medical drama.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/the-pitt-season-3-things-to-address/",
+       "id": "8137bb1472e439d4"
+      }
+     ],
+     "data": 1798914018,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/the-pitt-season-3-noah-wyle.jpg?w=1600&h=900&fit=crop",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
+     "id": "f0fcebc075337233",
+     "titolo": "Mahershala Ali's Anti-Blade 112-Minute Assassin Thriller With 95% RT Is a Streaming Smash Hit",
+     "link": "https://www.cbr.com/nosferatu-robert-egger-vampire-horror-streaming-hit-werwulf/",
+     "sommario": "One of the best vampire horror movies of all-time is taking another bite out of streaming.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/nosferatu-robert-egger-vampire-horror-streaming-hit-werwulf/",
+       "id": "f0fcebc075337233"
+      }
+     ],
+     "data": 1798912818,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/02/mv5bmzllmzi4ndqtndlini00m2uzltgwmwitmja5zdflmzdjzdu2xkeyxkfqcgc-_v1_ql75_ux804_.jpg?w=1200&h=675&fit=crop",
+       "fonte": "CBR"
       }
      ]
     },
@@ -1593,27 +1580,6 @@
       {
        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Jason-Statham-1.jpg?resize=1200,630",
        "fonte": "ComingSoon"
-      }
-     ]
-    },
-    {
-     "id": "0d5f9164b72eca34",
-     "titolo": "Netflix’s New Sci-Fi Movie Recruited the ‘Star Wars’ Legend Behind Darth Vader and R2-D2",
-     "link": "https://collider.com/ben-burtt-ray-gunn-netflix-star-wars-darth-vader-rs-d2-sound-effects/",
-     "sommario": "Star Wars prequel editor and legendary sound designer Ben Burtt breaks down some of his biggest movies in an exclusive interview with Collider.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/ben-burtt-ray-gunn-netflix-star-wars-darth-vader-rs-d2-sound-effects/",
-       "id": "0d5f9164b72eca34"
-      }
-     ],
-     "data": 1798906527,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/ray-gunn-ben-burtt-interview-site.jpg?w=1600&h=900&fit=crop",
-       "fonte": "Collider"
       }
      ]
     },
@@ -1685,74 +1651,23 @@
      ]
     },
     {
-     "id": "3c1090d2580cde62",
-     "titolo": "Adam Driver Guest-Starred On The Simpsons As His Fan-Favorite HBO Series' Character",
-     "link": "https://www.tvline.com/2360682/adam-driver-guest-starred-simpsons-hbo-character-girls-adam-sackler/",
-     "sommario": "Adam Driver is one of many stars who have graced the world of The Simpsons, having appeared in one of the most divisive episodes of the show's modern era.",
+     "id": "a64e8f509e083591",
+     "titolo": "‘Ahsoka’ Season 2 — Battle of Dathomir Is In Episode Six, ‘Andor’ VFX Artist Was Brought In, Plus More Details Revealed",
+     "link": "https://www.starwarsnewsnet.com/2027/01/ahsoka-season-2-battle-of-dathomir-is-in-episode-six-andor-vfx-artist-was-brought-in-plus-more-details-revealed.html",
+     "sommario": "Star Wars: Ahsoka Season 2 won’t hold back on the hellish spectacle of Dathomir, as a set visit revealed that The post ‘Ahsoka’ Season 2 — Battle of Dathomir Is In…",
      "fonti": [
       {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2360682/adam-driver-guest-starred-simpsons-hbo-character-girls-adam-sackler/",
-       "id": "3c1090d2580cde62"
+       "nome": "Star Wars News Net",
+       "link": "https://www.starwarsnewsnet.com/2027/01/ahsoka-season-2-battle-of-dathomir-is-in-episode-six-andor-vfx-artist-was-brought-in-plus-more-details-revealed.html",
+       "id": "a64e8f509e083591"
       }
      ],
-     "data": 1798891920,
+     "data": 1798848753,
      "testo": true,
      "img": [
       {
-       "url": "https://www.tvline.com/img/gallery/adam-driver-guest-starred-on-the-simpsons-as-his-fan-favorite-hbo-series-character/l-intro-1798678926.jpg",
-       "fonte": "TVLine"
-      },
-      {
-       "url": "https://www.tvline.com/img/gallery/adam-driver-guest-starred-on-the-simpsons-as-his-fan-favorite-hbo-series-character/intro-1798678926.jpg",
-       "fonte": "TVLine"
-      }
-     ]
-    },
-    {
-     "id": "e1b970d45b170fc5",
-     "titolo": "Amazon TV Boss Defends Massive 'Rings Of Power' Gamble To Give 'The Lord Of The Rings' Spin-off Series A $200M Budget Following Divisive Audience Response",
-     "link": "https://thedirect.com/article/the-rings-of-power-lord-of-the-rings-series-amazon-budget",
-     "sommario": "The Rings of Power is one of the most expensive streaming shows in history, and Amazon thinks it's worth every dollar.",
-     "fonti": [
-      {
-       "nome": "The Direct",
-       "link": "https://thedirect.com/article/the-rings-of-power-lord-of-the-rings-series-amazon-budget",
-       "id": "e1b970d45b170fc5"
-      }
-     ],
-     "data": 1798891407,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://images.thedirect.com/media/article_full/rings-power-prime.jpg",
-       "fonte": "The Direct"
-      }
-     ]
-    },
-    {
-     "id": "074215a802ebb6f1",
-     "titolo": "Harry Potter's New Hagrid Actor's Big Break Came On A Cult Classic British Sitcom",
-     "link": "https://www.tvline.com/2360602/harry-potter-hagrid-actor-nick-frost-break-cult-classic-british-sitcom-spaced/",
-     "sommario": "Before he was helping Harry out as Hagrid, Nick Frost starred in this series that has since become a cult classic of sorts, and features another big star.",
-     "fonti": [
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2360602/harry-potter-hagrid-actor-nick-frost-break-cult-classic-british-sitcom-spaced/",
-       "id": "074215a802ebb6f1"
-      }
-     ],
-     "data": 1798890720,
-     "arg": 0,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.tvline.com/img/gallery/harry-potters-new-hagrid-actors-big-break-came-on-a-cult-classic-british-sitcom/l-intro-1798671359.jpg",
-       "fonte": "TVLine"
-      },
-      {
-       "url": "https://www.tvline.com/img/gallery/harry-potters-new-hagrid-actors-big-break-came-on-a-cult-classic-british-sitcom/intro-1798671359.jpg",
-       "fonte": "TVLine"
+       "url": "https://www.starwarsnewsnet.com/wp-content/uploads/2027/01/AHSOKA-FF-1.2.24-scaled.jpg",
+       "fonte": "Star Wars News Net"
       }
      ]
     },
@@ -1780,23 +1695,249 @@
    ],
    "resto": [
     {
-     "id": "5db17cf59c08c9ed",
-     "titolo": "Marvel's 26-Episode Anthology Series Should Have Lasted Forever",
-     "link": "https://screenrant.com/marvel-what-if-should-last-forever/",
-     "sommario": "Marvel's TV shows have been hit or miss throughout the Disney+ era, but its ambitious anthology series is the one that should've lasted forever.",
+     "id": "03e70ca0e2bcb9be",
+     "titolo": "Tom Cruise’s $1.5 Billion Legacy Sequel Is Taking Over Paramount+ Again — and It’s Easy to Guess Why",
+     "link": "https://www.polygon.com/top-gun-maverick-new-streaming-success/",
+     "sommario": "The 2022 hit brought a box office boom. And now its finding success again on streaming.",
      "fonti": [
       {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/marvel-what-if-should-last-forever/",
-       "id": "5db17cf59c08c9ed"
+       "nome": "Polygon",
+       "link": "https://www.polygon.com/top-gun-maverick-new-streaming-success/",
+       "id": "03e70ca0e2bcb9be"
       }
      ],
-     "data": 1798912821,
+     "data": 1798916421,
      "testo": false,
      "img": [
       {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/benedict-cumberbatch-as-doctor-strange-in-avengers_-infinity-war.jpg",
+       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24516679/tgm_ff_026r.jpg",
+       "fonte": "Polygon"
+      }
+     ]
+    },
+    {
+     "id": "27571e783610bae4",
+     "titolo": "8 Forgotten Fantasy Series That Have Aged Like Fine Wine",
+     "link": "https://collider.com/forgotten-fantasy-series-aged-fine-wine/",
+     "sommario": "Atlantis, Pushing Daisies, Samurai Jack, Merlin, and more make up our list of forgotten fantasy shows that have aged like fine wine.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/forgotten-fantasy-series-aged-fine-wine/",
+       "id": "27571e783610bae4"
+      }
+     ],
+     "data": 1798916238,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/paesephae-atlantis.jpg",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
+     "id": "9ef6bb9aea5ed186",
+     "titolo": "Law & Order: SVU Teases Major Character Comeback After 9 Years",
+     "link": "https://www.cbr.com/law-order-svu-stephanie-march-alexandra-cabot-return/",
+     "sommario": "Law & Order: SVU fans can officially look forward to seeing one of their favorite characters return to the hit procedural after nearly a decade.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/law-order-svu-stephanie-march-alexandra-cabot-return/",
+       "id": "9ef6bb9aea5ed186"
+      }
+     ],
+     "data": 1798915337,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/10/mariska-hargitay-as-olivia-benson-on-law-order-svu.jpg",
+       "fonte": "CBR"
+      }
+     ]
+    },
+    {
+     "id": "4dd7f6ddbd4524e1",
+     "titolo": "AEW Dynamite Review: MJF Retains as Fletcher and Bayne Win Titles",
+     "link": "https://bleedingcool.com/tv/aew-dynamite-review-mjf-retains-as-fletcher-and-bayne-win-titles/",
+     "sommario": "Kyle Fletcher won the TNT Title and Megan Bayne took the TBS Title at New Year’s Smash. MJF retained the AEW World Championship against Konosuke Takeshita.",
+     "fonti": [
+      {
+       "nome": "Bleeding Cool",
+       "link": "https://bleedingcool.com/tv/aew-dynamite-review-mjf-retains-as-fletcher-and-bayne-win-titles/",
+       "id": "4dd7f6ddbd4524e1"
+      }
+     ],
+     "data": 1798914969,
+     "testo": false,
+     "img": []
+    },
+    {
+     "id": "9c662f1bbaea721c",
+     "titolo": "The Big Bang Theory Spinoff Series’ Season 2 Reportedly Gets Major Production Update",
+     "link": "https://screenrant.com/stuart-fails-to-save-the-universe-season-2-production-timeline-report/",
+     "sommario": "The Big Bang Theory spinoff series is returning for more chaos in season 2, as a new production report seemingly confirms a major update.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/stuart-fails-to-save-the-universe-season-2-production-timeline-report/",
+       "id": "9c662f1bbaea721c"
+      }
+     ],
+     "data": 1798914747,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/raj-in-stuart-fails-to-save-the-universe.jpg",
        "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "9baa9b225269bbf5",
+     "titolo": "CBS Abandons Kayce's Single Most Compelling Narrative In Yellowstone (For Now)",
+     "link": "https://screenrant.com/marshals-kayce-andrea-romance-abandon-temporary/",
+     "sommario": "Marshals pauses Kayce and Andrea’s romance as Kayce explores a new connection in season 2, but it may not be totally over.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/marshals-kayce-andrea-romance-abandon-temporary/",
+       "id": "9baa9b225269bbf5"
+      }
+     ],
+     "data": 1798914621,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/3246347_ymar_s2_0452bc-e2d83c1d88bb185be3357bc00ba57ae8.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "a62f3c3ea5b78643",
+     "titolo": "Prime Video’s 8-Part Sci-Fi Epic Officially Hits a 30-Day Streaming Streak",
+     "link": "https://collider.com/blade-runner-2099-streaming-hit-30-days-prime-video-december-2026/",
+     "sommario": "Prime Video’s 8-part sci-fi sequel series, 'Blade Runner 2099,' has been a streaming hit for over 30 days. Read on for more.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/blade-runner-2099-streaming-hit-30-days-prime-video-december-2026/",
+       "id": "a62f3c3ea5b78643"
+      }
+     ],
+     "data": 1798914618,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/04/prime-video-logo.jpg",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
+     "id": "9d1d6aa141635c9d",
+     "titolo": "Steven Spielberg’s 10-Part Sci-Fi Epic Beats The X-Files at Its Own Game",
+     "link": "https://www.cbr.com/steven-spielberg-taken-better-than-the-x-files/",
+     "sommario": "Steven Spielberg's most underrated project skated by The X-Files fans without notice.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/steven-spielberg-taken-better-than-the-x-files/",
+       "id": "9d1d6aa141635c9d"
+      }
+     ],
+     "data": 1798914618,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/08/instar54694740-cropped.jpg",
+       "fonte": "CBR"
+      }
+     ]
+    },
+    {
+     "id": "e41a463adf6057af",
+     "titolo": "5 Ways House of the Dragon’s Final Season Could Be a Better Ending Than Game of Thrones",
+     "link": "https://comicbook.com/tv-shows/list/5-ways-house-of-the-dragons-final-season-could-be-a-better-ending-than-game-of-thrones/",
+     "sommario": "As excited as so many of us were for the premiere of House of the Dragon in 2022, the series was approached with a fair bit of caution. Game of Thrones was a monster hit…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/tv-shows/list/5-ways-house-of-the-dragons-final-season-could-be-a-better-ending-than-game-of-thrones/",
+       "id": "e41a463adf6057af"
+      }
+     ],
+     "data": 1798914180,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/08/house-of-the-dragon-season-3-ep-6-rhaenyra.jpg?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "8dbace9416f4227e",
+     "titolo": "Leonard Nimoy Starred In An Obscure Cartoon Network Special Based On A Ray Bradbury Book",
+     "link": "https://www.tvline.com/2360653/leonard-nimoy-cartoon-network-special-ray-bradbury-book-the-halloween-tree/",
+     "sommario": "Leonard Nimoy starred in a Halloween special that Cartoon Network reran for years and earned Ray Bradbury a Daytime Emmy for adapting his own book.",
+     "fonti": [
+      {
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2360653/leonard-nimoy-cartoon-network-special-ray-bradbury-book-the-halloween-tree/",
+       "id": "8dbace9416f4227e"
+      }
+     ],
+     "data": 1798913520,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.tvline.com/img/gallery/leonard-nimoy-starred-in-an-obscure-cartoon-network-special-based-on-a-ray-bradbury-book/intro-1798584257.jpg",
+       "fonte": "TVLine"
+      }
+     ]
+    },
+    {
+     "id": "5264403d850e06bd",
+     "titolo": "7 HBO Miniseries That Are Perfect for a Sunday Binge",
+     "link": "https://collider.com/hbo-miniseries-perfect-sunday-binge/",
+     "sommario": "From ensnaring thrillers like Sharp Objects to powerful dramas like Station Eleven, these HBO miniseries are perfect for a long, Sunday afternoon.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/hbo-miniseries-perfect-sunday-binge/",
+       "id": "5264403d850e06bd"
+      }
+     ],
+     "data": 1798913119,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/amy-adams-in-sharp-objects-1.jpg",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
+     "id": "00e69bdcbbe67c4b",
+     "titolo": "10 Best TV Shows Like Mayfair Witches",
+     "link": "https://www.tvline.com/2361823/best-tv-shows-like-mayfair-witches/",
+     "sommario": "Mayfair Witches is one of the best paranormal and supernatural TV shows currently airing. Here are 10 other shows with similar themes and plots.",
+     "fonti": [
+      {
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2361823/best-tv-shows-like-mayfair-witches/",
+       "id": "00e69bdcbbe67c4b"
+      }
+     ],
+     "data": 1798912920,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.tvline.com/img/gallery/10-best-tv-shows-like-mayfair-witches/intro-1798502733.jpg",
+       "fonte": "TVLine"
       }
      ]
     },
@@ -1823,48 +1964,6 @@
      ]
     },
     {
-     "id": "62635b0a12443e21",
-     "titolo": "Married At First Sight Season 16: Where Are They Now?",
-     "link": "https://screenrant.com/married-at-first-sight-season-16-where-now/",
-     "sommario": "See where Married at First Sight season 16 couples are now, including who stayed married, divorced, or left the reality TV experiment early.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/married-at-first-sight-season-16-where-now/",
-       "id": "62635b0a12443e21"
-      }
-     ],
-     "data": 1798911921,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-31-at-7-39-11-pm-3c5abe5394de014992af2081dfb517c9.png",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
-     "id": "162a6bc6911433f0",
-     "titolo": "CSI’s Best Romance Was An Unscripted Accident",
-     "link": "https://screenrant.com/csi-best-romance-gil-sara-william-peterson-accident/",
-     "sommario": "An unscripted moment shaped Grissom and Sara's romance in CSI, highlighting the show's unique storytelling approach after years of build up.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/csi-best-romance-gil-sara-william-peterson-accident/",
-       "id": "162a6bc6911433f0"
-      }
-     ],
-     "data": 1798911021,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/csi-crime-scene-investigation_umjxv0.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
      "id": "d7ddac38bbed6a86",
      "titolo": "Mike Judge’s Beavis and Butt-Head Just Got Bad News for Its Future After Streaming Removal",
      "link": "https://comicbook.com/tv-shows/news/mike-judges-beavis-and-butt-head-just-got-bad-news-for-its-future-after-streaming-removal/",
@@ -1882,27 +1981,6 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2027/01/Mike-Judge-Beavis-and-Butt-Head-Paramount-Plus-Comedy-Central.jpg?w=1056",
        "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "ddf580edb23407f7",
-     "titolo": "'Landman' Is Changing the Game for the Cast in Season 3",
-     "link": "https://collider.com/taylor-sheridan-landman-season-3-cast-pay-raises/",
-     "sommario": "Taylor Sheridan's Landman Season 3 officially confirms major changes to the cast ahead of its return in 2027.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/taylor-sheridan-landman-season-3-cast-pay-raises/",
-       "id": "ddf580edb23407f7"
-      }
-     ],
-     "data": 1798909219,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/landman-season-3-ali-larter-billy-bob-thornton.jpg",
-       "fonte": "Collider"
       }
      ]
     },
@@ -1965,27 +2043,6 @@
      ]
     },
     {
-     "id": "0d4960b4678d66b2",
-     "titolo": "Amy Poehler's 2-Part Comedy Series Is the Perfect 'Parks and Rec' Replacement",
-     "link": "https://collider.com/dig-peacock-amy-poehler-perfect-parks-and-rec-replacement/",
-     "sommario": "Peacock’s Dig pairs Amy Poehler’s comedy with archaeology, mystery, and memorable characters, perfect for fans missing Parks and Rec.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/dig-peacock-amy-poehler-perfect-parks-and-rec-replacement/",
-       "id": "0d4960b4678d66b2"
-      }
-     ],
-     "data": 1798906999,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/dig-amy-poehler-peacock-1.jpeg",
-       "fonte": "Collider"
-      }
-     ]
-    },
-    {
      "id": "f70b9e83be03950f",
      "titolo": "Before Jump The Shark, Happy Days Gave Us Chuck Cunningham Syndrome",
      "link": "https://www.tvline.com/2361466/before-jump-the-shark-happy-days-chuck-cunningham-syndrome/",
@@ -2025,27 +2082,6 @@
       {
        "url": "https://www.slashfilm.com/img/gallery/15-best-sci-fi-tv-shows-adapted-from-books-ranked/intro-1796927696.jpg",
        "fonte": "SlashFilm"
-      }
-     ]
-    },
-    {
-     "id": "8533f570caa5f28b",
-     "titolo": "15 Best Small Town TV Shows Of All Time, Ranked",
-     "link": "https://www.tvline.com/2359504/best-small-town-tv-shows-ranked/",
-     "sommario": "As these shows prove, a big-city setting isn't required for great TV. Some of the best shows of all time found fascinating stories to tell in small towns.",
-     "fonti": [
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2359504/best-small-town-tv-shows-ranked/",
-       "id": "8533f570caa5f28b"
-      }
-     ],
-     "data": 1798905720,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.tvline.com/img/gallery/15-best-small-town-tv-shows-of-all-time-ranked/intro-1798581030.jpg",
-       "fonte": "TVLine"
       }
      ]
     },
@@ -2092,22 +2128,22 @@
      ]
     },
     {
-     "id": "e531d6232185ae50",
-     "titolo": "Why Nat Morgan From Baywatch Looks So Familiar",
-     "link": "https://www.tvline.com/2361435/nat-morgan-baywatch-actress-hassie-harrison/",
-     "sommario": "Before she hit the beach as Nat Morgan on Fox's Baywatch reboot, the actor behind the lifeguard played a firefighter and a barrel racer on TV.",
+     "id": "a1cf5219c575f2d1",
+     "titolo": "Why Charlie Vale From Baywatch Looks So Familiar",
+     "link": "https://www.tvline.com/2361605/charlie-vale-baywatch-actress-jessica-belkin/",
+     "sommario": "If the actress who plays Charlie Vale in Fox's \"Baywatch\" revival looks familiar to you, it's likely because she had a busy 2026, both in film and on TV.",
      "fonti": [
       {
        "nome": "TVLine",
-       "link": "https://www.tvline.com/2361435/nat-morgan-baywatch-actress-hassie-harrison/",
-       "id": "e531d6232185ae50"
+       "link": "https://www.tvline.com/2361605/charlie-vale-baywatch-actress-jessica-belkin/",
+       "id": "a1cf5219c575f2d1"
       }
      ],
      "data": 1798905120,
      "testo": false,
      "img": [
       {
-       "url": "https://www.tvline.com/img/gallery/why-nat-morgan-from-baywatch-looks-so-familiar/intro-1798754744.jpg",
+       "url": "https://www.tvline.com/img/gallery/why-charlie-vale-from-baywatch-looks-so-familiar/intro-1798816047.jpg",
        "fonte": "TVLine"
       }
      ]
@@ -2218,27 +2254,6 @@
      ]
     },
     {
-     "id": "b1e2a05e2d547d49",
-     "titolo": "You can boost YouTube TV's audio quality with just a few setting changes",
-     "link": "https://www.engadget.com/2348063/boost-youtube-tv-audio-quality-settings/",
-     "sommario": "Muffled dialogue, out-of-sync voices and silent channels can ruin a whole night of YouTube TV. Here's what to look at before you blame the streaming service.",
-     "fonti": [
-      {
-       "nome": "Engadget",
-       "link": "https://www.engadget.com/2348063/boost-youtube-tv-audio-quality-settings/",
-       "id": "b1e2a05e2d547d49"
-      }
-     ],
-     "data": 1798900200,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.engadget.com/img/gallery/you-can-boost-youtube-tvs-audio-quality-with-just-a-few-setting-changes/intro-1797438176.jpg",
-       "fonte": "Engadget"
-      }
-     ]
-    },
-    {
      "id": "93d464d46d9be2e0",
      "titolo": "Happy Days Star Tom Bosley Appeared In A Gilligan's Island Reunion Movie",
      "link": "https://www.tvline.com/2360968/happy-days-tom-bosley-the-castaways-on-gilligans-island/",
@@ -2299,27 +2314,6 @@
       {
        "url": "https://www.tvline.com/img/gallery/5-best-very-special-episodes-from-70s-sitcoms/intro-1798725616.jpg",
        "fonte": "TVLine"
-      }
-     ]
-    },
-    {
-     "id": "28f2d3838d44bb9c",
-     "titolo": "You can watch over 1,000 free live channels on your Roku TV — here's how",
-     "link": "https://www.engadget.com/2357558/roku-tv-watch-over-1000-free-live-channels/",
-     "sommario": "Just by doing this, you can avoid keeping your cable or satellite subscription but still watch live TV while also streaming with a Roku device.",
-     "fonti": [
-      {
-       "nome": "Engadget",
-       "link": "https://www.engadget.com/2357558/roku-tv-watch-over-1000-free-live-channels/",
-       "id": "28f2d3838d44bb9c"
-      }
-     ],
-     "data": 1798897500,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.engadget.com/img/gallery/you-can-watch-over-1000-free-live-channels-on-your-roku-tv-heres-how/intro-1798469603.jpg",
-       "fonte": "Engadget"
       }
      ]
     },
@@ -2430,6 +2424,48 @@
      ]
     },
     {
+     "id": "3c1090d2580cde62",
+     "titolo": "Adam Driver Guest-Starred On The Simpsons As His Fan-Favorite HBO Series' Character",
+     "link": "https://www.tvline.com/2360682/adam-driver-guest-starred-simpsons-hbo-character-girls-adam-sackler/",
+     "sommario": "Adam Driver is one of many stars who have graced the world of The Simpsons, having appeared in one of the most divisive episodes of the show's modern era.",
+     "fonti": [
+      {
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2360682/adam-driver-guest-starred-simpsons-hbo-character-girls-adam-sackler/",
+       "id": "3c1090d2580cde62"
+      }
+     ],
+     "data": 1798891920,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.tvline.com/img/gallery/adam-driver-guest-starred-on-the-simpsons-as-his-fan-favorite-hbo-series-character/intro-1798678926.jpg",
+       "fonte": "TVLine"
+      }
+     ]
+    },
+    {
+     "id": "e1b970d45b170fc5",
+     "titolo": "Amazon TV Boss Defends Massive 'Rings Of Power' Gamble To Give 'The Lord Of The Rings' Spin-off Series A $200M Budget Following Divisive Audience Response",
+     "link": "https://thedirect.com/article/the-rings-of-power-lord-of-the-rings-series-amazon-budget",
+     "sommario": "The Rings of Power is one of the most expensive streaming shows in history, and Amazon thinks it's worth every dollar.",
+     "fonti": [
+      {
+       "nome": "The Direct",
+       "link": "https://thedirect.com/article/the-rings-of-power-lord-of-the-rings-series-amazon-budget",
+       "id": "e1b970d45b170fc5"
+      }
+     ],
+     "data": 1798891407,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://images.thedirect.com/media/article_full/rings-power-prime.jpg",
+       "fonte": "The Direct"
+      }
+     ]
+    },
+    {
      "id": "8760a29fd636a043",
      "titolo": "5 2027 TV Anniversaries That Will Make You Question The Passage of Time, Including a Marvel Favorite",
      "link": "https://comicbook.com/tv-shows/list/5-2027-tv-anniversaries-that-will-make-you-question-the-passage-of-time-including-a-marvel-favorite/",
@@ -2447,6 +2483,28 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/06/Buffy-in-Buffy-the-Vampire-Slayer.jpg?w=1056",
        "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "074215a802ebb6f1",
+     "titolo": "Harry Potter's New Hagrid Actor's Big Break Came On A Cult Classic British Sitcom",
+     "link": "https://www.tvline.com/2360602/harry-potter-hagrid-actor-nick-frost-break-cult-classic-british-sitcom-spaced/",
+     "sommario": "Before he was helping Harry out as Hagrid, Nick Frost starred in this series that has since become a cult classic of sorts, and features another big star.",
+     "fonti": [
+      {
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2360602/harry-potter-hagrid-actor-nick-frost-break-cult-classic-british-sitcom-spaced/",
+       "id": "074215a802ebb6f1"
+      }
+     ],
+     "data": 1798890720,
+     "arg": 0,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.tvline.com/img/gallery/harry-potters-new-hagrid-actors-big-break-came-on-a-cult-classic-british-sitcom/intro-1798671359.jpg",
+       "fonte": "TVLine"
       }
      ]
     },
@@ -2472,27 +2530,6 @@
      ]
     },
     {
-     "id": "2a2e68def60faca6",
-     "titolo": "Quote Of The Day By Gary Sinise: 'I Thought I Knew Everything, But...'",
-     "link": "https://www.tvline.com/2358341/quote-of-the-day-gary-sinise-learning-about-son/",
-     "sommario": "Mac Sinise passed away in January of 2024 at the age of 33, but his father Gary kept looking into his son's music and writings to find out more.",
-     "fonti": [
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2358341/quote-of-the-day-gary-sinise-learning-about-son/",
-       "id": "2a2e68def60faca6"
-      }
-     ],
-     "data": 1798881900,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.tvline.com/img/gallery/quote-of-the-day-by-gary-sinise-i-thought-i-knew-everything-but/intro-1798493263.jpg",
-       "fonte": "TVLine"
-      }
-     ]
-    },
-    {
      "id": "dfa01808c96a52b9",
      "titolo": "4 Shows That Ruined Their Own Legacy by Running for Too Many Seasons",
      "link": "https://comicbook.com/tv-shows/list/4-shows-that-ruined-their-own-legacy-by-running-for-too-many-seasons/",
@@ -2510,27 +2547,6 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/supernatural-tv-series-sam-and-dean.jpg?w=1056",
        "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "fd52734c5f35c9f7",
-     "titolo": "What To Watch Saturday: The Rockford Files Premiere, Lacey Chabert Hallmark Movie, And More",
-     "link": "https://www.tvline.com/2359118/what-to-watch-january-2-2027-tv-shows-movies-streaming/",
-     "sommario": "On TV this Saturday: David Boreanaz stars in The Rockford Files, Lacey Chabert shares a Venice Kiss, and Sunday Night ﻿Football airs on a special night.",
-     "fonti": [
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2359118/what-to-watch-january-2-2027-tv-shows-movies-streaming/",
-       "id": "fd52734c5f35c9f7"
-      }
-     ],
-     "data": 1798876800,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.tvline.com/img/gallery/w2w-sat-jan-2/intro-1798566579.jpg",
-       "fonte": "TVLine"
       }
      ]
     },
@@ -2635,27 +2651,6 @@
      ]
     },
     {
-     "id": "1ae9ec3dc113068f",
-     "titolo": "Why Nitty From The Rockford Files Looks So Familiar",
-     "link": "https://www.tvline.com/2360062/nitty-the-rockford-files-actor-felix-solis/",
-     "sommario": "If you think you recognize the actor who plays Nitty in the reboot of \"The Rockford Files,\" here's where you may have seen him in action before.",
-     "fonti": [
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2360062/nitty-the-rockford-files-actor-felix-solis/",
-       "id": "1ae9ec3dc113068f"
-      }
-     ],
-     "data": 1798855920,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.tvline.com/img/gallery/why-nitty-from-the-rockford-files-looks-so-familiar/intro-1798647986.jpg",
-       "fonte": "TVLine"
-      }
-     ]
-    },
-    {
      "id": "2355b4277374bb91",
      "titolo": "Brendan Dassey, Subject of Netflix’s ‘Making a Murderer,’ Gets Life Prison Sentence Commuted",
      "link": "https://www.thewrap.com/industry-news/public-policy-legal/brendan-dassey-making-a-murderer-life-sentence-commuted/",
@@ -2670,48 +2665,6 @@
      "data": 1798849041,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "fdbb0bf9096305bd",
-     "titolo": "In Ahsoka Season 2, Hayden Christensen Added Elements of Another Anakin Skywalker Performer’s Work",
-     "link": "https://comicbook.com/tv-shows/news/in-ahsoka-season-2-hayden-christensen-added-elements-of-another-anakin-skywalker-performers-work/",
-     "sommario": "Lucasfilm Star Wars: Ahsoka Season 2 continues the adventures of Ahsoka Tano (Rosario Dawson), the former Padawan of Anakin Skywalker, who struck out on her own after…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/tv-shows/news/in-ahsoka-season-2-hayden-christensen-added-elements-of-another-anakin-skywalker-performers-work/",
-       "id": "fdbb0bf9096305bd"
-      }
-     ],
-     "data": 1798840899,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2027/01/Anakin-Skywalker-in-Ahsoka-Season-2.jpg?w=1056",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "131911dcc5c3f968",
-     "titolo": "Everything New on Streaming in January 2027",
-     "link": "https://www.thewrap.com/creative-content/what-to-watch/everything-new-on-streaming-january-2027/",
-     "sommario": "New year, new streaming options The post Everything New on Streaming in January 2027 appeared first on TheWrap .",
-     "fonti": [
-      {
-       "nome": "TheWrap",
-       "link": "https://www.thewrap.com/creative-content/what-to-watch/everything-new-on-streaming-january-2027/",
-       "id": "131911dcc5c3f968"
-      }
-     ],
-     "data": 1798834500,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.thewrap.com/wp-content/uploads/2026/05/grown-ups.jpg?width=1024&height=576&fit=bounds",
-       "fonte": "TheWrap"
-      }
-     ]
     },
     {
      "id": "797fda3629390491",
@@ -2860,37 +2813,11 @@
      ]
     },
     {
-     "id": "cc57052ac22e941a",
-     "titolo": "How Entertainment Stocks Performed in 2026 | Analysis",
-     "link": "https://www.thewrap.com/industry-news/business/netflix-disney-skydance-fox-comcast-lionsgate-stock-performance-2026/",
-     "sommario": "Shares of Netflix and Skydance fell, while Disney, Lionsgate and Starz shares soared as Hollywood contends with economic uncertainty, AI, media consolidation and the…",
+     "id": "1f0315a585f9c038",
+     "titolo": "TV Premiere Dates 2027: The Complete Guide",
+     "link": "https://www.hollywoodreporter.com/lists/2027-tv-premiere-dates-calendar/",
+     "sommario": "A comprehensive, regularly updated list of start dates for series and specials on streaming, broadcast and cable.",
      "fonti": [
-      {
-       "nome": "TheWrap",
-       "link": "https://www.thewrap.com/industry-news/business/netflix-disney-skydance-fox-comcast-lionsgate-stock-performance-2026/",
-       "id": "cc57052ac22e941a"
-      }
-     ],
-     "data": 1798819200,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.thewrap.com/wp-content/uploads/2026/12/The-Wrap-Up-2026-logo-6.jpg?width=1024&height=192&fit=bounds",
-       "fonte": "TheWrap"
-      }
-     ]
-    },
-    {
-     "id": "f86bcf33c0ec489a",
-     "titolo": "2027 Premiere Dates For New & Returning Series On Broadcast, Streaming & Cable",
-     "link": "https://deadline.com/feature/2027-premiere-dates-broadcast-streaming-cable-1237260974/",
-     "sommario": "Here is Deadline’s annual list of premiere dates for new and returning TV series. Updated daily, the roster covers hundreds of broadcast, cable and streaming programs…",
-     "fonti": [
-      {
-       "nome": "Deadline",
-       "link": "https://deadline.com/feature/2027-premiere-dates-broadcast-streaming-cable-1237260974/",
-       "id": "f86bcf33c0ec489a"
-      },
       {
        "nome": "Hollywood Reporter",
        "link": "https://www.hollywoodreporter.com/lists/2027-tv-premiere-dates-calendar/",
@@ -2899,12 +2826,7 @@
      ],
      "data": 1798817400,
      "testo": false,
-     "img": [
-      {
-       "url": "https://deadline.com/wp-content/uploads/2026/12/2027-premiere-dates-1.jpg",
-       "fonte": "Deadline"
-      }
-     ]
+     "img": []
     },
     {
      "id": "a6877fdae0ac6ac5",
@@ -3026,27 +2948,6 @@
        "fonte": "The Direct"
       }
      ]
-    },
-    {
-     "id": "80d8318aa56464d6",
-     "titolo": "DC Releases Its Last 2026 TV Show As Lanterns Season 2, Batman: Caped Crusader Season 3, My Adventures with Superman Season 4 & More Await Renewal Decisions From DC Studios' Jeremy Latcham & Co.",
-     "link": "https://thedirect.com/article/dc-lanterns-season-2-batman-caped-crusader-season-3-adventures-superman-season-4-jeremy-latcham",
-     "sommario": "DC Studios officially released its last wave of TV episodes on HBO Max while other major shows are left in the bubble.",
-     "fonti": [
-      {
-       "nome": "The Direct",
-       "link": "https://thedirect.com/article/dc-lanterns-season-2-batman-caped-crusader-season-3-adventures-superman-season-4-jeremy-latcham",
-       "id": "80d8318aa56464d6"
-      }
-     ],
-     "data": 1798784669,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://images.thedirect.com/media/article_full/dc-tv-shows.jpg",
-       "fonte": "The Direct"
-      }
-     ]
     }
    ],
    "argomenti": [
@@ -3065,6 +2966,27 @@
    "slug": "fumetti",
    "nome": "Fumetti",
    "top": [
+    {
+     "id": "47dea67747ba0379",
+     "titolo": "Wonder Woman Writer Faces Backlash Over Controversial Decision That Fans Can't Agree On",
+     "link": "https://www.cbr.com/wonder-woman-stephanie-williams-trinity-backlash/",
+     "sommario": "Incoming Wonder Woman scribe Stephanie Williams confirms that she isn't going to be \"fixing\" one of the franchise's most controversial developments.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/wonder-woman-stephanie-williams-trinity-backlash/",
+       "id": "47dea67747ba0379"
+      }
+     ],
+     "data": 1798916481,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2027/01/template-a-9-2000x1125-cf4eb34c94d84f0ff64ebaab2e13960b.jpg?w=1600&h=900&fit=crop",
+       "fonte": "CBR"
+      }
+     ]
+    },
     {
      "id": "611f906af15d6815",
      "titolo": "J.K. Rowling’s 7-Part ‘Harry Potter’ Saga Celebrates a Major Year-End Milestone",
@@ -3108,44 +3030,23 @@
      ]
     },
     {
-     "id": "77fb6c4415c353ac",
-     "titolo": "Spider-Man’s Next Major Crossover Could Put Peter and Miles’ Relationship to the Ultimate Test",
-     "link": "https://www.cbr.com/spider-man-major-crossover-peter-and-miles-relationship-to-the-test/",
-     "sommario": "Is this the catastrophic end of the bond between Miles Morales and Peter Parker?",
+     "id": "480aa4d96c1cb874",
+     "titolo": "Twenty Essential Works Of Comic Book Maestro, Frank Miller",
+     "link": "https://bleedingcool.com/comics/twenty-essential-works-of-comic-book-maestro-frank-miller/",
+     "sommario": "Twenty Essential Works Of Comic Book Maestro, Frank Miller... how many do you already own?",
      "fonti": [
       {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/spider-man-major-crossover-peter-and-miles-relationship-to-the-test/",
-       "id": "77fb6c4415c353ac"
+       "nome": "Bleeding Cool",
+       "link": "https://bleedingcool.com/comics/twenty-essential-works-of-comic-book-maestro-frank-miller/",
+       "id": "480aa4d96c1cb874"
       }
      ],
-     "data": 1798909219,
+     "data": 1798905499,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2023/02/miles-morales-peter-parker-spider-man.jpg?w=1600&h=900&fit=crop",
-       "fonte": "CBR"
-      }
-     ]
-    },
-    {
-     "id": "03ef232663eac0ab",
-     "titolo": "Absolute Batman Makes Early 2027 Return With $40 Release",
-     "link": "https://www.cbr.com/absolute-batman-blokees-dc-legend-02-edition/",
-     "sommario": "The wait for more Absolute Batman ends sooner than expected.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/absolute-batman-blokees-dc-legend-02-edition/",
-       "id": "03ef232663eac0ab"
-      }
-     ],
-     "data": 1798909219,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/01/absolute-batman-wielding-his-battle-axe-in-absolute-batman-1.jpg?w=1600&h=900&fit=crop",
-       "fonte": "CBR"
+       "url": "https://bleedingcool.com/wp-content/uploads/2026/12/7-14-26FrankMillerByLuigiNovi1a-2000x1125.jpg",
+       "fonte": "Bleeding Cool"
       }
      ]
     },
@@ -3172,27 +3073,6 @@
     }
    ],
    "altre": [
-    {
-     "id": "480aa4d96c1cb874",
-     "titolo": "Twenty Essential Works Of Comic Book Maestro, Frank Miller",
-     "link": "https://bleedingcool.com/comics/twenty-essential-works-of-comic-book-maestro-frank-miller/",
-     "sommario": "Twenty Essential Works Of Comic Book Maestro, Frank Miller... how many do you already own?",
-     "fonti": [
-      {
-       "nome": "Bleeding Cool",
-       "link": "https://bleedingcool.com/comics/twenty-essential-works-of-comic-book-maestro-frank-miller/",
-       "id": "480aa4d96c1cb874"
-      }
-     ],
-     "data": 1798905499,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://bleedingcool.com/wp-content/uploads/2026/12/7-14-26FrankMillerByLuigiNovi1a-2000x1125.jpg",
-       "fonte": "Bleeding Cool"
-      }
-     ]
-    },
     {
      "id": "b22c649a2d1b7826",
      "titolo": "The Power Fantasy #18 Preview: Eliza's Nightmare Won't Let Go",
@@ -3320,6 +3200,27 @@
      ]
     },
     {
+     "id": "a5e835a6fde822c7",
+     "titolo": "Subnautica 2 In The Daily LITG, 2nd Of January 2027",
+     "link": "https://bleedingcool.com/comics/subnautica-2-in-the-daily-litg-2nd-of-january-2027/",
+     "sommario": "Subnautica 2 in The Daily LITG, for the 2nd of January 2027",
+     "fonti": [
+      {
+       "nome": "Bleeding Cool",
+       "link": "https://bleedingcool.com/comics/subnautica-2-in-the-daily-litg-2nd-of-january-2027/",
+       "id": "a5e835a6fde822c7"
+      }
+     ],
+     "data": 1798887428,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://bleedingcool.com/wp-content/uploads/2026/12/Subnautica-2-Tar-Tar-Update-2000x1125.jpg",
+       "fonte": "Bleeding Cool"
+      }
+     ]
+    },
+    {
      "id": "e7271b09c9187b04",
      "titolo": "SpongeBob SquarePants Writer Confirms Mrs. Puff Is An Ex-Con Who Escaped The Law By Changing Her Name & Moving To Bikini Bottom To Start A New Life",
      "link": "https://thedirect.com/article/spongebob-squarepants-mrs-puff-ex-con-bikini-bottom",
@@ -3385,6 +3286,27 @@
    ],
    "resto": [
     {
+     "id": "5b7cea9af4252314",
+     "titolo": "Who Is Nomad? Steve Rogers' Other Big Marvel Comics Identity Explained",
+     "link": "https://screenrant.com/who-is-nomad-steve-rogers-marvel-codename/",
+     "sommario": "After Avengers: Doomsday's shocking ending, explore the surprising Marvel Comics history behind Steve Rogers' Nomad identity.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/who-is-nomad-steve-rogers-marvel-codename/",
+       "id": "5b7cea9af4252314"
+      }
+     ],
+     "data": 1798914621,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2027/01/nomad-steve-rogers-29cb2796c043bd2c7bc1895f55589d42.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
      "id": "2e2ce0bcf82cf409",
      "titolo": "15 Years Later, Has DC’s New 52 Justice League Reboot Actually Held Up?",
      "link": "https://www.cbr.com/dc-new-52-justice-league-15-years-later/",
@@ -3448,22 +3370,6 @@
      ]
     },
     {
-     "id": "a5e835a6fde822c7",
-     "titolo": "Subnautica 2 In The Daily LITG, 2nd Of January 2027",
-     "link": "https://bleedingcool.com/comics/subnautica-2-in-the-daily-litg-2nd-of-january-2027/",
-     "sommario": "Subnautica 2 in The Daily LITG, for the 2nd of January 2027",
-     "fonti": [
-      {
-       "nome": "Bleeding Cool",
-       "link": "https://bleedingcool.com/comics/subnautica-2-in-the-daily-litg-2nd-of-january-2027/",
-       "id": "a5e835a6fde822c7"
-      }
-     ],
-     "data": 1798887428,
-     "testo": false,
-     "img": []
-    },
-    {
      "id": "f23f0d2fd989f767",
      "titolo": "The Darkness #10 Preview: Sonatine Wants Mother's Approval",
      "link": "https://bleedingcool.com/comics/the-darkness-10-preview-sonatine-wants-mothers-approval/",
@@ -3501,22 +3407,6 @@
      ]
     },
     {
-     "id": "9382d6353ddc2ec3",
-     "titolo": "He-Man and the Masters of the Universe #8 Preview: Hiss Betrays",
-     "link": "https://bleedingcool.com/comics/he-man-and-the-masters-of-the-universe-8-preview-hiss-betrays/",
-     "sommario": "He-Man and the Masters of the Universe #8 pits He-Man against Skeletor's Sword of Flaws as King Hiss puts their alliance and his own army at risk.",
-     "fonti": [
-      {
-       "nome": "Bleeding Cool",
-       "link": "https://bleedingcool.com/comics/he-man-and-the-masters-of-the-universe-8-preview-hiss-betrays/",
-       "id": "9382d6353ddc2ec3"
-      }
-     ],
-     "data": 1798860430,
-     "testo": false,
-     "img": []
-    },
-    {
      "id": "429d8725f8a2aefe",
      "titolo": "5 Marvel Villains Who Should Be Less Popular Including the Most Talked About Supervillain of 2026",
      "link": "https://comicbook.com/comics/list/5-marvel-villains-who-should-be-less-popular-including-the-most-talked-about-supervillain-of-2026/",
@@ -3533,27 +3423,6 @@
      "img": [
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/11/Doctor-Doom-in-Marvel-Comics.jpg?w=1056",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "87b3c0bcaab3ce54",
-     "titolo": "5 Secret Wars Moments That Overshadowed Even Doctor Doom That We Want to See in Marvel’s Next Movie",
-     "link": "https://comicbook.com/comics/list/5-secret-wars-moments-that-overshadowed-even-doctor-doom-that-we-want-to-see-in-marvels-next-movie/",
-     "sommario": "Image Courtesy of Marvel Comics When Marvel Comics began its Secret Wars series, it showed the incursions destroying the final two Earths and then led into the creation…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/comics/list/5-secret-wars-moments-that-overshadowed-even-doctor-doom-that-we-want-to-see-in-marvels-next-movie/",
-       "id": "87b3c0bcaab3ce54"
-      }
-     ],
-     "data": 1798842900,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2025/12/God-Emperor-Doom.jpg?w=1056",
        "fonte": "ComicBook"
       }
      ]
@@ -3597,46 +3466,12 @@
     }
    ],
    "argomenti": [],
-   "totale": 26
+   "totale": 24
   },
   {
    "slug": "videogiochi",
    "nome": "Videogiochi",
    "top": [
-    {
-     "id": "f7ce089fd0f8c209",
-     "titolo": "Naughty Dog's Neil Druckmann Appears to Tease PS5's Intergalactic for 2027 Release",
-     "link": "https://www.pushsquare.com/news/2027/01/naughty-dogs-neil-druckmann-appears-to-tease-ps5s-intergalactic-for-2027-release",
-     "sommario": "Turning up the volume. A new screenshot of Intergalactic: The Heretic Prophet posted to director Neil Druckmann’s Instagram account appears to hint at a 2027 release…",
-     "fonti": [
-      {
-       "nome": "Push Square",
-       "link": "https://www.pushsquare.com/news/2027/01/naughty-dogs-neil-druckmann-appears-to-tease-ps5s-intergalactic-for-2027-release",
-       "id": "f7ce089fd0f8c209"
-      },
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/gaming/news/intergalactic-the-heretic-prophet-release-date-teased-by-director/",
-       "id": "bf0f5281c3d0e384"
-      }
-     ],
-     "data": 1798852342,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://images.pushsquare.com/989356026643c/1280x720.jpg",
-       "fonte": "Push Square"
-      },
-      {
-       "url": "https://images.pushsquare.com/989356026643c/small.jpg",
-       "fonte": "Push Square"
-      },
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2027/01/Intergalactic_-The-Heretic-Prophet-Announcement-Trailer-_-PS5-Games-3-46-screenshot.jpg?w=1056",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
     {
      "id": "975fa586f3612cd6",
      "titolo": "Xbox CEO Says AI Will Make Gaming ‘Much Bigger’ But ‘Change Will Be Hard’",
@@ -3702,6 +3537,11 @@
        "id": "2c42c06dc0f86367"
       },
       {
+       "nome": "Polygon",
+       "link": "https://www.polygon.com/most-anticipated-open-world-games-2027/",
+       "id": "7bb73bdbed590835"
+      },
+      {
        "nome": "VGC",
        "link": "https://www.videogameschronicle.com/news/upcoming-game-release-dates/",
        "id": "1dce236dfe0e1406"
@@ -3722,6 +3562,10 @@
       {
        "url": "https://images.pushsquare.com/3246e9c7016bc/small.jpg",
        "fonte": "Push Square"
+      },
+      {
+       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/assets_2026_08_1787724859_fable_gamescom2026_officialquestgameplay_screenshot_bowerstone_4k_nologo.png",
+       "fonte": "Polygon"
       },
       {
        "url": "https://www.videogameschronicle.com/files/2027/01/gamereleasedates2027.jpg",
@@ -3798,27 +3642,86 @@
        "fonte": "PC Gamer"
       }
      ]
+    },
+    {
+     "id": "6f6a6d6c8d03384f",
+     "titolo": "Nintendo's Next Legend of Zelda Release Requires 2 Switch Consoles",
+     "link": "https://www.cbr.com/zelda-albw-nso-patent-2-switch-systems/",
+     "sommario": "Leaks from Nintendo hint at a future Zelda release that would require 2 consoles to properly play.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/zelda-albw-nso-patent-2-switch-systems/",
+       "id": "6f6a6d6c8d03384f"
+      },
+      {
+       "nome": "GamesRadar",
+       "link": "https://www.gamesradar.com/hardware/legend-of-zelda-nintendo-switch-2-stock-is-on-its-way-this-month-heres-where-to-buy-the-special-edition-handheld/",
+       "id": "7a0c0054c832ca3f"
+      }
+     ],
+     "data": 1798808400,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/8451c5be-8242-4761-a5ce-556b3e0879fd.JPEG?w=1600&h=900&fit=crop",
+       "fonte": "CBR"
+      },
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/KmipYnbXFD8AoqWvXz8GZf-1920-80.jpg",
+       "fonte": "GamesRadar"
+      }
+     ]
     }
    ],
    "altre": [
     {
-     "id": "7cef7a781505cf75",
-     "titolo": "PS Plus Extra Gamers Have One Last Chance To Grab A Free 9/10 2021 Epic",
-     "link": "https://screenrant.com/playstation-plus-last-chance-free-horror-game/",
-     "sommario": "Play Resident Evil Village on PlayStation Plus before it leaves Extra on January 19, or buy it at a discount.",
+     "id": "8d2b34ffb5b3f0b0",
+     "titolo": "Are there any downsides to switching from an Xbox to a PS5?",
+     "link": "https://www.engadget.com/2357215/switching-from-xbox-to-ps5-downsides/",
+     "sommario": "The PS5 has a lot to offer, but you should know what you're giving up before you jump ship from your Xbox.",
      "fonti": [
       {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/playstation-plus-last-chance-free-horror-game/",
-       "id": "7cef7a781505cf75"
+       "nome": "Engadget",
+       "link": "https://www.engadget.com/2357215/switching-from-xbox-to-ps5-downsides/",
+       "id": "8d2b34ffb5b3f0b0"
       }
      ],
-     "data": 1798912821,
+     "data": 1798913700,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/05/playstation-plus-catalog-free-game-red-dead-rdr2.jpg?w=1600&h=900&fit=crop",
-       "fonte": "ScreenRant"
+       "url": "https://www.engadget.com/img/gallery/are-there-any-downsides-to-switching-from-an-xbox-to-a-ps5/l-intro-1797620567.jpg",
+       "fonte": "Engadget"
+      },
+      {
+       "url": "https://www.engadget.com/img/gallery/are-there-any-downsides-to-switching-from-an-xbox-to-a-ps5/intro-1797620567.jpg",
+       "fonte": "Engadget"
+      }
+     ]
+    },
+    {
+     "id": "99a792abf4b9b6ee",
+     "titolo": "The creators of modern scrolling beat-’em-ups on the triumphant fightback of a fallen genre",
+     "link": "https://www.gamesradar.com/games/fighting/combat-evolved-the-creators-of-modern-scrolling-beat-em-ups-on-the-triumphant-fightback-of-a-fallen-genre/",
+     "sommario": "Put 'em up",
+     "fonti": [
+      {
+       "nome": "GamesRadar",
+       "link": "https://www.gamesradar.com/games/fighting/combat-evolved-the-creators-of-modern-scrolling-beat-em-ups-on-the-triumphant-fightback-of-a-fallen-genre/",
+       "id": "99a792abf4b9b6ee"
+      }
+     ],
+     "data": 1798912800,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/xgamykBc5g6tPUK5arxpiT-1920-80.jpg",
+       "fonte": "GamesRadar"
+      },
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/ZwBquWP5xBLc2jRHkfmFb6-1920-80.jpg",
+       "fonte": "GamesRadar"
       }
      ]
     },
@@ -3848,44 +3751,36 @@
      ]
     },
     {
-     "id": "aa935f3bd6852bd8",
-     "titolo": "Pokémon X & Y Bring Back Legendary Zygarde With New Transforming Collectible Release",
-     "link": "https://www.cbr.com/pokemon-x-y-zygarde-2027-collectible-new-release-bandai-toy/",
-     "sommario": "The newest Pokémon release is also a nod to Pokémon Sun and Moon.",
+     "id": "e883010ba0f3f008",
+     "titolo": "Russian government effectively bans Metro 2039 developer as 'undesirable' group",
+     "link": "https://www.pcgamer.com/games/fps/russian-government-effectively-bans-metro-2039-developer-as-undesirable-group/",
+     "sommario": "Distributing or streaming 4A Games' work in Russia could carry legal repercussions.",
      "fonti": [
       {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/pokemon-x-y-zygarde-2027-collectible-new-release-bandai-toy/",
-       "id": "aa935f3bd6852bd8"
+       "nome": "PC Gamer",
+       "link": "https://www.pcgamer.com/games/fps/russian-government-effectively-bans-metro-2039-developer-as-undesirable-group/",
+       "id": "e883010ba0f3f008"
+      },
+      {
+       "nome": "VGC",
+       "link": "https://www.videogameschronicle.com/news/russia-brands-metro-2039-studio-4a-games-as-undesirable-organization/",
+       "id": "bad9f02760cd5c34"
       }
      ],
-     "data": 1798910778,
+     "data": 1798889795,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2021/05/Pokemon-Zygarde-Different-Forms.jpg?w=1200&h=675&fit=crop",
-       "fonte": "CBR"
-      }
-     ]
-    },
-    {
-     "id": "f995ee38d723dc9a",
-     "titolo": "PS2 Series Now Available on PS5 for $2.24",
-     "link": "https://comicbook.com/gaming/news/ps2-ps5-playstation-store-sale-red-faction/",
-     "sommario": "PS5 and PS4 users can now grab a PS2 game and its PS2 sequel for $2.24 each, thanks to a brand-new sale on the PlayStation Store. The pair of PS2 games hail from 2001…",
-     "fonti": [
+       "url": "https://cdn.mos.cms.futurecdn.net/H34kRfnBqoEEgxHogbTo2Z-1920-80.jpg",
+       "fonte": "PC Gamer"
+      },
       {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/gaming/news/ps2-ps5-playstation-store-sale-red-faction/",
-       "id": "f995ee38d723dc9a"
-      }
-     ],
-     "data": 1798907622,
-     "testo": true,
-     "img": [
+       "url": "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg",
+       "fonte": "PC Gamer"
+      },
       {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/03/p-s-2-l-o-g-o-copy.png?w=1920",
-       "fonte": "ComicBook"
+       "url": "https://www.videogameschronicle.com/files/2026/04/M2039_KeyArt_3840x2160_Variant.jpg",
+       "fonte": "VGC"
       }
      ]
     },
@@ -3916,6 +3811,32 @@
       {
        "url": "https://www.videogameschronicle.com/files/2026/03/ghostofyoteilegends84d00.webp",
        "fonte": "VGC"
+      }
+     ]
+    },
+    {
+     "id": "36e72a83e2a3a125",
+     "titolo": "All Active Clash Of Clans Creator Codes (January 2027)",
+     "link": "https://screenrant.com/all-active-clash-of-clans-creator-codes/",
+     "sommario": "Clash of Clans lets you support your favorite creator by redeeming creator codes in-game. Here is every active creator code for January 2027.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/all-active-clash-of-clans-creator-codes/",
+       "id": "36e72a83e2a3a125"
+      },
+      {
+       "nome": "Insider Gaming",
+       "link": "https://insider-gaming.com/coin-master-free-spins-and-coins-promo-codes/",
+       "id": "621a62d179a89a86"
+      }
+     ],
+     "data": 1798881481,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/11/clash-of-clans-december-update-characters-posing-with-hand-reaching-out-of-picture.jpg?w=1600&h=900&fit=crop",
+       "fonte": "ScreenRant"
       }
      ]
     },
@@ -4000,27 +3921,6 @@
      ]
     },
     {
-     "id": "e2d6672de5a6f7eb",
-     "titolo": "Two Nintendo Switch 2 Games Leaked Early",
-     "link": "https://comicbook.com/gaming/news/nintendo-switch-2-games-new-leaked-2027/",
-     "sommario": "Not one, but two upcoming Nintendo Switch 2 games have been leaked early, which is to say, before their announcements. Neither leaked Nintendo Switch 2 game is a…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/gaming/news/nintendo-switch-2-games-new-leaked-2027/",
-       "id": "e2d6672de5a6f7eb"
-      }
-     ],
-     "data": 1798846228,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2027/01/n-i-n-t-e-n-d-o-s-w-i-t-c-h-2.png?resize=2000,1125",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
      "id": "13dce63c90aa8d93",
      "titolo": "Sony sues US government for \"prompt\" tariff refund, after arguing PS5 buyers aren't owed a share",
      "link": "https://www.eurogamer.net/sony-sues-us-government-tariff-refund-playstation",
@@ -4052,6 +3952,164 @@
     }
    ],
    "resto": [
+    {
+     "id": "4f860d1ef904dbad",
+     "titolo": "A 1995 Square Enix JRPG Masterpiece Officially Returns February 2027",
+     "link": "https://screenrant.com/square-enix-1995-jrpg-remake-february-2027/",
+     "sommario": "Square Enix has a lot of spectacular RPGs under their stewardship, and another is about to return in a big way.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/square-enix-1995-jrpg-remake-february-2027/",
+       "id": "4f860d1ef904dbad"
+      }
+     ],
+     "data": 1798916422,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/screenshot-2026-10-30-082954.png",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "7c22f34f2486c125",
+     "titolo": "Zen the Intergalactic Ninja Is Getting a New Video Game",
+     "link": "https://bleedingcool.com/games/zen-the-intergalactic-ninja-is-getting-a-new-video-game/",
+     "sommario": "Zen the Intergalactic Ninja is coming back to video games as there's plans to launch a crowdfunding campaign for a new video game",
+     "fonti": [
+      {
+       "nome": "Bleeding Cool",
+       "link": "https://bleedingcool.com/games/zen-the-intergalactic-ninja-is-getting-a-new-video-game/",
+       "id": "7c22f34f2486c125"
+      }
+     ],
+     "data": 1798915448,
+     "testo": false,
+     "img": []
+    },
+    {
+     "id": "c65f1726f485586c",
+     "titolo": "5 New Video Game Franchises Introduced in 2026 That Need Sequels in the Future",
+     "link": "https://comicbook.com/gaming/news/5-new-video-game-franchises-introduced-in-2026-that-need-sequels-in-the-future/",
+     "sommario": "Courtesy of Capcom It is really exciting watching a brand-new video game franchise find its footing. New projects. No decades of established lore to worry about or…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/gaming/news/5-new-video-game-franchises-introduced-in-2026-that-need-sequels-in-the-future/",
+       "id": "c65f1726f485586c"
+      }
+     ],
+     "data": 1798914600,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/04/Pragmata-main-character-and-Diana-hi-fiving.jpg?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "6449b72d0c6f5f3d",
+     "titolo": "Sonic the Hedgehog Officially Gets New GameStop-Exclusive Release Limited to 9,500 Pieces",
+     "link": "https://www.cbr.com/sonic-the-hedgehog-funko-pop-burning-blaze-release-2027-collectible/",
+     "sommario": "The January 2027 release date for the new Sonic release is quickly approaching.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/sonic-the-hedgehog-funko-pop-burning-blaze-release-2027-collectible/",
+       "id": "6449b72d0c6f5f3d"
+      }
+     ],
+     "data": 1798914318,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2018/12/Sonic-Rush.jpg",
+       "fonte": "CBR"
+      }
+     ]
+    },
+    {
+     "id": "1d1e9c1b818fb5ec",
+     "titolo": "World Of Warcraft: Forever ‘Uber’ Mod Shuts Down Following Accusations Of Price-Fixing, Payola Schemes",
+     "link": "https://kotaku.com/world-of-warcraft-forever-uber-mod-shuts-down-following-accusations-of-price-fixing-payola-schemes-2001015854",
+     "sommario": "After more than a million downloads and mounting scandal the creator of Wuber, a mod that allows gig-work warlocks to provide warps for gold, decided to hit the road",
+     "fonti": [
+      {
+       "nome": "Kotaku",
+       "link": "https://kotaku.com/world-of-warcraft-forever-uber-mod-shuts-down-following-accusations-of-price-fixing-payola-schemes-2001015854",
+       "id": "1d1e9c1b818fb5ec"
+      }
+     ],
+     "data": 1798913380,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://kotaku.com/app/uploads/2026/09/wow-forever-6-1280x729.jpg",
+       "fonte": "Kotaku"
+      }
+     ]
+    },
+    {
+     "id": "c17aa37608b0021d",
+     "titolo": "Department Of Interior Press Office Mocks Members Of Public Who Testified Against Trump’s Plan To Remake Government-Owned D.C. Golf Course",
+     "link": "https://deadline.com/2027/01/trump-d-c-golf-course-east-potomac-1237261387/",
+     "sommario": "Those who testified against Donald Trump’s plans to remake a publicly owned golf course in Washington, D.C., were met with some trolling from the Department of the…",
+     "fonti": [
+      {
+       "nome": "Deadline",
+       "link": "https://deadline.com/2027/01/trump-d-c-golf-course-east-potomac-1237261387/",
+       "id": "c17aa37608b0021d"
+      }
+     ],
+     "data": 1798913320,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://deadline.com/wp-content/uploads/2027/01/GettyImages-2309315248.jpg",
+       "fonte": "Deadline"
+      }
+     ]
+    },
+    {
+     "id": "96208f14d719bbf2",
+     "titolo": "Here's what happens when you delay your PS5 updates",
+     "link": "https://www.engadget.com/2345282/ps5-delay-updates-what-happens/",
+     "sommario": "Like the ones for your phone, software updates for the PlayStation 5 often add security fixes and sometimes new features. It's best not to skip them.",
+     "fonti": [
+      {
+       "nome": "Engadget",
+       "link": "https://www.engadget.com/2345282/ps5-delay-updates-what-happens/",
+       "id": "96208f14d719bbf2"
+      }
+     ],
+     "data": 1798912800,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.engadget.com/img/gallery/heres-what-happens-when-you-delay-your-ps5-updates/intro-1797020429.jpg",
+       "fonte": "Engadget"
+      }
+     ]
+    },
+    {
+     "id": "1f8f94338fec47ff",
+     "titolo": "10 Top-Rated Games of the Decade So Far",
+     "link": "https://insider-gaming.com/top-rated-games-decade-so-far/",
+     "sommario": "As we wrap up another year in gaming, let's take a look back at the decade so far. These are the highest rated games of the 2020s. The post 10 Top-Rated Games of the…",
+     "fonti": [
+      {
+       "nome": "Insider Gaming",
+       "link": "https://insider-gaming.com/top-rated-games-decade-so-far/",
+       "id": "1f8f94338fec47ff"
+      }
+     ],
+     "data": 1798912800,
+     "testo": false,
+     "img": []
+    },
     {
      "id": "60ffeec2e6d1e9c4",
      "titolo": "5 Video Game Worlds That Would Be Absolutely Miserable to Actually Live In",
@@ -4091,6 +4149,48 @@
       {
        "url": "https://assetsio.gnwcdn.com/Screenshot-2026-03-07-at-17.05.06.png?width=690&quality=85&format=jpg&auto=webp",
        "fonte": "Eurogamer"
+      }
+     ]
+    },
+    {
+     "id": "f7ce089fd0f8c209",
+     "titolo": "Naughty Dog's Neil Druckmann Appears to Tease PS5's Intergalactic for 2027 Release",
+     "link": "https://www.pushsquare.com/news/2027/01/naughty-dogs-neil-druckmann-appears-to-tease-ps5s-intergalactic-for-2027-release",
+     "sommario": "Turning up the volume. A new screenshot of Intergalactic: The Heretic Prophet posted to director Neil Druckmann’s Instagram account appears to hint at a 2027 release…",
+     "fonti": [
+      {
+       "nome": "Push Square",
+       "link": "https://www.pushsquare.com/news/2027/01/naughty-dogs-neil-druckmann-appears-to-tease-ps5s-intergalactic-for-2027-release",
+       "id": "f7ce089fd0f8c209"
+      }
+     ],
+     "data": 1798909200,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://images.pushsquare.com/989356026643c/small.jpg",
+       "fonte": "Push Square"
+      }
+     ]
+    },
+    {
+     "id": "f995ee38d723dc9a",
+     "titolo": "PS2 Series Now Available on PS5 for $2.24",
+     "link": "https://comicbook.com/gaming/news/ps2-ps5-playstation-store-sale-red-faction/",
+     "sommario": "PS5 and PS4 users can now grab a PS2 game and its PS2 sequel for $2.24 each, thanks to a brand-new sale on the PlayStation Store. The pair of PS2 games hail from 2001…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/gaming/news/ps2-ps5-playstation-store-sale-red-faction/",
+       "id": "f995ee38d723dc9a"
+      }
+     ],
+     "data": 1798907622,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/03/p-s-2-l-o-g-o-copy.png?w=1056",
+       "fonte": "ComicBook"
       }
      ]
     },
@@ -4217,27 +4317,6 @@
       {
        "url": "https://kotaku.com/app/uploads/2027/01/jw-best-2026-1280x720.jpg",
        "fonte": "Kotaku"
-      }
-     ]
-    },
-    {
-     "id": "7587ba7d38dbf328",
-     "titolo": "Everything we know so far about Sony's PlayStation 6",
-     "link": "https://www.engadget.com/2357683/everything-we-know-so-far-sony-playstation-6/",
-     "sommario": "Sony's prospective PS6 might be upon us sooner than you think.",
-     "fonti": [
-      {
-       "nome": "Engadget",
-       "link": "https://www.engadget.com/2357683/everything-we-know-so-far-sony-playstation-6/",
-       "id": "7587ba7d38dbf328"
-      }
-     ],
-     "data": 1798901100,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.engadget.com/img/gallery/everything-we-know-so-far-about-sonys-playstation-6/intro-1797198737.jpg",
-       "fonte": "Engadget"
       }
      ]
     },
@@ -4390,27 +4469,6 @@
      "img": []
     },
     {
-     "id": "bad9f02760cd5c34",
-     "titolo": "Russia brands Metro 2039 studio 4A Games as ‘undesirable’ organization",
-     "link": "https://www.videogameschronicle.com/news/russia-brands-metro-2039-studio-4a-games-as-undesirable-organization/",
-     "sommario": "Russian players and streamers are potentially at risk if they support Metro 2039",
-     "fonti": [
-      {
-       "nome": "VGC",
-       "link": "https://www.videogameschronicle.com/news/russia-brands-metro-2039-studio-4a-games-as-undesirable-organization/",
-       "id": "bad9f02760cd5c34"
-      }
-     ],
-     "data": 1798889795,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.videogameschronicle.com/files/2026/04/M2039_KeyArt_3840x2160_Variant.jpg",
-       "fonte": "VGC"
-      }
-     ]
-    },
-    {
      "id": "930329b89863d260",
      "titolo": "When the PS5 is costing PC money, when should you consider a gaming PC in 2027 instead?",
      "link": "https://www.gamesradar.com/hardware/desktop-pc/when-the-ps5-is-costing-pc-money-when-should-you-consider-a-gaming-pc-instead/",
@@ -4451,22 +4509,6 @@
        "fonte": "Eurogamer"
       }
      ]
-    },
-    {
-     "id": "621a62d179a89a86",
-     "titolo": "Coin Master Free Spins and Coins Codes—January 2027 Active Promo Codes",
-     "link": "https://insider-gaming.com/coin-master-free-spins-and-coins-promo-codes/",
-     "sommario": "Get the latest free spins codes and links for Coin Master in this guide. The latest active links for your rewards are right here! The post Coin Master Free Spins and…",
-     "fonti": [
-      {
-       "nome": "Insider Gaming",
-       "link": "https://insider-gaming.com/coin-master-free-spins-and-coins-promo-codes/",
-       "id": "621a62d179a89a86"
-      }
-     ],
-     "data": 1798881481,
-     "testo": false,
-     "img": []
     },
     {
      "id": "1c63aa964db2c875",
@@ -4518,22 +4560,6 @@
       }
      ],
      "data": 1798861330,
-     "testo": false,
-     "img": []
-    },
-    {
-     "id": "cbd9bb723736c1b1",
-     "titolo": "1980s Newsroom Thriller Static Hour Is Coming To Steam",
-     "link": "https://bleedingcool.com/games/1980s-newsroom-thriller-static-hour-is-coming-to-steam/",
-     "sommario": "The town is in lockdown and you're in charge of informing the public on the local news in Static Hour, coming to PC via Steam.",
-     "fonti": [
-      {
-       "nome": "Bleeding Cool",
-       "link": "https://bleedingcool.com/games/1980s-newsroom-thriller-static-hour-is-coming-to-steam/",
-       "id": "cbd9bb723736c1b1"
-      }
-     ],
-     "data": 1798857729,
      "testo": false,
      "img": []
     },
@@ -4596,6 +4622,27 @@
      "img": [
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2027/01/The-Precinct-Featured.jpg?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "bf0f5281c3d0e384",
+     "titolo": "Intergalactic: The Heretic Prophet Release Date Teased by Director",
+     "link": "https://comicbook.com/gaming/news/intergalactic-the-heretic-prophet-release-date-teased-by-director/",
+     "sommario": "Image Courtesy of Sony Interactive Entertainment Players have waited almost seven years for Naughty Dog to release a completely new game on the PS5 that isn’t a remake…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/gaming/news/intergalactic-the-heretic-prophet-release-date-teased-by-director/",
+       "id": "bf0f5281c3d0e384"
+      }
+     ],
+     "data": 1798852342,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2027/01/Intergalactic_-The-Heretic-Prophet-Announcement-Trailer-_-PS5-Games-3-46-screenshot.jpg?w=1056",
        "fonte": "ComicBook"
       }
      ]
@@ -4664,6 +4711,27 @@
      ]
     },
     {
+     "id": "e2d6672de5a6f7eb",
+     "titolo": "Two Nintendo Switch 2 Games Leaked Early",
+     "link": "https://comicbook.com/gaming/news/nintendo-switch-2-games-new-leaked-2027/",
+     "sommario": "Not one, but two upcoming Nintendo Switch 2 games have been leaked early, which is to say, before their announcements. Neither leaked Nintendo Switch 2 game is a…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/gaming/news/nintendo-switch-2-games-new-leaked-2027/",
+       "id": "e2d6672de5a6f7eb"
+      }
+     ],
+     "data": 1798846228,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2027/01/n-i-n-t-e-n-d-o-s-w-i-t-c-h-2.png?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
      "id": "8db654e57ac5d8de",
      "titolo": "SPT Shutting Down As Battlestate Games Serves Cease-and-Desist Order",
      "link": "https://insider-gaming.com/spt-shut-down-battlestate-cease-and-desist/",
@@ -4718,32 +4786,6 @@
       {
        "url": "https://cdn.mos.cms.futurecdn.net/nsBqws2x7HnKkRo9Uj7T65-1920-80.jpg",
        "fonte": "GamesRadar"
-      }
-     ]
-    },
-    {
-     "id": "7bb73bdbed590835",
-     "titolo": "The Most Anticipated Open-World Games of 2027",
-     "link": "https://www.polygon.com/most-anticipated-open-world-games-2027/",
-     "sommario": "If you love getting lost in a giant digital world, you'll have a lot of open-world video games to play in 2027.",
-     "fonti": [
-      {
-       "nome": "Polygon",
-       "link": "https://www.polygon.com/most-anticipated-open-world-games-2027/",
-       "id": "7bb73bdbed590835"
-      },
-      {
-       "nome": "Insider Gaming",
-       "link": "https://insider-gaming.com/biggest-games-releasing-2027/",
-       "id": "f9292624008030ef"
-      }
-     ],
-     "data": 1798826400,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/assets_2026_08_1787724859_fable_gamescom2026_officialquestgameplay_screenshot_bowerstone_4k_nologo.png",
-       "fonte": "Polygon"
       }
      ]
     },
@@ -5021,27 +5063,6 @@
      ]
     },
     {
-     "id": "7a0c0054c832ca3f",
-     "titolo": "Legend of Zelda Nintendo Switch 2 stock is on its way this month, here's where to buy the special edition handheld",
-     "link": "https://www.gamesradar.com/hardware/legend-of-zelda-nintendo-switch-2-stock-is-on-its-way-this-month-heres-where-to-buy-the-special-edition-handheld/",
-     "sommario": "Legend of Zelda Nintendo Switch 2 restocks are heading our way this month, so it's time to get your retailer priorities sorted and work out where's best to hunt.",
-     "fonti": [
-      {
-       "nome": "GamesRadar",
-       "link": "https://www.gamesradar.com/hardware/legend-of-zelda-nintendo-switch-2-stock-is-on-its-way-this-month-heres-where-to-buy-the-special-edition-handheld/",
-       "id": "7a0c0054c832ca3f"
-      }
-     ],
-     "data": 1798808400,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/KmipYnbXFD8AoqWvXz8GZf-1920-80.jpg",
-       "fonte": "GamesRadar"
-      }
-     ]
-    },
-    {
      "id": "95ce9f7efc464923",
      "titolo": "Feature: Happy New Year from the Push Square Team",
      "link": "https://www.pushsquare.com/features/happy-new-year-from-the-push-square-team3",
@@ -5143,12 +5164,54 @@
     }
    ],
    "argomenti": [],
-   "totale": 69
+   "totale": 75
   },
   {
    "slug": "anime-manga",
    "nome": "Anime e Manga",
    "top": [
+    {
+     "id": "9f2c6c0b3554eeec",
+     "titolo": "Beyblade's Classic Spinning Tops Get One Step Closer to Official LEGO Release",
+     "link": "https://www.cbr.com/beyblade-classic-spinning-tops-lego-ideas-milestone/",
+     "sommario": "A popular LEGO creation just passed another major milestone, and it's exactly what Beyblade fans have been missing.",
+     "fonti": [
+      {
+       "nome": "CBR",
+       "link": "https://www.cbr.com/beyblade-classic-spinning-tops-lego-ideas-milestone/",
+       "id": "9f2c6c0b3554eeec"
+      }
+     ],
+     "data": 1798916481,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2027/01/beyblade-s-original-spinning-tops-return-to-let-it-rip-with-new-lego-milestone-24f5e3581a748cc8375394bf4e8228f9.png?w=1600&h=900&fit=crop",
+       "fonte": "CBR"
+      }
+     ]
+    },
+    {
+     "id": "28aa5d525e42d1c6",
+     "titolo": "Ash's 10 Strongest Pokémon Ever",
+     "link": "https://screenrant.com/ash-strongest-pokemon-not-pikachu/",
+     "sommario": "Ash has more than a few Pokémon which are truly forces to be reckoned with, but which of his rank as the strongest? Find out which one.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/ash-strongest-pokemon-not-pikachu/",
+       "id": "28aa5d525e42d1c6"
+      }
+     ],
+     "data": 1798916423,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/pok-mon-greninja-and-bulbasaur-behind-ash---anime-featured-image-d9c1bf065851f32c630df94a68a3b521.png?w=1600&h=900&fit=crop",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
     {
      "id": "6be3e97c0e6875a6",
      "titolo": "Jujutsu Kaisen Ushers in 2027 With Special Look Ahead of Season 4 Release",
@@ -5166,48 +5229,6 @@
      "img": [
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2027/01/Jujutsu-Kaisen-Season-4-Hana-Angel.jpg?resize=2000,1125",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "9c90861714ee9d3a",
-     "titolo": "Major Crunchyroll Fantasy Confirms 2027 Return for Season 2 With First Look Revealed",
-     "link": "https://comicbook.com/anime/news/major-crunchyroll-fantasy-confirms-2027-return-for-season-2-with-first-look-revealed/",
-     "sommario": "© Itsuki Togami, KODANSHA/ “Jack-of-All-Trades, Party of None” Production Committee. A major action fantasy anime now streaming on Crunchyroll has confirmed it’s coming…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/anime/news/major-crunchyroll-fantasy-confirms-2027-return-for-season-2-with-first-look-revealed/",
-       "id": "9c90861714ee9d3a"
-      }
-     ],
-     "data": 1798906510,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2027/01/Jack-of-All-Trades-Party-of-None-Season-2-July-2027-Anime.jpg?resize=2000,1125",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "d15aa469c80b3221",
-     "titolo": "Demon Slayer Kicks Off 2027 With Adorable New Look at Tanjiro and Others Ahead of Infinity Castle Part 2",
-     "link": "https://comicbook.com/anime/news/demon-slayer-kicks-off-2027-with-adorable-new-look-at-tanjiro-and-others-ahead-of-infinity-castle-part-2/",
-     "sommario": "Image Courtesy of Ufotable Demon Slayer: Kimetsu no Yaiba is starting the new year off on the right foot with an adorable new look at Tanjiro Kamado and the others ahead…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/anime/news/demon-slayer-kicks-off-2027-with-adorable-new-look-at-tanjiro-and-others-ahead-of-infinity-castle-part-2/",
-       "id": "d15aa469c80b3221"
-      }
-     ],
-     "data": 1798904807,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2027/01/Demon-Slayer-Entertainment-District-Arc-Tanjiro-Nezuko-Inosuke-Zenitsu.jpg?resize=2000,1125",
        "fonte": "ComicBook"
       }
      ]
@@ -5275,23 +5296,65 @@
    ],
    "altre": [
     {
-     "id": "3bcf751d0fa7befc",
-     "titolo": "Hatsune Miku Gets New $10,000 Release Limited to Just 39 Units",
-     "link": "https://www.cbr.com/hatsune-miku-10000-limited-edition-racing-bicycle/",
-     "sommario": "Hatsune Miku has released a new premium bicycle featuring the vocaloid character in her latest racing avatar.",
+     "id": "ecd1f9b6c689eb69",
+     "titolo": "Bleach Creator Returns to Hype 2027 Projects With Special New Year Art",
+     "link": "https://comicbook.com/anime/news/bleach-creator-returns-to-hype-2027-projects-with-special-new-year-art/",
+     "sommario": "Courtesy of Viz Media Bleach has some big plans for the new year, and the creator behind it all is getting ready for 2027 with some special art to help kick things off…",
      "fonti": [
       {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/hatsune-miku-10000-limited-edition-racing-bicycle/",
-       "id": "3bcf751d0fa7befc"
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/anime/news/bleach-creator-returns-to-hype-2027-projects-with-special-new-year-art/",
+       "id": "ecd1f9b6c689eb69"
       }
      ],
-     "data": 1798909219,
+     "data": 1798914165,
      "testo": true,
      "img": [
       {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/01/hatsune-miku-2026-redesign.jpg?w=1600&h=900&fit=crop",
-       "fonte": "CBR"
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/08/Bleach-TYBW-Part-4-Ending-Ichigo.jpg?resize=2000,1125",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "9c90861714ee9d3a",
+     "titolo": "Major Crunchyroll Fantasy Confirms 2027 Return for Season 2 With First Look Revealed",
+     "link": "https://comicbook.com/anime/news/major-crunchyroll-fantasy-confirms-2027-return-for-season-2-with-first-look-revealed/",
+     "sommario": "© Itsuki Togami, KODANSHA/ “Jack-of-All-Trades, Party of None” Production Committee. A major action fantasy anime now streaming on Crunchyroll has confirmed it’s coming…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/anime/news/major-crunchyroll-fantasy-confirms-2027-return-for-season-2-with-first-look-revealed/",
+       "id": "9c90861714ee9d3a"
+      }
+     ],
+     "data": 1798906510,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2027/01/Jack-of-All-Trades-Party-of-None-Season-2-July-2027-Anime.jpg?resize=2000,1125",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "d15aa469c80b3221",
+     "titolo": "Demon Slayer Kicks Off 2027 With Adorable New Look at Tanjiro and Others Ahead of Infinity Castle Part 2",
+     "link": "https://comicbook.com/anime/news/demon-slayer-kicks-off-2027-with-adorable-new-look-at-tanjiro-and-others-ahead-of-infinity-castle-part-2/",
+     "sommario": "Image Courtesy of Ufotable Demon Slayer: Kimetsu no Yaiba is starting the new year off on the right foot with an adorable new look at Tanjiro Kamado and the others ahead…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/anime/news/demon-slayer-kicks-off-2027-with-adorable-new-look-at-tanjiro-and-others-ahead-of-infinity-castle-part-2/",
+       "id": "d15aa469c80b3221"
+      }
+     ],
+     "data": 1798904807,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2027/01/Demon-Slayer-Entertainment-District-Arc-Tanjiro-Nezuko-Inosuke-Zenitsu.jpg?resize=2000,1125",
+       "fonte": "ComicBook"
       }
      ]
     },
@@ -5380,48 +5443,23 @@
      ]
     },
     {
-     "id": "27a256da11c7fbc3",
-     "titolo": "Legendary Anime Reboot Confirms New Streaming Home & Date for Season 2 – Watch Trailer",
-     "link": "https://comicbook.com/anime/news/legendary-anime-reboot-confirms-new-streaming-home-date-for-season-2-watch-trailer/",
-     "sommario": "©Gosho Aoyama/Shogakukan/YAIBA Samurai Legend Project The reboot anime of one of the most legendary shonen series is all set to return this month with a second season.…",
+     "id": "662f1a89112a89b6",
+     "titolo": "Legendary Fantasy Action Anime Confirms Season 4 Return After 7 Years – Watch First Look Trailer",
+     "link": "https://comicbook.com/anime/news/legendary-fantasy-action-anime-confirms-season-4-return-after-7-years-watch-first-look-trailer/",
+     "sommario": "Image Courtesy of J.C. Staff A legendary science-fiction anime franchise has confirmed it’s coming back for a fourth season seven years after it wrapped up its third,…",
      "fonti": [
       {
        "nome": "ComicBook",
-       "link": "https://comicbook.com/anime/news/legendary-anime-reboot-confirms-new-streaming-home-date-for-season-2-watch-trailer/",
-       "id": "27a256da11c7fbc3"
+       "link": "https://comicbook.com/anime/news/legendary-fantasy-action-anime-confirms-season-4-return-after-7-years-watch-first-look-trailer/",
+       "id": "662f1a89112a89b6"
       }
      ],
      "data": 1798859384,
      "testo": true,
      "img": [
       {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2027/01/Yaiba-Reboot-Season-2.jpg?resize=2000,1125",
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2027/01/A-Certain-Scientific-Railgun-Season-4-Anime.jpg?resize=2000,1125",
        "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "bb8dcb6758a1fa7c",
-     "titolo": "Everyone's Darling Has a Secret Anime Shares Idol-Filled Key Visual, Second Ending Theme Song",
-     "link": "https://crunchyroll.com/news/latest/2027/1/1/everyones-darling-has-a-secret-anime-key-visual-ending-theme-song",
-     "sommario": "The rom-com adaptation premieres in April 2027",
-     "fonti": [
-      {
-       "nome": "Crunchyroll News",
-       "link": "https://crunchyroll.com/news/latest/2027/1/1/everyones-darling-has-a-secret-anime-key-visual-ending-theme-song",
-       "id": "bb8dcb6758a1fa7c"
-      }
-     ],
-     "data": 1798818300,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
-       "fonte": "Crunchyroll News"
-      },
-      {
-       "url": "https://a.storyblok.com/f/178900/960x540/b4747103ad/everyones-darling-has-a-secret-hero.png",
-       "fonte": "Crunchyroll News"
       }
      ]
     },
@@ -5442,27 +5480,6 @@
      "img": [
       {
        "url": "https://www.animenewsnetwork.com/thumbnails/crop600x315gY9/cms/daily-briefs/245379/visual2-1-pc.webp",
-       "fonte": "Anime News Network"
-      }
-     ]
-    },
-    {
-     "id": "0998c8d43c956627",
-     "titolo": "The Quintessential Quintuplets Franchise Reveals 10th Anniversary Visual, New Game in Development",
-     "link": "https://www.animenewsnetwork.com/news/2027-01-01/the-quintessential-quintuplets-franchise-reveals-10th-anniversary-visual-new-game-in-development/.245373",
-     "sommario": "Game titled Gotōbun no Hanayome: Quintet Memorial is in development",
-     "fonti": [
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2027-01-01/the-quintessential-quintuplets-franchise-reveals-10th-anniversary-visual-new-game-in-development/.245373",
-       "id": "0998c8d43c956627"
-      }
-     ],
-     "data": 1798805976,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.animenewsnetwork.com/thumbnails/crop600x315gM4/cms/news.10/245373/the-quintessential-quintupletsevent-main-visual.jpg",
        "fonte": "Anime News Network"
       }
      ]
@@ -5491,69 +5508,6 @@
    ],
    "resto": [
     {
-     "id": "eadfe91d7c8eb52c",
-     "titolo": "9 Years Ago, Spielberg Said 1 Anime Movie \"Might Be Better Than Any Disney Film\"",
-     "link": "https://screenrant.com/steven-spielberg-spirited-away-better-than-any-disney-film/",
-     "sommario": "Only one non-Hollywood animated film has earned the rare distinction of being praised by Steven Spielberg as better than anything from Disney.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/steven-spielberg-spirited-away-better-than-any-disney-film/",
-       "id": "eadfe91d7c8eb52c"
-      }
-     ],
-     "data": 1798912821,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/12/steven-spielberg-in-an-interview.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
-     "id": "1a472bbb1780047f",
-     "titolo": "7 Best Anime Series That Ended in 2026, Ranked",
-     "link": "https://www.cbr.com/best-anime-that-ended-2026-ranked/",
-     "sommario": "Between Dr. Stone, Fire Force, and Bleach, 2026 marked the exciting end for some standout anime!",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/best-anime-that-ended-2026-ranked/",
-       "id": "1a472bbb1780047f"
-      }
-     ],
-     "data": 1798910118,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/09/mixcollage-17-sep-2026-08-46-pm-8052.jpg",
-       "fonte": "CBR"
-      }
-     ]
-    },
-    {
-     "id": "4ed3f0ed201b0417",
-     "titolo": "The Greatest Quote in Toonami History Is More Powerful Than Ever",
-     "link": "https://www.cbr.com/cowboy-bebop-spike-greatest-quote-toonami-history/",
-     "sommario": "Fans are still unpacking the profound impact and implications of Spike's final words to Faye in Toonami's Cowboy Bebop.",
-     "fonti": [
-      {
-       "nome": "CBR",
-       "link": "https://www.cbr.com/cowboy-bebop-spike-greatest-quote-toonami-history/",
-       "id": "4ed3f0ed201b0417"
-      }
-     ],
-     "data": 1798906518,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/01/spike-spiegel-bang-scene-at-the-end-of-cowboy-bebop.jpg",
-       "fonte": "CBR"
-      }
-     ]
-    },
-    {
      "id": "d5cb483547fc564e",
      "titolo": "5 New Winter 2027 Isekai to Watch (& Where to Find Them)",
      "link": "https://comicbook.com/anime/list/5-new-winter-2027-isekai-to-watch-where-to-find-them/",
@@ -5575,23 +5529,23 @@
      ]
     },
     {
-     "id": "1d1bf2fe91d37bb6",
-     "titolo": "Sentenced to Be a Hero Claimed to Be 2026’s Best Anime in Just 3 Days, But Does It Hold Up One Year Later?",
-     "link": "https://comicbook.com/anime/feature/sentenced-to-be-a-hero-claimed-to-be-2026s-best-anime-in-just-3-days-but-does-it-hold-up-one-year-later/",
-     "sommario": "©2024 Rocket Shokai/KADOKAWA/Project Sentenced to Be a Hero Sentenced to Be a Hero made waves in early January 2026, but did it actually live up to the hype for the rest…",
+     "id": "bb8dcb6758a1fa7c",
+     "titolo": "Everyone's Darling Has a Secret Anime Shares Idol-Filled Key Visual, Second Ending Theme Song",
+     "link": "https://crunchyroll.com/news/latest/2027/1/1/everyones-darling-has-a-secret-anime-key-visual-ending-theme-song",
+     "sommario": "The rom-com adaptation premieres in April 2027",
      "fonti": [
       {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/anime/feature/sentenced-to-be-a-hero-claimed-to-be-2026s-best-anime-in-just-3-days-but-does-it-hold-up-one-year-later/",
-       "id": "1d1bf2fe91d37bb6"
+       "nome": "Crunchyroll News",
+       "link": "https://crunchyroll.com/news/latest/2027/1/1/everyones-darling-has-a-secret-anime-key-visual-ending-theme-song",
+       "id": "bb8dcb6758a1fa7c"
       }
      ],
-     "data": 1798840980,
+     "data": 1798818300,
      "testo": false,
      "img": [
       {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/03/Sentenced-to-Be-a-Hero-Anime.jpg?w=1056",
-       "fonte": "ComicBook"
+       "url": "https://a.storyblok.com/f/178900/960x540/b4747103ad/everyones-darling-has-a-secret-hero.png",
+       "fonte": "Crunchyroll News"
       }
      ]
     },
@@ -5617,24 +5571,24 @@
      ]
     },
     {
-     "id": "19a9b3bf73c6e52c",
-     "titolo": "Comiket 109 Draws 410,000 Attendees Across 3 Days",
-     "link": "https://www.animenewsnetwork.com/news/2027-01-01/comiket-109-draws-410000-attendees-across-3-days/.245367",
-     "sommario": "Event ran for 3 days from Tuesday to Thursday",
+     "id": "0998c8d43c956627",
+     "titolo": "The Quintessential Quintuplets Franchise Reveals 10th Anniversary Visual, New Game in Development",
+     "link": "https://www.animenewsnetwork.com/news/2027-01-01/the-quintessential-quintuplets-franchise-reveals-10th-anniversary-visual-new-game-in-development/.245373",
+     "sommario": "Game titled Gotōbun no Hanayome: Quintet Memorial is in development",
      "fonti": [
       {
        "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2027-01-01/comiket-109-draws-410000-attendees-across-3-days/.245367",
-       "id": "19a9b3bf73c6e52c"
+       "link": "https://www.animenewsnetwork.com/news/2027-01-01/the-quintessential-quintuplets-franchise-reveals-10th-anniversary-visual-new-game-in-development/.245373",
+       "id": "0998c8d43c956627"
       }
      ],
-     "data": 1798785339,
+     "data": 1798805976,
      "testo": false,
      "img": []
     }
    ],
    "argomenti": [],
-   "totale": 22
+   "totale": 19
   },
   {
    "slug": "tecnologia",
@@ -5729,32 +5683,87 @@
      ]
     },
     {
-     "id": "160bb050b907dd1a",
-     "titolo": "ChatGPT could negatively affect your brain, groundbreaking MIT study suggests",
-     "link": "https://www.engadget.com/2357690/groundbreaking-mit-study-using-chatgpt-does-brain/",
-     "sommario": "Is ChatGPT changing how your brain works? A preliminary MIT study offers some clues, plus a few simple ways to keep your thinking skills sharp.",
+     "id": "ace99b286975dfb3",
+     "titolo": "Here’s everything new Apple TV has coming in January",
+     "link": "https://9to5mac.com/2027/01/01/heres-everything-new-apple-tv-has-coming-in-january-2/",
+     "sommario": "Apple TV kicks off the new year with three big series premieres in January, including the highly anticipated sci-fi epic Neuromancer. Here’s everything new coming to…",
      "fonti": [
       {
-       "nome": "Engadget",
-       "link": "https://www.engadget.com/2357690/groundbreaking-mit-study-using-chatgpt-does-brain/",
-       "id": "160bb050b907dd1a"
+       "nome": "9to5Mac",
+       "link": "https://9to5mac.com/2027/01/01/heres-everything-new-apple-tv-has-coming-in-january-2/",
+       "id": "ace99b286975dfb3"
+      },
+      {
+       "nome": "TheWrap",
+       "link": "https://www.thewrap.com/creative-content/what-to-watch/everything-new-on-streaming-january-2027/",
+       "id": "131911dcc5c3f968"
       }
      ],
-     "data": 1798902900,
+     "data": 1798813030,
      "testo": true,
      "img": [
       {
-       "url": "https://www.engadget.com/img/gallery/chatgpt-could-negatively-affect-your-brain-groundbreaking-mit-study-suggests/l-intro-1797360830.jpg",
-       "fonte": "Engadget"
+       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2025/12/apple-tv-logo-mountains.jpg?quality=82&strip=all&resize=1200,628",
+       "fonte": "9to5Mac"
       },
       {
-       "url": "https://www.engadget.com/img/gallery/chatgpt-could-negatively-affect-your-brain-groundbreaking-mit-study-suggests/intro-1797360830.jpg",
-       "fonte": "Engadget"
+       "url": "https://www.thewrap.com/wp-content/uploads/2026/05/grown-ups.jpg?width=1024&height=576&fit=bounds",
+       "fonte": "TheWrap"
       }
      ]
     }
    ],
    "altre": [
+    {
+     "id": "5641fd739f6540c4",
+     "titolo": "This household item can be a last-minute replacement for 3D printing filament",
+     "link": "https://www.engadget.com/2345331/3d-printer-filament-weed-eater-line/",
+     "sommario": "It is surprisingly strong too.",
+     "fonti": [
+      {
+       "nome": "Engadget",
+       "link": "https://www.engadget.com/2345331/3d-printer-filament-weed-eater-line/",
+       "id": "5641fd739f6540c4"
+      }
+     ],
+     "data": 1798915500,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.engadget.com/img/gallery/this-household-item-can-be-a-last-minute-replacement-for-3d-printing-filament/l-intro-1796916351.jpg",
+       "fonte": "Engadget"
+      },
+      {
+       "url": "https://www.engadget.com/img/gallery/this-household-item-can-be-a-last-minute-replacement-for-3d-printing-filament/intro-1796916351.jpg",
+       "fonte": "Engadget"
+      }
+     ]
+    },
+    {
+     "id": "cac628e90f2b9c05",
+     "titolo": "Buying a PC at Costco has a few perks nobody talks about",
+     "link": "https://www.engadget.com/2345244/buying-pc-costco-perks-nobody-talks-about/",
+     "sommario": "You can buy a gaming PC from dedicated retailers like Micro Center, but you could also grab one from Costco - and the latter may just be the better choice.",
+     "fonti": [
+      {
+       "nome": "Engadget",
+       "link": "https://www.engadget.com/2345244/buying-pc-costco-perks-nobody-talks-about/",
+       "id": "cac628e90f2b9c05"
+      }
+     ],
+     "data": 1798913700,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.engadget.com/img/gallery/buying-a-pc-at-costco-has-a-few-perks-nobody-talks-about/l-intro-1796974064.jpg",
+       "fonte": "Engadget"
+      },
+      {
+       "url": "https://www.engadget.com/img/gallery/buying-a-pc-at-costco-has-a-few-perks-nobody-talks-about/intro-1796974064.jpg",
+       "fonte": "Engadget"
+      }
+     ]
+    },
     {
      "id": "50bda2f8d6754eb7",
      "titolo": "My favorite connected home tech in 2027",
@@ -5827,77 +5836,27 @@
      ]
     },
     {
-     "id": "099aba344c9b12b6",
-     "titolo": "You can delete your personal data from the internet — here's how",
-     "link": "https://www.engadget.com/2357742/how-to-delete-personal-data-internet-guide/",
-     "sommario": "If you've been part of a data breach or signed up for online accounts, your data is out there. Here are some steps you can take.",
+     "id": "160bb050b907dd1a",
+     "titolo": "ChatGPT could negatively affect your brain, groundbreaking MIT study suggests",
+     "link": "https://www.engadget.com/2357690/groundbreaking-mit-study-using-chatgpt-does-brain/",
+     "sommario": "Is ChatGPT changing how your brain works? A preliminary MIT study offers some clues, plus a few simple ways to keep your thinking skills sharp.",
      "fonti": [
       {
        "nome": "Engadget",
-       "link": "https://www.engadget.com/2357742/how-to-delete-personal-data-internet-guide/",
-       "id": "099aba344c9b12b6"
+       "link": "https://www.engadget.com/2357690/groundbreaking-mit-study-using-chatgpt-does-brain/",
+       "id": "160bb050b907dd1a"
       }
      ],
-     "data": 1798909200,
+     "data": 1798902900,
      "testo": true,
      "img": [
       {
-       "url": "https://www.engadget.com/img/gallery/you-can-delete-your-personal-data-from-the-internet-heres-how/l-intro-1796757785.jpg",
+       "url": "https://www.engadget.com/img/gallery/chatgpt-could-negatively-affect-your-brain-groundbreaking-mit-study-suggests/l-intro-1797360830.jpg",
        "fonte": "Engadget"
       },
       {
-       "url": "https://www.engadget.com/img/gallery/you-can-delete-your-personal-data-from-the-internet-heres-how/intro-1796757785.jpg",
+       "url": "https://www.engadget.com/img/gallery/chatgpt-could-negatively-affect-your-brain-groundbreaking-mit-study-suggests/intro-1797360830.jpg",
        "fonte": "Engadget"
-      }
-     ]
-    },
-    {
-     "id": "a9067f667bd97a96",
-     "titolo": "Does the color of your Ethernet cable really matter?",
-     "link": "https://www.engadget.com/2357740/does-ethernet-cable-color-matter/",
-     "sommario": "You can get Ethernet cables in a bunch of colors, and not all cables are created the same. But does color have anything to do with performance?",
-     "fonti": [
-      {
-       "nome": "Engadget",
-       "link": "https://www.engadget.com/2357740/does-ethernet-cable-color-matter/",
-       "id": "a9067f667bd97a96"
-      }
-     ],
-     "data": 1798908300,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.engadget.com/img/gallery/does-the-color-of-your-ethernet-cable-really-matter/l-intro-1797365518.jpg",
-       "fonte": "Engadget"
-      },
-      {
-       "url": "https://www.engadget.com/img/gallery/does-the-color-of-your-ethernet-cable-really-matter/intro-1797365518.jpg",
-       "fonte": "Engadget"
-      }
-     ]
-    },
-    {
-     "id": "cbd4ae546eda8f3c",
-     "titolo": "AMD isn't done with the AM4 socket yet — chipmaker plans to extend support in 2027 and expand low-end lineup as DDR5 prices bite",
-     "link": "https://www.tomshardware.com/pc-components/cpus/amd-isnt-done-with-the-am4-socket-yet-chipmaker-plans-to-extend-support-in-2027-and-expand-low-end-lineup-as-ddr5-prices-bite",
-     "sommario": "AMD Japan says it plans to extend Socket AM4 support in 2027, as cheaper DDR4 memory and rising PC costs could keep the aging Ryzen platform relevant.",
-     "fonti": [
-      {
-       "nome": "Tom's Hardware",
-       "link": "https://www.tomshardware.com/pc-components/cpus/amd-isnt-done-with-the-am4-socket-yet-chipmaker-plans-to-extend-support-in-2027-and-expand-low-end-lineup-as-ddr5-prices-bite",
-       "id": "cbd4ae546eda8f3c"
-      }
-     ],
-     "data": 1798907400,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/o4rVSCd8V9a57QVTtJS57n-1920-80.jpg",
-       "fonte": "Tom's Hardware"
-      },
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/Bt3JtgRqruRLohvfzjnibW-1920-80.png",
-       "fonte": "Tom's Hardware"
       }
      ]
     },
@@ -5992,6 +5951,27 @@
    ],
    "resto": [
     {
+     "id": "c979e5f05a98234e",
+     "titolo": "The EV feature more drivers should be using to protect the battery",
+     "link": "https://www.engadget.com/2345223/ev-feature-drivers-should-use-battery-preconditioning/",
+     "sommario": "Extreme temperatures can slow charging and strain your EV battery. Find out what to do before you plug in to protect your range and your trade-in value.",
+     "fonti": [
+      {
+       "nome": "Engadget",
+       "link": "https://www.engadget.com/2345223/ev-feature-drivers-should-use-battery-preconditioning/",
+       "id": "c979e5f05a98234e"
+      }
+     ],
+     "data": 1798914600,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.engadget.com/img/gallery/the-ev-feature-more-drivers-should-be-using-to-protect-the-battery/intro-1796940689.jpg",
+       "fonte": "Engadget"
+      }
+     ]
+    },
+    {
      "id": "f706a6aaa29922e5",
      "titolo": "How to use Claude Projects so you stop having to repeat yourself in every chat",
      "link": "https://www.engadget.com/2357747/claude-projects-how-to-use-stop-repeating-yourself/",
@@ -6051,6 +6031,69 @@
       {
        "url": "https://www.engadget.com/img/gallery/5-uses-of-nvidias-chips-and-technology-you-might-not-know/intro-1797525993.jpg",
        "fonte": "Engadget"
+      }
+     ]
+    },
+    {
+     "id": "099aba344c9b12b6",
+     "titolo": "You can delete your personal data from the internet — here's how",
+     "link": "https://www.engadget.com/2357742/how-to-delete-personal-data-internet-guide/",
+     "sommario": "If you've been part of a data breach or signed up for online accounts, your data is out there. Here are some steps you can take.",
+     "fonti": [
+      {
+       "nome": "Engadget",
+       "link": "https://www.engadget.com/2357742/how-to-delete-personal-data-internet-guide/",
+       "id": "099aba344c9b12b6"
+      }
+     ],
+     "data": 1798909200,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.engadget.com/img/gallery/you-can-delete-your-personal-data-from-the-internet-heres-how/intro-1796757785.jpg",
+       "fonte": "Engadget"
+      }
+     ]
+    },
+    {
+     "id": "a9067f667bd97a96",
+     "titolo": "Does the color of your Ethernet cable really matter?",
+     "link": "https://www.engadget.com/2357740/does-ethernet-cable-color-matter/",
+     "sommario": "You can get Ethernet cables in a bunch of colors, and not all cables are created the same. But does color have anything to do with performance?",
+     "fonti": [
+      {
+       "nome": "Engadget",
+       "link": "https://www.engadget.com/2357740/does-ethernet-cable-color-matter/",
+       "id": "a9067f667bd97a96"
+      }
+     ],
+     "data": 1798908300,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.engadget.com/img/gallery/does-the-color-of-your-ethernet-cable-really-matter/intro-1797365518.jpg",
+       "fonte": "Engadget"
+      }
+     ]
+    },
+    {
+     "id": "cbd4ae546eda8f3c",
+     "titolo": "AMD isn't done with the AM4 socket yet — chipmaker plans to extend support in 2027 and expand low-end lineup as DDR5 prices bite",
+     "link": "https://www.tomshardware.com/pc-components/cpus/amd-isnt-done-with-the-am4-socket-yet-chipmaker-plans-to-extend-support-in-2027-and-expand-low-end-lineup-as-ddr5-prices-bite",
+     "sommario": "AMD Japan says it plans to extend Socket AM4 support in 2027, as cheaper DDR4 memory and rising PC costs could keep the aging Ryzen platform relevant.",
+     "fonti": [
+      {
+       "nome": "Tom's Hardware",
+       "link": "https://www.tomshardware.com/pc-components/cpus/amd-isnt-done-with-the-am4-socket-yet-chipmaker-plans-to-extend-support-in-2027-and-expand-low-end-lineup-as-ddr5-prices-bite",
+       "id": "cbd4ae546eda8f3c"
+      }
+     ],
+     "data": 1798907400,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://cdn.mos.cms.futurecdn.net/Bt3JtgRqruRLohvfzjnibW-1920-80.png",
+       "fonte": "Tom's Hardware"
       }
      ]
     },
@@ -6262,48 +6305,6 @@
       {
        "url": "https://cdn.mos.cms.futurecdn.net/RZiWuzR4HNRoJJYAbkWDRX-1920-80.png",
        "fonte": "Tom's Hardware"
-      }
-     ]
-    },
-    {
-     "id": "7dacdb61e9c63a02",
-     "titolo": "How to turn off Siri on your Apple Watch",
-     "link": "https://www.engadget.com/2357670/how-to-turn-off-siri-on-apple-watch/",
-     "sommario": "Siri is helpful on the Apple Watch, but if it chimes in when you don't need it, you can make it less invasive.",
-     "fonti": [
-      {
-       "nome": "Engadget",
-       "link": "https://www.engadget.com/2357670/how-to-turn-off-siri-on-apple-watch/",
-       "id": "7dacdb61e9c63a02"
-      }
-     ],
-     "data": 1798899300,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.engadget.com/img/gallery/how-to-turn-off-siri-on-your-apple-watch/intro-1798474008.jpg",
-       "fonte": "Engadget"
-      }
-     ]
-    },
-    {
-     "id": "f71b9867f0e9f70e",
-     "titolo": "The zero-RPM mode on your graphics card is nothing to worry about",
-     "link": "https://www.engadget.com/2357559/zero-rpm-mode-graphics-card-nothing-to-worry-about/",
-     "sommario": "A graphics card's zero-RPM mode will stop the fans from spinning when the card is idle. That may seem alarming, but it's how they're supposed to work.",
-     "fonti": [
-      {
-       "nome": "Engadget",
-       "link": "https://www.engadget.com/2357559/zero-rpm-mode-graphics-card-nothing-to-worry-about/",
-       "id": "f71b9867f0e9f70e"
-      }
-     ],
-     "data": 1798898400,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.engadget.com/img/gallery/the-zero-rpm-mode-on-your-graphics-card-is-nothing-to-worry-about/intro-1798429494.jpg",
-       "fonte": "Engadget"
       }
      ]
     },
@@ -6913,27 +6914,6 @@
      ]
     },
     {
-     "id": "ace99b286975dfb3",
-     "titolo": "Here’s everything new Apple TV has coming in January",
-     "link": "https://9to5mac.com/2027/01/01/heres-everything-new-apple-tv-has-coming-in-january-2/",
-     "sommario": "Apple TV kicks off the new year with three big series premieres in January, including the highly anticipated sci-fi epic Neuromancer. Here’s everything new coming to…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2027/01/01/heres-everything-new-apple-tv-has-coming-in-january-2/",
-       "id": "ace99b286975dfb3"
-      }
-     ],
-     "data": 1798813030,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2025/12/apple-tv-logo-mountains.jpg?quality=82&strip=all&w=1600",
-       "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
      "id": "b9ebbf6961e8768e",
      "titolo": "Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs",
      "link": "https://www.tomshardware.com/pc-components/gpus/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstruction-to-nvidia-amd-and-intel-gpus-claims-up-to-30-percent-speed-lead-over-nvidia-but-only-at-native-4k",
@@ -7235,7 +7215,7 @@
      "quante": 3
     }
    ],
-   "totale": 74
+   "totale": 75
   },
   {
    "slug": "giochi-da-tavolo",
@@ -7509,7 +7489,7 @@
   },
   {
    "nome": "The Direct",
-   "voci": 12,
+   "voci": 11,
    "errore": null
   },
   {
@@ -7554,12 +7534,12 @@
   },
   {
    "nome": "SlashFilm",
-   "voci": 11,
+   "voci": 12,
    "errore": null
   },
   {
    "nome": "JoBlo",
-   "voci": 11,
+   "voci": 13,
    "errore": null
   },
   {
@@ -7589,7 +7569,7 @@
   },
   {
    "nome": "GamesRadar",
-   "voci": 12,
+   "voci": 13,
    "errore": null
   },
   {
@@ -7619,7 +7599,7 @@
   },
   {
    "nome": "PC Gamer",
-   "voci": 8,
+   "voci": 9,
    "errore": null
   },
   {
@@ -7629,17 +7609,17 @@
   },
   {
    "nome": "Push Square",
-   "voci": 8,
+   "voci": 9,
    "errore": null
   },
   {
    "nome": "Kotaku",
-   "voci": 2,
+   "voci": 3,
    "errore": null
   },
   {
    "nome": "Anime News Network",
-   "voci": 15,
+   "voci": 14,
    "errore": null
   },
   {
