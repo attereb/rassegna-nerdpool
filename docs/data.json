@@ -1,5 +1,5 @@
 {
- "aggiornato": 1798876872,
+ "aggiornato": 1798880469,
  "sezioni": [
   {
    "slug": "film",
@@ -39,7 +39,7 @@
       }
      ],
      "data": 1798832367,
-     "arg": 1,
+     "arg": 0,
      "testo": true,
      "img": [
       {
@@ -66,7 +66,7 @@
       }
      ],
      "data": 1798830000,
-     "arg": 0,
+     "arg": 1,
      "testo": true,
      "img": [
       {
@@ -250,7 +250,7 @@
       }
      ],
      "data": 1798828243,
-     "arg": 1,
+     "arg": 0,
      "testo": true,
      "img": [
       {
@@ -297,7 +297,7 @@
       }
      ],
      "data": 1798825320,
-     "arg": 1,
+     "arg": 0,
      "testo": true,
      "img": [
       {
@@ -354,6 +354,71 @@
     }
    ],
    "resto": [
+    {
+     "id": "c6381069fdd21720",
+     "titolo": "Liam Neeson’s (Not) R-Rated Action Franchise Gets a Very Disappointing Update",
+     "link": "https://collider.com/liam-neeson-taken-4-sequel-fate/",
+     "sommario": "Liam Neeson says the Taken story may be exhausted, making a fourth film unlikely. Read on for more details.",
+     "fonti": [
+      {
+       "nome": "Collider",
+       "link": "https://collider.com/liam-neeson-taken-4-sequel-fate/",
+       "id": "c6381069fdd21720"
+      }
+     ],
+     "data": 1798880418,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/bryan-mills-liam-neeson-on-phone-taken.jpg",
+       "fonte": "Collider"
+      }
+     ]
+    },
+    {
+     "id": "d37f0e1655c4afdf",
+     "titolo": "Avengers: Secret Wars Should Start With 1 Big Tony Stark Scene to Answer Doomsday’s Wildest Tease",
+     "link": "https://comicbook.com/movies/feature/avengers-secret-wars-should-start-with-1-big-tony-stark-scene-to-answer-doomsdays-wildest-tease/",
+     "sommario": "Image Courtesy of Marvel One of the biggest complaints about Avengers: Doomsday is that too much happened off-screen, and the audience was just told about it or shown…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/movies/feature/avengers-secret-wars-should-start-with-1-big-tony-stark-scene-to-answer-doomsdays-wildest-tease/",
+       "id": "d37f0e1655c4afdf"
+      }
+     ],
+     "data": 1798878720,
+     "arg": 0,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Doctor-Doom-in-Avengers-Doomsday-7.jpg?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
+    },
+    {
+     "id": "36b64c535e430385",
+     "titolo": "‘Spider-Man,’ ‘The Odyssey’ and ‘Avengers: Doomsday’ Drive 2026 U.K., Ireland Box Office to $1.78 Billion, Fourth-Best Year on Record",
+     "link": "https://variety.com/2027/film/box-office/spiderman-odyssey-avengers-2026-uk-ireland-box-office-1236987599/",
+     "sommario": "“Spider-Man: Brand New Day,” “The Odyssey” and “Avengers: Doomsday” carried the U.K. and Ireland box office to £1.33 billion ($1.78 billion) in 2026, up 24% on the…",
+     "fonti": [
+      {
+       "nome": "Variety",
+       "link": "https://variety.com/2027/film/box-office/spiderman-odyssey-avengers-2026-uk-ireland-box-office-1236987599/",
+       "id": "36b64c535e430385"
+      }
+     ],
+     "data": 1798877288,
+     "arg": 0,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://variety.com/wp-content/uploads/2026/12/08-Spider-Man-Brand-New-Day.jpg",
+       "fonte": "Variety"
+      }
+     ]
+    },
     {
      "id": "54ce2e43925201e8",
      "titolo": "We Officially Ranked the 8 Best Thrillers of the 2000s",
@@ -733,7 +798,7 @@
       }
      ],
      "data": 1798822800,
-     "arg": 0,
+     "arg": 1,
      "testo": false,
      "img": [
       {
@@ -817,7 +882,7 @@
       }
      ],
      "data": 1798815600,
-     "arg": 0,
+     "arg": 1,
      "testo": false,
      "img": [
       {
@@ -1071,15 +1136,15 @@
    ],
    "argomenti": [
     {
-     "nome": "Sequels Streams",
-     "quante": 3
+     "nome": "Avengers Doomsday",
+     "quante": 5
     },
     {
-     "nome": "Avengers Doomsday",
+     "nome": "Sequels Streams",
      "quante": 3
     }
    ],
-   "totale": 49
+   "totale": 52
   },
   {
    "slug": "serie-tv",
@@ -1325,27 +1390,6 @@
      ]
     },
     {
-     "id": "42f1ee438364b78e",
-     "titolo": "Cameron Diaz Is Turning a ‘Bad Day’ Into a Major Streaming Win for Netflix",
-     "link": "https://collider.com/cameron-diaz-bad-day-streaming-success-netflix-january-2027/",
-     "sommario": "Ahead of her return in Shrek 5, Cameron Diaz's new Netflix movie has debuted as a major streaming hit.",
-     "fonti": [
-      {
-       "nome": "Collider",
-       "link": "https://collider.com/cameron-diaz-bad-day-streaming-success-netflix-january-2027/",
-       "id": "42f1ee438364b78e"
-      }
-     ],
-     "data": 1798858828,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/img_5881-1.jpg?w=1600&h=900&fit=crop",
-       "fonte": "Collider"
-      }
-     ]
-    },
-    {
      "id": "d67f7f63952fc375",
      "titolo": "Ahsoka Season 2 Will Fix A Major Rebels Fan Complaint, According to the Show’s Stars",
      "link": "https://comicbook.com/tv-shows/news/ahsoka-season-2-will-fix-a-major-rebels-fan-complaint-according-to-the-shows-stars/",
@@ -1409,6 +1453,36 @@
      ]
     },
     {
+     "id": "ae822017e18a1388",
+     "titolo": "‘Small Town Trouble: Texas’ Unexpectedly Pulled From Peacock, Bravo On Demand",
+     "link": "https://deadline.com/2027/01/small-town-trouble-texas-pulled-from-peacock-bravo-1237261327/",
+     "sommario": "Small Town Trouble: Texas has gone missing. The Texas-based reality series that follows a group of conservatives with supposed small-town values was reportedly pulled…",
+     "fonti": [
+      {
+       "nome": "Deadline",
+       "link": "https://deadline.com/2027/01/small-town-trouble-texas-pulled-from-peacock-bravo-1237261327/",
+       "id": "ae822017e18a1388"
+      },
+      {
+       "nome": "Variety",
+       "link": "https://variety.com/2027/tv/news/small-town-trouble-texas-pulled-from-bravo-removed-from-peacock-1236987515/",
+       "id": "d3e5371b5dfad17d"
+      }
+     ],
+     "data": 1798829160,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://deadline.com/wp-content/uploads/2026/10/small-town-trouble-texas-bravo-cast-photo.jpg?w=1024",
+       "fonte": "Deadline"
+      },
+      {
+       "url": "https://variety.com/wp-content/uploads/2027/01/NUP_211100_00710.jpg",
+       "fonte": "Variety"
+      }
+     ]
+    },
+    {
      "id": "bb62b9b231c0852a",
      "titolo": "Star Wars Boss Reveals How Rory McCann Honored Ray Stevenson With His Baylan Skoll Performance",
      "link": "https://comicbook.com/tv-shows/news/star-wars-boss-reveals-how-rory-mccann-honored-ray-stevenson-with-his-baylan-skoll-performance/",
@@ -1431,6 +1505,28 @@
     }
    ],
    "resto": [
+    {
+     "id": "fd52734c5f35c9f7",
+     "titolo": "What To Watch Saturday: The Rockford Files Premiere, Lacey Chabert Hallmark Movie, And More",
+     "link": "https://www.tvline.com/2359118/what-to-watch-january-2-2027-tv-shows-movies-streaming/",
+     "sommario": "On TV this Saturday: David Boreanaz stars in The Rockford Files, Lacey Chabert shares a Venice Kiss, and Sunday Night ﻿Football airs on a special night.",
+     "fonti": [
+      {
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2359118/what-to-watch-january-2-2027-tv-shows-movies-streaming/",
+       "id": "fd52734c5f35c9f7"
+      }
+     ],
+     "data": 1798876800,
+     "arg": 2,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.tvline.com/img/gallery/w2w-sat-jan-2/intro-1798566579.jpg",
+       "fonte": "TVLine"
+      }
+     ]
+    },
     {
      "id": "0420882c2ebcd206",
      "titolo": "All 47 Episodes Of This 10/10 Sci-Fi Series Deliver Peak Time-Travel Storytelling",
@@ -1736,6 +1832,7 @@
       }
      ],
      "data": 1798854720,
+     "arg": 2,
      "testo": false,
      "img": [
       {
@@ -1899,6 +1996,27 @@
      "img": []
     },
     {
+     "id": "8316cc55c8c45f24",
+     "titolo": "George Carlin's First TV Role Was On An Episode Of A Beloved '60s Sitcom",
+     "link": "https://www.tvline.com/2359833/george-carlin-beloved-60s-sitcom-episode-that-girl/",
+     "sommario": "George Carlin made his television debut in a 1966 episode of an ABC sitcom and he was originally supposed to have a larger role on the series.",
+     "fonti": [
+      {
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2359833/george-carlin-beloved-60s-sitcom-episode-that-girl/",
+       "id": "8316cc55c8c45f24"
+      }
+     ],
+     "data": 1798845120,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.tvline.com/img/gallery/george-carlins-first-tv-role-was-on-an-episode-of-a-beloved-60s-sitcom/intro-1798638404.jpg",
+       "fonte": "TVLine"
+      }
+     ]
+    },
+    {
      "id": "9c8b515c826be281",
      "titolo": "Why Emily Cooper From Emily In Paris Looks So Familiar",
      "link": "https://www.tvline.com/2360517/emily-cooper-emily-in-paris-actress-lily-collins/",
@@ -1932,6 +2050,7 @@
       }
      ],
      "data": 1798841520,
+     "arg": 2,
      "testo": false,
      "img": [
       {
@@ -2194,36 +2313,6 @@
      ]
     },
     {
-     "id": "ae822017e18a1388",
-     "titolo": "‘Small Town Trouble: Texas’ Unexpectedly Pulled From Peacock, Bravo On Demand",
-     "link": "https://deadline.com/2027/01/small-town-trouble-texas-pulled-from-peacock-bravo-1237261327/",
-     "sommario": "Small Town Trouble: Texas has gone missing. The Texas-based reality series that follows a group of conservatives with supposed small-town values was reportedly pulled…",
-     "fonti": [
-      {
-       "nome": "Deadline",
-       "link": "https://deadline.com/2027/01/small-town-trouble-texas-pulled-from-peacock-bravo-1237261327/",
-       "id": "ae822017e18a1388"
-      },
-      {
-       "nome": "Variety",
-       "link": "https://variety.com/2027/tv/news/small-town-trouble-texas-pulled-from-bravo-removed-from-peacock-1236987515/",
-       "id": "d3e5371b5dfad17d"
-      }
-     ],
-     "data": 1798829160,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://deadline.com/wp-content/uploads/2026/10/small-town-trouble-texas-bravo-cast-photo.jpg",
-       "fonte": "Deadline"
-      },
-      {
-       "url": "https://variety.com/wp-content/uploads/2027/01/NUP_211100_00710.jpg",
-       "fonte": "Variety"
-      }
-     ]
-    },
-    {
      "id": "c57aae1573352afe",
      "titolo": "Wolverine And Other Marvel Heroes Starred In An Anime Series That Deserves More Love",
      "link": "https://www.tvline.com/2359262/wolverine-marvel-heroes-anime-series/",
@@ -2299,27 +2388,6 @@
      ]
     },
     {
-     "id": "8316cc55c8c45f24",
-     "titolo": "George Carlin's First TV Role Was On An Episode Of A Beloved '60s Sitcom",
-     "link": "https://www.tvline.com/2359833/george-carlin-beloved-60s-sitcom-episode-that-girl/",
-     "sommario": "George Carlin made his television debut in a 1966 episode of an ABC sitcom and he was originally supposed to have a larger role on the series.",
-     "fonti": [
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2359833/george-carlin-beloved-60s-sitcom-episode-that-girl/",
-       "id": "8316cc55c8c45f24"
-      }
-     ],
-     "data": 1798824120,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.tvline.com/img/gallery/george-carlins-first-tv-role-was-on-an-episode-of-a-beloved-60s-sitcom/intro-1798638404.jpg",
-       "fonte": "TVLine"
-      }
-     ]
-    },
-    {
      "id": "b898db9f96a30933",
      "titolo": "Michael C. Hall Admits If Dexter Ended at Season 4 It Might Be Considered One of the Best Shows of All Time",
      "link": "https://comicbook.com/tv-shows/news/michael-c-hall-admits-if-dexter-ended-at-season-4-it-might-be-considered-one-of-the-best-shows-of-all-time/",
@@ -2383,16 +2451,11 @@
      ]
     },
     {
-     "id": "a0c3a7320ef393a2",
-     "titolo": "10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (January 1 – 3)",
-     "link": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-january-1-3/",
-     "sommario": "In this week's streaming movie column, there's one of the biggest blockbusters of the year, an underwatched action-thriller, and a polarizing drama.",
+     "id": "119a3c587d731846",
+     "titolo": "5 Best New Movies And Shows To Stream This Weekend On Netflix, HBO Max, Prime Video, And More (Jan. 1-3)",
+     "link": "https://www.slashfilm.com/2360843/best-movies-tv-shows-streaming-netflix-hbo-max-prime-video-january-1-3-weekend/",
+     "sommario": "What better way to kick off 2027 than by streaming something at home? From the latest Spider-Man film to a returning AMC+ series, here are our recommendations.",
      "fonti": [
-      {
-       "nome": "Polygon",
-       "link": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-january-1-3/",
-       "id": "a0c3a7320ef393a2"
-      },
       {
        "nome": "SlashFilm",
        "link": "https://www.slashfilm.com/2360843/best-movies-tv-shows-streaming-netflix-hbo-max-prime-video-january-1-3-weekend/",
@@ -2402,10 +2465,6 @@
      "data": 1798822800,
      "testo": false,
      "img": [
-      {
-       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/mcdspma_sp146.jpg",
-       "fonte": "Polygon"
-      },
       {
        "url": "https://www.slashfilm.com/img/gallery/5-best-new-movies-and-shows-to-stream-this-weekend-on-netflix-hbo-max-prime-video-and-more-jan-1-3/intro-1798722352.jpg",
        "fonte": "SlashFilm"
@@ -2769,6 +2828,10 @@
     {
      "nome": "Minute Masterpiece",
      "quante": 3
+    },
+    {
+     "nome": "Rockford Files",
+     "quante": 3
     }
    ],
    "totale": 79
@@ -3101,6 +3164,27 @@
    ],
    "resto": [
     {
+     "id": "679b2e95414e858b",
+     "titolo": "68 Years Ago, 'Peanuts' Delivered Its Most Ruthless Take on New Year’s Resolutions",
+     "link": "https://www.polygon.com/peanuts-comics-lucy-new-years/",
+     "sommario": "From Dec. 29, 1958 until Jan. 3, 1959, Charles Schulz’s PEanuts comic featured a hilarious series starring Lucy handing each of her friends a list of",
+     "fonti": [
+      {
+       "nome": "Polygon",
+       "link": "https://www.polygon.com/peanuts-comics-lucy-new-years/",
+       "id": "679b2e95414e858b"
+      }
+     ],
+     "data": 1798880420,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/lucy-van-pelt-peanuts.jpg",
+       "fonte": "Polygon"
+      }
+     ]
+    },
+    {
      "id": "4f3e448199538c95",
      "titolo": "32 Years Later, It’s Time for Jim Carrey’s Biggest Comic Book Movie to Get an R-Rated Reboot",
      "link": "https://comicbook.com/movies/feature/32-years-later-its-time-for-jim-carreys-biggest-comic-book-movie-to-get-an-r-rated-reboot/",
@@ -3138,27 +3222,6 @@
      "img": [
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/06/Robin-Tim-Drake-DC-Comics.png?w=1056",
-       "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "a04a39f32b5802a7",
-     "titolo": "25 Years Ago, Kevin Smith Finished His Best DC Comics Run by Resurrecting a Hero Who Would Anchor an Entire TV Franchise",
-     "link": "https://comicbook.com/comics/feature/25-years-ago-kevin-smith-finished-his-best-dc-comics-run-by-resurrecting-a-hero-who-would-anchor-an-entire-tv-franchise/",
-     "sommario": "Image Courtesy of Cya Live/YouTube Kevin Smith has done a lot of work in comics, and two of his most acclaimed runs came in the pages of Marvel and DC Comics, with him…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/comics/feature/25-years-ago-kevin-smith-finished-his-best-dc-comics-run-by-resurrecting-a-hero-who-would-anchor-an-entire-tv-franchise/",
-       "id": "a04a39f32b5802a7"
-      }
-     ],
-     "data": 1798817820,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/09/Kevin-Smith.jpg?w=1056",
        "fonte": "ComicBook"
       }
      ]
@@ -4454,48 +4517,6 @@
        "fonte": "PC Gamer"
       }
      ]
-    },
-    {
-     "id": "8b8700a5c310b083",
-     "titolo": "Ace Combat 8: Wings of Theve succeeds, in part, because it sticks to \"three basic concepts\" that are \"vital to the series\"",
-     "link": "https://www.gamesradar.com/games/action/ace-combat-8-wings-of-theve-succeeds-in-part-because-it-sticks-to-three-basic-concepts-that-are-vital-to-the-series/",
-     "sommario": "Year in Review 2026 | According to director Kazutoki Kono and producer Manabu Shimomoto, anyway",
-     "fonti": [
-      {
-       "nome": "GamesRadar",
-       "link": "https://www.gamesradar.com/games/action/ace-combat-8-wings-of-theve-succeeds-in-part-because-it-sticks-to-three-basic-concepts-that-are-vital-to-the-series/",
-       "id": "8b8700a5c310b083"
-      }
-     ],
-     "data": 1798750800,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/aCvPmeGAeuchjBNYC8S5Gi-1920-80.jpg",
-       "fonte": "GamesRadar"
-      }
-     ]
-    },
-    {
-     "id": "f084cbbf0eaa270a",
-     "titolo": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next",
-     "link": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
-     "sommario": "Eric Berger thinks the world needs more survival action games and he's not wrong.",
-     "fonti": [
-      {
-       "nome": "PC Gamer",
-       "link": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
-       "id": "f084cbbf0eaa270a"
-      }
-     ],
-     "data": 1798749817,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg",
-       "fonte": "PC Gamer"
-      }
-     ]
     }
    ],
    "argomenti": [
@@ -4504,12 +4525,42 @@
      "quante": 3
     }
    ],
-   "totale": 64
+   "totale": 62
   },
   {
    "slug": "anime-manga",
    "nome": "Anime e Manga",
    "top": [
+    {
+     "id": "197aab23dceaca49",
+     "titolo": "Crunchyroll Reveals English Dub Cast, Staff for The Fledgling Demon Lord's Starter Shop Anime",
+     "link": "https://www.animenewsnetwork.com/news/2027-01-02/crunchyroll-reveals-english-dub-cast-staff-for-the-fledgling-demon-lord-starter-shop-anime/.245389",
+     "sommario": "1st episode of simulcast dub starring Brandon Allan Majella available now",
+     "fonti": [
+      {
+       "nome": "Anime News Network",
+       "link": "https://www.animenewsnetwork.com/news/2027-01-02/crunchyroll-reveals-english-dub-cast-staff-for-the-fledgling-demon-lord-starter-shop-anime/.245389",
+       "id": "197aab23dceaca49"
+      },
+      {
+       "nome": "Crunchyroll News",
+       "link": "https://crunchyroll.com/news/announcements/2027/1/2/the-fledgling-demon-lords-starter-shop-anime-english-dub-now-streaming-on-crunchyroll",
+       "id": "3fbbb9351b689959"
+      }
+     ],
+     "data": 1798862400,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG9/cms/news.10/242541/sudachi.jpg",
+       "fonte": "Anime News Network"
+      },
+      {
+       "url": "https://a.storyblok.com/f/178900/1460x821/4aa58a6378/the-fledgling-demon-lords-starter-shop.jpg",
+       "fonte": "Crunchyroll News"
+      }
+     ]
+    },
     {
      "id": "f69f7b8a444503cb",
      "titolo": "Dragon Ball Super Artist Returns With New Look at the First-Ever Movie Villain",
@@ -4602,30 +4653,30 @@
        "fonte": "Crunchyroll News"
       }
      ]
-    },
-    {
-     "id": "569e41617f404ce8",
-     "titolo": "The Apothecary Diaries Anime Film Stays at #3, Godzilla Minus Zero Drops to #7",
-     "link": "https://www.animenewsnetwork.com/news/2027-01-01/the-apothecary-diaries-anime-film-stays-at-no.3-godzilla-minus-zero-drops-to-no.7/.245323",
-     "sommario": "Chiikawa the Movie drops to #10",
-     "fonti": [
-      {
-       "nome": "Anime News Network",
-       "link": "https://www.animenewsnetwork.com/news/2027-01-01/the-apothecary-diaries-anime-film-stays-at-no.3-godzilla-minus-zero-drops-to-no.7/.245323",
-       "id": "569e41617f404ce8"
-      }
-     ],
-     "data": 1798788600,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKA/cms/news.9/239226/the-apothecary-diaries-movie.jpg",
-       "fonte": "Anime News Network"
-      }
-     ]
     }
    ],
    "altre": [
+    {
+     "id": "24636315907ea52a",
+     "titolo": "Walking in Your Tracks Boys-Love Manga Gets Live-Action Series",
+     "link": "https://www.animenewsnetwork.com/news/2027-01-02/walking-in-your-tracks-boys-love-manga-gets-live-action-series/.245388",
+     "sommario": "Story centers on wheelchair user who meets newbie caregiver",
+     "fonti": [
+      {
+       "nome": "Anime News Network",
+       "link": "https://www.animenewsnetwork.com/news/2027-01-02/walking-in-your-tracks-boys-love-manga-gets-live-action-series/.245388",
+       "id": "24636315907ea52a"
+      }
+     ],
+     "data": 1798875263,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFH/cms/news.10/245388/walking-01.webp",
+       "fonte": "Anime News Network"
+      }
+     ]
+    },
     {
      "id": "ba24f2605540a22c",
      "titolo": "Transformers Won't Survive Another 40 Years Relying on G1, Says Hasbro",
@@ -4644,52 +4695,6 @@
       {
        "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/05/tranformers-the-movie.jpg?w=1600&h=900&fit=crop",
        "fonte": "CBR"
-      }
-     ]
-    },
-    {
-     "id": "3fbbb9351b689959",
-     "titolo": "The Fledgling Demon Lord's Starter Shop English Dub Now Streaming on Crunchyroll",
-     "link": "https://crunchyroll.com/news/announcements/2027/1/2/the-fledgling-demon-lords-starter-shop-anime-english-dub-now-streaming-on-crunchyroll",
-     "sommario": "Brandon Allan Majella leads the cast as Villager",
-     "fonti": [
-      {
-       "nome": "Crunchyroll News",
-       "link": "https://crunchyroll.com/news/announcements/2027/1/2/the-fledgling-demon-lords-starter-shop-anime-english-dub-now-streaming-on-crunchyroll",
-       "id": "3fbbb9351b689959"
-      }
-     ],
-     "data": 1798862400,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
-       "fonte": "Crunchyroll News"
-      },
-      {
-       "url": "https://a.storyblok.com/f/178900/1460x821/4aa58a6378/the-fledgling-demon-lords-starter-shop.jpg",
-       "fonte": "Crunchyroll News"
-      }
-     ]
-    },
-    {
-     "id": "54f15e44d7860409",
-     "titolo": "Japan Officially Crowns Its Best Manga of 2026 & It’s No Surprise",
-     "link": "https://comicbook.com/anime/news/japan-officially-crowns-its-best-manga-of-2026-its-no-surprise/",
-     "sommario": "Image Courtesy of Shueisha Japan has a pretty detailed metric for judging its top manga of the year, and the perfect contender comes out on top. As the year has ended,…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/anime/news/japan-officially-crowns-its-best-manga-of-2026-its-no-surprise/",
-       "id": "54f15e44d7860409"
-      }
-     ],
-     "data": 1798838400,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/11/Weekly-Shonen-Jump-Series.jpg?resize=2000,1125",
-       "fonte": "ComicBook"
       }
      ]
     },
@@ -4781,6 +4786,27 @@
      "img": [
       {
        "url": "https://www.animenewsnetwork.com/thumbnails/crop600x315gM4/cms/news.10/245373/the-quintessential-quintupletsevent-main-visual.jpg",
+       "fonte": "Anime News Network"
+      }
+     ]
+    },
+    {
+     "id": "569e41617f404ce8",
+     "titolo": "The Apothecary Diaries Anime Film Stays at #3, Godzilla Minus Zero Drops to #7",
+     "link": "https://www.animenewsnetwork.com/news/2027-01-01/the-apothecary-diaries-anime-film-stays-at-no.3-godzilla-minus-zero-drops-to-no.7/.245323",
+     "sommario": "Chiikawa the Movie drops to #10",
+     "fonti": [
+      {
+       "nome": "Anime News Network",
+       "link": "https://www.animenewsnetwork.com/news/2027-01-01/the-apothecary-diaries-anime-film-stays-at-no.3-godzilla-minus-zero-drops-to-no.7/.245323",
+       "id": "569e41617f404ce8"
+      }
+     ],
+     "data": 1798788600,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKA/cms/news.9/239226/the-apothecary-diaries-movie.jpg",
        "fonte": "Anime News Network"
       }
      ]
@@ -4933,10 +4959,31 @@
        "fonte": "ComicBook"
       }
      ]
+    },
+    {
+     "id": "54f15e44d7860409",
+     "titolo": "Japan Officially Crowns Its Best Manga of 2026 & It’s No Surprise",
+     "link": "https://comicbook.com/anime/news/japan-officially-crowns-its-best-manga-of-2026-its-no-surprise/",
+     "sommario": "Image Courtesy of Shueisha Japan has a pretty detailed metric for judging its top manga of the year, and the perfect contender comes out on top. As the year has ended,…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/anime/news/japan-officially-crowns-its-best-manga-of-2026-its-no-surprise/",
+       "id": "54f15e44d7860409"
+      }
+     ],
+     "data": 1798838400,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/11/Weekly-Shonen-Jump-Series.jpg?w=1056",
+       "fonte": "ComicBook"
+      }
+     ]
     }
    ],
    "argomenti": [],
-   "totale": 19
+   "totale": 20
   },
   {
    "slug": "tecnologia",
@@ -5551,6 +5598,27 @@
      ]
     },
     {
+     "id": "193a4f38a0465e9a",
+     "titolo": "Security Bite: Apple threat landscape review (December)",
+     "link": "https://9to5mac.com/2027/01/01/security-bite-apple-threat-landscape-review-december/",
+     "sommario": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform . Making Apple devices work-ready and enterprise-safe is all we do. Our…",
+     "fonti": [
+      {
+       "nome": "9to5Mac",
+       "link": "https://9to5mac.com/2027/01/01/security-bite-apple-threat-landscape-review-december/",
+       "id": "193a4f38a0465e9a"
+      }
+     ],
+     "data": 1798817755,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/sb-lg-27-dark.webp?w=1500",
+       "fonte": "9to5Mac"
+      }
+     ]
+    },
+    {
      "id": "21397c6f677defc3",
      "titolo": "LibreCodec adds free native Windows support for HEVC and AV1 along with hundreds of video, image, and audio formats",
      "link": "https://www.tomshardware.com/software/windows/librecodec-adds-free-native-windows-support-for-hevc-and-av1-along-with-hundreds-of-video-image-and-audio-formats-software-can-also-act-as-a-drop-in-replacement-for-community-codec-packs",
@@ -5906,90 +5974,6 @@
        "fonte": "9to5Mac"
       }
      ]
-    },
-    {
-     "id": "484ce78d9af950f1",
-     "titolo": "Are Googlebooks powerful enough to replace your daily laptop?",
-     "link": "https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop/",
-     "sommario": "Googlebooks launched with much fanfare in late 2026, but are these Android-based laptops really ready to replace your Windows laptop or MacBook?",
-     "fonti": [
-      {
-       "nome": "Engadget",
-       "link": "https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop/",
-       "id": "484ce78d9af950f1"
-      }
-     ],
-     "data": 1798750800,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.engadget.com/img/gallery/are-googlebooks-powerful-enough-to-replace-your-daily-laptop/intro-1798184470.jpg",
-       "fonte": "Engadget"
-      }
-     ]
-    },
-    {
-     "id": "cb81f43891f4ad4b",
-     "titolo": "SpaceX launches Grok 5 beta, here’s who can try it now",
-     "link": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
-     "sommario": "SpaceX has launched the Grok 5 beta for Ultra subscribers and invited testers. The company says its new AI model delivers the first reply in Grok Bot about 60% faster.…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
-       "id": "cb81f43891f4ad4b"
-      }
-     ],
-     "data": 1798750732,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-5.png?w=1600",
-       "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
-     "id": "72c3bb0d437f60ef",
-     "titolo": "Apple pushes back as OpenAI seeks more time to turn over documents",
-     "link": "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/",
-     "sommario": "In a new court filing, Apple says OpenAI is refusing to conduct a court-mandated search for documents it had previously agreed to look for. Here are the details. more…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/",
-       "id": "72c3bb0d437f60ef"
-      }
-     ],
-     "data": 1798748851,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-vs-openai-01.jpg?quality=82&strip=all&w=1600",
-       "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
-     "id": "193a4f38a0465e9a",
-     "titolo": "Security Bite: Apple threat landscape review (December)",
-     "link": "https://9to5mac.com/2027/01/01/security-bite-apple-threat-landscape-review-december/",
-     "sommario": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform . Making Apple devices work-ready and enterprise-safe is all we do. Our…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2027/01/01/security-bite-apple-threat-landscape-review-december/",
-       "id": "193a4f38a0465e9a"
-      }
-     ],
-     "data": 1798747436,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/sb-lg-27-dark.webp?w=1500",
-       "fonte": "9to5Mac"
-      }
-     ]
     }
    ],
    "argomenti": [
@@ -5998,7 +5982,7 @@
      "quante": 3
     }
    ],
-   "totale": 47
+   "totale": 44
   },
   {
    "slug": "giochi-da-tavolo",
@@ -6226,31 +6210,6 @@
        "fonte": "Bell of Lost Souls"
       }
      ]
-    },
-    {
-     "id": "c274a8adc06c2e80",
-     "titolo": "This Retro ‘Marvel’ Board Game is Just Chess With Superpowers",
-     "link": "https://www.belloflostsouls.net/2026/12/board-games-retro-what-if-chess-had-super-powers.html",
-     "sommario": "While Marvel Comics Super Heroes Strategy Game is a mouthful, it’s got decent gameplay. Plus, the Knight is already basically Kitty Pryde. Marvel Comics has been…",
-     "fonti": [
-      {
-       "nome": "Bell of Lost Souls",
-       "link": "https://www.belloflostsouls.net/2026/12/board-games-retro-what-if-chess-had-super-powers.html",
-       "id": "c274a8adc06c2e80"
-      }
-     ],
-     "data": 1798750800,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.belloflostsouls.net/wp-content/uploads/2020/02/Marvel-Super-Heroes-Box-Front-147.jpg",
-       "fonte": "Bell of Lost Souls"
-      },
-      {
-       "url": "https://www.belloflostsouls.net/wp-content/uploads/2020/02/Marvel-Super-Heroes-Box-Front-147-600x300.jpg",
-       "fonte": "Bell of Lost Souls"
-      }
-     ]
     }
    ],
    "resto": [],
@@ -6260,7 +6219,7 @@
      "quante": 4
     }
    ],
-   "totale": 10
+   "totale": 9
   }
  ],
  "fonti": [
@@ -6356,12 +6315,12 @@
   },
   {
    "nome": "IGN",
-   "voci": 7,
+   "voci": 6,
    "errore": null
   },
   {
    "nome": "GamesRadar",
-   "voci": 7,
+   "voci": 6,
    "errore": null
   },
   {
@@ -6391,7 +6350,7 @@
   },
   {
    "nome": "PC Gamer",
-   "voci": 8,
+   "voci": 7,
    "errore": null
   },
   {
@@ -6411,7 +6370,7 @@
   },
   {
    "nome": "Anime News Network",
-   "voci": 12,
+   "voci": 14,
    "errore": null
   },
   {
@@ -6426,7 +6385,7 @@
   },
   {
    "nome": "Engadget",
-   "voci": 5,
+   "voci": 4,
    "errore": null
   },
   {
@@ -6441,7 +6400,7 @@
   },
   {
    "nome": "9to5Mac",
-   "voci": 14,
+   "voci": 11,
    "errore": null
   },
   {
@@ -6451,7 +6410,7 @@
   },
   {
    "nome": "Bell of Lost Souls",
-   "voci": 8,
+   "voci": 7,
    "errore": null
   },
   {
