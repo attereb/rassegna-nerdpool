@@ -1,5 +1,5 @@
 {
- "aggiornato": 1798873271,
+ "aggiornato": 1798876872,
  "sezioni": [
   {
    "slug": "film",
@@ -39,7 +39,7 @@
       }
      ],
      "data": 1798832367,
-     "arg": 0,
+     "arg": 1,
      "testo": true,
      "img": [
       {
@@ -66,7 +66,7 @@
       }
      ],
      "data": 1798830000,
-     "arg": 1,
+     "arg": 0,
      "testo": true,
      "img": [
       {
@@ -250,7 +250,7 @@
       }
      ],
      "data": 1798828243,
-     "arg": 0,
+     "arg": 1,
      "testo": true,
      "img": [
       {
@@ -297,7 +297,7 @@
       }
      ],
      "data": 1798825320,
-     "arg": 0,
+     "arg": 1,
      "testo": true,
      "img": [
       {
@@ -733,7 +733,7 @@
       }
      ],
      "data": 1798822800,
-     "arg": 1,
+     "arg": 0,
      "testo": false,
      "img": [
       {
@@ -817,7 +817,7 @@
       }
      ],
      "data": 1798815600,
-     "arg": 1,
+     "arg": 0,
      "testo": false,
      "img": [
       {
@@ -1067,41 +1067,19 @@
        "fonte": "JoBlo"
       }
      ]
-    },
-    {
-     "id": "ae76100a927598dc",
-     "titolo": "Avengers: Doomsday Soars Past $700 Million, but Is Dune: Part Three Falling Short?",
-     "link": "https://www.joblo.com/avengers-doomsday-700-million-box-office-predictions/",
-     "sommario": "Avengers: Doomsday hits $700 million domestically in just 13 days, while Dune: Part Three and Jumanji face an uphill battle to match their predecessors. The post…",
-     "fonti": [
-      {
-       "nome": "JoBlo",
-       "link": "https://www.joblo.com/avengers-doomsday-700-million-box-office-predictions/",
-       "id": "ae76100a927598dc"
-      }
-     ],
-     "data": 1798744186,
-     "arg": 0,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://www.joblo.com/wp-content/uploads/2026/01/joblo-headshot-bumbray-300x300.jpg",
-       "fonte": "JoBlo"
-      }
-     ]
     }
    ],
    "argomenti": [
     {
-     "nome": "Avengers Doomsday",
-     "quante": 4
+     "nome": "Sequels Streams",
+     "quante": 3
     },
     {
-     "nome": "Sequels Streams",
+     "nome": "Avengers Doomsday",
      "quante": 3
     }
    ],
-   "totale": 50
+   "totale": 49
   },
   {
    "slug": "serie-tv",
@@ -1242,6 +1220,48 @@
    ],
    "altre": [
     {
+     "id": "b976b48833a9e5e5",
+     "titolo": "Ridley Scott’s 18-Episode HBO Space Epic Has Been Missing From Streaming For 4 Years",
+     "link": "https://screenrant.com/raised-by-wolves-hbo-max-tv-show-removed-not-streaming/",
+     "sommario": "Blending jaw dropping visuals with dense worldbuilding, Scott's big-budget sci-fi experiment was quietly culled from streaming after dividing critics.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/raised-by-wolves-hbo-max-tv-show-removed-not-streaming/",
+       "id": "b976b48833a9e5e5"
+      }
+     ],
+     "data": 1798876821,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/travis-fimmel-s-marcus-in-raised-by-wolves.jpg?w=1600&h=900&fit=crop",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "f5f85698427f5162",
+     "titolo": "James Bond Meets Jack Ryan In Netflix's Highly-Rated 12-Part Spy Thriller",
+     "link": "https://screenrant.com/black-doves-netflix-series-james-bond-jack-ryan/",
+     "sommario": "Even as this Netflix spy thriller's twists send it into darker, more dramatic territory, the acclaimed show's political maneuvering stays grounded.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/black-doves-netflix-series-james-bond-jack-ryan/",
+       "id": "f5f85698427f5162"
+      }
+     ],
+     "data": 1798873341,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/bd_201_unit_01373_rt2.jpg?w=1600&h=900&fit=crop",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
      "id": "c5698a9d0cacd65d",
      "titolo": "Harlan Coben Meets ‘Rear Window’ in Netflix’s New 6-Episode Psychological Thriller",
      "link": "https://collider.com/the-trap-netflix-psychological-thriller-harlan-coben-meets-rear-window/",
@@ -1368,32 +1388,6 @@
      ]
     },
     {
-     "id": "33e830a4e3a69c32",
-     "titolo": "Harry Potter's Argus Filch Actor Had A Different Role In One Of The Warner Bros. Movies",
-     "link": "https://www.tvline.com/2360902/harry-potter-argus-filch-paul-whitehouse-role-warner-bros-movie/",
-     "sommario": "The actor who plays Argus Filch in HBO's Harry Potter TV show had a small role in one of the movies. Here's which movie he was in and the role that he played.",
-     "fonti": [
-      {
-       "nome": "TVLine",
-       "link": "https://www.tvline.com/2360902/harry-potter-argus-filch-paul-whitehouse-role-warner-bros-movie/",
-       "id": "33e830a4e3a69c32"
-      }
-     ],
-     "data": 1798851120,
-     "arg": 0,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.tvline.com/img/gallery/harry-potters-argus-filch-actor-had-a-different-role-in-one-of-the-warner-bros-movies/l-intro-1798725907.jpg",
-       "fonte": "TVLine"
-      },
-      {
-       "url": "https://www.tvline.com/img/gallery/harry-potters-argus-filch-actor-had-a-different-role-in-one-of-the-warner-bros-movies/intro-1798725907.jpg",
-       "fonte": "TVLine"
-      }
-     ]
-    },
-    {
      "id": "34ecd8d77ce1ffb6",
      "titolo": "Star Wars Confirms How a Legacy Character’s Return in Ahsoka Goes Back to His ROTJ Roots",
      "link": "https://comicbook.com/tv-shows/news/star-wars-confirms-how-a-legacy-characters-return-in-ahsoka-goes-back-to-his-rotj-roots/",
@@ -1411,36 +1405,6 @@
       {
        "url": "https://comicbook.com/wp-content/uploads/sites/4/2027/01/ahsoka_00e4e9.jpg?resize=2000,1125",
        "fonte": "ComicBook"
-      }
-     ]
-    },
-    {
-     "id": "ae822017e18a1388",
-     "titolo": "‘Small Town Trouble: Texas’ Unexpectedly Pulled From Peacock, Bravo On Demand",
-     "link": "https://deadline.com/2027/01/small-town-trouble-texas-pulled-from-peacock-bravo-1237261327/",
-     "sommario": "Small Town Trouble: Texas has gone missing. The Texas-based reality series that follows a group of conservatives with supposed small-town values was reportedly pulled…",
-     "fonti": [
-      {
-       "nome": "Deadline",
-       "link": "https://deadline.com/2027/01/small-town-trouble-texas-pulled-from-peacock-bravo-1237261327/",
-       "id": "ae822017e18a1388"
-      },
-      {
-       "nome": "Variety",
-       "link": "https://variety.com/2027/tv/news/small-town-trouble-texas-pulled-from-bravo-removed-from-peacock-1236987515/",
-       "id": "d3e5371b5dfad17d"
-      }
-     ],
-     "data": 1798829160,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://deadline.com/wp-content/uploads/2026/10/small-town-trouble-texas-bravo-cast-photo.jpg?w=1024",
-       "fonte": "Deadline"
-      },
-      {
-       "url": "https://variety.com/wp-content/uploads/2027/01/NUP_211100_00710.jpg",
-       "fonte": "Variety"
       }
      ]
     },
@@ -1467,6 +1431,48 @@
     }
    ],
    "resto": [
+    {
+     "id": "0420882c2ebcd206",
+     "titolo": "All 47 Episodes Of This 10/10 Sci-Fi Series Deliver Peak Time-Travel Storytelling",
+     "link": "https://screenrant.com/12-monkeys-sci-fi-series-perfect-time-travel-storytelling/",
+     "sommario": "Time travel science fiction shows are very hard to do well, but Syfy's four-season series on Prime Video is the best example of the subgenre.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/12-monkeys-sci-fi-series-perfect-time-travel-storytelling/",
+       "id": "0420882c2ebcd206"
+      }
+     ],
+     "data": 1798875021,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/12-monkeys_rz31oz-776edcd806f23b5a88a012bf6f1ef2d1.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
+    {
+     "id": "dafd65f4830c7d3a",
+     "titolo": "Sydney Sweeney's 8-Part TV-MA HBO Thriller Is A Masterpiece Despite Its 83% Audience Score",
+     "link": "https://screenrant.com/sharp-objects-thriller-rotten-tomatoes-audience-score/",
+     "sommario": "Before Sydney Sweeney's breakout role in Euphoria, she starred alongside Amy Adams in a different HBO series: the murder mystery Sharp Objects.",
+     "fonti": [
+      {
+       "nome": "ScreenRant",
+       "link": "https://screenrant.com/sharp-objects-thriller-rotten-tomatoes-audience-score/",
+       "id": "dafd65f4830c7d3a"
+      }
+     ],
+     "data": 1798874121,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-white-lotus_cbdxme-fdae707ffbaa7c47abb7e3b5b2d5c316.jpg",
+       "fonte": "ScreenRant"
+      }
+     ]
+    },
     {
      "id": "3b357d8011d329de",
      "titolo": "All 17 Episodes Of Netflix's Near-Perfect Superhero Series Are Worth Watching",
@@ -1547,27 +1553,6 @@
      "img": [
       {
        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/3-body-problem_7vu9i1-14e5289365949a16b268082e4a2f2fbc.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
-     "id": "b6d314bb2aecfe65",
-     "titolo": "11 Years Later, HBO's Returning Psychological Thriller Must Fix Its Greatest Mistake",
-     "link": "https://screenrant.com/true-detective-season-5-need-proper-ending/",
-     "sommario": "HBO's bold casting and fresh setting promise intrigue, but the cop show franchise must confront a decade-long pattern of unsatisfying season endings.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/true-detective-season-5-need-proper-ending/",
-       "id": "b6d314bb2aecfe65"
-      }
-     ],
-     "data": 1798869680,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/rachel-mcadams-and-colin-farrell-in-true-detective-season-2.jpg",
        "fonte": "ScreenRant"
       }
      ]
@@ -1795,6 +1780,28 @@
      "data": 1798852027,
      "testo": false,
      "img": []
+    },
+    {
+     "id": "33e830a4e3a69c32",
+     "titolo": "Harry Potter's Argus Filch Actor Had A Different Role In One Of The Warner Bros. Movies",
+     "link": "https://www.tvline.com/2360902/harry-potter-argus-filch-paul-whitehouse-role-warner-bros-movie/",
+     "sommario": "The actor who plays Argus Filch in HBO's Harry Potter TV show had a small role in one of the movies. Here's which movie he was in and the role that he played.",
+     "fonti": [
+      {
+       "nome": "TVLine",
+       "link": "https://www.tvline.com/2360902/harry-potter-argus-filch-paul-whitehouse-role-warner-bros-movie/",
+       "id": "33e830a4e3a69c32"
+      }
+     ],
+     "data": 1798851120,
+     "arg": 0,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://www.tvline.com/img/gallery/harry-potters-argus-filch-actor-had-a-different-role-in-one-of-the-warner-bros-movies/intro-1798725907.jpg",
+       "fonte": "TVLine"
+      }
+     ]
     },
     {
      "id": "2b557a8717d5c009",
@@ -2183,6 +2190,36 @@
       {
        "url": "https://www.tvline.com/img/gallery/one-hogans-heroes-star-brought-a-unique-perspective-to-his-most-famous-role/intro-1798575670.jpg",
        "fonte": "TVLine"
+      }
+     ]
+    },
+    {
+     "id": "ae822017e18a1388",
+     "titolo": "‘Small Town Trouble: Texas’ Unexpectedly Pulled From Peacock, Bravo On Demand",
+     "link": "https://deadline.com/2027/01/small-town-trouble-texas-pulled-from-peacock-bravo-1237261327/",
+     "sommario": "Small Town Trouble: Texas has gone missing. The Texas-based reality series that follows a group of conservatives with supposed small-town values was reportedly pulled…",
+     "fonti": [
+      {
+       "nome": "Deadline",
+       "link": "https://deadline.com/2027/01/small-town-trouble-texas-pulled-from-peacock-bravo-1237261327/",
+       "id": "ae822017e18a1388"
+      },
+      {
+       "nome": "Variety",
+       "link": "https://variety.com/2027/tv/news/small-town-trouble-texas-pulled-from-bravo-removed-from-peacock-1236987515/",
+       "id": "d3e5371b5dfad17d"
+      }
+     ],
+     "data": 1798829160,
+     "testo": false,
+     "img": [
+      {
+       "url": "https://deadline.com/wp-content/uploads/2026/10/small-town-trouble-texas-bravo-cast-photo.jpg",
+       "fonte": "Deadline"
+      },
+      {
+       "url": "https://variety.com/wp-content/uploads/2027/01/NUP_211100_00710.jpg",
+       "fonte": "Variety"
       }
      ]
     },
@@ -2734,7 +2771,7 @@
      "quante": 3
     }
    ],
-   "totale": 76
+   "totale": 79
   },
   {
    "slug": "fumetti",
@@ -3064,27 +3101,6 @@
    ],
    "resto": [
     {
-     "id": "4cc0e25f5e820fa2",
-     "titolo": "10 Comic Book Supporting Characters Who Saved the Hero More Than Once",
-     "link": "https://screenrant.com/comic-supporting-characters-save-heroes/",
-     "sommario": "Explore 10 comic book supporting characters who repeatedly saved heroes, from Alfred Pennyworth to Sharon Carter.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/comic-supporting-characters-save-heroes/",
-       "id": "4cc0e25f5e820fa2"
-      }
-     ],
-     "data": 1798865566,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2027/01/commissioner-gordon-and-rick-jones-featured-image-d72d3de7e242d151b00eb0f4127b839d.png",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
      "id": "4f3e448199538c95",
      "titolo": "32 Years Later, It’s Time for Jim Carrey’s Biggest Comic Book Movie to Get an R-Rated Reboot",
      "link": "https://comicbook.com/movies/feature/32-years-later-its-time-for-jim-carreys-biggest-comic-book-movie-to-get-an-r-rated-reboot/",
@@ -3149,33 +3165,12 @@
     }
    ],
    "argomenti": [],
-   "totale": 19
+   "totale": 18
   },
   {
    "slug": "videogiochi",
    "nome": "Videogiochi",
    "top": [
-    {
-     "id": "80db677f1e0d2580",
-     "titolo": "Massive AAA Open-World RPG Will Officially Be Unplayable Forever On January 31",
-     "link": "https://screenrant.com/new-world-aeternum-unplayable-forever-january-31/",
-     "sommario": "This open-world RPG was once highly anticipated, but sadly will be completely unplayable forever starting January 31.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/new-world-aeternum-unplayable-forever-january-31/",
-       "id": "80db677f1e0d2580"
-      }
-     ],
-     "data": 1798866022,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/new-world-aeternum-cover-image-c15d2b70642ed8897ae4b026091d7fc8.jpg?w=1600&h=900&fit=crop",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
     {
      "id": "2751f2d431cb4428",
      "titolo": "Zelda: Breath of the Wild Officially Saved Nintendo's Franchise",
@@ -3215,6 +3210,28 @@
       {
        "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25487321/doom_dark_ages.jpg?w=1600&h=900&fit=crop",
        "fonte": "Polygon"
+      }
+     ]
+    },
+    {
+     "id": "9431973fc05f0a55",
+     "titolo": "Two PlayStation Exclusives Are Officially Shutting Down on PS5 This Year",
+     "link": "https://comicbook.com/gaming/news/ps5-ps4-playstation-exclusive-games-shut-down-2027/",
+     "sommario": "Two PlayStation console-exclusive games are officially shutting down on PS5 this year. Neither game is from PlayStation itself, but both are nonetheless…",
+     "fonti": [
+      {
+       "nome": "ComicBook",
+       "link": "https://comicbook.com/gaming/news/ps5-ps4-playstation-exclusive-games-shut-down-2027/",
+       "id": "9431973fc05f0a55"
+      }
+     ],
+     "data": 1798854874,
+     "arg": 0,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2025/01/p-s-5_98a511.png?resize=2000,1125",
+       "fonte": "ComicBook"
       }
      ]
     },
@@ -3291,6 +3308,31 @@
    ],
    "altre": [
     {
+     "id": "3f8f3a7a550b575e",
+     "titolo": "Rumour: LEGO Star Wars: The Skywalker Saga Switch 2 Physical Release Spotted",
+     "link": "https://www.nintendolife.com/news/2027/01/rumour-lego-star-wars-the-skywalker-saga-switch-2-physical-release-spotted",
+     "sommario": "Hello there! At a convention in Zurich in 2025, LEGO Star Wars: The Skywalker Saga was spotted on a Switch 2 banner alongside multiple other LEGO titles. In what might…",
+     "fonti": [
+      {
+       "nome": "Nintendo Life",
+       "link": "https://www.nintendolife.com/news/2027/01/rumour-lego-star-wars-the-skywalker-saga-switch-2-physical-release-spotted",
+       "id": "3f8f3a7a550b575e"
+      }
+     ],
+     "data": 1798873200,
+     "testo": true,
+     "img": [
+      {
+       "url": "https://images.nintendolife.com/d58ca5a51f089/1280x720.jpg",
+       "fonte": "Nintendo Life"
+      },
+      {
+       "url": "https://images.nintendolife.com/d58ca5a51f089/small.jpg",
+       "fonte": "Nintendo Life"
+      }
+     ]
+    },
+    {
      "id": "94180bb2ca4b5f98",
      "titolo": "PlayStation Plus Gamers Have 48 Hours To Download 3 Free Games To Their Library",
      "link": "https://screenrant.com/playstation-plus-free-games-48-hours/",
@@ -3307,27 +3349,6 @@
      "img": [
       {
        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/ps-plus-image-with-purple-streak-and-waves-in-background.jpg?w=1600&h=900&fit=crop",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
-     "id": "72383279879f449c",
-     "titolo": "Steam Gamers Can Grab A Free Cozy Sim Until January 4",
-     "link": "https://screenrant.com/steam-free-cozy-train-game-january-2027/",
-     "sommario": "Steam gamers have until January 4 to take advantage of a limited offer, and it's a perfect game to unwind with after a hectic holiday season.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/steam-free-cozy-train-game-january-2027/",
-       "id": "72383279879f449c"
-      }
-     ],
-     "data": 1798867820,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/steam-logo-on-generic-blue-and-pink-background.jpg?w=1600&h=900&fit=crop",
        "fonte": "ScreenRant"
       }
      ]
@@ -3354,23 +3375,22 @@
      ]
     },
     {
-     "id": "9431973fc05f0a55",
-     "titolo": "Two PlayStation Exclusives Are Officially Shutting Down on PS5 This Year",
-     "link": "https://comicbook.com/gaming/news/ps5-ps4-playstation-exclusive-games-shut-down-2027/",
-     "sommario": "Two PlayStation console-exclusive games are officially shutting down on PS5 this year. Neither game is from PlayStation itself, but both are nonetheless…",
+     "id": "556308061603d072",
+     "titolo": "GTA 6 Players Reveal the Hardest Place to Rob",
+     "link": "https://comicbook.com/gaming/news/gta-6-players-reveal-the-hardest-place-to-rob/",
+     "sommario": "Grand Theft Auto 6 players have identified one particularly troublesome location when it comes to pulling off a successful robbery. While Leonida has plenty of criminal…",
      "fonti": [
       {
        "nome": "ComicBook",
-       "link": "https://comicbook.com/gaming/news/ps5-ps4-playstation-exclusive-games-shut-down-2027/",
-       "id": "9431973fc05f0a55"
+       "link": "https://comicbook.com/gaming/news/gta-6-players-reveal-the-hardest-place-to-rob/",
+       "id": "556308061603d072"
       }
      ],
-     "data": 1798854874,
-     "arg": 0,
+     "data": 1798856215,
      "testo": true,
      "img": [
       {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2025/01/p-s-5_98a511.png?resize=2000,1125",
+       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/lucia-gta-6-with-silenced-gun.jpg?resize=2000,1125",
        "fonte": "ComicBook"
       }
      ]
@@ -3513,27 +3533,6 @@
    ],
    "resto": [
     {
-     "id": "0424693e2ae3c2e5",
-     "titolo": "A 1996 PlayStation 1 Masterpiece Officially Returns February 2027",
-     "link": "https://screenrant.com/1996-playstation-ps1-masterpiece-remake-tomb-raider/",
-     "sommario": "Tomb Raider: Legacy of Atlantis remakes the 1996 adventure with modern visuals, gameplay, and puzzles.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/1996-playstation-ps1-masterpiece-remake-tomb-raider/",
-       "id": "0424693e2ae3c2e5"
-      }
-     ],
-     "data": 1798869620,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/playstation-1-rpgs-everyone-loved-1990s-midgar.jpg",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
      "id": "3961b26491332bf6",
      "titolo": "10 Most Valuable Legendary Pokémon Cards Released in 2026, Ranked by Price",
      "link": "https://www.cbr.com/most-valuable-2026-legendary-pokemon-cards-ranked-price/",
@@ -3590,27 +3589,6 @@
      "data": 1798861330,
      "testo": false,
      "img": []
-    },
-    {
-     "id": "556308061603d072",
-     "titolo": "GTA 6 Players Reveal the Hardest Place to Rob",
-     "link": "https://comicbook.com/gaming/news/gta-6-players-reveal-the-hardest-place-to-rob/",
-     "sommario": "Grand Theft Auto 6 players have identified one particularly troublesome location when it comes to pulling off a successful robbery. While Leonida has plenty of criminal…",
-     "fonti": [
-      {
-       "nome": "ComicBook",
-       "link": "https://comicbook.com/gaming/news/gta-6-players-reveal-the-hardest-place-to-rob/",
-       "id": "556308061603d072"
-      }
-     ],
-     "data": 1798856215,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/lucia-gta-6-with-silenced-gun.jpg?w=1056",
-       "fonte": "ComicBook"
-      }
-     ]
     },
     {
      "id": "16dffed114fd2b1a",
@@ -4518,27 +4496,6 @@
        "fonte": "PC Gamer"
       }
      ]
-    },
-    {
-     "id": "d9227846433cfb08",
-     "titolo": "Game of the Year: Top 10 PS5 Soundtracks of 2026",
-     "link": "https://www.pushsquare.com/news/2026/12/game-of-the-year-top-10-ps5-soundtracks-of-2026",
-     "sommario": "\"A matter of interpretation, I’d say\". Game of the Year articles are always such a joy to put together. Reflecting on gaming’s best moments over the past 12 months…",
-     "fonti": [
-      {
-       "nome": "Push Square",
-       "link": "https://www.pushsquare.com/news/2026/12/game-of-the-year-top-10-ps5-soundtracks-of-2026",
-       "id": "d9227846433cfb08"
-      }
-     ],
-     "data": 1798747200,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://images.pushsquare.com/67d16d8bcc974/small.jpg",
-       "fonte": "Push Square"
-      }
-     ]
     }
    ],
    "argomenti": [
@@ -4547,7 +4504,7 @@
      "quante": 3
     }
    ],
-   "totale": 67
+   "totale": 64
   },
   {
    "slug": "anime-manga",
@@ -4894,27 +4851,6 @@
    ],
    "resto": [
     {
-     "id": "da3b620bc3e6e3a9",
-     "titolo": "8 2027 Anime To Watch While Waiting For Jujutsu Kaisen Season 4",
-     "link": "https://screenrant.com/anime-watch-while-waiting-for-jujutsu-kaisen-season-4/",
-     "sommario": "Now that it has an official release window, waiting for Jujutsu Kaisen season 4 will be excruciating—but 2027 offers many great anime in the meantime.",
-     "fonti": [
-      {
-       "nome": "ScreenRant",
-       "link": "https://screenrant.com/anime-watch-while-waiting-for-jujutsu-kaisen-season-4/",
-       "id": "da3b620bc3e6e3a9"
-      }
-     ],
-     "data": 1798865865,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/06/jujutsu-kaisen-season-4-trailer-yuji-itadori.png",
-       "fonte": "ScreenRant"
-      }
-     ]
-    },
-    {
      "id": "b9eacfd173ffedcd",
      "titolo": "5 Long-Running Anime Series With No Bad Seasons, Ranked",
      "link": "https://www.cbr.com/long-running-anime-series-no-bad-seasons-list/",
@@ -5000,7 +4936,7 @@
     }
    ],
    "argomenti": [],
-   "totale": 20
+   "totale": 19
   },
   {
    "slug": "tecnologia",
@@ -6054,106 +5990,6 @@
        "fonte": "9to5Mac"
       }
      ]
-    },
-    {
-     "id": "3c7a83790388b870",
-     "titolo": "This Year, In a Galaxy Far, Far Away: 2026 Was the Year of Low-Key ‘Star Wars’ Success Stories, Some Losses, and a Lot of Looking Ahead",
-     "link": "https://www.starwarsnewsnet.com/2026/12/this-year-in-a-galaxy-far-far-away-2026-was-the-year-of-low-key-star-wars-success-stories-some-losses-and-a-lot-of-forward-looking.html",
-     "sommario": "Another year is gone, and here we are, once again, to look back on it. Welcome to our fourth “This The post This Year, In a Galaxy Far, Far Away: 2026 Was the Year of…",
-     "fonti": [
-      {
-       "nome": "Star Wars News Net",
-       "link": "https://www.starwarsnewsnet.com/2026/12/this-year-in-a-galaxy-far-far-away-2026-was-the-year-of-low-key-star-wars-success-stories-some-losses-and-a-lot-of-forward-looking.html",
-       "id": "3c7a83790388b870"
-      }
-     ],
-     "data": 1798747241,
-     "testo": false,
-     "img": []
-    },
-    {
-     "id": "d3a9620f6ec98473",
-     "titolo": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography",
-     "link": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
-     "sommario": "In a follow-up to its December 2 joint statement, five U.S. federal agencies confirmed that discoveries by frontier AI labs put DSA, deprecated Diffie-Hellman groups,…",
-     "fonti": [
-      {
-       "nome": "Tom's Hardware",
-       "link": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
-       "id": "d3a9620f6ec98473"
-      }
-     ],
-     "data": 1798746724,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/aQBvudA5G9cbEMbhQSGxE6-1920-80.jpg",
-       "fonte": "Tom's Hardware"
-      }
-     ]
-    },
-    {
-     "id": "0a70bc0c5bc6ba3c",
-     "titolo": "Car Keys in Apple Wallet rolling out for two major new vehicle brands",
-     "link": "https://9to5mac.com/2026/12/31/car-keys-in-apple-wallet-rolling-out-for-two-major-new-vehicle-brands/",
-     "sommario": "Car Keys in Apple Wallet keep expanding to more vehicles, and the latest rollouts include vehicles from two popular new brands: Chevrolet and GMC. more…",
-     "fonti": [
-      {
-       "nome": "9to5Mac",
-       "link": "https://9to5mac.com/2026/12/31/car-keys-in-apple-wallet-rolling-out-for-two-major-new-vehicle-brands/",
-       "id": "0a70bc0c5bc6ba3c"
-      }
-     ],
-     "data": 1798745168,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-wallet-27.jpg?quality=82&strip=all&w=1600",
-       "fonte": "9to5Mac"
-      }
-     ]
-    },
-    {
-     "id": "0cb1bc3a7bb958b7",
-     "titolo": "What made California storms bad enough to postpone the Rose Parade",
-     "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
-     "sommario": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting…",
-     "fonti": [
-      {
-       "nome": "The Verge",
-       "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
-       "id": "0cb1bc3a7bb958b7"
-      }
-     ],
-     "data": 1798745094,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&strip=all&crop=0,0,100,100",
-       "fonte": "The Verge"
-      }
-     ]
-    },
-    {
-     "id": "c77e9a062024dd72",
-     "titolo": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy",
-     "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio",
-     "sommario": "Alexandr Wang's controversial takes appeared in a leaked recording from an event held in the summer.",
-     "fonti": [
-      {
-       "nome": "Tom's Hardware",
-       "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio",
-       "id": "c77e9a062024dd72"
-      }
-     ],
-     "data": 1798744032,
-     "testo": false,
-     "img": [
-      {
-       "url": "https://cdn.mos.cms.futurecdn.net/E839RUJ5DNvmszthN99j2m-1920-80.jpg",
-       "fonte": "Tom's Hardware"
-      }
-     ]
     }
    ],
    "argomenti": [
@@ -6162,7 +5998,7 @@
      "quante": 3
     }
    ],
-   "totale": 52
+   "totale": 47
   },
   {
    "slug": "giochi-da-tavolo",
@@ -6415,31 +6251,6 @@
        "fonte": "Bell of Lost Souls"
       }
      ]
-    },
-    {
-     "id": "270ff4d16e6eb045",
-     "titolo": "LEGO Huge Star Wars Imperial Light Cruiser Has Over 800,000 Pieces",
-     "link": "https://www.belloflostsouls.net/2026/12/huge-lego-star-wars-imperial-light-cruiser-has-over-800000-pieces.html",
-     "sommario": "This massive LEGO Star Wars Imperial Light Cruiser includes hundreds of thousands of pieces and is over 24 feet long. The Arquitens-class command cruiser, also known as…",
-     "fonti": [
-      {
-       "nome": "Bell of Lost Souls",
-       "link": "https://www.belloflostsouls.net/2026/12/huge-lego-star-wars-imperial-light-cruiser-has-over-800000-pieces.html",
-       "id": "270ff4d16e6eb045"
-      }
-     ],
-     "data": 1798743695,
-     "testo": true,
-     "img": [
-      {
-       "url": "https://www.belloflostsouls.net/wp-content/uploads/2024/07/moff-gideon-controls-lego-header.jpg",
-       "fonte": "Bell of Lost Souls"
-      },
-      {
-       "url": "https://www.belloflostsouls.net/wp-content/uploads/2024/07/moff-gideon-controls-lego-header-300x150.jpg",
-       "fonte": "Bell of Lost Souls"
-      }
-     ]
     }
    ],
    "resto": [],
@@ -6449,7 +6260,7 @@
      "quante": 4
     }
    ],
-   "totale": 11
+   "totale": 10
   }
  ],
  "fonti": [
@@ -6520,7 +6331,7 @@
   },
   {
    "nome": "JoBlo",
-   "voci": 7,
+   "voci": 6,
    "errore": null
   },
   {
@@ -6530,7 +6341,7 @@
   },
   {
    "nome": "Star Wars News Net",
-   "voci": 4,
+   "voci": 3,
    "errore": null
   },
   {
@@ -6545,7 +6356,7 @@
   },
   {
    "nome": "IGN",
-   "voci": 10,
+   "voci": 7,
    "errore": null
   },
   {
@@ -6585,12 +6396,12 @@
   },
   {
    "nome": "Nintendo Life",
-   "voci": 6,
+   "voci": 7,
    "errore": null
   },
   {
    "nome": "Push Square",
-   "voci": 7,
+   "voci": 6,
    "errore": null
   },
   {
@@ -6610,7 +6421,7 @@
   },
   {
    "nome": "The Verge",
-   "voci": 7,
+   "voci": 6,
    "errore": null
   },
   {
@@ -6625,12 +6436,12 @@
   },
   {
    "nome": "Tom's Hardware",
-   "voci": 22,
+   "voci": 20,
    "errore": null
   },
   {
    "nome": "9to5Mac",
-   "voci": 15,
+   "voci": 14,
    "errore": null
   },
   {
@@ -6640,7 +6451,7 @@
   },
   {
    "nome": "Bell of Lost Souls",
-   "voci": 9,
+   "voci": 8,
    "errore": null
   },
   {
